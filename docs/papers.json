@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-03T21:29:28+00:00",
+ "updated": "2026-12-04T11:04:26+00:00",
  "papers": [
   {
    "doi": "10.1186/s12711-026-01108-y",
@@ -5369,6 +5369,57 @@
    "abstract_zh": "1. 源自歐盟傳統飼養系統的肉雞具有高度集約化的特徵。本研究利用機器學習，追蹤從飼養條件（即品種、日糧、環境豐富化與飼養密度）到內在肉質的關聯。\n2. 本研究使用夏普加法解釋（SHAP）來解釋所應用的黑箱機器學習模型的推理過程。訓練機器學習模型是為了根據肉品的感官屬性和物理化學特性，對飼養條件的放養程度進行分類。\n3. 機器學習揭示了飼養條件中的「品種」（快速生長型、蛋雞公雞型、兩用型、緩慢生長型）以及「動物福利」（高、低）與肉品的物理化學和感官品質之間最強烈的關聯。\n4. SHAP 解釋顯示，雞皮鹹度和酥脆度、胸肉硬度與肉色 b*、烹調損失、肉色 a* 以及 BMORS 剪切能對於動物福利的分類最為重要。模型認為，感官特徵中的雞皮酥脆度、雞皮顏色和雞皮鹹度，以及物理化學特徵中的顏色 a*、顏色 b* 和 BMORS 剪切能，對於區分緩慢生長型、兩用型和快速生長型肉雞最為重要。"
   },
   {
+   "doi": "10.1080/10495398.2026.2763197",
+   "title": "A review of genomic regions and prioritized candidate genes associated with productivity and adaptability in African indigenous cattle",
+   "abstract": "Cattle are central to global food security, livelihoods, and cultural identity, with Africa hosting approximately 300 million of the world’s 1.5 billion heads. African cattle possess unique adaptive traits that enables them to thrive in harsh tropical environments. However, limited genomic characterization threatens their conservation and sustainable use. This study conducted a systematic literature review to identify and catalog candidate genes associated with economically and ecologically important traits in African indigenous cattle. Peer-reviewed articles were screened across databases, and twenty-six studies met the inclusion criteria. Indigenous breeds such as Boran, N’Dama, Ankole, and Kenana exhibit strong environmental adaptation mediated by genes linked to heat tolerance (HSPB9, SIRT1, BCL2), drought resilience (ACLY, PRKCZ), and disease resistance (MYD88, CCR7, BOLA). Production-related genes (IGF1, DGAT1, PRLR) and reproductive genes (ESR2, RXFP2) enhance productivity and fertility, while culturally influenced traits like coat color and horn morphology (PMEL, FGF18, MC1R) reflect co-evolution of environmental and societal preferences. Gene network analyses highlight key hubs such as BCL2 and MYD88 that integrate stress response, immunity, and metabolic regulation. Overall, African indigenous cattle display remarkable genomic signatures conferring resilience, productivity, and cultural importance. The resulting genomic catalog provides a foundation for climate-smart breeding, conservation, and sustainable livestock improvement.",
+   "authors": [
+    "Ascah Jesang",
+    "Amy Findlay",
+    "Stephen Meek",
+    "Christine Muhonja",
+    "Moses Ogugo",
+    "Joel Ochieng",
+    "Samuel Mbuku",
+    "Musa Hassan",
+    "Tom Burdon",
+    "Christian Tiambo"
+   ],
+   "journal": "Animal Biotechnology",
+   "url": "https://doi.org/10.1080/10495398.2026.2763197",
+   "date": "2026-12-03",
+   "first_seen": "2026-12-03",
+   "score": 11.0,
+   "matched": [
+    "cattle",
+    "breeding",
+    "fertility",
+    "disease",
+    "livestock"
+   ],
+   "abstract_zh": ""
+  },
+  {
+   "doi": "10.1186/s40104-026-01525-5",
+   "title": "Microbial abundance in relation to methane production in ruminants: a meta‑analysis",
+   "abstract": "Background Methane emissions from livestock are one of the most significant contributing factors to global warming. Although it is now understood that methanogenic archaea in the rumen of ruminants utilize hydrogen, formate, and methyl compounds produced by bacteria, fungi, and ciliate protozoa to generate methane, their relative importance remain unclear. Results This study aims to assess the relative importance of rumen microbial abundance in relation to methane production in ruminant systems, thereby supporting more sustainable and low-carbon animal production. Studies reporting either ruminal microbial abundance or methane production were eligible for inclusion; otherwise, they were excluded. The JBI checklist was used for quality assessment. A systematic search was conducted in the Web of Science and Google Scholar databases up to January 17, 2026. After retrieval and screening, 168 studies containing the required data were included. The obtained data were constrained using Z-score and then reanalyzed. The results showed that there were significant positive correlations between methane production and bacteria and fungi ( P &lt; 0.05). According to the correlation analysis between methane production and rumen microbiota, five regression models were constructed. Equation iv demonstrated a favorable fit (Adj. R 2 = 0.74, P &lt; 0.01, mean prediction error (MPE) = 0.27). Significant differences in the copy numbers of bacterial 16S rRNA, fungal 18S rRNA, and archaeal 18S rRNA were observed between high and low methane production conditions. When the dietary NDF content increased, the abundance of bacteria decreased, while those of fungi and protozoa increased relatively. However, overall, the contribution to methane production followed the order: bacteria &gt; fungi &gt; protozoa. In addition, animal species, experimental conditions, and altitude also significantly affected methane production and were correlated with rumen microbial abundance. Conclusion These findings suggest that bacteria is the primary microbial factor influencing methane production. However, the significant contributions of fungi and protozoa, as well as the effects of animal species, experimental conditions, and altitude, indicate that methane production is regulated by multiple interacting factors that warrant further investigation.",
+   "authors": [
+    "Guanghui Hu",
+    "Varijakshapanicker Padmakumar",
+    "Weiyun Zhu",
+    "Yanfen Cheng"
+   ],
+   "journal": "Journal of Animal Science and Biotechnology",
+   "url": "https://doi.org/10.1186/s40104-026-01525-5",
+   "date": "2026-12-04",
+   "first_seen": "2026-12-04",
+   "score": 11.0,
+   "matched": [
+    "livestock",
+    "methane"
+   ],
+   "abstract_zh": ""
+  },
+  {
    "doi": "10.1080/00071668.2026.2705335",
    "title": "Dietary vitamin C improves reproductive performance by increasing antioxidant capacity, steroid hormone concentration and expression of genes involved in steroid hormone synthesis in Yangzhou geese",
    "abstract": "1. This study aimed to evaluate the effects of dietary ascorbic acid (vitamin C) supplementation on the reproductive performance, follicular development, antioxidant capacity, serum steroid hormone concentration and expression of genes involved in steroid hormone synthesis in Yangzhou geese.2. A total of 540, 221-day-old geese (450 females and 90 males) were randomly divided into five groups that received different diets. Treatments included vitamin C levels of 0, 100, 200, 300 or 400 mg/kg, respectively.3. Dietary vitamin C supplementation led to a highly significant linear increase in laying rate (p < 0.01), with significant improvements detected at 300 mg/kg and 400 mg/kg (p < 0.01). Thus, within the supplement range of 0–400 mg/kg, graded additions of vitamin C linearly improved reproductive performance with economic benefits. In consideration of commercial breeding practices together with the observed physiological and productive indices, dietary vitamin C supplementation at 300 mg/kg was effective.4. Feeding 300 mg/kg prompted oestradiol and progesterone concentrations in both serum and hierarchical follicular yolks (p < 0.05) and the number of primordial follicles increased significantly (p < 0.01). This level of vitamin C in the feed resulted in elevated activity levels of total antioxidant capacity, superoxide dismutase and catalase in both serum and follicles, along with a reduction in malondialdehyde levels.5. Dietary supplementation with 300 mg/kg vitamin C increased the expressions of StAR, HSD3B1 and CYP11A1 in granulosa layer. Similar expression patterns of CYP17A1, CYP19A1, HSD3B1 and HSD17B1 were detected in the theca layer.",
@@ -9303,6 +9354,29 @@
    "abstract_zh": "角是綿羊重要的表現型性狀，會影響其生長發育與飼養管理。角蛋白 78（Keratin 78, KRT78）是一種 II 型角蛋白基因，在角質化細胞中作為結構支架，但其在羊角發育中的作用仍不清楚。本研究對綿羊角相關組織與數據集中的 KRT78 表現量、序列變異及預測結構特徵進行了特性分析。RNA-Seq 結果顯示，KRT78 在角與皮膚組織中高度表現，且無角突個體的表現量顯著高於有角個體（$p = 0.0033$）。跨物種序列比對在比對序列中識別出 15 個譜系相關的胺基酸殘基，主要位於 $\\alpha$-螺旋區域內。結構建模預測了假定的 KRT78/KRT14 介面處的接觸。群體基因體分析在 3′UTR 中識別出一個候選 SNP（chr3:133564530 G>A）。利用競爭性等位基因特異性 PCR（KASP）對選定的 KRT78 變異進行了基因分型。此變異可能會改變 mRNA 二級結構並影響轉錄後調控。綜上所述，這些分析描述了綿羊角相關組織中的 KRT78 表現量、序列變異以及計算預測的特徵。候選變異與結構預測為進一步的遺傳與功能研究提供了基礎。"
   },
   {
+   "doi": "10.3390/ani16233861",
+   "title": "Long-Term Effects of Late Maternal Undernutrition and Hydroxytyrosol Supplementation on the Reproductive Parameters of Male Beef Offspring During the Fattening Phase",
+   "abstract": "Maternal undernutrition during late gestation may compromise postnatal reproductive development in beef cattle offspring. Hydroxytyrosol (HT), an antioxidant from olive by-products, has been proposed to counteract some adverse effects of maternal undernutrition. This study evaluated the effects of maternal undernutrition and HT supplementation during late pregnancy on reproductive traits in beef bulls during the fattening phase (4–12 months of age). Forty-six multiparous pregnant cows carrying male foetuses were assigned to four dietary treatments combining feeding level (T100% vs. T60% of nutritional requirements) and HT supplementation (CONTROL vs. HT; 180 mg/kg of diet) during the last third of pregnancy. At 12 months, T60% bulls had lower testicular weight and lower testicular Bcl-2-associated X protein (BAX) mRNA expression than T100% bulls. Testosterone concentrations were lower in T60% than T100% bulls only at 10 months of age. Regarding HT, testicular mRNA expression of insulin-like growth factor 1 receptor (IGF1R) was lower in HT than CONTROL bulls. In conclusion, maternal undernutrition during the last third of gestation was associated with differences in traits related to testicular development in male beef offspring within the first year of life. At the dietary inclusion rate tested, we found no evidence that HT mitigated the effects of maternal undernutrition on these traits.",
+   "authors": [
+    "Olaia Akesolo-Atutxa",
+    "Albina Sanz",
+    "Beatriz Serrano-Pérez",
+    "Leire López de Armentia",
+    "María José Martín-Alonso",
+    "Agustí Noya"
+   ],
+   "journal": "Animals",
+   "url": "https://doi.org/10.3390/ani16233861",
+   "date": "2026-12-03",
+   "first_seen": "2026-12-03",
+   "score": 6.0,
+   "matched": [
+    "cattle",
+    "nutrition"
+   ],
+   "abstract_zh": ""
+  },
+  {
    "doi": "10.3390/ani16233862",
    "title": "A Five-Gene Brain Transcriptomic Signature of Divergent Feather-Pecking Lines in Laying Hens",
    "abstract": "Feather pecking (FP) compromises both welfare and productivity in laying hens, and lines divergently selected for high or low FP exhibit consistent differences in brain gene expression. We evaluated whether a locked five-gene brain classifier could distinguish high- from low-FP hens across microarray platforms without refitting. Public whole-brain arrays from GSE10380 (n = 120) were used for model development, and GSE36559 (n = 18) served as an independent external validation cohort. Weighted gene co-expression network analysis identified a salmon module negatively correlated with FP (r = −0.34, p &lt; 0.001); intersecting this module with 306 nominally differentially expressed genes (p &lt; 0.05, |log2 fold change| &gt; 0.1) yielded 31 candidate transcripts. Across 121 algorithm–preprocessing pipelines benchmarked on shared resampling folds, a 12-gene random forest (ranger_12) achieved a cross-validated AUC of 0.795, whereas an unpenalized five-gene logistic model (KCNG4, GXYLT1, NIPAL3, PDCD10, and ASB13) achieved 0.753. The locked five-gene model produced an apparent AUC of 0.704 (95% CI: 0.612–0.796) in GSE10380 and transferred without refitting to GSE36559 with an AUC of 0.951 (95% CI: 0.860–1.000), outperforming individual genes (AUCs: 0.494–0.815). In hypothalamic RNA-seq from a 120-hen Hy-Line Brown feeding trial (24 libraries total; n = 3 per stratum), all five transcripts were expressed at lower levels in high-FP hens under both basal and 2% L-tryptophan diets, whereas splenic expression directions varied by diet. Because candidate screening preceded cross-validation and no individual transcript survived Benjamini–Hochberg FDR correction, internal cross-validated AUCs carry selection optimism. Together, these findings define an interpretable, cohort-relative brain transcriptomic signature for FP research.",
@@ -9323,29 +9397,6 @@
    "score": 6.0,
    "matched": [
     "laying hen"
-   ],
-   "abstract_zh": ""
-  },
-  {
-   "doi": "10.3390/ani16233861",
-   "title": "Long-Term Effects of Late Maternal Undernutrition and Hydroxytyrosol Supplementation on the Reproductive Parameters of Male Beef Offspring During the Fattening Phase",
-   "abstract": "Maternal undernutrition during late gestation may compromise postnatal reproductive development in beef cattle offspring. Hydroxytyrosol (HT), an antioxidant from olive by-products, has been proposed to counteract some adverse effects of maternal undernutrition. This study evaluated the effects of maternal undernutrition and HT supplementation during late pregnancy on reproductive traits in beef bulls during the fattening phase (4–12 months of age). Forty-six multiparous pregnant cows carrying male foetuses were assigned to four dietary treatments combining feeding level (T100% vs. T60% of nutritional requirements) and HT supplementation (CONTROL vs. HT; 180 mg/kg of diet) during the last third of pregnancy. At 12 months, T60% bulls had lower testicular weight and lower testicular Bcl-2-associated X protein (BAX) mRNA expression than T100% bulls. Testosterone concentrations were lower in T60% than T100% bulls only at 10 months of age. Regarding HT, testicular mRNA expression of insulin-like growth factor 1 receptor (IGF1R) was lower in HT than CONTROL bulls. In conclusion, maternal undernutrition during the last third of gestation was associated with differences in traits related to testicular development in male beef offspring within the first year of life. At the dietary inclusion rate tested, we found no evidence that HT mitigated the effects of maternal undernutrition on these traits.",
-   "authors": [
-    "Olaia Akesolo-Atutxa",
-    "Albina Sanz",
-    "Beatriz Serrano-Pérez",
-    "Leire López de Armentia",
-    "María José Martín-Alonso",
-    "Agustí Noya"
-   ],
-   "journal": "Animals",
-   "url": "https://doi.org/10.3390/ani16233861",
-   "date": "2026-12-03",
-   "first_seen": "2026-12-03",
-   "score": 6.0,
-   "matched": [
-    "cattle",
-    "nutrition"
    ],
    "abstract_zh": ""
   },
@@ -11462,6 +11513,52 @@
    "abstract_zh": "Percoll密度梯度離心法可能是綿羊精子性別分離中，相較於高速細胞分選技術更為親民且具成本效益的替代方案；然而，其對公羊精子的分離效能仍未得到充分的特性分析。本研究使用五層不連續Percoll梯度（20–60%）分離來自五隻成熟拉科恩（Lacaune）公羊的十五份精液。透過計算機輔助精子分析（CASA）評估分離後的精子品質，同時利用標靶ZFX和ZFY基因的即時定量PCR（qPCR）定量X和Y染色體精子的比例。此外，對部分選定的Percoll分離樣本進行基於Hoechst 33342的流式細胞術，以提供互補的細胞評估。分離後，精子濃度、總運動能力和前進運動能力顯著下降（分別為 $p < 0.0001$、$p < 0.0001$ 和 $p = 0.0007$）。回收各層之間的大多數精子運動和運動學參數無顯著差異；然而，推測的富含Y精子層之曲線運動速率（VCL）顯著高於推測的富含X精子層（Tukey調整後 $p = 0.038$）。分子分析顯示，在推測的富含X精子層中，X精子佔 $64.70 \\pm 7.46\\%$，未分離對照組則為 $46.80 \\pm 8.80\\%$；然而此差異未達統計顯著性（$p = 0.132$）。相反地，推測的富含Y精子層包含 $89.20 \\pm 2.75\\%$ 的Y精子，顯著高於對照組的 $53.20 \\pm 8.80\\%$（$p = 0.0005$）。流式細胞儀分析提供了與精子DNA含量相關的螢光分佈之互補資訊，顯示富含X精子層中具X相關特徵的事件佔 $70.37 \\pm 1.86\\%$，而富含Y精子層則呈現較具變異性且平衡的分布態樣。不連續Percoll離心法展現了對Y染色體精子的顯著富集效果，但未能證明對X染色體精子達到具統計顯著性的富集。儘管分離後精子運動能力下降，該方法仍具備選擇性富集Y染色體精子的潛力。未來仍需進行進一步的實驗協定優化與更廣泛的功能性驗證，以確立其在綿羊育種計畫中的再現性與實務應用性。"
   },
   {
+   "doi": "10.1080/00439339.2026.2759098",
+   "title": "Citrus by-products as functional feed ingredients for broilers: a meta-analysis highlighting fraction-specific responses",
+   "abstract": "",
+   "authors": [
+    "Yusup Sopian",
+    "Ulvi Fitri Handayani",
+    "Rasheed Olayiwola Sulaimon",
+    "Reny Debora Tambunan",
+    "Latifah Latifah",
+    "Azhar Amir",
+    "I Nyoman Suyasa",
+    "Nandari Dyah Suretno",
+    "Procula Rudlof Matitaputty",
+    "Subiharta Subiharta",
+    "Agung Irawan",
+    "Anuraga Jayanegara"
+   ],
+   "journal": "World's Poultry Science Journal",
+   "url": "https://doi.org/10.1080/00439339.2026.2759098",
+   "date": "2026-12-04",
+   "first_seen": "2026-12-04",
+   "score": 4.0,
+   "matched": [
+    "broiler"
+   ],
+   "abstract_zh": ""
+  },
+  {
+   "doi": "10.1080/00439339.2026.2768218",
+   "title": "Black soldier fly larvae as a functional feed for broilers: effects on performance, health, and welfare",
+   "abstract": "",
+   "authors": [
+    "Shengjun Wu",
+    "Kaidi Wang"
+   ],
+   "journal": "World's Poultry Science Journal",
+   "url": "https://doi.org/10.1080/00439339.2026.2768218",
+   "date": "2026-12-04",
+   "first_seen": "2026-12-04",
+   "score": 4.0,
+   "matched": [
+    "broiler"
+   ],
+   "abstract_zh": ""
+  },
+  {
    "doi": "10.1002/age.70217",
    "title": "Breed Composition and Heterozygosity in Brangus and Braford Composite Cattle Breeds",
    "abstract": "Composite cattle breeds are developed to combine favorable traits from parental populations and to exploit heterosis across diverse production environments. However, their genomic structure becomes progressively more complex across generations, and it remains unclear to what extent patterns of local ancestry and heterozygosity are conserved across breeds. The objective of this study was to characterize genomic breed composition in Argentine Brangus and Braford at both global and local levels, and to identify shared genomic segments with extreme values of indicine ancestry and heterozygosity. A total of 783 animals from six breeds were analyzed using SNP data. Global ancestry proportions were estimated using STRUCTURE, whereas local ancestry was inferred through haplotype phasing (Shapeit5) and local ancestry inference using LOTER. Deviations between observed and expected breed composition and heterozygosity were evaluated at the SNP level using chi‐square tests with multiple testing correction. Shared genomic segments were defined as contiguous genomic intervals composed of SNPs showing significant deviations in both breeds. Brangus and Braford showed lower indicine proportions than the expected 37.5%, with reductions of 1.2% and 7.1%, respectively. Local ancestry analysis revealed heterogeneous genomic patterns, with shared segments enriched for indicine ancestry on chromosomes 3, 6, 20, and 28. In contrast, segments with reduced indicine ancestry were more broadly distributed. No SNP exceeded the expected heterozygosity; however, multiple regions showed significant reductions, particularly on chromosome 18. These results demonstrate that Brangus and Braford exhibit complex and heterogeneous genomic architectures, with shared genomic regions showing extreme patterns of ancestry and heterozygosity.",
@@ -13416,32 +13513,6 @@
    "abstract_zh": "本研究 [...]"
   },
   {
-   "doi": "10.1080/10495398.2026.2763197",
-   "title": "A review of genomic regions and prioritized candidate genes associated with productivity and adaptability in African indigenous cattle",
-   "abstract": "",
-   "authors": [
-    "Ascah Jesang",
-    "Amy Findlay",
-    "Stephen Meek",
-    "Christine Muhonja",
-    "Moses Ogugo",
-    "Joel Ochieng",
-    "Samuel Mbuku",
-    "Musa Hassan",
-    "Tom Burdon",
-    "Christian Tiambo"
-   ],
-   "journal": "Animal Biotechnology",
-   "url": "https://doi.org/10.1080/10495398.2026.2763197",
-   "date": "2026-12-03",
-   "first_seen": "2026-12-03",
-   "score": 2.0,
-   "matched": [
-    "cattle"
-   ],
-   "abstract_zh": ""
-  },
-  {
    "doi": "10.1186/s40104-026-01504-w",
    "title": "ZBED6 deletion activates FNDC1-mediated PI3K/AKT and MAPK/ERK1/2 signaling pathways to promote myogenesis in pigs",
    "abstract": "Background Myogenesis is a tightly regulated biological process that is essential for skeletal muscle growth, regeneration, and livestock production. Although the transcription factor ZBED6 is a key regulator of skeletal muscle development, the downstream molecular mechanisms through which it controls myogenesis remain incompletely understood. Here, using ZBED6-deficient pigs and primary porcine skeletal muscle satellite cells, we sought to identify novel downstream targets of ZBED6 and elucidate the molecular mechanisms underlying ZBED6-mediated regulation of myogenesis. Results By integrating transcriptomic, quantitative proteomic, and ChIP-seq datasets, we identified fibronectin type III domain-containing protein 1 (FNDC1), a muscle-derived secreted factor, as a previously unrecognized direct transcriptional target of ZBED6. ChIP-qPCR and dual-luciferase reporter assays showed that ZBED6 directly binds to the FNDC1 promoter and represses its transcription. Functional analyses in primary porcine skeletal muscle satellite cells showed that ZBED6 knockdown markedly promoted myoblast proliferation, differentiation, and myotube formation, whereas FNDC1 knockdown partially attenuated these effects. Conversely, FNDC1 overexpression partially rescued the impaired myogenesis caused by ZBED6 overexpression. Mechanistically, ZBED6 deficiency promoted porcine myoblast proliferation and differentiation, at least in part, through FNDC1 -mediated activation of the PI3K/AKT and MAPK/ERK1/2 signaling pathways. Consistently, pharmacological inhibition of either pathway significantly attenuated the enhanced porcine myoblast proliferation and differentiation induced by ZBED6 deficiency, supporting that activation of these signaling pathways contributes in part to the pro-myogenic effects mediated by the ZBED6-FNDC1 regulatory axis in porcine myoblasts. Conclusions This study identifies FNDC1 as a novel direct transcriptional target of ZBED6, supporting the ZBED6-FNDC1 axis as a regulatory mechanism contributing to porcine myoblast proliferation and differentiation. These findings expand the current understanding of the ZBED6 regulatory network and provide a cellular framework for future studies investigating skeletal muscle growth in vivo.",
@@ -14774,32 +14845,6 @@
    "abstract_zh": "阿拉伯羚羊（*Oryx leucoryx*）曾被宣告野外絕滅，目前被列為易危物種，是阿拉伯半島的代表性物種。本研究分析了 2013 年 12 月至 2024 年 7 月期間在艾因動物園（Al Ain Zoo）進行檢查的 428 隻阿拉伯羚羊之死後解剖與實驗室記錄。利用描述性統計與邏輯斯迴歸分析，評估與肉眼檢查中發現之腸炎相關的因素。單變量分析顯示，腸炎與腸道病原體（OR = 2.58, 95% CI: 1.067–6.442; p = 0.038）以及雌性、成體年齡層和死亡方式有強烈相關性。檢測出多種病原體，其中包括具人畜共通傳染病及人源動物傳染病（anthroponotic）意義的病原體。值得注意的是，這是首次在阿拉伯半島的阿拉伯羚羊中記錄到灰增生李斯特菌（*Listeria grayi*）、隱孢子蟲（*Cryptosporidium*）和賈第蟲（*Giardia*）。這些發現提供了基準數據，可用以指導病原體特性鑑定、抗生素抗藥性分析及傳播研究，並支持基於證據的保育工作，以及落實「健康一體」（One Health）理念的阿拉伯羚羊及其他圈養有蹄類動物之管理。"
   },
   {
-   "doi": "10.3390/ani16233824",
-   "title": "Effects of Bacillus subtilis and Saccharomyces cerevisiae Supplementation on Intestinal Health and Function in Gilthead Seabream (Sparus aurata) Fed a Plant-Protein-Rich Diet",
-   "abstract": "The increasing use of plant-based ingredients in aquafeeds has raised interest in strategies to improve feed utilization, such as dietary probiotic supplementation, which may support fish intestinal health and function. This study evaluated the effects of a Bacillus subtilis strain isolated from European seabass (Dicentrarchus labrax) and a live yeast (Saccharomyces cerevisiae) on digestive enzyme activities, intestinal oxidative status, immune-related gene expression, and intestinal histomorphology in gilthead seabream (Sparus aurata). Fish (172 g) were fed one of three nutritionally balanced plant-protein-rich diets in triplicate tanks for 34 days: an unsupplemented control diet, and two diets identical to the control but supplemented with either B. subtilis spores or live S. cerevisiae. Under these conditions, neither the bacterial probiotic nor the live yeast supplementation produced statistically detectable differences in digestive enzyme activities, immune-related gene expression, or intestinal histomorphology compared with the control diet. Catalase activity tended to be higher in both probiotic groups (p = 0.059), though this was not accompanied by changes in other oxidative stress markers. Further studies incorporating higher replication should evaluate different probiotic inclusion levels, feeding durations, and developmental stages to better assess their potential to support gut health in aquaculture.",
-   "authors": [
-    "Rui Silva",
-    "Ricardo Couto",
-    "Rafaela A. Santos",
-    "Joana Oliveira",
-    "Pedro Pousão-Ferreira",
-    "Cláudia R. Serra",
-    "Aires Oliva-Teles",
-    "Ana Couto",
-    "Paula Enes",
-    "Inês Guerreiro"
-   ],
-   "journal": "Animals",
-   "url": "https://doi.org/10.3390/ani16233824",
-   "date": "2026-12-01",
-   "first_seen": "2026-12-02",
-   "score": 1.0,
-   "matched": [
-    "nutrition"
-   ],
-   "abstract_zh": "水產飼料中植物性原料的使用日益增加，引發了人們對改善飼料利用率策略的興趣，例如補充膳食益生菌，這可能支持魚類的腸道健康與功能。本研究評估了分離自歐洲鱸（Dicentrarchus labrax）的枯草芽孢桿菌（Bacillus subtilis）菌株及酵母活菌（Saccharomyces cerevisiae）對金頭鯛（Sparus aurata）消化酶活性、腸道氧化狀態、免疫相關基因表現以及腸道組織形態的影響。試驗魚（體重 172 克）以三重複水槽餵食三種營養均衡且富含植物蛋白的飼料，為期 34 天：未添加益生菌的對照飼料，以及與對照飼料相同但分別添加枯草芽孢桿菌孢子或酵母活菌的兩種飼料。在此條件下，與對照飼料相比，添加益生菌或酵母活菌均未在消化酶活性、免疫相關基因表現或腸道組織形態上產生統計學上可檢測到的差異。兩組益生菌組的過氧化氫酶（Catalase）活性呈現較高的趨勢（$p = 0.059$），儘管這並未伴隨其他氧化壓力標記的改變。未來研究若納入更高的重複數，應評估不同的益生菌添加水準、餵食持續時間以及不同發育階段，以更好地評估其在水產養殖中支援腸道健康的潛力。"
-  },
-  {
    "doi": "10.3390/ani16233834",
    "title": "Foliar Secondary-Metabolite Profiles Distinguish Bamboo Species with and Without Feeding Traces of Wild Giant Pandas",
    "abstract": "Bamboo makes up almost the entire diet of the giant panda (Ailuropoda melanoleuca), yet why some species are used and others nearby are not remains unclear. We quantified nine foliar plant secondary metabolite (PSM) variables in eighteen bamboo species (23 species-site units) from seven reserves, and compared species with feeding traces of wild pandas (trace-positive) and without (trace-negative). The multivariate PSM profile differed between groups (PERMANOVA, R2 = 0.12; exact p = 0.0015, permutations restricted within reserves), also after adjustment for altitude (R2 = 0.07, p = 0.023), which was higher for trace-positive species in every reserve. Trace-positive foliage had higher isoorientin in all reserves, and lower total phenols, higher vitexin and lower chlorogenic acid in six (unadjusted exact p = 0.016, 0.031, 0.047 and 0.156); none remained below 0.05 after Benjamini–Hochberg correction, and the isoorientin difference could not be separated from altitude. A logistic model on isoorientin and chlorogenic acid had a leave-one-reserve-out area under the curve of 0.70 (95% CI 0.42–0.93; apparent 0.78). Nutritional traits measured in 2022 did not discriminate the groups, but confidence intervals were wide. Foliar PSM profiles are associated with bamboo use by giant pandas; individual compounds should be considered candidates for experimental testing.",
@@ -14825,6 +14870,32 @@
     "nutrition"
    ],
    "abstract_zh": "大貓熊（Ailuropoda melanoleuca）的飲食幾乎完全由竹子組成，然而為什麼牠們會取食某些竹種，而對附近的其他竹種不予一顧，目前仍不清楚。我們量化了來自七個自然保護區、18種竹子（23個物種-位點單元）中的九項葉片植物次級代謝物（PSM）變數，並比較有野生大貓熊採食痕跡（痕跡陽性）與無採食痕跡（痕跡陰性）的竹種。多變量PSM特性在兩組之間有所不同（PERMANOVA，$R^2 = 0.12$；精確 $p = 0.0015$，置換檢定限制於保護區內），在校正海拔高度後亦然（$R^2 = 0.07$， $p = 0.023$），且痕跡陽性竹種的海拔在每個保護區中都較高。在所有保護區中，痕跡陽性的葉片含有較高的異荭草苷（isoorientin），並在其中六個保護區中具有較低總酚、較高牡荆苷（vitexin）以及較低綠原酸（chlorogenic acid）（未校正的精確 $p$ 值分別為 0.016、0.031、0.047 與 0.156）；經 Benjamini–Hochberg 校正後，所有數值均未低於 0.05，且異荭草苷的差異無法與海拔高度區分開來。以異荭草苷和綠原酸建立的邏輯斯迴歸模型，其逐一排除法（leave-one-reserve-out）的曲線下面積（AUC）為 0.70（95% 信賴區間 0.42–0.93；表觀值為 0.78）。2022年測量的營養特徵未能區分這些組別，但其信賴區間較寬。葉片PSM特性與大貓熊對竹子的利用有關；個別化合物應被視為進行實驗測試的候選對象。"
+  },
+  {
+   "doi": "10.3390/ani16233824",
+   "title": "Effects of Bacillus subtilis and Saccharomyces cerevisiae Supplementation on Intestinal Health and Function in Gilthead Seabream (Sparus aurata) Fed a Plant-Protein-Rich Diet",
+   "abstract": "The increasing use of plant-based ingredients in aquafeeds has raised interest in strategies to improve feed utilization, such as dietary probiotic supplementation, which may support fish intestinal health and function. This study evaluated the effects of a Bacillus subtilis strain isolated from European seabass (Dicentrarchus labrax) and a live yeast (Saccharomyces cerevisiae) on digestive enzyme activities, intestinal oxidative status, immune-related gene expression, and intestinal histomorphology in gilthead seabream (Sparus aurata). Fish (172 g) were fed one of three nutritionally balanced plant-protein-rich diets in triplicate tanks for 34 days: an unsupplemented control diet, and two diets identical to the control but supplemented with either B. subtilis spores or live S. cerevisiae. Under these conditions, neither the bacterial probiotic nor the live yeast supplementation produced statistically detectable differences in digestive enzyme activities, immune-related gene expression, or intestinal histomorphology compared with the control diet. Catalase activity tended to be higher in both probiotic groups (p = 0.059), though this was not accompanied by changes in other oxidative stress markers. Further studies incorporating higher replication should evaluate different probiotic inclusion levels, feeding durations, and developmental stages to better assess their potential to support gut health in aquaculture.",
+   "authors": [
+    "Rui Silva",
+    "Ricardo Couto",
+    "Rafaela A. Santos",
+    "Joana Oliveira",
+    "Pedro Pousão-Ferreira",
+    "Cláudia R. Serra",
+    "Aires Oliva-Teles",
+    "Ana Couto",
+    "Paula Enes",
+    "Inês Guerreiro"
+   ],
+   "journal": "Animals",
+   "url": "https://doi.org/10.3390/ani16233824",
+   "date": "2026-12-01",
+   "first_seen": "2026-12-02",
+   "score": 1.0,
+   "matched": [
+    "nutrition"
+   ],
+   "abstract_zh": "水產飼料中植物性原料的使用日益增加，引發了人們對改善飼料利用率策略的興趣，例如補充膳食益生菌，這可能支持魚類的腸道健康與功能。本研究評估了分離自歐洲鱸（Dicentrarchus labrax）的枯草芽孢桿菌（Bacillus subtilis）菌株及酵母活菌（Saccharomyces cerevisiae）對金頭鯛（Sparus aurata）消化酶活性、腸道氧化狀態、免疫相關基因表現以及腸道組織形態的影響。試驗魚（體重 172 克）以三重複水槽餵食三種營養均衡且富含植物蛋白的飼料，為期 34 天：未添加益生菌的對照飼料，以及與對照飼料相同但分別添加枯草芽孢桿菌孢子或酵母活菌的兩種飼料。在此條件下，與對照飼料相比，添加益生菌或酵母活菌均未在消化酶活性、免疫相關基因表現或腸道組織形態上產生統計學上可檢測到的差異。兩組益生菌組的過氧化氫酶（Catalase）活性呈現較高的趨勢（$p = 0.059$），儘管這並未伴隨其他氧化壓力標記的改變。未來研究若納入更高的重複數，應評估不同的益生菌添加水準、餵食持續時間以及不同發育階段，以更好地評估其在水產養殖中支援腸道健康的潛力。"
   },
   {
    "doi": "10.1002/age.70246",
@@ -17430,17 +17501,17 @@
    "abstract_zh": "犬隻急性胰臟炎會引起劇烈腹痛，通常以全身性類鴉片藥物治療，但此類藥物可能妨礙胃腸道蠕動並延遲復原。本前瞻性臨床通訊旨在評估超音波引導下腹橫肌平面阻斷術納入急性胰臟炎犬隻多模式止痛方案中的類鴉片藥物節省效果及臨床結果。12隻犬隻被分配至局部區域阻斷組（n = 6）與以類鴉片藥物治療的對照組（n = 6），兩組依入院時記錄的五項嚴重程度評分進行配對。主要評估指標為納入後最初24小時內的類鴉片藥物消耗量；次要評估指標包括同期疼痛情況、首次自主攝食時間、住院天數及發炎反應。阻斷組接受的美沙酮劑數顯著較少（中位數 0 比 4.5；p = 0.015），且6隻犬中有5隻在納入劑量後無需額外使用美沙酮。阻斷組在最初24小時內的累積疼痛評分也顯著較低（p = 0.037）。阻斷組的首次自主攝食時間較短（12比48小時；p = 0.02）。住院天數或存活率則無顯著差異。將腹橫肌平面阻斷術加入多模式方案中，與顯著的類鴉片藥物節省效果相關，並能促進較早的自主攝食，惟這些初步結果仍需大型研究進一步確認。"
   },
   {
-   "doi": "10.1080/00439339.2026.2750664",
-   "title": "Education and Training",
+   "doi": "10.1080/00439339.2026.2750660",
+   "title": "Sponsorship",
    "abstract": "",
    "authors": [],
    "journal": "World's Poultry Science Journal",
-   "url": "https://doi.org/10.1080/00439339.2026.2750664",
+   "url": "https://doi.org/10.1080/00439339.2026.2750660",
    "date": "2026-11-10",
    "first_seen": "2026-11-11",
    "score": 0.0,
    "matched": [],
-   "abstract_zh": "欲了解最新資訊，請造訪網站上的行事曆 (www.wpsa.com)。WVEPAH 是「歐洲獸醫專科學會」(European Association for Veterinary Specialization, EAVS) 的分支機構，EAVS 是一個非營利組織……"
+   "abstract_zh": "下列公司與組織分為三大類，目前正以財務贊助的方式支持《世界家禽科學期刊》（World’s Poultry Science Journal）。在此致上萬分謝意……"
   },
   {
    "doi": "10.1080/00439339.2026.2750663",
@@ -17456,17 +17527,17 @@
    "abstract_zh": "欲獲取最新資訊，請造訪網站上的行事曆（www.wpsa.com）。2027年2月1日至3日澳洲雪梨雪梨大學第38屆澳洲家禽科學研討會（APSS）20..."
   },
   {
-   "doi": "10.1080/00439339.2026.2750660",
-   "title": "Sponsorship",
+   "doi": "10.1080/00439339.2026.2750664",
+   "title": "Education and Training",
    "abstract": "",
    "authors": [],
    "journal": "World's Poultry Science Journal",
-   "url": "https://doi.org/10.1080/00439339.2026.2750660",
+   "url": "https://doi.org/10.1080/00439339.2026.2750664",
    "date": "2026-11-10",
    "first_seen": "2026-11-11",
    "score": 0.0,
    "matched": [],
-   "abstract_zh": "下列公司與組織分為三大類，目前正以財務贊助的方式支持《世界家禽科學期刊》（World’s Poultry Science Journal）。在此致上萬分謝意……"
+   "abstract_zh": "欲了解最新資訊，請造訪網站上的行事曆 (www.wpsa.com)。WVEPAH 是「歐洲獸醫專科學會」(European Association for Veterinary Specialization, EAVS) 的分支機構，EAVS 是一個非營利組織……"
   },
   {
    "doi": "10.3390/ani16223553",
@@ -19553,47 +19624,6 @@
    "abstract_zh": "個體識別是實驗兩棲類之獸醫照護、縱向研究設計及福利監測的基礎。在非洲爪蟾（*Xenopus*）中，個體識別在法律上非強制要求，且受限於完全水生之飼養環境以及稀少的文獻記錄。本篇文獻綜評評估了光滑爪蟾（*Xenopus laevis*）與熱帶爪蟾（*Xenopus tropicalis*）的識別方法、推導出生活史適用性矩陣、分析歐洲與德國的法律框架，並描述了當前的實務做法。透過檢索六個資料庫共獲得 3259 筆不重複紀錄，其中萃取出 706 筆。有 20 筆紀錄將識別或標記方法應用於該屬動物。在條文層級解讀了三項法律規範，並透過對 15 家飼養爪蟾的德國設施進行調查，重新分析了實務做法與飼養動物數量。沒有任何紀錄相互比較不同的標記方法、四篇追蹤被標記的世代、八篇報告了數字滯留率或標記脫落數據。沒有研究以熱帶爪蟾為主要對象。持續的皮膚脫落、長期浸泡水體以及循環水系統的毒性限制，使得多數針對陸生兩棲類開發的方法無法適用。被動式整合微型晶片（PIT）是變態後最具實證支持的永久性方法，而可見植入式彈性體（VIE）則是唯一發表於自由攝食幼體的方法。非侵入式的背部斑紋照片識別法對於具斑紋的成年光滑爪蟾有效，但不適用於白化品系及全身呈均勻暗色的熱帶爪蟾。我們調查中的所有設施均未使用實體個體標記。我們針對變態後動物提出了決策矩陣，以及基於所需解析度、生活史、品系與物種、以及群體大小的四題評估方案。"
   },
   {
-   "doi": "10.3390/ani16233829",
-   "title": "Advances in the Cryopreservation of Embryos of the Mexican Axolotl (Ambystoma mexicanum) an Endangered Amphibian",
-   "abstract": "The Mexican axolotl (Ambystoma mexicanum) is an endangered amphibian whose natural habitat is severely threatened. The cryopreservation of embryos could contribute to the long-term preservation of its genetic resources and support future conservation programs. However, the structural characteristics of amphibian embryos present considerable challenges with regard to cryopreservation. This study aimed to evaluate different cooling and freezing protocols for A. mexicanum embryos as an initial step towards developing an effective preservation method. Embryos were subjected to sequential cooling protocols from +16 °C to +5 °C, from +5 °C to −6 °C or −8 °C, and from −6 °C to −33 °C followed by immersion in liquid nitrogen (−196 °C). Embryos cooled to +5 °C showed a hatching rate of 72.2 ± 2.8%, comparable to that of the control group (73.4 ± 1.9%). After 48 h at −6 °C, the hatching rate was 53.7 ± 2.95%, compared to 66.7 ± 3.80% in the natural incubation control group. More severe damage was observed after cooling to −8 °C, with a hatching rate of only 3.1 ± 0.9%. After freezing to −196 °C and thawing, the best warming protocol (42/22.9 °C) resulted in 30% of embryos retaining structural integrity. However, none of the thawed embryos resumed development or hatched. These findings demonstrate that axolotl embryos can tolerate short-term cooling conditions, but successful cryopreservation following freezing to −196 °C was not achieved. The results highlight the challenges associated with preserving amphibian embryos and provide a basis for further research into cryoprotectant composition, cooling rates and thawing procedures. Further optimization is required before embryo cryopreservation can be considered a practical tool for the long-term conservation of A. mexicanum.",
-   "authors": [
-    "Erika Servín",
-    "Alicia Alcantar-Rodriguez",
-    "Martin Martinez-Torres",
-    "William V. Holt",
-    "Alfredo Medrano"
-   ],
-   "journal": "Animals",
-   "url": "https://doi.org/10.3390/ani16233829",
-   "date": "2026-12-01",
-   "first_seen": "2026-12-02",
-   "score": 0.0,
-   "matched": [],
-   "abstract_zh": "墨西哥 axolotl 蠑螈（*Ambystoma mexicanum*）是一種瀕臨絕種的兩生類，其自然棲息地受到嚴重威脅。胚胎冷凍保存有助於長期保存其遺傳資源，並支持未來的保育計畫。然而，兩生類胚胎的結構特徵在冷凍保存方面帶來了相當大的挑戰。本研究旨在評估 *A. mexicanum* 胚胎的不同降溫與冷凍實驗方案，作為發展有效保存方法的第一步。胚胎依序接受降溫處理：從 +16 °C 降至 +5 °C、從 +5 °C 降至 −6 °C 或 −8 °C、以及從 −6 °C 降至 −33 °C，隨後浸入液態氮（−196 °C）中。冷卻至 +5 °C 的胚胎孵化率為 72.2 ± 2.8%，與對照組（73.4 ± 1.9%）相當。在 −6 °C 下處理 48 小時後，孵化率為 53.7 ± 2.95%，而自然孵化對照組則為 66.7 ± 3.80%。冷卻至 −8 °C 後觀察到更嚴重的損傷，孵化率僅剩 3.1 ± 0.9%。冷凍至 −196 °C 並解凍後，最佳的升溫方案（42/22.9 °C）使得 30% 的胚胎保持結構完整性。然而，沒有任何解凍後的胚胎恢復發育或孵化。這些發現表明，axolotl 胚胎可以耐受短期冷卻條件，但冷凍至 −196 °C 後的成功冷凍保存尚未實現。研究結果凸顯了與保存兩生類胚胎相關的挑戰，並為進一步研究抗凍劑成分、降溫速率和解凍程序奠定基礎。在將胚胎冷凍保存視為長期保育 *A. mexicanum* 的實用工具之前，仍需進行進一步的優化。"
-  },
-  {
-   "doi": "10.3390/ani16233832",
-   "title": "Fatal Canine Leptospirosis in Korea: Partial hap1 and rpoB Sequences Match Strains of Serovars Hardjo and Lai",
-   "abstract": "An 11-year-old male German Shorthaired Pointer in Korea presented with inappetence, lethargy, vomiting, diarrhea, and anuria. Laboratory abnormalities included severe azotemia, hyperbilirubinemia, leukocytosis, and thrombocytopenia. Despite antimicrobial treatment and one session of prolonged intermittent renal replacement therapy, the dog died three days after admission. Whole blood, serum, and catheterized urine were collected before antimicrobial administration. Urine real-time PCR was positive for Leptospira DNA during hospitalization and supported the clinical diagnosis of leptospirosis. Subsequent analysis of the pretreatment blood specimen by laboratory-developed multiplex real-time PCR provided confirmatory evidence retrospectively. Separate nested PCR assays generated hap1 and rpoB amplicons, yielding 814-nt and 942-nt consensus sequences, respectively (GenBank PZ980053 and PZ980054). Displayed highest-scoring BLASTn matches for both loci included Hardjo- and Lai-annotated L. interrogans records with 100% identity and full query coverage. The sequences were therefore most consistent with L. interrogans, but did not establish the infecting serogroup or serovar. A single acute-phase microscopic agglutination test was reported negative at 1:100 against all seven antigens, including Hardjo; convalescent testing was unavailable. This report describes a fatal case of canine leptospirosis and the limitations of partial-gene sequence identity for serovar assignment.",
-   "authors": [
-    "Wo-Yeong Choi",
-    "Chang-Hyeon Choi",
-    "Hyeon-A Park",
-    "Jin-Ouk Kim",
-    "Min-Koo Kang",
-    "Ju-Han Lee",
-    "Woong-Bin Ro",
-    "Chang-Min Lee"
-   ],
-   "journal": "Animals",
-   "url": "https://doi.org/10.3390/ani16233832",
-   "date": "2026-12-01",
-   "first_seen": "2026-12-02",
-   "score": 0.0,
-   "matched": [],
-   "abstract_zh": "一隻來自韓國、11歲的雄性德國短毛pointer犬因食慾不振、精神委靡、嘔吐、腹瀉及無尿而就診。實驗室檢查異常包括嚴重的高氮血症、高膽紅素血症、白血球增多症及血小板減少症。儘管進行了抗生素治療以及一次長時間間歇性腎臟替代療法，該犬仍在入院三天後死亡。於投予抗生素前採集全血、血清及導尿管導尿檢體。住院期間的尿液即時聚合酶連鎖反應（real-time PCR）檢測出鉤端螺旋體（Leptospira）DNA呈陽性，支持了鉤端螺旋體的臨床診斷。隨後對治療前的血液檢體進行實驗室自行開發的多重即時PCR分析，回溯性地提供了確診證據。獨立的巢式PCR檢測產物分別產生了hap1和rpoB的增幅產物，分別獲得814個核苷酸及942個核苷酸的一致序列（GenBank寄存編號為PZ980053及PZ980054）。兩個基因座經BLASTn比對顯示最高得分的配對包括標註為Hardjo和Lai的問號鉤端螺旋體（*Leptospira interrogans*）紀錄，其相似度達100%且具完整的序列覆蓋率。因此，該序列與問號鉤端螺旋體最具一致性，但未能確定期間感染的血清群或血清型。針對所有七種抗原（包含Hardjo）進行單次急性期顯微凝集試驗（MAT），在1:100的稀釋倍數下呈陰性反應；恢復期檢測則無法進行。本病例報告描述了一起犬隻鉤端螺旋體病的致命病例，以及利用部分基因序列相似性來判定血清型的限制。"
-  },
-  {
    "doi": "10.3390/ani16233825",
    "title": "Coral Visual Assessment Score (CVAS): A Geospatial Framework for Conservation Decision Support",
    "abstract": "Live hard-coral cover is central to reef monitoring, yet similar cover values can conceal differences in visible colony condition, projected size-class breadth, observed assemblage breadth, and selected benthic context—differences that matter for deciding where attention is warranted. We developed the Coral Visual Assessment Score (CVAS), a photoquadrat-based framework that integrates these image-observable domains into a continuous score while retaining the complete component profile for interpretation. The formulation was locked at three development stations and applied without recalibration to eight geographic hold-out stations in the Egyptian Red Sea. Across 11 stations, 44 transects, and 220 photoquadrats, hold-out station means ranged from 29.4 to 63.6, with significant among-station variation (HC3 Wald F(7, 24) = 17.71; p = 0.00016). Hard-coral cover showed little evidence of a strong association with the combined colony-condition, projected size-class-breadth and observed assemblage-breadth profile (Spearman’s ρ = 0.144). The closest-cover hold-out pair differed by only 0.2 percentage points in cover yet by 8.6 CVAS points, a difference traceable to component contributions. Across 78 alternative formulations, hold-out station rank correlations ranged from 0.857 to 1.000. CVAS therefore complements hard-coral cover by linking spatial screening to component-resolved interpretation, identification of weighted shortfalls, between-unit decomposition, and targeted follow-up across surveyed reef units.",
@@ -19633,6 +19663,25 @@
    "score": 0.0,
    "matched": [],
    "abstract_zh": "嚴重角膜病灶（包含感染性潰瘍性角膜炎及創傷性全層缺損）是馬科動物眼科學中的一項重大挑戰，可能需要手術介入以恢復角膜完整性並保留視力。局部使用高濃度血小板血漿（PRP）因其具有再生與抗菌特性，成為一種治療選擇，特別是用於對傳統治療無效的病灶。儘管體外及臨床前研究已有令人鼓舞的證據，但針對馬匹的活體（in vivo）文獻報告卻十分稀少。本病例系列旨在評估結合自體PRP浸潤之3D膠原蛋白支架與帶蒂結膜瓣移植術，用於治療三匹馬嚴重且複雜性角膜病蹟之臨床可行性、安全性及治療結果。病灶包含兩例進展至後彈力層膨出（descemetocele）的慢性感染性溶解性潰瘍，以及一例伴隨虹膜脫垂的創傷性全層角膜撕裂傷。自體PRP係利用頸靜脈血透過雙重離心程序製備，並調整血小板濃度至 1 × 10⁹ platelets/mL。在鎮靜下，將浸潤PRP的3D貼片置於帶蒂結膜瓣下方的潰瘍上，並以部分瞼縫術（tarsorrhaphy）固定。根據培養結果施用局部抗微生物藥物。每週的追蹤檢查包括眼科檢查、角膜拭子採集及螢光素試驗。所有馬匹均達到完全上皮化且不適感消退，且無併發症發生。平均癒合時間為 32.33 ± 10.02 天。所有病例均顯示螢光素完全清除，並伴隨輕微的基質瘢痕及角膜緣血管化。結合PRP負載之3D膠原蛋白基質與結膜移植術，可提供生物信號傳遞、結構支持及血管強化。儘管樣本數有限且缺乏對照組，此技術經證實具備可行性與安全性，可作為馬匹嚴重且複雜性角膜病灶的一項潛在治療選擇。"
+  },
+  {
+   "doi": "10.3390/ani16233829",
+   "title": "Advances in the Cryopreservation of Embryos of the Mexican Axolotl (Ambystoma mexicanum) an Endangered Amphibian",
+   "abstract": "The Mexican axolotl (Ambystoma mexicanum) is an endangered amphibian whose natural habitat is severely threatened. The cryopreservation of embryos could contribute to the long-term preservation of its genetic resources and support future conservation programs. However, the structural characteristics of amphibian embryos present considerable challenges with regard to cryopreservation. This study aimed to evaluate different cooling and freezing protocols for A. mexicanum embryos as an initial step towards developing an effective preservation method. Embryos were subjected to sequential cooling protocols from +16 °C to +5 °C, from +5 °C to −6 °C or −8 °C, and from −6 °C to −33 °C followed by immersion in liquid nitrogen (−196 °C). Embryos cooled to +5 °C showed a hatching rate of 72.2 ± 2.8%, comparable to that of the control group (73.4 ± 1.9%). After 48 h at −6 °C, the hatching rate was 53.7 ± 2.95%, compared to 66.7 ± 3.80% in the natural incubation control group. More severe damage was observed after cooling to −8 °C, with a hatching rate of only 3.1 ± 0.9%. After freezing to −196 °C and thawing, the best warming protocol (42/22.9 °C) resulted in 30% of embryos retaining structural integrity. However, none of the thawed embryos resumed development or hatched. These findings demonstrate that axolotl embryos can tolerate short-term cooling conditions, but successful cryopreservation following freezing to −196 °C was not achieved. The results highlight the challenges associated with preserving amphibian embryos and provide a basis for further research into cryoprotectant composition, cooling rates and thawing procedures. Further optimization is required before embryo cryopreservation can be considered a practical tool for the long-term conservation of A. mexicanum.",
+   "authors": [
+    "Erika Servín",
+    "Alicia Alcantar-Rodriguez",
+    "Martin Martinez-Torres",
+    "William V. Holt",
+    "Alfredo Medrano"
+   ],
+   "journal": "Animals",
+   "url": "https://doi.org/10.3390/ani16233829",
+   "date": "2026-12-01",
+   "first_seen": "2026-12-02",
+   "score": 0.0,
+   "matched": [],
+   "abstract_zh": "墨西哥 axolotl 蠑螈（*Ambystoma mexicanum*）是一種瀕臨絕種的兩生類，其自然棲息地受到嚴重威脅。胚胎冷凍保存有助於長期保存其遺傳資源，並支持未來的保育計畫。然而，兩生類胚胎的結構特徵在冷凍保存方面帶來了相當大的挑戰。本研究旨在評估 *A. mexicanum* 胚胎的不同降溫與冷凍實驗方案，作為發展有效保存方法的第一步。胚胎依序接受降溫處理：從 +16 °C 降至 +5 °C、從 +5 °C 降至 −6 °C 或 −8 °C、以及從 −6 °C 降至 −33 °C，隨後浸入液態氮（−196 °C）中。冷卻至 +5 °C 的胚胎孵化率為 72.2 ± 2.8%，與對照組（73.4 ± 1.9%）相當。在 −6 °C 下處理 48 小時後，孵化率為 53.7 ± 2.95%，而自然孵化對照組則為 66.7 ± 3.80%。冷卻至 −8 °C 後觀察到更嚴重的損傷，孵化率僅剩 3.1 ± 0.9%。冷凍至 −196 °C 並解凍後，最佳的升溫方案（42/22.9 °C）使得 30% 的胚胎保持結構完整性。然而，沒有任何解凍後的胚胎恢復發育或孵化。這些發現表明，axolotl 胚胎可以耐受短期冷卻條件，但冷凍至 −196 °C 後的成功冷凍保存尚未實現。研究結果凸顯了與保存兩生類胚胎相關的挑戰，並為進一步研究抗凍劑成分、降溫速率和解凍程序奠定基礎。在將胚胎冷凍保存視為長期保育 *A. mexicanum* 的實用工具之前，仍需進行進一步的優化。"
   },
   {
    "doi": "10.3390/ani16233831",
@@ -19677,6 +19726,28 @@
    "score": 0.0,
    "matched": [],
    "abstract_zh": "鹽度會影響幼體的生長與存活，然而其影響取決於暴露時間與變動方向。在此，我們採用結合毒物動力學與毒物動態學過程的動態能量預算模型（DEB-TKTD），來量化鋸緣青蟹（Scylla paramamosain）幼體對此的反應。幼體（3.96 ± 0.72 克）在 5、10、15、20 與 25‰ 的鹽度下飼養了 30 天。基礎生理參數於基準鹽度 20‰ 下估算並保持固定，同時擬合描述鹽度影響的參數。在四個候選生理作用模式（pMoAs）中，增加生長成本對生長數據的擬合效果最好（$R^2 = 0.947$，NRMSE = 0.039）。在鹽度 5、10、15、20 和 25‰ 下，第 30 天的預測濕重分別為 5.30 克、5.59 克、6.06 克、6.43 克和 5.77 克，對應的存活機率分別為 7.1%、14.4%、28.9%、49.8% 和 35.6%。因此，與基準鹽度相等的偏差對生長和存活產生了不同的排序：處於 15‰ 的青蟹其預測體重高於、但存活率低於處於 25‰ 的青蟹。在第 15 天到第 30 天之間，模型推導出的半致死鹽度在低鹽側從 8.44 增加至 11.14，在高鹽側則從 26.91 降至 25.09。這些結果表明，鹽度效應因終點而異，並隨暴露時間而改變。該框架為評估鹽度對幼體性能的限制提供了基礎，在經獨立驗證後，具有應用於河口育幼棲息地的潛力。"
+  },
+  {
+   "doi": "10.3390/ani16233832",
+   "title": "Fatal Canine Leptospirosis in Korea: Partial hap1 and rpoB Sequences Match Strains of Serovars Hardjo and Lai",
+   "abstract": "An 11-year-old male German Shorthaired Pointer in Korea presented with inappetence, lethargy, vomiting, diarrhea, and anuria. Laboratory abnormalities included severe azotemia, hyperbilirubinemia, leukocytosis, and thrombocytopenia. Despite antimicrobial treatment and one session of prolonged intermittent renal replacement therapy, the dog died three days after admission. Whole blood, serum, and catheterized urine were collected before antimicrobial administration. Urine real-time PCR was positive for Leptospira DNA during hospitalization and supported the clinical diagnosis of leptospirosis. Subsequent analysis of the pretreatment blood specimen by laboratory-developed multiplex real-time PCR provided confirmatory evidence retrospectively. Separate nested PCR assays generated hap1 and rpoB amplicons, yielding 814-nt and 942-nt consensus sequences, respectively (GenBank PZ980053 and PZ980054). Displayed highest-scoring BLASTn matches for both loci included Hardjo- and Lai-annotated L. interrogans records with 100% identity and full query coverage. The sequences were therefore most consistent with L. interrogans, but did not establish the infecting serogroup or serovar. A single acute-phase microscopic agglutination test was reported negative at 1:100 against all seven antigens, including Hardjo; convalescent testing was unavailable. This report describes a fatal case of canine leptospirosis and the limitations of partial-gene sequence identity for serovar assignment.",
+   "authors": [
+    "Wo-Yeong Choi",
+    "Chang-Hyeon Choi",
+    "Hyeon-A Park",
+    "Jin-Ouk Kim",
+    "Min-Koo Kang",
+    "Ju-Han Lee",
+    "Woong-Bin Ro",
+    "Chang-Min Lee"
+   ],
+   "journal": "Animals",
+   "url": "https://doi.org/10.3390/ani16233832",
+   "date": "2026-12-01",
+   "first_seen": "2026-12-02",
+   "score": 0.0,
+   "matched": [],
+   "abstract_zh": "一隻來自韓國、11歲的雄性德國短毛pointer犬因食慾不振、精神委靡、嘔吐、腹瀉及無尿而就診。實驗室檢查異常包括嚴重的高氮血症、高膽紅素血症、白血球增多症及血小板減少症。儘管進行了抗生素治療以及一次長時間間歇性腎臟替代療法，該犬仍在入院三天後死亡。於投予抗生素前採集全血、血清及導尿管導尿檢體。住院期間的尿液即時聚合酶連鎖反應（real-time PCR）檢測出鉤端螺旋體（Leptospira）DNA呈陽性，支持了鉤端螺旋體的臨床診斷。隨後對治療前的血液檢體進行實驗室自行開發的多重即時PCR分析，回溯性地提供了確診證據。獨立的巢式PCR檢測產物分別產生了hap1和rpoB的增幅產物，分別獲得814個核苷酸及942個核苷酸的一致序列（GenBank寄存編號為PZ980053及PZ980054）。兩個基因座經BLASTn比對顯示最高得分的配對包括標註為Hardjo和Lai的問號鉤端螺旋體（*Leptospira interrogans*）紀錄，其相似度達100%且具完整的序列覆蓋率。因此，該序列與問號鉤端螺旋體最具一致性，但未能確定期間感染的血清群或血清型。針對所有七種抗原（包含Hardjo）進行單次急性期顯微凝集試驗（MAT），在1:100的稀釋倍數下呈陰性反應；恢復期檢測則無法進行。本病例報告描述了一起犬隻鉤端螺旋體病的致命病例，以及利用部分基因序列相似性來判定血清型的限制。"
   },
   {
    "doi": "10.3390/ani16233852",
@@ -19732,6 +19803,49 @@
    "abstract_zh": "獸醫骨科植入物之元素組成的獨立數據仍然有限。我們將被標榜為316LVM不鏽鋼之100枚植入物中的五種元素濃度，與選定的ISO 5832-1限量標準進行比較。樣本包含從預先定義的200枚植入物庫存中挑選出的骨板、骨釘與骨螺絲。研究記錄中將選樣描述為隨機抽樣，但該程序無法被獨立驗證；因此不能排除潛在的選擇偏差，且其市場代表性尚未確立。碳、硫、鉻、鎳與鉬的測定係使用光學發射光譜法，並視試體幾何形狀與分析物濃度，輔以燃燒分析法測定碳與硫、電感耦合電漿光學發射光譜法測定鉬，以及濕式化學分析法測定鎳與鉻。有17枚植入物（17%；確切95%信賴區間為10.2–25.8%）至少有一項測得濃度超出選定的限量標準。其中13個試體的鎳含量低於其限量；14個試體的鉬含量超出其範圍；鉻、硫與碳則分別有11個、5個與2個試體的含量超出其限量。在使用實驗室通報公差進行的以區間為基礎的敏感度分析中，有15個試體仍至少有一項檢驗結果完全落在容許範圍之外；試體17與83的鉬含量區間與上限重疊。這些發現指出所採樣庫存中存在元素偏差，而非確立完整的ISO符合性、真空熔煉歷史或臨床安全性。在進行最終判讀前，實驗室公差定義與試體可追溯性尚待確認。就獸醫臨床實務而言，這些發現支持可追溯的材料文件記錄與進一步的獨立測試；其對植入物性能與病患安全之影響仍有待確立。"
   },
   {
+   "doi": "10.3390/ani16233842",
+   "title": "Feeding Preferences of Amphioctopus fangsiao for Different Prey Types and Prey States",
+   "abstract": "Amphioctopus fangsiao is a cephalopod of significant economic importance. Its substantial market demand makes it a potential candidate for aquaculture. However, research on feed selection during its artificial cultivation remains limited. This study selected six prey species: Ruditapes philippinarum, Crassostrea gigas, Argopecten irradians, Mytilus galloprovincialis, Litopenaeus vannamei and Hemigrapsus sanguineus. The prey species were divided into live and frozen groups to investigate the feeding preferences of A. fangsiao and the effect of freezing on these preferences. The results showed that A. fangsiao exhibited a higher preference for crustacean prey, with L. vannamei being the most preferred. Among bivalves, A. fangsiao preferred M. galloprovincialis &gt; R. philippinarum &gt; A. irradians &gt; C. gigas. In addition, A. fangsiao showed a greater preference for frozen than live bivalves. Measurements of feeding duration and energy acquisition rate indicated that these factors alone could not fully explain the feeding preferences of A. fangsiao. The feeding preference of A. fangsiao for bivalves, with the exception of R. philippinarum, is to some extent related to the pulling force of the bivalves. Given that M. galloprovincialis are more readily available than the crustaceans and are clearly preferred by A. fangsiao, this research identifies them as a potential alternative feed resource for the artificial cultivation of A. fangsiao. The findings provide scientific guidance and practical solutions for feed selection and appropriate storage methods in A. fangsiao aquaculture.",
+   "authors": [
+    "Xiaokai Bao",
+    "Yehan Wang",
+    "Zexin Huang",
+    "Yan Li",
+    "Weijun Wang",
+    "Guohua Sun",
+    "Xiaohui Xu",
+    "Bin Li",
+    "Jianmin Yang",
+    "Zan Li",
+    "Yanwei Feng"
+   ],
+   "journal": "Animals",
+   "url": "https://doi.org/10.3390/ani16233842",
+   "date": "2026-12-02",
+   "first_seen": "2026-12-02",
+   "score": 0.0,
+   "matched": [],
+   "abstract_zh": "短蛸（Amphioctopus fangsiao）是一種具有重要經濟價值的頭足類動物。其龐大的市場需求使其成為具發展潛力的水產養殖候選物種。然而，目前關於其人工養殖過程中飼料選擇的研究仍然有限。本研究選取了六種獵物物種：菲律濱蛤仔（Ruditapes philippinarum）、太平洋牡蠣（Crassostrea gigas）、海灣扇貝（Argopecten irradians）、地中海貽貝（Mytilus galloprovincialis）、南美白蝦（Litopenaeus vannamei）及相手蟹（Hemigrapsus sanguineus）。將這些獵物分為活體組與冷凍組，以探討短蛸的攝食偏好及冷凍處理對此偏好的影響。結果顯示，短蛸對甲殼類獵物表現出較高的偏好，其中以南美白蝦最受偏好。在雙殼類中，短蛸的偏好順序為：地中海貽貝 > 菲律濱蛤仔 > 海灣扇貝 > 太平洋牡蠣。此外，相較於活體雙殼類，短蛸對冷凍雙殼類表現出更高的偏好。攝食時間與能量獲取率的測定表明，僅憑這些因素尚無法完全解釋短蛸的攝食偏好。除了菲律濱蛤仔外，短蛸對雙殼類的攝食偏好在一定程度上與雙殼類的開殼阻力（拉力）有關。鑑於地中海貽貝比甲殼類更容易取得且明顯受短蛸偏好，本研究認為其可作為短蛸人工養殖的潛在替代飼料資源。研究結果為短蛸水產養殖中的飼料選擇與適當保存方法提供了科學指導與實務解決方案。"
+  },
+  {
+   "doi": "10.3390/ani16233844",
+   "title": "Association Between Individual Behavioural Profiles and Pain Expression in Donkeys (Equus asinus)",
+   "abstract": "Donkeys often mask signs of pain, and individual behavioural characteristics may influence its expression. Although donkey-specific pain-assessment tools have been developed, the relationship between behavioural profiles and pain expression remains poorly understood. This preliminary study explored associations between caretaker-assessed behavioural profiles and pain-related indicators in 20 Standard donkeys. Familiar handlers completed a behavioural questionnaire, and trained observers assessed pain-related behaviours from standardised images and videos using 12 assessment items. Associations between behavioural profiles and individual pain-related indicators were examined, alongside multivariate relationships using redundancy analysis. Significant associations (p &lt; 0.001) were identified between lower-scoring profiles, operationally termed introverted, and specific pain-related indicators, including ears held backwards, orbital tightening, and flattening of the facial profile. Redundancy analysis showed that behavioural-profile variables accounted for 8.2% of the variance in the pain-related behavioural set, whereas pain-related variables accounted for 3.4% of the variance in the behavioural-profile set. These results indicate a modest multivariate association. However, the small sample size, unequal distribution of behavioural-profile categories, and lack of independent validation of the questionnaire limit interpretation. The findings should therefore be considered preliminary and provide an initial basis for further investigation and validation of the proposed behavioural scoring approach across larger and more diverse populations.",
+   "authors": [
+    "Madison S. Snow",
+    "Francisco Javier Navas González",
+    "Essam Mahmoud Abdelfattah",
+    "Amy K. McLean"
+   ],
+   "journal": "Animals",
+   "url": "https://doi.org/10.3390/ani16233844",
+   "date": "2026-12-02",
+   "first_seen": "2026-12-02",
+   "score": 0.0,
+   "matched": [],
+   "abstract_zh": "驢子經常掩飾疼痛的跡象，且個體行為特徵可能會影響其疼痛的表現。儘管已開發出針對驢子的疼痛評估工具，但行為特質與疼痛表現之間的關係仍所知有限。本先導性研究探討了由飼養員評估的行為特質與20隻標準驢之疼痛相關指標間的關聯。熟悉驢子的照顧者填寫了行為問卷，受過訓練的觀察員則使用12個評估項目，從標準化圖像和影片中評估與疼痛相關的行為。本研究檢視了行為特質與各項疼痛指標之間的關聯，並利用冗餘分析（redundancy analysis）探討多變量關係。研究識別出低分特質（在操作型定義上稱為內向型）與特定疼痛指標之間具有顯著關聯（p < 0.001），這些指標包括耳朵向後傾斜、眼眶收緊以及面部輪廓平坦化。冗餘分析顯示，行為特質變數占疼痛相關行為變數變異數的8.2%，而疼痛相關變數則占行為特質變數變異數的3.4%。這些結果顯示出適度的多變量關聯。然而，樣本數較小、行為特質類別分佈不均，以及問卷缺乏獨立驗證，限制了解釋性。因此，這些發現應被視為先導性的，並為未來在更大且更多樣化的族群中進一步研究和驗證所提出的行為評分方法提供了初步基礎。"
+  },
+  {
    "doi": "10.3390/ani16233845",
    "title": "Optimization of COII-PCR and 12S rRNA-PCR for Detection of Baylisascaris schroederi (Nematoda: Ascarididae) in Giant Panda (Ailuropoda melanoleuca) Feces: A More Efficient Alternative to Microscopy",
    "abstract": "The giant panda (Ailuropoda melanoleuca) is an endangered species, and Baylisascaris schroederi is the most prevalent and highly pathogenic intestinal nematode threatening its health and conservation. The routine 15-min saturated saline fecal flotation microscopy assay is low-cost and simple, but frequently misses low-burden infections due to bamboo fiber interference and operator dependence; molecular assays are more sensitive and require specialized equipment. Here, we optimized fecal DNA extraction and PCR conditions for COII and 12S rRNA targets, and compared the relative performance of the two optimized PCR assays and microscopy under a three-method composite reference framework. The OMEGA kit yielded the highest DNA yield (7.170 ng/μL) and purity (A260/A280 = 1.816), outperforming the TIANGEN and YEASEN kits. The optimized COII-PCR (0.75 μmol/L primers, 40 cycles, 62 °C) and 12S rRNA-PCR (0.75 μmol/L primers, 35 cycles, 60 °C) achieved analytical detection limits of 4.88 and 2.44 pg/μL, respectively. Among 110 captive panda fecal samples, microscopy detected 20.00% (22/110) positives, while COII-PCR and 12S rRNA-PCR detected 56.36% (62/110) and 60.00% (66/110), respectively, representing 2.82- and 3.00-fold increases. Both assays detected all microscopy-positive samples, showing 100% (22/22) relative sensitivity (95% CI: 84.56–100%) with microscopy-positive specimens, and achieved almost perfect inter-assay agreement (kappa = 0.925, 95% CI: 0.853–0.998). These optimized assays enable reliable detection of low-burden infections and offer improved detection performance over conventional 15-min saturated saline flotation microscopy for B. schroederi surveillance in giant pandas.",
@@ -19761,40 +19875,6 @@
    "abstract_zh": "大貓熊（Ailuropoda melanoleuca）為瀕危物種，而舒氏貝利蛔蟲（Baylisascaris schroederi）則是威脅其健康與保育最為普遍且高致病性的腸道線蟲。常規的15分鐘飽和鹽水糞便浮游顯微鏡檢測法成本低廉且操作簡單，但由於竹纖維干擾及操作人員的依賴性，經常漏掉低感染量的病例；而分子檢測法敏感度較高，但需要專門設備。在本研究中，我們最佳化了針對COII和12S rRNA標的的糞便DNA萃取與PCR條件，並在三種方法組合成的參照框架下，比較這兩種最佳化PCR檢測法與顯微鏡檢測法的相對效能。OMEGA試劑盒產生最高的DNA產量（7.170 ng/μL）與純度（A260/A280 = 1.816），表現優於TIANGEN與YEASEN試劑盒。最佳化的COII-PCR（0.75 μmol/L引子、40個循環、62 °C）與12S rRNA-PCR（0.75 μmol/L引子、35個循環、60 °C）之分析檢出極限分別達到4.88與2.44 pg/μL。在110份圈養大貓熊糞便樣本中，顯微鏡檢測出20.00%（22/110）為陽性，而COII-PCR與12S rRNA-PCR則分別檢出56.36%（62/110）與60.00%（66/110）的陽性率，分別提升了2.82倍與3.00倍。這兩種檢測法皆檢出所有顯微鏡陽性樣本，對顯微鏡陽性檢體顯示出100%（22/22）的相對敏感度（95% CI：84.56–100%），並達到幾近完美的檢測間一致性（kappa = 0.925，95% CI：0.853–0.998）。這些最佳化的檢測法能夠可靠地檢出低感染量的病例，並在大貓熊舒氏貝利蛔蟲的監測上，提供優於傳統15分鐘飽和鹽水浮游顯微鏡檢測法的檢測效能。"
   },
   {
-   "doi": "10.3390/ani16233844",
-   "title": "Association Between Individual Behavioural Profiles and Pain Expression in Donkeys (Equus asinus)",
-   "abstract": "Donkeys often mask signs of pain, and individual behavioural characteristics may influence its expression. Although donkey-specific pain-assessment tools have been developed, the relationship between behavioural profiles and pain expression remains poorly understood. This preliminary study explored associations between caretaker-assessed behavioural profiles and pain-related indicators in 20 Standard donkeys. Familiar handlers completed a behavioural questionnaire, and trained observers assessed pain-related behaviours from standardised images and videos using 12 assessment items. Associations between behavioural profiles and individual pain-related indicators were examined, alongside multivariate relationships using redundancy analysis. Significant associations (p &lt; 0.001) were identified between lower-scoring profiles, operationally termed introverted, and specific pain-related indicators, including ears held backwards, orbital tightening, and flattening of the facial profile. Redundancy analysis showed that behavioural-profile variables accounted for 8.2% of the variance in the pain-related behavioural set, whereas pain-related variables accounted for 3.4% of the variance in the behavioural-profile set. These results indicate a modest multivariate association. However, the small sample size, unequal distribution of behavioural-profile categories, and lack of independent validation of the questionnaire limit interpretation. The findings should therefore be considered preliminary and provide an initial basis for further investigation and validation of the proposed behavioural scoring approach across larger and more diverse populations.",
-   "authors": [
-    "Madison S. Snow",
-    "Francisco Javier Navas González",
-    "Essam Mahmoud Abdelfattah",
-    "Amy K. McLean"
-   ],
-   "journal": "Animals",
-   "url": "https://doi.org/10.3390/ani16233844",
-   "date": "2026-12-02",
-   "first_seen": "2026-12-02",
-   "score": 0.0,
-   "matched": [],
-   "abstract_zh": "驢子經常掩飾疼痛的跡象，且個體行為特徵可能會影響其疼痛的表現。儘管已開發出針對驢子的疼痛評估工具，但行為特質與疼痛表現之間的關係仍所知有限。本先導性研究探討了由飼養員評估的行為特質與20隻標準驢之疼痛相關指標間的關聯。熟悉驢子的照顧者填寫了行為問卷，受過訓練的觀察員則使用12個評估項目，從標準化圖像和影片中評估與疼痛相關的行為。本研究檢視了行為特質與各項疼痛指標之間的關聯，並利用冗餘分析（redundancy analysis）探討多變量關係。研究識別出低分特質（在操作型定義上稱為內向型）與特定疼痛指標之間具有顯著關聯（p < 0.001），這些指標包括耳朵向後傾斜、眼眶收緊以及面部輪廓平坦化。冗餘分析顯示，行為特質變數占疼痛相關行為變數變異數的8.2%，而疼痛相關變數則占行為特質變數變異數的3.4%。這些結果顯示出適度的多變量關聯。然而，樣本數較小、行為特質類別分佈不均，以及問卷缺乏獨立驗證，限制了解釋性。因此，這些發現應被視為先導性的，並為未來在更大且更多樣化的族群中進一步研究和驗證所提出的行為評分方法提供了初步基礎。"
-  },
-  {
-   "doi": "10.3390/ani16233847",
-   "title": "Advancing Equine Sports Medicine: From Diagnostics and Rehabilitation to Regenerative Therapies",
-   "abstract": "Equine sports medicine continues to evolve, due to advances in diagnostic imaging, biomechanical assessment, rehabilitation technologies and regenerative medicine [...]",
-   "authors": [
-    "Roberta Blake",
-    "David Marlin"
-   ],
-   "journal": "Animals",
-   "url": "https://doi.org/10.3390/ani16233847",
-   "date": "2026-12-02",
-   "first_seen": "2026-12-02",
-   "score": 0.0,
-   "matched": [],
-   "abstract_zh": "馬匹運動醫學持續發展，歸功於診斷影像、生物力學評估、復健技術與再生醫學等領域的進步[...]"
-  },
-  {
    "doi": "10.3390/ani16233846",
    "title": "Preliminary Evaluation of Equine Welfare in High-Level Dressage: Assessment of Conflict Behaviours by Ethogram Analysis",
    "abstract": "This study aimed to adapt an ethogram of conflict behaviours in ridden horses and describe their occurrence in Grand Prix dressage. A retrospective observational study analysed 105 tests from 89 horse–rider combinations across six international competitions. Assessments were conducted by a single observer using high-definition commercial footage. A weighted ethogram, based on previously published tools and incorporating additional indicators potentially associated with stress, confusion and/or pain, was used to record conflict behaviours throughout each test. Behaviour counts were weighted according to their potential association with discomfort and summed to obtain an overall score. Scores varied across competitions and combinations (median: 213 points). No statistically significant differences were found between competitions’ scores (p = 0.930), although differences of up to 127 points occurred in some combinations. Repeatability was moderate (ICC = 0.508), with heterogeneous within-combination variability (median CV: 6.1%; range: 1.1–44.6%). The preliminary findings document the occurrence of conflict behaviours in Grand Prix dressage and support further investigation of their relationship with equine welfare.",
@@ -19815,29 +19895,20 @@
    "abstract_zh": "本研究旨在改編乘騎馬匹衝突行為的行為譜（ethogram），並描述其在大獎賽（Grand Prix）馬場馬術中的發生情形。本回溯性觀察研究分析了來自6場國際賽事、89組人馬組合的105場測驗。評估工作由單一觀察員使用高畫質商業影像進行。研究採用以先前發表之工具為基礎並納入可能與壓力、困惑及／或疼痛相關之額外指標的加權行為譜，以記錄整場測驗中的衝突行為。行為次數根據其與不適感的潛在關聯性進行加權，並加總以獲得總分。各賽事與人馬組合的分數有所不同（中位數：213分）。儘管某些人馬組合之間出現高達127分的差異，但各賽事的分數並未達統計學上的顯著差異（$p = 0.930$）。重複性為中等（$\\text{ICC} = 0.508$），組合內變異具有異質性（中位數變異係數 $\\text{CV}$：6.1%；範圍：1.1–44.6%）。這些初步研究結果記錄了大獎賽馬場馬術中衝突行為的發生情形，並支持進一步探討其與馬匹福利之關係的研究。"
   },
   {
-   "doi": "10.3390/ani16233842",
-   "title": "Feeding Preferences of Amphioctopus fangsiao for Different Prey Types and Prey States",
-   "abstract": "Amphioctopus fangsiao is a cephalopod of significant economic importance. Its substantial market demand makes it a potential candidate for aquaculture. However, research on feed selection during its artificial cultivation remains limited. This study selected six prey species: Ruditapes philippinarum, Crassostrea gigas, Argopecten irradians, Mytilus galloprovincialis, Litopenaeus vannamei and Hemigrapsus sanguineus. The prey species were divided into live and frozen groups to investigate the feeding preferences of A. fangsiao and the effect of freezing on these preferences. The results showed that A. fangsiao exhibited a higher preference for crustacean prey, with L. vannamei being the most preferred. Among bivalves, A. fangsiao preferred M. galloprovincialis &gt; R. philippinarum &gt; A. irradians &gt; C. gigas. In addition, A. fangsiao showed a greater preference for frozen than live bivalves. Measurements of feeding duration and energy acquisition rate indicated that these factors alone could not fully explain the feeding preferences of A. fangsiao. The feeding preference of A. fangsiao for bivalves, with the exception of R. philippinarum, is to some extent related to the pulling force of the bivalves. Given that M. galloprovincialis are more readily available than the crustaceans and are clearly preferred by A. fangsiao, this research identifies them as a potential alternative feed resource for the artificial cultivation of A. fangsiao. The findings provide scientific guidance and practical solutions for feed selection and appropriate storage methods in A. fangsiao aquaculture.",
+   "doi": "10.3390/ani16233847",
+   "title": "Advancing Equine Sports Medicine: From Diagnostics and Rehabilitation to Regenerative Therapies",
+   "abstract": "Equine sports medicine continues to evolve, due to advances in diagnostic imaging, biomechanical assessment, rehabilitation technologies and regenerative medicine [...]",
    "authors": [
-    "Xiaokai Bao",
-    "Yehan Wang",
-    "Zexin Huang",
-    "Yan Li",
-    "Weijun Wang",
-    "Guohua Sun",
-    "Xiaohui Xu",
-    "Bin Li",
-    "Jianmin Yang",
-    "Zan Li",
-    "Yanwei Feng"
+    "Roberta Blake",
+    "David Marlin"
    ],
    "journal": "Animals",
-   "url": "https://doi.org/10.3390/ani16233842",
+   "url": "https://doi.org/10.3390/ani16233847",
    "date": "2026-12-02",
    "first_seen": "2026-12-02",
    "score": 0.0,
    "matched": [],
-   "abstract_zh": "短蛸（Amphioctopus fangsiao）是一種具有重要經濟價值的頭足類動物。其龐大的市場需求使其成為具發展潛力的水產養殖候選物種。然而，目前關於其人工養殖過程中飼料選擇的研究仍然有限。本研究選取了六種獵物物種：菲律濱蛤仔（Ruditapes philippinarum）、太平洋牡蠣（Crassostrea gigas）、海灣扇貝（Argopecten irradians）、地中海貽貝（Mytilus galloprovincialis）、南美白蝦（Litopenaeus vannamei）及相手蟹（Hemigrapsus sanguineus）。將這些獵物分為活體組與冷凍組，以探討短蛸的攝食偏好及冷凍處理對此偏好的影響。結果顯示，短蛸對甲殼類獵物表現出較高的偏好，其中以南美白蝦最受偏好。在雙殼類中，短蛸的偏好順序為：地中海貽貝 > 菲律濱蛤仔 > 海灣扇貝 > 太平洋牡蠣。此外，相較於活體雙殼類，短蛸對冷凍雙殼類表現出更高的偏好。攝食時間與能量獲取率的測定表明，僅憑這些因素尚無法完全解釋短蛸的攝食偏好。除了菲律濱蛤仔外，短蛸對雙殼類的攝食偏好在一定程度上與雙殼類的開殼阻力（拉力）有關。鑑於地中海貽貝比甲殼類更容易取得且明顯受短蛸偏好，本研究認為其可作為短蛸人工養殖的潛在替代飼料資源。研究結果為短蛸水產養殖中的飼料選擇與適當保存方法提供了科學指導與實務解決方案。"
+   "abstract_zh": "馬匹運動醫學持續發展，歸功於診斷影像、生物力學評估、復健技術與再生醫學等領域的進步[...]"
   },
   {
    "doi": "10.3390/ani16233870",
@@ -19885,6 +19956,24 @@
    "abstract_zh": ""
   },
   {
+   "doi": "10.3390/ani16233863",
+   "title": "Effects of Human Stress on Horse Behavior and Interaction Quality: A Preliminary Study",
+   "abstract": "Human emotional state may be associated with changes in human–horse interactions, but the physiological and behavioral pathways remain uncertain. This preliminary crossover study involved seven adults and seven horses. Participants viewed stressful and relaxing videos on separate days before completing standardized horse-related activities. Human electroencephalography (EEG), heart rate variability (HRV), and salivary cortisol were assessed alongside interaction scores and horse behavior. Within-condition temporal changes in EEG and HRV were analyzed using repeated-measures analysis of variance with Greenhouse–Geisser correction; post hoc comparisons were interpreted only following a significant time effect and were Holm-adjusted. A beta time effect was identified in the stressful video condition, but no eligible EEG post hoc comparison was significant. Low frequency power increased and high-frequency power decreased after the stressful video, followed by changes in the opposite direction after the activities (adjusted p = 0.024 for each comparison). Lower Human–Animal Interaction Scale scores, higher post-video human cortisol, and less frequent lip-licking were identified in domain-adjusted paired t analyses, but were not confirmed by adjusted exact sign-flip sensitivity analyses. Pushing frequency, horse cortisol, and recorded task times did not differ significantly after adjustment. The results suggest possible changes in interaction patterns and human physiological measures, but do not establish increased equine stress or a stress-reducing effect of horse-related activities in humans.",
+   "authors": [
+    "Yeonju Choi",
+    "Youngwook Jung",
+    "Carissa L. Wickens",
+    "Minjung Yoon"
+   ],
+   "journal": "Animals",
+   "url": "https://doi.org/10.3390/ani16233863",
+   "date": "2026-12-03",
+   "first_seen": "2026-12-03",
+   "score": 0.0,
+   "matched": [],
+   "abstract_zh": ""
+  },
+  {
    "doi": "10.3390/ani16233855",
    "title": "River Impoundment Is Associated with Biotic Differentiation and Multidimensional Biodiversity Changes in Headwater Macroinvertebrate Communities",
    "abstract": "River regulation can reshape freshwater biodiversity in ways that extend beyond changes in local taxonomic richness, yet the relationships among different dimensions of biodiversity responses remain poorly understood. We investigated benthic macroinvertebrate assemblages across 30 dam-impacted headwater reaches in the Lianjiang River basin and 30 free-flowing reference reaches in the neighboring Hengjiang River basin, both within the Xin’anjiang River system. We quantified changes in local diversity, among-community differentiation, and relative compositional differentiation using log-response ratios, and examined their relationships with environmental gradients through regression analyses and piecewise structural equation modeling (SEM). Compared with reference reaches, dam-impacted reaches exhibited lower mean taxon richness (9.1 vs. 19.4 taxa), greater among-community Bray–Curtis dissimilarity (0.910 vs. 0.824), and increased relative compositional differentiation. Greater local richness loss was associated with stronger community differentiation (R2 = 0.362, p &lt; 0.001), whereas no significant linear association was detected between local diversity change and relative compositional differentiation (R2 = 0.002, p = 0.807). The SEM revealed a strong association between hydromorphological and substrate gradients (β = −0.590, p &lt; 0.001), while water-chemistry PC1 was associated with local diversity change (β = 0.367, p = 0.046) and relative compositional differentiation (β = 0.384, p = 0.036). Jackknife analysis supported the robustness of the hydromorphology–substrate and diversity–differentiation relationships, whereas the water-chemistry associations did not retain statistical significance. Although basin-level differences may have contributed to the observed patterns, these findings highlight that local biodiversity loss can coexist with increased spatial community differentiation. Integrating local richness and complementary compositional metrics therefore provides a more comprehensive understanding of biodiversity variation in impounded headwater streams.",
@@ -19913,24 +20002,6 @@
    ],
    "journal": "Animals",
    "url": "https://doi.org/10.3390/ani16233860",
-   "date": "2026-12-03",
-   "first_seen": "2026-12-03",
-   "score": 0.0,
-   "matched": [],
-   "abstract_zh": ""
-  },
-  {
-   "doi": "10.3390/ani16233863",
-   "title": "Effects of Human Stress on Horse Behavior and Interaction Quality: A Preliminary Study",
-   "abstract": "Human emotional state may be associated with changes in human–horse interactions, but the physiological and behavioral pathways remain uncertain. This preliminary crossover study involved seven adults and seven horses. Participants viewed stressful and relaxing videos on separate days before completing standardized horse-related activities. Human electroencephalography (EEG), heart rate variability (HRV), and salivary cortisol were assessed alongside interaction scores and horse behavior. Within-condition temporal changes in EEG and HRV were analyzed using repeated-measures analysis of variance with Greenhouse–Geisser correction; post hoc comparisons were interpreted only following a significant time effect and were Holm-adjusted. A beta time effect was identified in the stressful video condition, but no eligible EEG post hoc comparison was significant. Low frequency power increased and high-frequency power decreased after the stressful video, followed by changes in the opposite direction after the activities (adjusted p = 0.024 for each comparison). Lower Human–Animal Interaction Scale scores, higher post-video human cortisol, and less frequent lip-licking were identified in domain-adjusted paired t analyses, but were not confirmed by adjusted exact sign-flip sensitivity analyses. Pushing frequency, horse cortisol, and recorded task times did not differ significantly after adjustment. The results suggest possible changes in interaction patterns and human physiological measures, but do not establish increased equine stress or a stress-reducing effect of horse-related activities in humans.",
-   "authors": [
-    "Yeonju Choi",
-    "Youngwook Jung",
-    "Carissa L. Wickens",
-    "Minjung Yoon"
-   ],
-   "journal": "Animals",
-   "url": "https://doi.org/10.3390/ani16233863",
    "date": "2026-12-03",
    "first_seen": "2026-12-03",
    "score": 0.0,
