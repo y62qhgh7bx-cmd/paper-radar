@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-04T11:04:26+00:00",
+ "updated": "2026-12-05T03:34:59+00:00",
  "papers": [
   {
    "doi": "10.1186/s12711-026-01108-y",
@@ -1318,6 +1318,31 @@
     "fcr"
    ],
    "abstract_zh": "本研究評估在飼糧中增加活酵母益生菌（釀酒酵母，*Saccharomyces cerevisiae*）之添加劑量對肉雞生長性能與盲腸微生物相之影響。總共 1,200 隻一日齡混群羅斯 708（Ross 708）雛雞被隨機分配至五個處理組（每處理 12 個重複欄位，每欄 20 隻雞）：添加 5% 乾燥 distillers grains with solubles 且無腸道健康添加劑之飼糧（負對照組，NC）；NC 添加每公斤 55 毫克桿菌肽活性之次水楊酸桿菌肽（正對照組，PC）；以及 NC 分別添加 0.25、0.375 或 0.50 g/kg 之活酵母（LY1 至 LY3）。測定 1 至 49 日齡之體重（BW）、採食量以及校正死亡率之飼料轉換率（FCR），並於 49 日齡利用 16S rRNA 基因定序分析盲腸微生物相。與 NC 組相比，所有酵母添加劑量均降低了 1 至 35 日齡之累積 FCR（p < 0.001）。LY2 與 LY3 也降低了至 42 日齡之累積 FCR，但僅 LY3 降低了 1 至 49 日齡之 FCR（1.733 對 1.774；p = 0.035），且各酵母劑量組間的 FCR 無顯著差異。LY2 與 LY3 增加了 42 日齡之體重（p = 0.04），但在 49 日齡時體重無顯著差異（p = 0.77）。在每個重複欄位取 3 隻雞之盲腸樣本、以欄位作為實驗單位進行分析，結果顯示活酵母與較高的阿伐多樣性（alpha diversity）及群落組成差異有關，各處理組之組內離散度則無差異。活酵母可改善累積飼料效率，但對最終體重無持久性影響。"
+  },
+  {
+   "doi": "10.3390/ani16233874",
+   "title": "Effects of Dietary Salinomycin and Polyherbal Feed Additive Supplementation on Growth Performance and Oocyst Shedding in Broiler Chickens Challenged with Eimeria spp.",
+   "abstract": "This study evaluated a polyherbal feed additive used with or after salinomycin in Eimeria-challenged broilers. A total of 384 one-day-old Cobb 500 broilers were randomly allocated to four treatments (8 pens/treatment, 12 birds/pen): (1) negative control (NC); basal diet; (2) positive control (PC); 66 mg/kg salinomycin for 0–42 d; (3) T1, salinomycin for 0–27 d and 500 mg/kg polyherbal feed additive for 28–42 d; and (4) T2, salinomycin and 500 mg/kg polyherbal feed additive for 0–42 d. Broilers were orally challenged with E. acervulina, E. maxima and E. tenella oocysts on d 7 and 15. Before the challenge (0 to 7 d), salinomycin lowered body weight (BW) compared with NC. After the challenge, salinomycin supplementation reduced oocyst excretion on d 14 and 21 and improved overall feed conversion ratio (FCR, 1.46–1.49 vs. 1.57) compared with NC. Adding the polyherbal additive to salinomycin (T2) reduced oocysts per gram on d 21 by one-third compared with PC (p = 0.002), and final BW did not differ among treatments. In T1, final BW, overall FCR and oocyst shedding on d 35 did not differ from PC. The additional benefit over salinomycin alone was lower oocyst shedding on d 21.",
+   "authors": [
+    "Jihwan Lee",
+    "Guanchen Liu",
+    "Doyun Goo",
+    "Hanseo Ko",
+    "Janghan Choi",
+    "Woo Kyun Kim"
+   ],
+   "journal": "Animals",
+   "url": "https://doi.org/10.3390/ani16233874",
+   "date": "2026-12-04",
+   "first_seen": "2026-12-05",
+   "score": 24.0,
+   "matched": [
+    "chicken",
+    "broiler",
+    "feed conversion ratio",
+    "fcr"
+   ],
+   "abstract_zh": ""
   },
   {
    "doi": "10.1186/s40104-026-01507-7",
@@ -3013,6 +3038,33 @@
    "abstract_zh": ""
   },
   {
+   "doi": "10.3390/ani16233883",
+   "title": "Genome-Wide Association Study Reveals Candidate Genes Associated with Production Performance in Shenhong Pheasant",
+   "abstract": "The pheasant, an important poultry species in China, has received less genomic research attention than chickens and ducks. Whole-genome resequencing was performed on 325 Shenhong pheasants (26 males and 299 females), followed by a genome-wide association study (GWAS) for 15 traits covering growth, egg production, and egg quality. After quality control (missing rate &lt; 5%, minor allele frequency ≥ 0.05, Hardy–Weinberg equilibrium p &gt; 1 × 10−6), 5,141,823 single-nucleotide polymorphisms (SNPs) were retained and analyzed with a mixed linear model, with genome-wide significance determined by Bonferroni correction (p &lt; 1/N per trait, where N is the LD-pruned effective number of independent SNPs; 3.06 × 10−6–3.38 × 10−6 across traits). Principal component analysis (PCA) and ADMIXTURE cross-validation errors were nearly identical for K = 2–5, and the data did not support discrete subpopulations (the first three PCs explained 14.21%, 12.5%, and 11.22% of the variance). Across the 15 traits, 501 significant SNPs (SNP–trait associations, summed across traits) and 460 candidate genes (373 unique after cross-trait deduplication) were identified; egg weight at 38 weeks showed the largest number of significant SNPs (52) and egg weight at first egg and age at first egg had the fewest (23). Linkage disequilibrium (LD)-based clumping consolidated these into 396 independent lead SNPs (16–38 per trait). Genomic inflation factors (λGC) were close to 1 for all traits (range 1.0449–1.0894). SNP-based heritability estimates ranged from 0.0018 to 0.4425. Gene Ontology (GO) and Kyoto Encyclopedia of Genes and Genomes (KEGG) enrichment implicated postsynaptic neurotransmitter receptor activity, neuron migration, neurogenesis, the neuroactive ligand–receptor interaction pathway, regulation of actin cytoskeleton, and taurine and hypotaurine metabolism. Neurotransmitter receptor genes (e.g., DRD2, GRIK3) and PRL, FN1, MYL3, ADO, and GADL1 were repeatedly detected across traits. These results are consistent with a polygenic architecture of pheasant growth and reproductive traits and provide candidate SNP markers and genes; because this is a discovery study without independent validation, these SNPs require validation in independent populations before application in marker-assisted and genomic selection.",
+   "authors": [
+    "Lina Qi",
+    "Jingle Jiang",
+    "Xianyu Li",
+    "Hongyan Yuan",
+    "Shixin Huang",
+    "Wengang Zhang"
+   ],
+   "journal": "Animals",
+   "url": "https://doi.org/10.3390/ani16233883",
+   "date": "2026-12-04",
+   "first_seen": "2026-12-05",
+   "score": 17.0,
+   "matched": [
+    "chicken",
+    "genomic selection",
+    "gwas",
+    "heritability",
+    "egg quality",
+    "poultry"
+   ],
+   "abstract_zh": ""
+  },
+  {
    "doi": "10.1080/00439339.2026.2734924",
    "title": "Gene editing technologies in poultry: advances, applications, and future prospects",
    "abstract": "SUMMARYThe chicken is an important model organism for research and a major global source of animal protein (eggs and meat). Recently developed genome-editing technologies have allowed the production of genetically engineered animals for agriculture and food production. Genome editing in chicken is a promising approach to enhance growth, disease resistance, productivity, and welfare traits. In this review, we explore the recent progress of gene-editing technologies in poultry production, such as CRISPR/Cas9 and base editing. Genome editing in poultry has been applied to improve traits, analyse gene function and boost resistance to disease. While significant progress has been made, there are still bottlenecks in the scaling up and regulatory approval of gene-edited poultry. This review highlights the latest developments in genome editing technologies and discusses ethical, regulatory and biosafety issues, such as animal welfare, food safety and environmental risks.",
@@ -3473,6 +3525,29 @@
    "matched": [
     "goose",
     "geese"
+   ],
+   "abstract_zh": ""
+  },
+  {
+   "doi": "10.3390/poultry5060085",
+   "title": "Epidemiological Dynamics of Infectious Bursal Disease Virus (IBDV) in Brazil: Insights from Three Decades of Molecular Surveillance",
+   "abstract": "Infectious bursal disease virus (IBDV), the etiological agent of Gumboro disease, is one of the most concerning viral pathogens affecting commercial poultry farming. In Brazil—one of the world’s largest poultry producers—IBDV has been reported in commercial broilers and layer flocks for over five decades, with reports of different field variant groups and classical vaccine strains. This article combines a review—presenting a brief history of Gumboro disease globally and specifically in Brazil, also including the virus’s taxonomy, structure, and classification—with new information on the epidemiological dynamics derived from three decades of molecular tracking and surveillance of IBDV in Brazilian commercial poultry farms. Historically, the epidemiological landscape of IBDV in Brazil was characterized by the predominance of classic (A1, cvIBDV), and South American distinct variant (A4, dIBDV) strains in the 1980s and early 1990s. However, the emergence and widespread dissemination of highly virulent strains (A3, vvIBDV) in the late 1990s were followed by the massive use of live “intermediate-plus” (or “hot”) vaccine strains in the early 2000s, resulting in an increase in viral genetic diversity in field samples from poultry farms. Over the last two decades, a gradual decline in the frequency of vvIBDV strains was observed, coinciding with the continued implementation of specific immunization programs. Recent surveillance data demonstrate that only field dIBDVs belonging to the A4 genogroup and vaccine-related strains of the A1, A3, and A7 genogroups have been identified in Brazilian commercial poultry farms. By integrating historical records and molecular epidemiology data, this article provides a comprehensive overview of IBDV evolution in Brazil and discusses the current genogroup distribution, contributing to effective viral surveillance strictly necessary for Gumboro disease control strategies in the poultry industry.",
+   "authors": [
+    "Nilo Ikuta",
+    "Diéssy Kipper",
+    "André Salvador Kazantzi Fonseca",
+    "Vagner Ricardo Lunge"
+   ],
+   "journal": "Poultry",
+   "url": "https://doi.org/10.3390/poultry5060085",
+   "date": "2026-12-04",
+   "first_seen": "2026-12-05",
+   "score": 16.0,
+   "matched": [
+    "broiler",
+    "genetic diversity",
+    "disease",
+    "poultry"
    ],
    "abstract_zh": ""
   },
@@ -3980,6 +4055,33 @@
    "matched": [
     "sheep",
     "heat stress"
+   ],
+   "abstract_zh": ""
+  },
+  {
+   "doi": "10.3390/ani16233885",
+   "title": "16S rRNA Sequencing Reveals Cecal Microbiota Associated with Abdominal Fat Deposition in Shaobo S2 and Huainan Partridge Chickens",
+   "abstract": "Abdominal fat deposition lowers feed efficiency and increases processing costs in chicken production, yet the bacterial taxa that track this phenotype remain insufficiently resolved. Two Chinese indigenous breeds with contrasting fat-deposition phenotypes were compared under a single rearing regime. The high-fat Shaobo S2 line (S group, n = 80) and the low-fat Huainan partridge chicken (L group, n = 80) were both analyzed at 112 days of age. Fat phenotypes and plasma lipids were measured, and cecal microbiota were profiled by 16S rRNA sequencing. Differential-abundance testing, Spearman correlation and breed-adjusted MaAsLin2 (microbiome multivariable association with linear models) modeling were then applied in parallel. Concordance analysis retained only taxa supported by all three approaches. The S group showed higher abdominal fat weight, abdominal fat percentage, plasma triglycerides and total cholesterol, together with a higher Bacillota/Bacteroidota ratio. Cecal communities differed between breeds (permutational multivariate analysis of variance: R2 = 0.32, p &lt; 0.01). Three phyla and eleven genera were significant in all three analyses, comprising seven genera associated with greater fat deposition and four with reduced fat deposition. These taxa represent candidate microbial targets for precision strategies to limit abdominal fat deposition in chickens.",
+   "authors": [
+    "Tao Zhang",
+    "Yueli Zhou",
+    "Yan Zhang",
+    "Yu Chen",
+    "Jiahao Yan",
+    "Haipeng Ji",
+    "Rui Zhao",
+    "Zhenhua Zhao",
+    "Genxi Zhang",
+    "Chunmiao Li"
+   ],
+   "journal": "Animals",
+   "url": "https://doi.org/10.3390/ani16233885",
+   "date": "2026-12-04",
+   "first_seen": "2026-12-05",
+   "score": 15.0,
+   "matched": [
+    "chicken",
+    "feed efficiency"
    ],
    "abstract_zh": ""
   },
@@ -4984,6 +5086,35 @@
     "poultry"
    ],
    "abstract_zh": "綠原酸（Chlorogenic acid, CGA）已被評估作為肉雞與蛋雞的植物性飼料添加物，對氧化還原平衡、腸道完整性、免疫調節、肝臟脂質代謝、生產效能及產品品質具有影響。然而，各試驗間的飼糧補充結果仍不一致，顯示單憑標稱添加量無法界定CGA的效力。此變異性反映了植物來源、咖啡酰奎尼酸（caffeoylquinic acid, CQA）組成、基質可及性、加工穩定性以及成品飼料回收率等差異，這些因素共同決定了傳遞給家禽的已驗證生物活性輸入量。攝入後，未被吸收的CGA可在腸道中經微生物轉化為咖啡酸及酚類代謝物。因此，CGA的效力取決於已驗證的飼糧暴露量、腸道微生物轉化以及生產背景。本篇綜論整合了關於來源標準化、成品飼料驗證、劑量與劑型選擇、微生物生物活化以及生產成效的實證。精準應用需要已驗證的CQA暴露量，並依家禽品種、生產階段、生理狀態或壓力條件及預期目標來選擇劑量與劑型。隨後則透過腸道微生物轉化、代謝物暴露及宿主反應來評估效力。"
+  },
+  {
+   "doi": "10.3390/ani16233877",
+   "title": "Dietary Curcumin Alters Muscle Nutritional Composition and Improves Hepatopancreatic Homeostasis in the Green–Pacific Abalone Hybrid (Haliotis discus hannai ♀ × H. fulgens ♂): Physiological and Transcriptomic Evidence",
+   "abstract": "Curcumin is a plant-derived polyphenol with antioxidant, immunomodulatory, and metabolic regulatory activities, but its integrated effects on muscle nutritional composition and hepatopancreatic homeostasis in abalone remain unclear. We evaluated five dietary curcumin levels (0%, 0.02%, 0.04%, 0.06%, and 0.08% of the diet) in 240 green–Pacific abalone hybrids (Haliotis discus hannai ♀ × H. fulgens ♂) for 8 weeks. The Cur 0.04 and Cur 0.06 groups showed higher weight gain rate (WGR) and specific growth rate (SGR) and lower feed conversion ratio (FCR) than the control, while the highest numerical survival rate (SR) was observed in the Cur 0.04 group. The 0.04% treatment increased muscle crude protein, while 0.04–0.06% increased free amino acids; all supplemented diets reduced crude lipid and free fatty acids. Curcumin improved hepatopancreatic histology; reduced Oil Red O-positive lipid deposition; increased superoxide dismutase, glutathione peroxidase, and total antioxidant capacity; and decreased malondialdehyde. Transcriptomic comparison of the control and 0.04% groups identified 622 differentially expressed genes, with enrichment involving peptidase inhibitor activity, supramolecular fiber, and pathways such as nucleocytoplasmic transport. RT-qPCR confirmed increased SOD2, CAT, and HSP70 expression. Overall, 0.04% dietary curcumin alters muscle nutritional composition and improves hepatopancreatic health in hybrid abalone.",
+   "authors": [
+    "Lejia Luo",
+    "Xiaowei Zhou",
+    "Zhenyi An",
+    "Kai Feng",
+    "Bohan Zheng",
+    "Qinjin Li",
+    "Zhaoyan Lin",
+    "Tongyuan Ling",
+    "Xiaojuan Chen",
+    "Xiaohong Huang"
+   ],
+   "journal": "Animals",
+   "url": "https://doi.org/10.3390/ani16233877",
+   "date": "2026-12-04",
+   "first_seen": "2026-12-05",
+   "score": 12.0,
+   "matched": [
+    "feed conversion ratio",
+    "fcr",
+    "nutrition",
+    "amino acid"
+   ],
+   "abstract_zh": ""
   },
   {
    "doi": "10.1002/age.70203",
@@ -6515,6 +6646,35 @@
    "abstract_zh": ""
   },
   {
+   "doi": "10.3390/ani16233881",
+   "title": "Multi-Omics Profiling of Ovine Amniotic Fluid Extracellular Vesicles Reveals Gestational-Stage Heterogeneity and Protective Effects Against Oxidative Stress",
+   "abstract": "Amniotic fluid-derived extracellular vesicles may contribute to cellular protection during pregnancy, but their composition and activity across gestation remain poorly understood. We compared ovine amniotic fluid-derived extracellular vesicles (OAF-EVs) from early, mid, and late gestation and assessed their protection against oxidative injury. Vesicles were characterized by physicochemical and protein marker analyses, followed by integrated microRNA, proteomic, and metabolomic profiling. Primary ovine amniotic epithelial cells were pretreated with OAF-EVs before hydrogen peroxide exposure. Cargo profiles differed among gestational stages, with changes in components involved in redox regulation, energy metabolism, amino acid metabolism, and cellular stress responses. Mid-gestation vesicles showed a distinct redox- and metabolism-related profile. OAF-EVs from all three stages attenuated oxidative injury, reduced apoptosis and reactive oxygen species accumulation, and improved antioxidant status. Pretreatment also partly preserved MitoTracker fluorescence and cellular adenosine triphosphate levels. Mid-gestation vesicles generally provided the strongest overall protection, although differences among stages varied by endpoint. These findings show that OAF-EV composition and cytoprotective activity vary across gestation. Their contributions to intrauterine redox homeostasis, the roles of individual cargo molecules, and their effects in vivo require further study.",
+   "authors": [
+    "Hao Guo",
+    "Ziyi Bai",
+    "Ting Liu",
+    "Xue Ma",
+    "Qinyuan Fang",
+    "Yang Guan",
+    "Mengxue Xin",
+    "Mengxuan Jia",
+    "Sha Li",
+    "Gang Liu",
+    "Yongbin Liu"
+   ],
+   "journal": "Animals",
+   "url": "https://doi.org/10.3390/ani16233881",
+   "date": "2026-12-04",
+   "first_seen": "2026-12-05",
+   "score": 10.0,
+   "matched": [
+    "amino acid",
+    "microrna",
+    "omics"
+   ],
+   "abstract_zh": ""
+  },
+  {
    "doi": "10.1186/s40104-026-01503-x",
    "title": "Chestnut–quebracho tannins shape the fecal metabolome of weaned pigs through microbiota-dependent urolithin production",
    "abstract": "Background Chestnut and quebracho tannins may support gut health in weaned piglets, but their efficacy likely depends on farm environment and microbial capacity to convert tannins into bioactive metabolites. This study evaluated the effects of a blend of chestnut-derived hydrolysable tannins and quebracho-derived condensed tannins on growth performance, diarrhea occurrence, gut metagenome, and fecal metabolome in piglets reared under two commercial farm conditions. A total of 160 weaned piglets (initial body weight 6.53 ± 0.13 kg) were assigned to a 2 × 2 factorial design comprising 2 weaning units (W1 and W2) and 2 dietary treatments (control diet or control diet + 2 g/kg tannin blend; 40 piglets per treatment × farm). The trial lasted 76 d, with weighings at T0 (entry into weaning, median 28 d), T1 (d 35), T2 (d 49), and T3 (d 76). Fecal scores and samples were collected at T1, T2, and T3 for shotgun metagenomics (155 samples per time point) and untargeted metabolomics, and targeted urolithin quantification was performed in tannin-treated piglets at T1 and T2. Results Tannin supplementation did not affect overall growth performance throughout the weaning phase, but reduced diarrhea occurrence at T2 in W2 ( P = 0.032). Species-level beta diversity was consistently affected by treatment across time points ( R 2 = 0.01–0.03; P &lt; 0.01), whereas alpha diversity was mainly farm-driven during the early post-weaning phase. Linear discriminant analysis effect size identified farm-dependent taxonomic markers, including Escherichia coli in control pigs from W1 at T1 and Megasphaera elsdenii , Faecalibacterium prausnitzii , and Lactobacillus amylovorus in tannin-treated pigs at later time points. Untargeted metabolomics revealed treatment-related fecal signatures, with isourolithin A and urolithin B among the most discriminant metabolites in treated pigs, especially in W2. Targeted analysis identified 3 urolithin metabotypes (metabotype B in 50.0% of samples), with higher isourolithin A, urolithin B, and urolithin A in W2 than W1 at T2 ( P &lt; 0.01). Network integration identified candidate cooperative microbial consortia associated with urolithin production, including Ellagibacter isourolithinifaciens ; these co-abundance associations are correlative and remain to be functionally validated. Conclusions Overall, chestnut–quebracho tannins were associated with a farm-dependent reduction in post-weaning diarrhea and modulated the gut ecosystem through microbiota-dependent polyphenol metabolism.",
@@ -6997,6 +7157,27 @@
     "omics"
    ],
    "abstract_zh": "新城雞瘟病毒（Newcastle disease virus, NDV）是一種重要的禽類病原體，其增生感染需依賴宿主細胞的機械機制。儘管細胞骨架為病毒與宿主交互作用提供了動態平台，但角質蛋白中間絲對NDV感染的貢獻仍所知有限。在本研究中，我們利用NDV感染之A549上皮細胞的定量蛋白質體分析作為無偏見的篩選策略，以識別在感染期間發生改變的宿主蛋白質。多個角質蛋白家族成員顯示出表現量差異，其中KRT10、KRT2、KRT1與KRT14表現上調，而KRT81與KRT85則表現下調。本研究選取KRT10與KRT81分別作為NDV感染後上調與下調之角質蛋白成員的代表進行進一步驗證。西方墨漬法證實KRT10的上調以及KRT81的下調皆具有劑量與時間依賴性。此種相似的表現模式在禽類來源的DF-1細胞中重現，並在使用強毒株F48E8與Herts/33時觀察到，而弱毒株La Sota在所檢測的條件下則幾乎未引起可偵測的變化。共軛焦顯微鏡進一步顯示，NDV選擇性地誘導KRT10重組，其特徵為核周重新分佈與斑點狀聚集，而KRT81則未顯示明顯的結構重塑。功能性分析表明，KRT10基因 knockdown（表現量降低）顯著減少了NDV NP蛋白的累積與血球凝集素（HA）的釋放，而KRT10過度表現則兩者皆有提升。分階段分析顯示，調控KRT10對病毒吸附影響不大，但顯著改變了NDV的內化與HA分佈。綜上所述，這些發現揭示了NDV感染期間角質蛋白中間絲的選擇性重塑，並識別出KRT10作為一種親病毒宿主因子，主要參與NDV生命週期中吸附之後的階段。"
+  },
+  {
+   "doi": "10.3390/ani16233876",
+   "title": "Effect of Encapsulated Synthetic Bromoform on Enteric Methane Emissions in Steers Fed a Forage-Based Diet",
+   "abstract": "Dietary bromoform supplementation has emerged as a promising strategy for mitigating enteric methane (CH4) emissions from cattle. Research has largely focused on bromoform naturally present in the red seaweed Asparagopsis spp., while the efficacy of stabilized, encapsulated synthetic bromoform formulations remains unestablished. This study evaluated the effects of such a formulation on enteric gas emissions and feed intake in growing cattle fed a forage-based diet. Eighteen steers, initially 20 months of age on average, were allocated to either a Control group or a Bromoform-supplemented group. The 68-day experimental period included an initial 8-day adaptation to the feeding and measurement systems, followed by 20 days of progressive bromoform adaptation and three successive target-dose periods of 7, 14, and 19 days, respectively, with outcomes compared against the concurrent Control group within each target-dose period. Feed intake and enteric CH4, carbon dioxide (CO2), and hydrogen (H2) emissions were measured. Feed intake was evaluated across all three target-dose periods, whereas enteric gas emissions were evaluated only during the 14-day and 19-day target-dose periods, as insufficient gas emissions data were available during the 7-day lowest-dose period. CH4 production and yield decreased with supplementation. During the highest target-dose period (39.5 mg bromoform/kg total dry matter intake over 19 days), CH4 production and yield were reduced by 68% (p &lt; 0.001) and 65% (p = 0.002), respectively, relative to controls. H2 production and yield increased by 371% and 399% (both p &lt; 0.001), respectively. Feed intake was maintained at the two lowest exposure levels but tended to decrease at the highest level (p = 0.055). The findings of this short-term study highlight the potential of stabilized synthetic bromoform formulations as an effective dietary intervention for reducing enteric CH4 emissions in forage-fed cattle.",
+   "authors": [
+    "Hanna Tydinger",
+    "Anna Hessle",
+    "Matthew Hargrave",
+    "Angelo Demeter"
+   ],
+   "journal": "Animals",
+   "url": "https://doi.org/10.3390/ani16233876",
+   "date": "2026-12-04",
+   "first_seen": "2026-12-05",
+   "score": 9.0,
+   "matched": [
+    "cattle",
+    "methane"
+   ],
+   "abstract_zh": ""
   },
   {
    "doi": "10.1186/s12711-026-01085-2",
@@ -7984,6 +8165,56 @@
     "sheep",
     "breeding",
     "carcass"
+   ],
+   "abstract_zh": ""
+  },
+  {
+   "doi": "10.1080/00071668.2026.2763522",
+   "title": "Effects of in ovo apilarnil administration on early post- hatch behavioural responses and morphometric traits in broiler chickens",
+   "abstract": "",
+   "authors": [
+    "P. Tatli Seven",
+    "S. İflazoglu Mutlu",
+    "M. Mutlu",
+    "I. Seven",
+    "M. S. Cicek",
+    "A. Esen",
+    "I. Demirbas",
+    "N. Y. Aktas",
+    "U. T. Mahmoud"
+   ],
+   "journal": "British Poultry Science",
+   "url": "https://doi.org/10.1080/00071668.2026.2763522",
+   "date": "2026-12-04",
+   "first_seen": "2026-12-05",
+   "score": 8.0,
+   "matched": [
+    "chicken",
+    "broiler"
+   ],
+   "abstract_zh": ""
+  },
+  {
+   "doi": "10.3390/ani16233879",
+   "title": "Genomic Differences Between Male and Female Hypomesus nipponensis and Gonadal Transcriptome Analysis",
+   "abstract": "Hypomesus nipponensis is an economically important sub-coldwater fish species, and its transplanted population in Bosten Lake, Xinjiang, has exhibited individual miniaturization and reduced yield in recent years. However, the genetic basis of sex determination remains unknown, limiting reproductive assessment and breeding strategies. We combined whole-genome resequencing of 47 adults (26 males and 21 females) with gonadal transcriptome sequencing of six adults (three per sex) to identify sex-related genomic regions and candidate genes. Gonadal tissue collection under deep anesthesia was necessary to determine sex and preserve RNA for expression analysis. Genome-wide differentiation between sexes was low. The 10 kb depth scan identified four candidate X-linked regions and no candidate Y-linked regions. None of the three X-linked regions used for phylogenetic analysis completely separated samples by sex. A genome-wide association study (GWAS) using GAPIT identified nine SNPs associated with phenotypic sex (FDR &lt; 0.05). Seven of these SNPs were located within seven distinct genes, which were retained as candidates. Gonadal RNA-seq identified 8988 differentially expressed genes. Separate KEGG analyses identified 12 significantly enriched pathways among ovary-biased genes and six among testis-biased genes. Three of the seven candidate genes showed higher expression in testes than in ovaries. RT-qPCR confirmed the RNA-seq expression trends. Together, these findings provide no evidence for a highly differentiated sex-chromosome system but identify candidate genes for further study, meeting our aim of supporting future breeding, stock enhancement, and production recovery.",
+   "authors": [
+    "Sitong Li",
+    "Qian Xiao",
+    "Shuhan Chen",
+    "Yang Cao",
+    "Xinnan Fu",
+    "Zhelan Wang",
+    "Junjie Zhang"
+   ],
+   "journal": "Animals",
+   "url": "https://doi.org/10.3390/ani16233879",
+   "date": "2026-12-04",
+   "first_seen": "2026-12-05",
+   "score": 8.0,
+   "matched": [
+    "gwas",
+    "breeding"
    ],
    "abstract_zh": ""
   },
@@ -9354,6 +9585,30 @@
    "abstract_zh": "角是綿羊重要的表現型性狀，會影響其生長發育與飼養管理。角蛋白 78（Keratin 78, KRT78）是一種 II 型角蛋白基因，在角質化細胞中作為結構支架，但其在羊角發育中的作用仍不清楚。本研究對綿羊角相關組織與數據集中的 KRT78 表現量、序列變異及預測結構特徵進行了特性分析。RNA-Seq 結果顯示，KRT78 在角與皮膚組織中高度表現，且無角突個體的表現量顯著高於有角個體（$p = 0.0033$）。跨物種序列比對在比對序列中識別出 15 個譜系相關的胺基酸殘基，主要位於 $\\alpha$-螺旋區域內。結構建模預測了假定的 KRT78/KRT14 介面處的接觸。群體基因體分析在 3′UTR 中識別出一個候選 SNP（chr3:133564530 G>A）。利用競爭性等位基因特異性 PCR（KASP）對選定的 KRT78 變異進行了基因分型。此變異可能會改變 mRNA 二級結構並影響轉錄後調控。綜上所述，這些分析描述了綿羊角相關組織中的 KRT78 表現量、序列變異以及計算預測的特徵。候選變異與結構預測為進一步的遺傳與功能研究提供了基礎。"
   },
   {
+   "doi": "10.3390/ani16233862",
+   "title": "A Five-Gene Brain Transcriptomic Signature of Divergent Feather-Pecking Lines in Laying Hens",
+   "abstract": "Feather pecking (FP) compromises both welfare and productivity in laying hens, and lines divergently selected for high or low FP exhibit consistent differences in brain gene expression. We evaluated whether a locked five-gene brain classifier could distinguish high- from low-FP hens across microarray platforms without refitting. Public whole-brain arrays from GSE10380 (n = 120) were used for model development, and GSE36559 (n = 18) served as an independent external validation cohort. Weighted gene co-expression network analysis identified a salmon module negatively correlated with FP (r = −0.34, p &lt; 0.001); intersecting this module with 306 nominally differentially expressed genes (p &lt; 0.05, |log2 fold change| &gt; 0.1) yielded 31 candidate transcripts. Across 121 algorithm–preprocessing pipelines benchmarked on shared resampling folds, a 12-gene random forest (ranger_12) achieved a cross-validated AUC of 0.795, whereas an unpenalized five-gene logistic model (KCNG4, GXYLT1, NIPAL3, PDCD10, and ASB13) achieved 0.753. The locked five-gene model produced an apparent AUC of 0.704 (95% CI: 0.612–0.796) in GSE10380 and transferred without refitting to GSE36559 with an AUC of 0.951 (95% CI: 0.860–1.000), outperforming individual genes (AUCs: 0.494–0.815). In hypothalamic RNA-seq from a 120-hen Hy-Line Brown feeding trial (24 libraries total; n = 3 per stratum), all five transcripts were expressed at lower levels in high-FP hens under both basal and 2% L-tryptophan diets, whereas splenic expression directions varied by diet. Because candidate screening preceded cross-validation and no individual transcript survived Benjamini–Hochberg FDR correction, internal cross-validated AUCs carry selection optimism. Together, these findings define an interpretable, cohort-relative brain transcriptomic signature for FP research.",
+   "authors": [
+    "Shichao Liu",
+    "Qingbin Sun",
+    "Jiaqi Zhang",
+    "Shuoyan Cui",
+    "Jiaxu Song",
+    "Shutong Chen",
+    "Hui Yuan",
+    "Runxiang Zhang"
+   ],
+   "journal": "Animals",
+   "url": "https://doi.org/10.3390/ani16233862",
+   "date": "2026-12-03",
+   "first_seen": "2026-12-03",
+   "score": 6.0,
+   "matched": [
+    "laying hen"
+   ],
+   "abstract_zh": ""
+  },
+  {
    "doi": "10.3390/ani16233861",
    "title": "Long-Term Effects of Late Maternal Undernutrition and Hydroxytyrosol Supplementation on the Reproductive Parameters of Male Beef Offspring During the Fattening Phase",
    "abstract": "Maternal undernutrition during late gestation may compromise postnatal reproductive development in beef cattle offspring. Hydroxytyrosol (HT), an antioxidant from olive by-products, has been proposed to counteract some adverse effects of maternal undernutrition. This study evaluated the effects of maternal undernutrition and HT supplementation during late pregnancy on reproductive traits in beef bulls during the fattening phase (4–12 months of age). Forty-six multiparous pregnant cows carrying male foetuses were assigned to four dietary treatments combining feeding level (T100% vs. T60% of nutritional requirements) and HT supplementation (CONTROL vs. HT; 180 mg/kg of diet) during the last third of pregnancy. At 12 months, T60% bulls had lower testicular weight and lower testicular Bcl-2-associated X protein (BAX) mRNA expression than T100% bulls. Testosterone concentrations were lower in T60% than T100% bulls only at 10 months of age. Regarding HT, testicular mRNA expression of insulin-like growth factor 1 receptor (IGF1R) was lower in HT than CONTROL bulls. In conclusion, maternal undernutrition during the last third of gestation was associated with differences in traits related to testicular development in male beef offspring within the first year of life. At the dietary inclusion rate tested, we found no evidence that HT mitigated the effects of maternal undernutrition on these traits.",
@@ -9377,26 +9632,29 @@
    "abstract_zh": ""
   },
   {
-   "doi": "10.3390/ani16233862",
-   "title": "A Five-Gene Brain Transcriptomic Signature of Divergent Feather-Pecking Lines in Laying Hens",
-   "abstract": "Feather pecking (FP) compromises both welfare and productivity in laying hens, and lines divergently selected for high or low FP exhibit consistent differences in brain gene expression. We evaluated whether a locked five-gene brain classifier could distinguish high- from low-FP hens across microarray platforms without refitting. Public whole-brain arrays from GSE10380 (n = 120) were used for model development, and GSE36559 (n = 18) served as an independent external validation cohort. Weighted gene co-expression network analysis identified a salmon module negatively correlated with FP (r = −0.34, p &lt; 0.001); intersecting this module with 306 nominally differentially expressed genes (p &lt; 0.05, |log2 fold change| &gt; 0.1) yielded 31 candidate transcripts. Across 121 algorithm–preprocessing pipelines benchmarked on shared resampling folds, a 12-gene random forest (ranger_12) achieved a cross-validated AUC of 0.795, whereas an unpenalized five-gene logistic model (KCNG4, GXYLT1, NIPAL3, PDCD10, and ASB13) achieved 0.753. The locked five-gene model produced an apparent AUC of 0.704 (95% CI: 0.612–0.796) in GSE10380 and transferred without refitting to GSE36559 with an AUC of 0.951 (95% CI: 0.860–1.000), outperforming individual genes (AUCs: 0.494–0.815). In hypothalamic RNA-seq from a 120-hen Hy-Line Brown feeding trial (24 libraries total; n = 3 per stratum), all five transcripts were expressed at lower levels in high-FP hens under both basal and 2% L-tryptophan diets, whereas splenic expression directions varied by diet. Because candidate screening preceded cross-validation and no individual transcript survived Benjamini–Hochberg FDR correction, internal cross-validated AUCs carry selection optimism. Together, these findings define an interpretable, cohort-relative brain transcriptomic signature for FP research.",
+   "doi": "10.3390/ani16233882",
+   "title": "Effects of Fermented Mixture from Three Chinese Herbal Stems and Leaves on Growth Performance, Gastrointestinal Microbiota and Serum Metabolites in Tibetan Lambs",
+   "abstract": "To investigate the effects of differently processed stems and leaves of Angelica sinensis, Astragalus membranaceus and Codonopsis pilosula on growth performance, antioxidant capacity, gastrointestinal microbiota and serum metabolites of weaned Tibetan lambs, forty eight weaned Tibetan lambs (half male and half female) with an initial body weight of (16.25 ± 0.22) kg were randomly assigned to four groups with 12 lambs per group. The control group (CON) was fed a basal diet; the unfermented group (UG) received the basal diet supplemented with 10% unfermented Chinese herb stems and leave; the fermentation group (FG) was fed the basal diet plus 10% fermented Chinese herb stems and leaves; the fermentation nanomaterial group (FNG) was offered the basal diet supplemented with 9.5% fermented Chinese herb stems and leaves and 0.5% nanomaterial soil. The formal trial period lasted for 44 days. Growth performance and serum antioxidant indices of lambs were measured. The compositions of ruminal and intestinal microbiota were analyzed via 16S rRNA gene sequencing, and serum untargeted metabolomics analysis was performed. The results showed that the total weight gain and average daily gain in the FNG group were significantly higher than those in the CON group (p &lt; 0.05), whereas no significant differences in growth performance were observed between the FG group and the CON group (p &gt; 0.05). The serum activities of total antioxidant capacity (T-AOC), catalase (CAT), peroxidase (POD), superoxide dismutase (SOD) and glutathione peroxidase (GSH-Px) in the FG and FNG groups were significantly higher than those in the UG group (p &lt; 0.05). The 16S rRNA sequencing results indicated that all treatments significantly altered the α and β diversity of ruminal and intestinal microbiota of lambs. The FNG group possessed the largest number of unique ruminal operational taxonomic units (OTUs) and formed a distinct ruminal microbial community. Metabolomic analysis identified 192 differentially expressed metabolites between the FNG and CON groups, which was more than the 107 differentially expressed metabolites detected between the CON and FG groups. These differential metabolites were mainly enriched in amino acid metabolism, carbohydrate metabolism, lipid metabolism and glutathione related antioxidant pathways. Diproglutic acid could serve as a potential serum biomarker for the FNG treatment. In summary, feeding fermented herbal mixture combined with nanomaterial improved the growth performance and antioxidant status of weaned Tibetan lambs, reshaped the gastrointestinal microbiota structure, and regulated energy, amino acid and redox metabolism. This composite product significantly increased the weight gain of lambs, and could serve as a candidate green feed additive for Tibetan sheep production in alpine regions.",
    "authors": [
-    "Shichao Liu",
-    "Qingbin Sun",
-    "Jiaqi Zhang",
-    "Shuoyan Cui",
-    "Jiaxu Song",
-    "Shutong Chen",
-    "Hui Yuan",
-    "Runxiang Zhang"
+    "Jianmin Ren",
+    "Zhihao Luo",
+    "Shiyu Tao",
+    "Jiancheng Jiang",
+    "Yulin Wang",
+    "Hongdong Gong",
+    "Guoxia Luo",
+    "Xiong Ma",
+    "Bingang Shi"
    ],
    "journal": "Animals",
-   "url": "https://doi.org/10.3390/ani16233862",
-   "date": "2026-12-03",
-   "first_seen": "2026-12-03",
+   "url": "https://doi.org/10.3390/ani16233882",
+   "date": "2026-12-04",
+   "first_seen": "2026-12-05",
    "score": 6.0,
    "matched": [
-    "laying hen"
+    "sheep",
+    "amino acid",
+    "omics"
    ],
    "abstract_zh": ""
   },
@@ -11511,6 +11769,25 @@
     "breeding"
    ],
    "abstract_zh": "Percoll密度梯度離心法可能是綿羊精子性別分離中，相較於高速細胞分選技術更為親民且具成本效益的替代方案；然而，其對公羊精子的分離效能仍未得到充分的特性分析。本研究使用五層不連續Percoll梯度（20–60%）分離來自五隻成熟拉科恩（Lacaune）公羊的十五份精液。透過計算機輔助精子分析（CASA）評估分離後的精子品質，同時利用標靶ZFX和ZFY基因的即時定量PCR（qPCR）定量X和Y染色體精子的比例。此外，對部分選定的Percoll分離樣本進行基於Hoechst 33342的流式細胞術，以提供互補的細胞評估。分離後，精子濃度、總運動能力和前進運動能力顯著下降（分別為 $p < 0.0001$、$p < 0.0001$ 和 $p = 0.0007$）。回收各層之間的大多數精子運動和運動學參數無顯著差異；然而，推測的富含Y精子層之曲線運動速率（VCL）顯著高於推測的富含X精子層（Tukey調整後 $p = 0.038$）。分子分析顯示，在推測的富含X精子層中，X精子佔 $64.70 \\pm 7.46\\%$，未分離對照組則為 $46.80 \\pm 8.80\\%$；然而此差異未達統計顯著性（$p = 0.132$）。相反地，推測的富含Y精子層包含 $89.20 \\pm 2.75\\%$ 的Y精子，顯著高於對照組的 $53.20 \\pm 8.80\\%$（$p = 0.0005$）。流式細胞儀分析提供了與精子DNA含量相關的螢光分佈之互補資訊，顯示富含X精子層中具X相關特徵的事件佔 $70.37 \\pm 1.86\\%$，而富含Y精子層則呈現較具變異性且平衡的分布態樣。不連續Percoll離心法展現了對Y染色體精子的顯著富集效果，但未能證明對X染色體精子達到具統計顯著性的富集。儘管分離後精子運動能力下降，該方法仍具備選擇性富集Y染色體精子的潛力。未來仍需進行進一步的實驗協定優化與更廣泛的功能性驗證，以確立其在綿羊育種計畫中的再現性與實務應用性。"
+  },
+  {
+   "doi": "10.1080/00071668.2026.2763526",
+   "title": "Role of intraventricular injection of irisin on food intake regulation in layer-type chicken: role of the NPY receptors",
+   "abstract": "",
+   "authors": [
+    "N. Salimi",
+    "S. Hassanpour",
+    "M. Zendehdel"
+   ],
+   "journal": "British Poultry Science",
+   "url": "https://doi.org/10.1080/00071668.2026.2763526",
+   "date": "2026-12-04",
+   "first_seen": "2026-12-05",
+   "score": 4.0,
+   "matched": [
+    "chicken"
+   ],
+   "abstract_zh": ""
   },
   {
    "doi": "10.1080/00439339.2026.2759098",
@@ -14961,6 +15238,26 @@
    "abstract_zh": ""
   },
   {
+   "doi": "10.3390/ani16233880",
+   "title": "Welfare Assessment of Urban Horse-Drawn Carriage Horses in Malta and the Attitudes and Knowledge of Their Keepers",
+   "abstract": "Urban carriage horses are integral to cultures worldwide, yet their welfare faces limited scientific data and increasing public concerns. This study assessed for the first time the welfare of urban carriage horses in Malta. A bespoke protocol was developed, adapting and refining the AWIN protocol and the 5 Domains for horses using a literature search and experts’ input. It was then applied, evaluating 60 horses across 32 stables. Welfare indicators were assessed at both animal and keeper levels, with keeper assessments conducted via interviews and animal-level assessments by a trained assessor. Partial Indices were calculated for both levels using weighted scoring, and Principal Aggregate Indices (PAIs) were generated by weighting horse level at 80% and keeper level at 20%. Health achieved the highest PAI (mean 97), indicating strong prioritization of veterinary care and disease prevention. Behavioral indicators were generally positive (behavior PAI: 92), though some variability was observed. Feeding emerged as the weakest area (PAI: 64), suggesting inconsistent or insufficient feeding and watering practices. Based on the PAIs, 66% of stables were classified as “Excellent” and 34% as “Satisfactory,” with no lower-tier classifications. The mean Total Welfare Index (TWI) was 86, indicating generally good welfare. Principal Component Analysis of the Qualitative Behavior Assessment (QBA) descriptors identified two main behavioral patterns, explaining 69% of the total variation. The QBA results indicated that most horses displayed positive emotional expressions, suggesting generally good behavior. Overall, our findings identified strengths and areas needing attention to ensure sustained improvements in equine welfare.",
+   "authors": [
+    "Pantaleo Gemma",
+    "Alessandro Cozzi",
+    "Estelle Descout",
+    "Barbara Padalino"
+   ],
+   "journal": "Animals",
+   "url": "https://doi.org/10.3390/ani16233880",
+   "date": "2026-12-04",
+   "first_seen": "2026-12-05",
+   "score": 1.0,
+   "matched": [
+    "disease"
+   ],
+   "abstract_zh": ""
+  },
+  {
    "doi": "10.1002/age.70213",
    "title": "ABCB1 Frameshift Deletion in Skye Terriers With Potential Pharmacogenetic Relevance",
    "abstract": "Ivermectin‐associated neurotoxicity is a potentially life‐threatening condition caused by disruption of the ABCB1 encoded P‐glycoprotein drug transporter in certain dog breeds. Skye terriers are considered at increased risk of ivermectin toxicity despite the absence of an identified molecular cause. We searched the Dog10K variant dataset for ABCB1 variants potentially underlying ivermectin sensitivity in Skye terriers and screened an independent cohort of 27 dogs to confirm sequence variants. A 1‐bp frameshift deletion predicted to cause loss of function in ABCB1 was identified in two of three Skye terriers in the Dog10K dataset and was absent from all 1869 non‐Skye‐terrier genomes. The variant had an allele frequency of 16.7% in the independent Skye terrier cohort. This is the first reported ABCB1 variant in Skye terriers and represents a plausible candidate genetic basis for the anecdotally observed ivermectin sensitivity in the breed.",
@@ -17514,19 +17811,6 @@
    "abstract_zh": "下列公司與組織分為三大類，目前正以財務贊助的方式支持《世界家禽科學期刊》（World’s Poultry Science Journal）。在此致上萬分謝意……"
   },
   {
-   "doi": "10.1080/00439339.2026.2750663",
-   "title": "Calendar",
-   "abstract": "",
-   "authors": [],
-   "journal": "World's Poultry Science Journal",
-   "url": "https://doi.org/10.1080/00439339.2026.2750663",
-   "date": "2026-11-10",
-   "first_seen": "2026-11-11",
-   "score": 0.0,
-   "matched": [],
-   "abstract_zh": "欲獲取最新資訊，請造訪網站上的行事曆（www.wpsa.com）。2027年2月1日至3日澳洲雪梨雪梨大學第38屆澳洲家禽科學研討會（APSS）20..."
-  },
-  {
    "doi": "10.1080/00439339.2026.2750664",
    "title": "Education and Training",
    "abstract": "",
@@ -17538,6 +17822,19 @@
    "score": 0.0,
    "matched": [],
    "abstract_zh": "欲了解最新資訊，請造訪網站上的行事曆 (www.wpsa.com)。WVEPAH 是「歐洲獸醫專科學會」(European Association for Veterinary Specialization, EAVS) 的分支機構，EAVS 是一個非營利組織……"
+  },
+  {
+   "doi": "10.1080/00439339.2026.2750663",
+   "title": "Calendar",
+   "abstract": "",
+   "authors": [],
+   "journal": "World's Poultry Science Journal",
+   "url": "https://doi.org/10.1080/00439339.2026.2750663",
+   "date": "2026-11-10",
+   "first_seen": "2026-11-11",
+   "score": 0.0,
+   "matched": [],
+   "abstract_zh": "欲獲取最新資訊，請造訪網站上的行事曆（www.wpsa.com）。2027年2月1日至3日澳洲雪梨雪梨大學第38屆澳洲家禽科學研討會（APSS）20..."
   },
   {
    "doi": "10.3390/ani16223553",
@@ -19803,47 +20100,24 @@
    "abstract_zh": "獸醫骨科植入物之元素組成的獨立數據仍然有限。我們將被標榜為316LVM不鏽鋼之100枚植入物中的五種元素濃度，與選定的ISO 5832-1限量標準進行比較。樣本包含從預先定義的200枚植入物庫存中挑選出的骨板、骨釘與骨螺絲。研究記錄中將選樣描述為隨機抽樣，但該程序無法被獨立驗證；因此不能排除潛在的選擇偏差，且其市場代表性尚未確立。碳、硫、鉻、鎳與鉬的測定係使用光學發射光譜法，並視試體幾何形狀與分析物濃度，輔以燃燒分析法測定碳與硫、電感耦合電漿光學發射光譜法測定鉬，以及濕式化學分析法測定鎳與鉻。有17枚植入物（17%；確切95%信賴區間為10.2–25.8%）至少有一項測得濃度超出選定的限量標準。其中13個試體的鎳含量低於其限量；14個試體的鉬含量超出其範圍；鉻、硫與碳則分別有11個、5個與2個試體的含量超出其限量。在使用實驗室通報公差進行的以區間為基礎的敏感度分析中，有15個試體仍至少有一項檢驗結果完全落在容許範圍之外；試體17與83的鉬含量區間與上限重疊。這些發現指出所採樣庫存中存在元素偏差，而非確立完整的ISO符合性、真空熔煉歷史或臨床安全性。在進行最終判讀前，實驗室公差定義與試體可追溯性尚待確認。就獸醫臨床實務而言，這些發現支持可追溯的材料文件記錄與進一步的獨立測試；其對植入物性能與病患安全之影響仍有待確立。"
   },
   {
-   "doi": "10.3390/ani16233842",
-   "title": "Feeding Preferences of Amphioctopus fangsiao for Different Prey Types and Prey States",
-   "abstract": "Amphioctopus fangsiao is a cephalopod of significant economic importance. Its substantial market demand makes it a potential candidate for aquaculture. However, research on feed selection during its artificial cultivation remains limited. This study selected six prey species: Ruditapes philippinarum, Crassostrea gigas, Argopecten irradians, Mytilus galloprovincialis, Litopenaeus vannamei and Hemigrapsus sanguineus. The prey species were divided into live and frozen groups to investigate the feeding preferences of A. fangsiao and the effect of freezing on these preferences. The results showed that A. fangsiao exhibited a higher preference for crustacean prey, with L. vannamei being the most preferred. Among bivalves, A. fangsiao preferred M. galloprovincialis &gt; R. philippinarum &gt; A. irradians &gt; C. gigas. In addition, A. fangsiao showed a greater preference for frozen than live bivalves. Measurements of feeding duration and energy acquisition rate indicated that these factors alone could not fully explain the feeding preferences of A. fangsiao. The feeding preference of A. fangsiao for bivalves, with the exception of R. philippinarum, is to some extent related to the pulling force of the bivalves. Given that M. galloprovincialis are more readily available than the crustaceans and are clearly preferred by A. fangsiao, this research identifies them as a potential alternative feed resource for the artificial cultivation of A. fangsiao. The findings provide scientific guidance and practical solutions for feed selection and appropriate storage methods in A. fangsiao aquaculture.",
+   "doi": "10.3390/ani16233846",
+   "title": "Preliminary Evaluation of Equine Welfare in High-Level Dressage: Assessment of Conflict Behaviours by Ethogram Analysis",
+   "abstract": "This study aimed to adapt an ethogram of conflict behaviours in ridden horses and describe their occurrence in Grand Prix dressage. A retrospective observational study analysed 105 tests from 89 horse–rider combinations across six international competitions. Assessments were conducted by a single observer using high-definition commercial footage. A weighted ethogram, based on previously published tools and incorporating additional indicators potentially associated with stress, confusion and/or pain, was used to record conflict behaviours throughout each test. Behaviour counts were weighted according to their potential association with discomfort and summed to obtain an overall score. Scores varied across competitions and combinations (median: 213 points). No statistically significant differences were found between competitions’ scores (p = 0.930), although differences of up to 127 points occurred in some combinations. Repeatability was moderate (ICC = 0.508), with heterogeneous within-combination variability (median CV: 6.1%; range: 1.1–44.6%). The preliminary findings document the occurrence of conflict behaviours in Grand Prix dressage and support further investigation of their relationship with equine welfare.",
    "authors": [
-    "Xiaokai Bao",
-    "Yehan Wang",
-    "Zexin Huang",
-    "Yan Li",
-    "Weijun Wang",
-    "Guohua Sun",
-    "Xiaohui Xu",
-    "Bin Li",
-    "Jianmin Yang",
-    "Zan Li",
-    "Yanwei Feng"
+    "Alba Ibáñez-López",
+    "César López-Císcar",
+    "Ana Muñoz",
+    "José-Luis L. Rivero",
+    "Estrella I. Agüera",
+    "Francisco Requena"
    ],
    "journal": "Animals",
-   "url": "https://doi.org/10.3390/ani16233842",
+   "url": "https://doi.org/10.3390/ani16233846",
    "date": "2026-12-02",
    "first_seen": "2026-12-02",
    "score": 0.0,
    "matched": [],
-   "abstract_zh": "短蛸（Amphioctopus fangsiao）是一種具有重要經濟價值的頭足類動物。其龐大的市場需求使其成為具發展潛力的水產養殖候選物種。然而，目前關於其人工養殖過程中飼料選擇的研究仍然有限。本研究選取了六種獵物物種：菲律濱蛤仔（Ruditapes philippinarum）、太平洋牡蠣（Crassostrea gigas）、海灣扇貝（Argopecten irradians）、地中海貽貝（Mytilus galloprovincialis）、南美白蝦（Litopenaeus vannamei）及相手蟹（Hemigrapsus sanguineus）。將這些獵物分為活體組與冷凍組，以探討短蛸的攝食偏好及冷凍處理對此偏好的影響。結果顯示，短蛸對甲殼類獵物表現出較高的偏好，其中以南美白蝦最受偏好。在雙殼類中，短蛸的偏好順序為：地中海貽貝 > 菲律濱蛤仔 > 海灣扇貝 > 太平洋牡蠣。此外，相較於活體雙殼類，短蛸對冷凍雙殼類表現出更高的偏好。攝食時間與能量獲取率的測定表明，僅憑這些因素尚無法完全解釋短蛸的攝食偏好。除了菲律濱蛤仔外，短蛸對雙殼類的攝食偏好在一定程度上與雙殼類的開殼阻力（拉力）有關。鑑於地中海貽貝比甲殼類更容易取得且明顯受短蛸偏好，本研究認為其可作為短蛸人工養殖的潛在替代飼料資源。研究結果為短蛸水產養殖中的飼料選擇與適當保存方法提供了科學指導與實務解決方案。"
-  },
-  {
-   "doi": "10.3390/ani16233844",
-   "title": "Association Between Individual Behavioural Profiles and Pain Expression in Donkeys (Equus asinus)",
-   "abstract": "Donkeys often mask signs of pain, and individual behavioural characteristics may influence its expression. Although donkey-specific pain-assessment tools have been developed, the relationship between behavioural profiles and pain expression remains poorly understood. This preliminary study explored associations between caretaker-assessed behavioural profiles and pain-related indicators in 20 Standard donkeys. Familiar handlers completed a behavioural questionnaire, and trained observers assessed pain-related behaviours from standardised images and videos using 12 assessment items. Associations between behavioural profiles and individual pain-related indicators were examined, alongside multivariate relationships using redundancy analysis. Significant associations (p &lt; 0.001) were identified between lower-scoring profiles, operationally termed introverted, and specific pain-related indicators, including ears held backwards, orbital tightening, and flattening of the facial profile. Redundancy analysis showed that behavioural-profile variables accounted for 8.2% of the variance in the pain-related behavioural set, whereas pain-related variables accounted for 3.4% of the variance in the behavioural-profile set. These results indicate a modest multivariate association. However, the small sample size, unequal distribution of behavioural-profile categories, and lack of independent validation of the questionnaire limit interpretation. The findings should therefore be considered preliminary and provide an initial basis for further investigation and validation of the proposed behavioural scoring approach across larger and more diverse populations.",
-   "authors": [
-    "Madison S. Snow",
-    "Francisco Javier Navas González",
-    "Essam Mahmoud Abdelfattah",
-    "Amy K. McLean"
-   ],
-   "journal": "Animals",
-   "url": "https://doi.org/10.3390/ani16233844",
-   "date": "2026-12-02",
-   "first_seen": "2026-12-02",
-   "score": 0.0,
-   "matched": [],
-   "abstract_zh": "驢子經常掩飾疼痛的跡象，且個體行為特徵可能會影響其疼痛的表現。儘管已開發出針對驢子的疼痛評估工具，但行為特質與疼痛表現之間的關係仍所知有限。本先導性研究探討了由飼養員評估的行為特質與20隻標準驢之疼痛相關指標間的關聯。熟悉驢子的照顧者填寫了行為問卷，受過訓練的觀察員則使用12個評估項目，從標準化圖像和影片中評估與疼痛相關的行為。本研究檢視了行為特質與各項疼痛指標之間的關聯，並利用冗餘分析（redundancy analysis）探討多變量關係。研究識別出低分特質（在操作型定義上稱為內向型）與特定疼痛指標之間具有顯著關聯（p < 0.001），這些指標包括耳朵向後傾斜、眼眶收緊以及面部輪廓平坦化。冗餘分析顯示，行為特質變數占疼痛相關行為變數變異數的8.2%，而疼痛相關變數則占行為特質變數變異數的3.4%。這些結果顯示出適度的多變量關聯。然而，樣本數較小、行為特質類別分佈不均，以及問卷缺乏獨立驗證，限制了解釋性。因此，這些發現應被視為先導性的，並為未來在更大且更多樣化的族群中進一步研究和驗證所提出的行為評分方法提供了初步基礎。"
+   "abstract_zh": "本研究旨在改編乘騎馬匹衝突行為的行為譜（ethogram），並描述其在大獎賽（Grand Prix）馬場馬術中的發生情形。本回溯性觀察研究分析了來自6場國際賽事、89組人馬組合的105場測驗。評估工作由單一觀察員使用高畫質商業影像進行。研究採用以先前發表之工具為基礎並納入可能與壓力、困惑及／或疼痛相關之額外指標的加權行為譜，以記錄整場測驗中的衝突行為。行為次數根據其與不適感的潛在關聯性進行加權，並加總以獲得總分。各賽事與人馬組合的分數有所不同（中位數：213分）。儘管某些人馬組合之間出現高達127分的差異，但各賽事的分數並未達統計學上的顯著差異（$p = 0.930$）。重複性為中等（$\\text{ICC} = 0.508$），組合內變異具有異質性（中位數變異係數 $\\text{CV}$：6.1%；範圍：1.1–44.6%）。這些初步研究結果記錄了大獎賽馬場馬術中衝突行為的發生情形，並支持進一步探討其與馬匹福利之關係的研究。"
   },
   {
    "doi": "10.3390/ani16233845",
@@ -19875,24 +20149,22 @@
    "abstract_zh": "大貓熊（Ailuropoda melanoleuca）為瀕危物種，而舒氏貝利蛔蟲（Baylisascaris schroederi）則是威脅其健康與保育最為普遍且高致病性的腸道線蟲。常規的15分鐘飽和鹽水糞便浮游顯微鏡檢測法成本低廉且操作簡單，但由於竹纖維干擾及操作人員的依賴性，經常漏掉低感染量的病例；而分子檢測法敏感度較高，但需要專門設備。在本研究中，我們最佳化了針對COII和12S rRNA標的的糞便DNA萃取與PCR條件，並在三種方法組合成的參照框架下，比較這兩種最佳化PCR檢測法與顯微鏡檢測法的相對效能。OMEGA試劑盒產生最高的DNA產量（7.170 ng/μL）與純度（A260/A280 = 1.816），表現優於TIANGEN與YEASEN試劑盒。最佳化的COII-PCR（0.75 μmol/L引子、40個循環、62 °C）與12S rRNA-PCR（0.75 μmol/L引子、35個循環、60 °C）之分析檢出極限分別達到4.88與2.44 pg/μL。在110份圈養大貓熊糞便樣本中，顯微鏡檢測出20.00%（22/110）為陽性，而COII-PCR與12S rRNA-PCR則分別檢出56.36%（62/110）與60.00%（66/110）的陽性率，分別提升了2.82倍與3.00倍。這兩種檢測法皆檢出所有顯微鏡陽性樣本，對顯微鏡陽性檢體顯示出100%（22/22）的相對敏感度（95% CI：84.56–100%），並達到幾近完美的檢測間一致性（kappa = 0.925，95% CI：0.853–0.998）。這些最佳化的檢測法能夠可靠地檢出低感染量的病例，並在大貓熊舒氏貝利蛔蟲的監測上，提供優於傳統15分鐘飽和鹽水浮游顯微鏡檢測法的檢測效能。"
   },
   {
-   "doi": "10.3390/ani16233846",
-   "title": "Preliminary Evaluation of Equine Welfare in High-Level Dressage: Assessment of Conflict Behaviours by Ethogram Analysis",
-   "abstract": "This study aimed to adapt an ethogram of conflict behaviours in ridden horses and describe their occurrence in Grand Prix dressage. A retrospective observational study analysed 105 tests from 89 horse–rider combinations across six international competitions. Assessments were conducted by a single observer using high-definition commercial footage. A weighted ethogram, based on previously published tools and incorporating additional indicators potentially associated with stress, confusion and/or pain, was used to record conflict behaviours throughout each test. Behaviour counts were weighted according to their potential association with discomfort and summed to obtain an overall score. Scores varied across competitions and combinations (median: 213 points). No statistically significant differences were found between competitions’ scores (p = 0.930), although differences of up to 127 points occurred in some combinations. Repeatability was moderate (ICC = 0.508), with heterogeneous within-combination variability (median CV: 6.1%; range: 1.1–44.6%). The preliminary findings document the occurrence of conflict behaviours in Grand Prix dressage and support further investigation of their relationship with equine welfare.",
+   "doi": "10.3390/ani16233844",
+   "title": "Association Between Individual Behavioural Profiles and Pain Expression in Donkeys (Equus asinus)",
+   "abstract": "Donkeys often mask signs of pain, and individual behavioural characteristics may influence its expression. Although donkey-specific pain-assessment tools have been developed, the relationship between behavioural profiles and pain expression remains poorly understood. This preliminary study explored associations between caretaker-assessed behavioural profiles and pain-related indicators in 20 Standard donkeys. Familiar handlers completed a behavioural questionnaire, and trained observers assessed pain-related behaviours from standardised images and videos using 12 assessment items. Associations between behavioural profiles and individual pain-related indicators were examined, alongside multivariate relationships using redundancy analysis. Significant associations (p &lt; 0.001) were identified between lower-scoring profiles, operationally termed introverted, and specific pain-related indicators, including ears held backwards, orbital tightening, and flattening of the facial profile. Redundancy analysis showed that behavioural-profile variables accounted for 8.2% of the variance in the pain-related behavioural set, whereas pain-related variables accounted for 3.4% of the variance in the behavioural-profile set. These results indicate a modest multivariate association. However, the small sample size, unequal distribution of behavioural-profile categories, and lack of independent validation of the questionnaire limit interpretation. The findings should therefore be considered preliminary and provide an initial basis for further investigation and validation of the proposed behavioural scoring approach across larger and more diverse populations.",
    "authors": [
-    "Alba Ibáñez-López",
-    "César López-Císcar",
-    "Ana Muñoz",
-    "José-Luis L. Rivero",
-    "Estrella I. Agüera",
-    "Francisco Requena"
+    "Madison S. Snow",
+    "Francisco Javier Navas González",
+    "Essam Mahmoud Abdelfattah",
+    "Amy K. McLean"
    ],
    "journal": "Animals",
-   "url": "https://doi.org/10.3390/ani16233846",
+   "url": "https://doi.org/10.3390/ani16233844",
    "date": "2026-12-02",
    "first_seen": "2026-12-02",
    "score": 0.0,
    "matched": [],
-   "abstract_zh": "本研究旨在改編乘騎馬匹衝突行為的行為譜（ethogram），並描述其在大獎賽（Grand Prix）馬場馬術中的發生情形。本回溯性觀察研究分析了來自6場國際賽事、89組人馬組合的105場測驗。評估工作由單一觀察員使用高畫質商業影像進行。研究採用以先前發表之工具為基礎並納入可能與壓力、困惑及／或疼痛相關之額外指標的加權行為譜，以記錄整場測驗中的衝突行為。行為次數根據其與不適感的潛在關聯性進行加權，並加總以獲得總分。各賽事與人馬組合的分數有所不同（中位數：213分）。儘管某些人馬組合之間出現高達127分的差異，但各賽事的分數並未達統計學上的顯著差異（$p = 0.930$）。重複性為中等（$\\text{ICC} = 0.508$），組合內變異具有異質性（中位數變異係數 $\\text{CV}$：6.1%；範圍：1.1–44.6%）。這些初步研究結果記錄了大獎賽馬場馬術中衝突行為的發生情形，並支持進一步探討其與馬匹福利之關係的研究。"
+   "abstract_zh": "驢子經常掩飾疼痛的跡象，且個體行為特徵可能會影響其疼痛的表現。儘管已開發出針對驢子的疼痛評估工具，但行為特質與疼痛表現之間的關係仍所知有限。本先導性研究探討了由飼養員評估的行為特質與20隻標準驢之疼痛相關指標間的關聯。熟悉驢子的照顧者填寫了行為問卷，受過訓練的觀察員則使用12個評估項目，從標準化圖像和影片中評估與疼痛相關的行為。本研究檢視了行為特質與各項疼痛指標之間的關聯，並利用冗餘分析（redundancy analysis）探討多變量關係。研究識別出低分特質（在操作型定義上稱為內向型）與特定疼痛指標之間具有顯著關聯（p < 0.001），這些指標包括耳朵向後傾斜、眼眶收緊以及面部輪廓平坦化。冗餘分析顯示，行為特質變數占疼痛相關行為變數變異數的8.2%，而疼痛相關變數則占行為特質變數變異數的3.4%。這些結果顯示出適度的多變量關聯。然而，樣本數較小、行為特質類別分佈不均，以及問卷缺乏獨立驗證，限制了解釋性。因此，這些發現應被視為先導性的，並為未來在更大且更多樣化的族群中進一步研究和驗證所提出的行為評分方法提供了初步基礎。"
   },
   {
    "doi": "10.3390/ani16233847",
@@ -19909,6 +20181,31 @@
    "score": 0.0,
    "matched": [],
    "abstract_zh": "馬匹運動醫學持續發展，歸功於診斷影像、生物力學評估、復健技術與再生醫學等領域的進步[...]"
+  },
+  {
+   "doi": "10.3390/ani16233842",
+   "title": "Feeding Preferences of Amphioctopus fangsiao for Different Prey Types and Prey States",
+   "abstract": "Amphioctopus fangsiao is a cephalopod of significant economic importance. Its substantial market demand makes it a potential candidate for aquaculture. However, research on feed selection during its artificial cultivation remains limited. This study selected six prey species: Ruditapes philippinarum, Crassostrea gigas, Argopecten irradians, Mytilus galloprovincialis, Litopenaeus vannamei and Hemigrapsus sanguineus. The prey species were divided into live and frozen groups to investigate the feeding preferences of A. fangsiao and the effect of freezing on these preferences. The results showed that A. fangsiao exhibited a higher preference for crustacean prey, with L. vannamei being the most preferred. Among bivalves, A. fangsiao preferred M. galloprovincialis &gt; R. philippinarum &gt; A. irradians &gt; C. gigas. In addition, A. fangsiao showed a greater preference for frozen than live bivalves. Measurements of feeding duration and energy acquisition rate indicated that these factors alone could not fully explain the feeding preferences of A. fangsiao. The feeding preference of A. fangsiao for bivalves, with the exception of R. philippinarum, is to some extent related to the pulling force of the bivalves. Given that M. galloprovincialis are more readily available than the crustaceans and are clearly preferred by A. fangsiao, this research identifies them as a potential alternative feed resource for the artificial cultivation of A. fangsiao. The findings provide scientific guidance and practical solutions for feed selection and appropriate storage methods in A. fangsiao aquaculture.",
+   "authors": [
+    "Xiaokai Bao",
+    "Yehan Wang",
+    "Zexin Huang",
+    "Yan Li",
+    "Weijun Wang",
+    "Guohua Sun",
+    "Xiaohui Xu",
+    "Bin Li",
+    "Jianmin Yang",
+    "Zan Li",
+    "Yanwei Feng"
+   ],
+   "journal": "Animals",
+   "url": "https://doi.org/10.3390/ani16233842",
+   "date": "2026-12-02",
+   "first_seen": "2026-12-02",
+   "score": 0.0,
+   "matched": [],
+   "abstract_zh": "短蛸（Amphioctopus fangsiao）是一種具有重要經濟價值的頭足類動物。其龐大的市場需求使其成為具發展潛力的水產養殖候選物種。然而，目前關於其人工養殖過程中飼料選擇的研究仍然有限。本研究選取了六種獵物物種：菲律濱蛤仔（Ruditapes philippinarum）、太平洋牡蠣（Crassostrea gigas）、海灣扇貝（Argopecten irradians）、地中海貽貝（Mytilus galloprovincialis）、南美白蝦（Litopenaeus vannamei）及相手蟹（Hemigrapsus sanguineus）。將這些獵物分為活體組與冷凍組，以探討短蛸的攝食偏好及冷凍處理對此偏好的影響。結果顯示，短蛸對甲殼類獵物表現出較高的偏好，其中以南美白蝦最受偏好。在雙殼類中，短蛸的偏好順序為：地中海貽貝 > 菲律濱蛤仔 > 海灣扇貝 > 太平洋牡蠣。此外，相較於活體雙殼類，短蛸對冷凍雙殼類表現出更高的偏好。攝食時間與能量獲取率的測定表明，僅憑這些因素尚無法完全解釋短蛸的攝食偏好。除了菲律濱蛤仔外，短蛸對雙殼類的攝食偏好在一定程度上與雙殼類的開殼阻力（拉力）有關。鑑於地中海貽貝比甲殼類更容易取得且明顯受短蛸偏好，本研究認為其可作為短蛸人工養殖的潛在替代飼料資源。研究結果為短蛸水產養殖中的飼料選擇與適當保存方法提供了科學指導與實務解決方案。"
   },
   {
    "doi": "10.3390/ani16233870",
@@ -19956,24 +20253,6 @@
    "abstract_zh": ""
   },
   {
-   "doi": "10.3390/ani16233863",
-   "title": "Effects of Human Stress on Horse Behavior and Interaction Quality: A Preliminary Study",
-   "abstract": "Human emotional state may be associated with changes in human–horse interactions, but the physiological and behavioral pathways remain uncertain. This preliminary crossover study involved seven adults and seven horses. Participants viewed stressful and relaxing videos on separate days before completing standardized horse-related activities. Human electroencephalography (EEG), heart rate variability (HRV), and salivary cortisol were assessed alongside interaction scores and horse behavior. Within-condition temporal changes in EEG and HRV were analyzed using repeated-measures analysis of variance with Greenhouse–Geisser correction; post hoc comparisons were interpreted only following a significant time effect and were Holm-adjusted. A beta time effect was identified in the stressful video condition, but no eligible EEG post hoc comparison was significant. Low frequency power increased and high-frequency power decreased after the stressful video, followed by changes in the opposite direction after the activities (adjusted p = 0.024 for each comparison). Lower Human–Animal Interaction Scale scores, higher post-video human cortisol, and less frequent lip-licking were identified in domain-adjusted paired t analyses, but were not confirmed by adjusted exact sign-flip sensitivity analyses. Pushing frequency, horse cortisol, and recorded task times did not differ significantly after adjustment. The results suggest possible changes in interaction patterns and human physiological measures, but do not establish increased equine stress or a stress-reducing effect of horse-related activities in humans.",
-   "authors": [
-    "Yeonju Choi",
-    "Youngwook Jung",
-    "Carissa L. Wickens",
-    "Minjung Yoon"
-   ],
-   "journal": "Animals",
-   "url": "https://doi.org/10.3390/ani16233863",
-   "date": "2026-12-03",
-   "first_seen": "2026-12-03",
-   "score": 0.0,
-   "matched": [],
-   "abstract_zh": ""
-  },
-  {
    "doi": "10.3390/ani16233855",
    "title": "River Impoundment Is Associated with Biotic Differentiation and Multidimensional Biodiversity Changes in Headwater Macroinvertebrate Communities",
    "abstract": "River regulation can reshape freshwater biodiversity in ways that extend beyond changes in local taxonomic richness, yet the relationships among different dimensions of biodiversity responses remain poorly understood. We investigated benthic macroinvertebrate assemblages across 30 dam-impacted headwater reaches in the Lianjiang River basin and 30 free-flowing reference reaches in the neighboring Hengjiang River basin, both within the Xin’anjiang River system. We quantified changes in local diversity, among-community differentiation, and relative compositional differentiation using log-response ratios, and examined their relationships with environmental gradients through regression analyses and piecewise structural equation modeling (SEM). Compared with reference reaches, dam-impacted reaches exhibited lower mean taxon richness (9.1 vs. 19.4 taxa), greater among-community Bray–Curtis dissimilarity (0.910 vs. 0.824), and increased relative compositional differentiation. Greater local richness loss was associated with stronger community differentiation (R2 = 0.362, p &lt; 0.001), whereas no significant linear association was detected between local diversity change and relative compositional differentiation (R2 = 0.002, p = 0.807). The SEM revealed a strong association between hydromorphological and substrate gradients (β = −0.590, p &lt; 0.001), while water-chemistry PC1 was associated with local diversity change (β = 0.367, p = 0.046) and relative compositional differentiation (β = 0.384, p = 0.036). Jackknife analysis supported the robustness of the hydromorphology–substrate and diversity–differentiation relationships, whereas the water-chemistry associations did not retain statistical significance. Although basin-level differences may have contributed to the observed patterns, these findings highlight that local biodiversity loss can coexist with increased spatial community differentiation. Integrating local richness and complementary compositional metrics therefore provides a more comprehensive understanding of biodiversity variation in impounded headwater streams.",
@@ -19993,6 +20272,24 @@
    "abstract_zh": ""
   },
   {
+   "doi": "10.3390/ani16233863",
+   "title": "Effects of Human Stress on Horse Behavior and Interaction Quality: A Preliminary Study",
+   "abstract": "Human emotional state may be associated with changes in human–horse interactions, but the physiological and behavioral pathways remain uncertain. This preliminary crossover study involved seven adults and seven horses. Participants viewed stressful and relaxing videos on separate days before completing standardized horse-related activities. Human electroencephalography (EEG), heart rate variability (HRV), and salivary cortisol were assessed alongside interaction scores and horse behavior. Within-condition temporal changes in EEG and HRV were analyzed using repeated-measures analysis of variance with Greenhouse–Geisser correction; post hoc comparisons were interpreted only following a significant time effect and were Holm-adjusted. A beta time effect was identified in the stressful video condition, but no eligible EEG post hoc comparison was significant. Low frequency power increased and high-frequency power decreased after the stressful video, followed by changes in the opposite direction after the activities (adjusted p = 0.024 for each comparison). Lower Human–Animal Interaction Scale scores, higher post-video human cortisol, and less frequent lip-licking were identified in domain-adjusted paired t analyses, but were not confirmed by adjusted exact sign-flip sensitivity analyses. Pushing frequency, horse cortisol, and recorded task times did not differ significantly after adjustment. The results suggest possible changes in interaction patterns and human physiological measures, but do not establish increased equine stress or a stress-reducing effect of horse-related activities in humans.",
+   "authors": [
+    "Yeonju Choi",
+    "Youngwook Jung",
+    "Carissa L. Wickens",
+    "Minjung Yoon"
+   ],
+   "journal": "Animals",
+   "url": "https://doi.org/10.3390/ani16233863",
+   "date": "2026-12-03",
+   "first_seen": "2026-12-03",
+   "score": 0.0,
+   "matched": [],
+   "abstract_zh": ""
+  },
+  {
    "doi": "10.3390/ani16233860",
    "title": "Acute Physiological Responses to Human–Dog and Human–Horse Interactions: A Narrative Review",
    "abstract": "Stress is a major public health concern, and animal-assisted services (AAS) are increasingly recognized as a strategy for stress reduction. Reported physiological responses vary across studies and may depend on the level and context of stress. This review synthesizes evidence on acute physiological responses to human–dog and human–horse interactions in nonclinical human populations across settings with no designated stressor, naturally occurring stress, or experimentally induced stress. We also examine acute physiological responses in dogs and horses participating in AAS. Among the indicators assessed under elevated stress, cortisol showed the clearest pattern consistent with stress attenuation. In some psychosocial stress experiments, dog support was associated with lower cortisol concentrations or smaller increases relative to comparison conditions. In naturalistic studies, cortisol decreased after both animal contact and some non-animal activities. Findings for heart rate, heart rate variability, and blood pressure varied across studies. Acute physiological responses in dogs and horses varied across activities and study conditions. Assessing overall animal welfare requires interpreting these responses alongside behavioral observations and information on the interaction context. Few studies used multimodal assessments or measured neural activity, and evidence on equine-assisted services under stress remains limited. Future studies could use multimodal physiological assessments to examine how responses to human–animal interactions vary across settings with naturally occurring or experimentally induced stress.",
@@ -20004,6 +20301,98 @@
    "url": "https://doi.org/10.3390/ani16233860",
    "date": "2026-12-03",
    "first_seen": "2026-12-03",
+   "score": 0.0,
+   "matched": [],
+   "abstract_zh": ""
+  },
+  {
+   "doi": "10.3390/ani16233884",
+   "title": "Microhabitat Selection and Hibernation Phenology of Black-Breasted Leaf Turtles (Geoemyda spengleri) in Nankunshan, Guangdong Province, China",
+   "abstract": "Most turtle hibernation records come from temperate populations that experience sub-zero winters; lower subtropical forest turtles are poorly documented. We radio-tracked 16 adult Geoemyda spengleri daily through one winter in Nankunshan Provincial Nature Reserve, Guangdong, China; all had been rescued, held over a year and released at one point. We recorded phenology, mass change and shelter use, and compared 14 first-used hibernacula with paired random controls. Turtles entered between 27 October and 11 November 2021 and emerged between 12 and 22 March 2022 (135.9 ± 9.4 d), losing 5.51–11.73% of body mass. Used points were four rock cavities, three log cavities and eight leaf litter piles, including one replacement shelter. Hibernacula had higher canopy cover (+12.24 percentage points, pp), taller canopies (+1.90 m), denser shrub cover (+19.50 pp), wetter soil (+18.33 pp), thicker litter (+2.06 cm) and gentler slopes (−1.05°); 12 of 14 were on mid-slopes, and log and cavity counts did not differ. In the pooled series, diurnal range was 0.45–1.50 °C in cavities and 3.48 °C in litter. Used sites were associated with a closed canopy, a dense shrub layer, thick litter and moist soil on mid-slope ground, features to retain around known hibernacula.",
+   "authors": [
+    "Daer Ding",
+    "Riguang Liu",
+    "Zhilin Luo",
+    "Wenchao Zhong",
+    "Qifeng Zhong",
+    "Haitao Shi"
+   ],
+   "journal": "Animals",
+   "url": "https://doi.org/10.3390/ani16233884",
+   "date": "2026-12-04",
+   "first_seen": "2026-12-05",
+   "score": 0.0,
+   "matched": [],
+   "abstract_zh": ""
+  },
+  {
+   "doi": "10.3390/ani16233878",
+   "title": "Trophic Niches and Bird-Strike Risk of High-Risk Bird Species at Hangzhou Xiaoshan International Airport (HGH) Based on DNA Metabarcoding of Insect Prey",
+   "abstract": "Bird strikes threaten aviation safety, and molecular identification can improve estimates of the species involved and their trophic links. At Hangzhou Xiaoshan International Airport, we used mitochondrial 12S DNA barcoding to identify 310 strike remains collected from January to December 2025 and cytochrome c oxidase subunit I DNA metabarcoding to characterize gut contents from 35 individuals of five high-risk bird species collected from March to June 2025. After excluding non-avian samples, 266 bird-strike events involving 95 species from 30 families and 16 orders were confirmed. Passeriformes was dominant, and the 30 most frequent species accounted for 69.17% of events. The Barn Swallow was the most frequent species (34 events, 12.78%). Diet composition differed among species: Diptera dominated the diets of Barn Swallows and Common Snipes, Lepidoptera dominated the Grey Nightjar diet, and the Oriental Skylark and White Wagtail had more mixed diets. Alpha diversity did not differ significantly among species, whereas dietary community composition differed (ANOSIM R = 0.47, p &lt; 0.01). These findings support species-specific, frequency-based risk assessment and suggest that food-resource management warrants further evaluation as a bird-strike mitigation measure.",
+   "authors": [
+    "Yang Shen",
+    "Jinhao Jiang",
+    "Chunlin An",
+    "Huachao Xu"
+   ],
+   "journal": "Animals",
+   "url": "https://doi.org/10.3390/ani16233878",
+   "date": "2026-12-04",
+   "first_seen": "2026-12-05",
+   "score": 0.0,
+   "matched": [],
+   "abstract_zh": ""
+  },
+  {
+   "doi": "10.3390/ani16233875",
+   "title": "Framing Invasive Alien Species in Invasion Biology Scholarship: A Longitudinal Automated Sentence Classification Study (2020–2025)",
+   "abstract": "The goal of this study is to examine the discursive treatment concerning the scientific literature of Invasion Biology (IB) on 12 species classified as invasive alien species (IAS) in Spain’s official Catalogue of Invasive Alien Species. To this end, we have analyzed 242,478 sentences from 1013 IB academic papers from 2020 to 2025. To work with this volume of data, we used a specifically trained text classification model, a computational methodology using a quantitative approach for the field of Critical Animal Studies (CAS). The model was trained using over 1000 sentences from 16 foundational IB handbooks to discern five computationally identifiable frames: (1) Threat, (2) Militarism, (3) Emergency, (4) Devaluation, and (5) Othering. Devaluation was the most prevalent frame across the corpus, with its relative presence decreasing over the study period. Threat, Militarism and Othering increased, while Emergency was comparatively infrequent and showed no temporal trend. These findings indicate that contemporary IB scholarship predominantly frames IAS through their effects and management, and, simultaneously, it increasingly employs discourses of harm, conflict and non-belonging. From a CAS perspective, the results provide empirical evidence useful for understanding how scientific discourse can contribute to the construction of nonhuman animals as objects of environmental management.",
+   "authors": [
+    "Darío Doña-Falcón",
+    "Olatz Aranceta-Reboredo",
+    "Amanda Fincatti",
+    "Pilar Medina-Bravo"
+   ],
+   "journal": "Animals",
+   "url": "https://doi.org/10.3390/ani16233875",
+   "date": "2026-12-04",
+   "first_seen": "2026-12-05",
+   "score": 0.0,
+   "matched": [],
+   "abstract_zh": ""
+  },
+  {
+   "doi": "10.3390/ani16233873",
+   "title": "Canine American Trypanosomiasis in Mexico: A Scoping Review of Epidemiological Distribution and Clinical Evidence",
+   "abstract": "Canine infection with Trypanosoma cruzi, the causative agent of American trypanosomiasis (AT), has been documented in multiple regions of Mexico. Dogs may contribute to domestic and peridomestic transmission and may serve as indicators of T. cruzi exposure in human communities. The objective of this review was to summarize the published evidence on the epidemiological distribution, diagnostic approaches, and clinical manifestations of canine T. cruzi infection in Mexico, and to identify important gaps in surveillance and research. For this, a scoping review of published studies concerning canine AT in Mexico was conducted with defined inclusion criteria. Reported estimates identify uneven distribution of canine T. cruzi infection geographically and heterogeneity in diagnostic and sampling methodology. The apparent concentration of reports in southern and central Mexico should not be interpreted as evidence that transmission is absent or substantially lower in regions with limited canine surveillance. Standardized diagnostic approaches, coordinated canine, human, vector, and environmental surveillance, and further molecular and clinical studies are needed to clarify the epidemiology and clinical significance of canine AT in Mexico.",
+   "authors": [
+    "Antonio Ortega-Pacheco",
+    "Nisha J. Garg",
+    "Gandhi S. Hernández-Chan",
+    "Eduardo Gutiérrez-Blanco",
+    "Matilde Jiménez-Coello"
+   ],
+   "journal": "Animals",
+   "url": "https://doi.org/10.3390/ani16233873",
+   "date": "2026-12-04",
+   "first_seen": "2026-12-05",
+   "score": 0.0,
+   "matched": [],
+   "abstract_zh": ""
+  },
+  {
+   "doi": "10.3390/ani16233872",
+   "title": "Home Range Dynamics and Spatial Stabilization of Reintroduced Cheetahs (Acinonyx jubatus) in Maputo National Park",
+   "abstract": "Information on home-range (HR) stabilization following cheetah reintroductions in Mozambique remains limited. We assessed HR size and stabilization in four reintroduced, GPS-collared cheetahs (Acinonyx jubatus) (n = 4) in Maputo National Park. GPS data collected from October 2021 to June 2022 were analyzed using 95% kernel density estimation. Stabilization was defined as a ≤5% relative change between consecutive HR estimates. HR estimates ranged from 64 km2 for M3 in the dry season to 897 km2 for F1 in the wet season. F1’s HR increased from 97 km2 in the dry season to 897 km2 in the wet season. Stabilization occurred after 20 and 80 locations for F1 in the dry and wet seasons, respectively, and after 1462 and 131 locations for M1 and M2, respectively. M3 did not reach the criterion. HR comparisons showed individual-and season-specific differences. Despite sharing a source reserve, M1 and M2 showed contrasting stabilization trajectories, indicating that provenance alone cannot explain individual variation. Age may also have contributed. Statistical stabilization reflects consistency between successive estimates, not necessarily behavioural settlement, adaptation, or reintroduction success. Combining HR estimation with stabilization analysis can inform post-release monitoring. Larger, balanced samples and independent behavioural and ecological data are needed to clarify HR development.",
+   "authors": [
+    "Rixio Félix Vilanculos",
+    "Cornélio Pedro Ntumi",
+    "Valério António Macandza"
+   ],
+   "journal": "Animals",
+   "url": "https://doi.org/10.3390/ani16233872",
+   "date": "2026-12-04",
+   "first_seen": "2026-12-05",
    "score": 0.0,
    "matched": [],
    "abstract_zh": ""
