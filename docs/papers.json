@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-06T03:12:27+00:00",
+ "updated": "2026-12-07T03:15:55+00:00",
  "papers": [
   {
    "doi": "10.1186/s12711-026-01108-y",
@@ -6673,6 +6673,31 @@
    "abstract_zh": "細菌汙染與精液尿症是導致冷藏公馬精液劑量中精子壽命縮短的常見原因。微流體精子篩選技術可透過去除汙染物、精漿與低品質精子亞群來改善精子品質。本研究包含三個互補的實驗。實驗一評估了微流體篩選對經由或未經由陰莖清洗所採集之射出精液中細菌負荷量與精子運動能力之影響。十六匹純種埃及阿拉伯公馬被隨機分配至清洗組或未清洗組。精液使用 3000 µL 馬科專用微流體裝置進行處理，並與未處理之對照組進行比較。實驗二透過在十匹公馬之稀釋射出精液中添加新鮮尿液（9.1% 至 33%），評估尿液汙染之影響，並在長達 12 小時的特定時間間隔內測量運動能力。實驗三測試微流體處理是否能在汙染後 30 分鐘內應用時，減輕尿液引起的損傷；使用 16 份射出精液進行三種處理：對照組（已稀釋）、尿液組（33% 尿液）及篩選組（33% 尿液 + 微流體處理）。微流體篩選改善了總運動能力與前進運動能力，並降低了細菌負荷量。尿液汙染導致精子運動能力迅速喪失（尤其在 33% 濃度下），而微流體篩選則將運動能力恢復至與未汙染對照組相當的數值，可維持長達 6 小時的保存時間。微流體精子篩選能有效改善因細菌汙染或精液尿症而受損之精液品質，並延長樣本壽命。"
   },
   {
+   "doi": "10.3390/ani16233864",
+   "title": "Antimicrobial-Resistant Bacteria and Resistance Genes in Livestock Drinking Water: A Systematic Review and Meta-Analysis",
+   "abstract": "Antimicrobial resistance (AMR) is a major One Health concern, and livestock drinking water systems may harbor resistant bacteria and resistance genes at the interface between animals and farm environments. This systematic review and meta-analysis synthesized evidence on phenotypic resistance and antimicrobial resistance genes (ARGs) in drinking water from poultry, cattle and swine farms. Scopus, Web of Science, MEDLINE via PubMed, and AGRICOLA via EBSCOhost were searched; only studies at low or moderate risk of bias were eligible for quantitative synthesis. Of 3994 records screened, 70 studies were included, and 69 remained eligible for quantitative synthesis. Across bacterial taxa, pooled phenotypic resistance was 77.8% (95% CI: 17.4–98.3%) for cefalexin and 77.1% (95% CI: 32.0–96.0%) for sulfisoxazole; in Escherichia coli, pooled ampicillin resistance was 85.6% (64.3–95.2%). The pooled multidrug-resistance proportion was 67.9% (51.9–80.6%). Molecular investigation of ARGs or resistance determinants was confirmed in 35 studies, with blaSHV, blaCTX-M, and blaTEM reported in E. coli, and tet(A) reported in Klebsiella spp. Under the primary all-isolate estimand, no bacterium–gene combination had comparable quantitative data from at least three independent studies; therefore, no gene-specific prevalence meta-analysis was performed. Livestock drinking water should be considered in AMR surveillance, while standardized methods and reporting are needed.",
+   "authors": [
+    "Giorgia Carollo",
+    "Ronald Vougat Ngom",
+    "Zehra Irshad",
+    "Alessandra Piccirillo",
+    "Andrea Laconi"
+   ],
+   "journal": "Animals",
+   "url": "https://doi.org/10.3390/ani16233864",
+   "date": "2026-12-03",
+   "first_seen": "2026-12-03",
+   "score": 10.0,
+   "matched": [
+    "swine",
+    "cattle",
+    "antimicrobial resistance",
+    "poultry",
+    "livestock"
+   ],
+   "abstract_zh": ""
+  },
+  {
    "doi": "10.3390/ani16233854",
    "title": "Rhoifolin Attenuates LPS-Induced Inflammatory Activation and Modulates Polarization-Associated Phenotypes in Chicken HD11 Macrophages",
    "abstract": "Rhoifolin (RH), a major flavonoid constituent of Turpiniae Folium extract, may contribute to its reported protective effects in lipopolysaccharide (LPS)-challenged broilers. This study investigated the effects of RH on inflammatory activation and polarization-associated phenotypes in chicken HD11 macrophages. Cell viability was first assessed following treatment with RH at different concentrations. Cells were then assigned to six groups: control, LPS (100 ng/mL), RH (20 μg/mL), RH + LPS, pyrrolidine dithiocarbamate (PDTC; 1 μM) + LPS, and PDTC + RH + LPS. Cells were pretreated with PDTC for 2 h, incubated with RH for 22 h, and exposed to LPS during the final 6 h. RH concentrations up to 20 μg/mL did not significantly affect cell viability, whereas concentrations of 50 μg/mL or higher significantly reduced viability compared with the control (p &lt; 0.05). LPS significantly increased nitric oxide (NO), interleukin (IL)-6, IL-1β, and tumor necrosis factor-α (TNF-α), and decreased interferon-β (IFN-β) and IL-10 compared with the control (p &lt; 0.05). RH pretreatment significantly attenuated these LPS-induced changes (p &lt; 0.05). RH also significantly reduced the expression of Toll-like receptor 4 (TLR4), myeloid differentiation primary response 88 (MyD88), and phosphorylated nuclear factor kappa B (NF-κB) p65 (p-p65), and reduced LPS-induced nuclear accumulation of p65 (p &lt; 0.05). In addition, RH significantly decreased the M1-associated markers cluster of differentiation 86 (CD86) and inducible nitric oxide synthase (iNOS), while increasing the M2-associated markers cluster of differentiation 206 (CD206) and cluster of differentiation 163 (CD163), compared with the LPS group (p &lt; 0.05). PDTC produced broadly similar effects, and combined PDTC and RH pretreatment further altered selected inflammatory and polarization-associated endpoints compared with either treatment alone (p &lt; 0.05). Total p65 and cytoplasmic p65 levels did not differ significantly among groups (p &gt; 0.05). Molecular docking and molecular dynamics simulations suggested a potential interaction between RH and a p65-containing NF-κB/inhibitor of nuclear factor kappa B α (IκBα) assembly. These findings indicate that RH attenuates LPS-induced inflammatory activation and modulates polarization-associated phenotypes in chicken HD11 macrophages, accompanied by changes in TLR4/NF-κB signaling.",
@@ -6697,31 +6722,6 @@
    "matched": [
     "chicken",
     "broiler"
-   ],
-   "abstract_zh": ""
-  },
-  {
-   "doi": "10.3390/ani16233864",
-   "title": "Antimicrobial-Resistant Bacteria and Resistance Genes in Livestock Drinking Water: A Systematic Review and Meta-Analysis",
-   "abstract": "Antimicrobial resistance (AMR) is a major One Health concern, and livestock drinking water systems may harbor resistant bacteria and resistance genes at the interface between animals and farm environments. This systematic review and meta-analysis synthesized evidence on phenotypic resistance and antimicrobial resistance genes (ARGs) in drinking water from poultry, cattle and swine farms. Scopus, Web of Science, MEDLINE via PubMed, and AGRICOLA via EBSCOhost were searched; only studies at low or moderate risk of bias were eligible for quantitative synthesis. Of 3994 records screened, 70 studies were included, and 69 remained eligible for quantitative synthesis. Across bacterial taxa, pooled phenotypic resistance was 77.8% (95% CI: 17.4–98.3%) for cefalexin and 77.1% (95% CI: 32.0–96.0%) for sulfisoxazole; in Escherichia coli, pooled ampicillin resistance was 85.6% (64.3–95.2%). The pooled multidrug-resistance proportion was 67.9% (51.9–80.6%). Molecular investigation of ARGs or resistance determinants was confirmed in 35 studies, with blaSHV, blaCTX-M, and blaTEM reported in E. coli, and tet(A) reported in Klebsiella spp. Under the primary all-isolate estimand, no bacterium–gene combination had comparable quantitative data from at least three independent studies; therefore, no gene-specific prevalence meta-analysis was performed. Livestock drinking water should be considered in AMR surveillance, while standardized methods and reporting are needed.",
-   "authors": [
-    "Giorgia Carollo",
-    "Ronald Vougat Ngom",
-    "Zehra Irshad",
-    "Alessandra Piccirillo",
-    "Andrea Laconi"
-   ],
-   "journal": "Animals",
-   "url": "https://doi.org/10.3390/ani16233864",
-   "date": "2026-12-03",
-   "first_seen": "2026-12-03",
-   "score": 10.0,
-   "matched": [
-    "swine",
-    "cattle",
-    "antimicrobial resistance",
-    "poultry",
-    "livestock"
    ],
    "abstract_zh": ""
   },
@@ -9658,29 +9658,6 @@
    "abstract_zh": "角是綿羊重要的表現型性狀，會影響其生長發育與飼養管理。角蛋白 78（Keratin 78, KRT78）是一種 II 型角蛋白基因，在角質化細胞中作為結構支架，但其在羊角發育中的作用仍不清楚。本研究對綿羊角相關組織與數據集中的 KRT78 表現量、序列變異及預測結構特徵進行了特性分析。RNA-Seq 結果顯示，KRT78 在角與皮膚組織中高度表現，且無角突個體的表現量顯著高於有角個體（$p = 0.0033$）。跨物種序列比對在比對序列中識別出 15 個譜系相關的胺基酸殘基，主要位於 $\\alpha$-螺旋區域內。結構建模預測了假定的 KRT78/KRT14 介面處的接觸。群體基因體分析在 3′UTR 中識別出一個候選 SNP（chr3:133564530 G>A）。利用競爭性等位基因特異性 PCR（KASP）對選定的 KRT78 變異進行了基因分型。此變異可能會改變 mRNA 二級結構並影響轉錄後調控。綜上所述，這些分析描述了綿羊角相關組織中的 KRT78 表現量、序列變異以及計算預測的特徵。候選變異與結構預測為進一步的遺傳與功能研究提供了基礎。"
   },
   {
-   "doi": "10.3390/ani16233861",
-   "title": "Long-Term Effects of Late Maternal Undernutrition and Hydroxytyrosol Supplementation on the Reproductive Parameters of Male Beef Offspring During the Fattening Phase",
-   "abstract": "Maternal undernutrition during late gestation may compromise postnatal reproductive development in beef cattle offspring. Hydroxytyrosol (HT), an antioxidant from olive by-products, has been proposed to counteract some adverse effects of maternal undernutrition. This study evaluated the effects of maternal undernutrition and HT supplementation during late pregnancy on reproductive traits in beef bulls during the fattening phase (4–12 months of age). Forty-six multiparous pregnant cows carrying male foetuses were assigned to four dietary treatments combining feeding level (T100% vs. T60% of nutritional requirements) and HT supplementation (CONTROL vs. HT; 180 mg/kg of diet) during the last third of pregnancy. At 12 months, T60% bulls had lower testicular weight and lower testicular Bcl-2-associated X protein (BAX) mRNA expression than T100% bulls. Testosterone concentrations were lower in T60% than T100% bulls only at 10 months of age. Regarding HT, testicular mRNA expression of insulin-like growth factor 1 receptor (IGF1R) was lower in HT than CONTROL bulls. In conclusion, maternal undernutrition during the last third of gestation was associated with differences in traits related to testicular development in male beef offspring within the first year of life. At the dietary inclusion rate tested, we found no evidence that HT mitigated the effects of maternal undernutrition on these traits.",
-   "authors": [
-    "Olaia Akesolo-Atutxa",
-    "Albina Sanz",
-    "Beatriz Serrano-Pérez",
-    "Leire López de Armentia",
-    "María José Martín-Alonso",
-    "Agustí Noya"
-   ],
-   "journal": "Animals",
-   "url": "https://doi.org/10.3390/ani16233861",
-   "date": "2026-12-03",
-   "first_seen": "2026-12-03",
-   "score": 6.0,
-   "matched": [
-    "cattle",
-    "nutrition"
-   ],
-   "abstract_zh": ""
-  },
-  {
    "doi": "10.3390/ani16233862",
    "title": "A Five-Gene Brain Transcriptomic Signature of Divergent Feather-Pecking Lines in Laying Hens",
    "abstract": "Feather pecking (FP) compromises both welfare and productivity in laying hens, and lines divergently selected for high or low FP exhibit consistent differences in brain gene expression. We evaluated whether a locked five-gene brain classifier could distinguish high- from low-FP hens across microarray platforms without refitting. Public whole-brain arrays from GSE10380 (n = 120) were used for model development, and GSE36559 (n = 18) served as an independent external validation cohort. Weighted gene co-expression network analysis identified a salmon module negatively correlated with FP (r = −0.34, p &lt; 0.001); intersecting this module with 306 nominally differentially expressed genes (p &lt; 0.05, |log2 fold change| &gt; 0.1) yielded 31 candidate transcripts. Across 121 algorithm–preprocessing pipelines benchmarked on shared resampling folds, a 12-gene random forest (ranger_12) achieved a cross-validated AUC of 0.795, whereas an unpenalized five-gene logistic model (KCNG4, GXYLT1, NIPAL3, PDCD10, and ASB13) achieved 0.753. The locked five-gene model produced an apparent AUC of 0.704 (95% CI: 0.612–0.796) in GSE10380 and transferred without refitting to GSE36559 with an AUC of 0.951 (95% CI: 0.860–1.000), outperforming individual genes (AUCs: 0.494–0.815). In hypothalamic RNA-seq from a 120-hen Hy-Line Brown feeding trial (24 libraries total; n = 3 per stratum), all five transcripts were expressed at lower levels in high-FP hens under both basal and 2% L-tryptophan diets, whereas splenic expression directions varied by diet. Because candidate screening preceded cross-validation and no individual transcript survived Benjamini–Hochberg FDR correction, internal cross-validated AUCs carry selection optimism. Together, these findings define an interpretable, cohort-relative brain transcriptomic signature for FP research.",
@@ -9701,6 +9678,29 @@
    "score": 6.0,
    "matched": [
     "laying hen"
+   ],
+   "abstract_zh": ""
+  },
+  {
+   "doi": "10.3390/ani16233861",
+   "title": "Long-Term Effects of Late Maternal Undernutrition and Hydroxytyrosol Supplementation on the Reproductive Parameters of Male Beef Offspring During the Fattening Phase",
+   "abstract": "Maternal undernutrition during late gestation may compromise postnatal reproductive development in beef cattle offspring. Hydroxytyrosol (HT), an antioxidant from olive by-products, has been proposed to counteract some adverse effects of maternal undernutrition. This study evaluated the effects of maternal undernutrition and HT supplementation during late pregnancy on reproductive traits in beef bulls during the fattening phase (4–12 months of age). Forty-six multiparous pregnant cows carrying male foetuses were assigned to four dietary treatments combining feeding level (T100% vs. T60% of nutritional requirements) and HT supplementation (CONTROL vs. HT; 180 mg/kg of diet) during the last third of pregnancy. At 12 months, T60% bulls had lower testicular weight and lower testicular Bcl-2-associated X protein (BAX) mRNA expression than T100% bulls. Testosterone concentrations were lower in T60% than T100% bulls only at 10 months of age. Regarding HT, testicular mRNA expression of insulin-like growth factor 1 receptor (IGF1R) was lower in HT than CONTROL bulls. In conclusion, maternal undernutrition during the last third of gestation was associated with differences in traits related to testicular development in male beef offspring within the first year of life. At the dietary inclusion rate tested, we found no evidence that HT mitigated the effects of maternal undernutrition on these traits.",
+   "authors": [
+    "Olaia Akesolo-Atutxa",
+    "Albina Sanz",
+    "Beatriz Serrano-Pérez",
+    "Leire López de Armentia",
+    "María José Martín-Alonso",
+    "Agustí Noya"
+   ],
+   "journal": "Animals",
+   "url": "https://doi.org/10.3390/ani16233861",
+   "date": "2026-12-03",
+   "first_seen": "2026-12-03",
+   "score": 6.0,
+   "matched": [
+    "cattle",
+    "nutrition"
    ],
    "abstract_zh": ""
   },
@@ -11800,6 +11800,27 @@
    "abstract_zh": "準確且可重複的豬隻體長測量對於表型評估與遺傳評估至關重要。然而，姿勢變化會降低從三維點雲獲取測量結果的可靠性。本研究提出了一個用於自動化豬隻體長測量的增強型關鍵點偵測與姿勢感知校正（EKD-PAC）框架。該框架採用結合高效通道注意力機制的點轉換器編碼器－解碼器網路，從背部點雲中萃取多尺度幾何特徵，同時利用聯合語意分割與邊界預測來識別體長關鍵點的候選區域。進一步應用輪廓約束來精確化偵測到的關鍵點，並擬合背部中線以計算體長。基於偵測到的關鍵點，利用與姿勢相關的幾何特徵來校正測量偏差。在關鍵點候選區域偵測方面，EKD-PAC實現了97.05%的逐點分類準確度以及77.40%的平均交集聯集比（mIoU）。最終的關鍵點定位達到了11.24毫米的平均絕對誤差（MAE），展現出EKD-PAC從不同姿勢的點雲中擷取具解剖學意義關鍵點的能力。與人工測量相比，經過姿勢校正的體長估測值實現了30.5毫米的MAE以及2.40%的平均相對誤差（MRE），證明了所提框架的有效性。"
   },
   {
+   "doi": "10.3390/ani16233849",
+   "title": "Evaluation of Percoll Density Gradient Centrifugation for Enrichment of X- and Y-Bearing Ram Spermatozoa: Independent Assessment by Quantitative PCR and Flow Cytometry",
+   "abstract": "Percoll density-gradient centrifugation may offer an accessible and cost-effective alternative to high-speed cell sorting for sperm sex enrichment in sheep; however, its efficacy in ram spermatozoa remains insufficiently characterized. Fifteen ejaculates from five mature Lacaune rams were separated using a five-layer discontinuous Percoll gradient (20–60%). Post-separation sperm quality was assessed via computer-assisted sperm analysis (CASA), while the proportions of X- and Y-bearing sperm were quantified by qPCR targeting the ZFX and ZFY genes. Additionally, a selected subset of Percoll-separated samples underwent Hoechst 33342-based flow cytometry to provide a complementary cellular assessment. Sperm concentration, total motility, and progressive motility decreased significantly following separation (p &lt; 0.0001, p &lt; 0.0001, and p = 0.0007, respectively). Most assessed sperm motility and kinematic parameters did not differ significantly between the recovered fractions; however, curvilinear velocity (VCL) was significantly higher in the putative Y-enriched fraction than in the putative X-enriched fraction (Tukey-adjusted p = 0.038). Molecular analysis revealed 64.70 ± 7.46% X-bearing sperm in the putative X-enriched fraction versus 46.80 ± 8.80% in unseparated controls; however, this difference was not statistically significant (p = 0.132). Conversely, the putative Y-enriched fraction contained 89.20 ± 2.75% Y-bearing sperm, significantly higher than the 53.20 ± 8.80% observed in controls (p = 0.0005). Flow cytometric profiling provided complementary information on sperm DNA-content-associated fluorescence distributions, showing 70.37 ± 1.86% X-associated events in the X-enriched fraction and a more variable, balanced profile in the Y-enriched fraction. Discontinuous Percoll centrifugation demonstrates significant enrichment of Y-bearing spermatozoa, whereas statistically significant enrichment of X-bearing spermatozoa was not demonstrated. Despite the reduction in sperm motility following separation, the method may offer potential for selective Y-bearing sperm enrichment. Further protocol optimization and broader functional validation are required to establish its reproducibility and practical applicability in sheep breeding programs.",
+   "authors": [
+    "Krasimir Kotzev",
+    "Andrey Velichkov",
+    "Nikola Metodiev",
+    "Desislava Abadjieva"
+   ],
+   "journal": "Animals",
+   "url": "https://doi.org/10.3390/ani16233849",
+   "date": "2026-12-02",
+   "first_seen": "2026-12-02",
+   "score": 4.0,
+   "matched": [
+    "sheep",
+    "breeding"
+   ],
+   "abstract_zh": "Percoll密度梯度離心法可能是綿羊精子性別分離中，相較於高速細胞分選技術更為親民且具成本效益的替代方案；然而，其對公羊精子的分離效能仍未得到充分的特性分析。本研究使用五層不連續Percoll梯度（20–60%）分離來自五隻成熟拉科恩（Lacaune）公羊的十五份精液。透過計算機輔助精子分析（CASA）評估分離後的精子品質，同時利用標靶ZFX和ZFY基因的即時定量PCR（qPCR）定量X和Y染色體精子的比例。此外，對部分選定的Percoll分離樣本進行基於Hoechst 33342的流式細胞術，以提供互補的細胞評估。分離後，精子濃度、總運動能力和前進運動能力顯著下降（分別為 $p < 0.0001$、$p < 0.0001$ 和 $p = 0.0007$）。回收各層之間的大多數精子運動和運動學參數無顯著差異；然而，推測的富含Y精子層之曲線運動速率（VCL）顯著高於推測的富含X精子層（Tukey調整後 $p = 0.038$）。分子分析顯示，在推測的富含X精子層中，X精子佔 $64.70 \\pm 7.46\\%$，未分離對照組則為 $46.80 \\pm 8.80\\%$；然而此差異未達統計顯著性（$p = 0.132$）。相反地，推測的富含Y精子層包含 $89.20 \\pm 2.75\\%$ 的Y精子，顯著高於對照組的 $53.20 \\pm 8.80\\%$（$p = 0.0005$）。流式細胞儀分析提供了與精子DNA含量相關的螢光分佈之互補資訊，顯示富含X精子層中具X相關特徵的事件佔 $70.37 \\pm 1.86\\%$，而富含Y精子層則呈現較具變異性且平衡的分布態樣。不連續Percoll離心法展現了對Y染色體精子的顯著富集效果，但未能證明對X染色體精子達到具統計顯著性的富集。儘管分離後精子運動能力下降，該方法仍具備選擇性富集Y染色體精子的潛力。未來仍需進行進一步的實驗協定優化與更廣泛的功能性驗證，以確立其在綿羊育種計畫中的再現性與實務應用性。"
+  },
+  {
    "doi": "10.3390/ani16233841",
    "title": "Dietary Anemoside B4 Improves Growth and Hepatic-Intestinal Health in Mastacembelus armatus by Modulating Physiological Responses and Intestinal Metabolism",
    "abstract": "A total of 360 Mastacembelus armatus (3.5 ± 0.5 g, 8.0 ± 2.0 cm) were used in an 8-week feeding trial to evaluate the effects of dietary Anemoside B4 (AB4) at 0, 1, 2, 4, 8, and 16 mg/kg on growth performance, as well as liver and intestinal health. In this study, dietary 4 mg/kg AB4 significantly increased the WGR, SGR, and reduced the FCR of M. armatus (p &lt; 0.05). In addition, dietary AB4 supplementation (4 and 8 mg/kg) significantly alleviated hepatocellular vacuolation, improved hepatic histological structure, enhanced antioxidant capacity (CAT and GSH), decreased ALT and AST activities, and mitigated hepatic inflammatory response by suppressing IL-6 and TNF-α expression while promoting IL-10 expression. Moreover, dietary AB4 at 4 mg/kg improved intestinal morphology by increasing villus height, muscle thickness, and goblet cell abundance, thereby maintaining intestinal integrity. AB4 enhanced antioxidant status by increasing CAT, GSH, SOD and T-AOC levels and reducing MDA accumulation. Meanwhile, AB4 improved intestinal immunity and barrier function by upregulating IL-10, Occludin, Claudin-14 and Claudin-15, and downregulating IL-6 expression. Intestinal metabolomic analysis showed that dietary AB4 supplementation at 4 mg/kg markedly altered amino acid, fructose and mannose, and vitamin B6 metabolic pathways to improve intestinal health. In addition, Mantel’s test and Spearman correlation analysis revealed that L-alanine and 4-hydroxyphenylpyruvic acid (4-HPPA) were significantly associated with all three growth indicators, implying their potential modulation of fish growth performance. In conclusion, dietary AB4 supplementation at 4 mg/kg effectively enhanced growth performance and health status of M. armatus by improving hepatic and intestinal morphology, antioxidant defense, immune responses, barrier function, and metabolic regulation.",
@@ -11821,27 +11842,6 @@
     "amino acid"
    ],
    "abstract_zh": "本研究使用總計 360 尾大刺鰍（Mastacembelus armatus，體重 3.5 ± 0.5 克，體長 8.0 ± 2.0 公分）進行為期 8 週的餵養試驗，以評估飼料中添加不同劑量（0、1、2、4、8 和 16 毫克/公斤）的白頭翁皂苷 B4（Anemoside B4, AB4）對其生長性能以及肝臟和腸道健康的影響。研究結果顯示，飼料中添加 4 毫克/公斤的 AB4 可顯著提高大刺鰍的體重增加率（WGR）與特定生長率（SGR），並降低飼料係數（FCR）（p < 0.05）。此外，飼料中補充 AB4（4 和 8 毫克/公斤）能顯著減輕肝細胞空泡化、改善肝臟組織學結構、增強抗氧化能力（過氧化氫酶 [CAT] 與麩胱甘肽 [GSH]）、降低丙胺酸轉胺酶（ALT）與天門冬胺酸轉胺酶（AST）活性，並透過抑制介白素-6（IL-6）及腫瘤壞死因子-α（TNF-α）之表達、促進介白素-10（IL-10）之表達，來減輕肝臟發育的發炎反應。再者，添加 4 毫克/公斤的 AB4 可透過增加絨毛高度、肌肉厚度及杯狀細胞豐度來改善腸道形態，進而維持腸道完整性。AB4 能透過提高 CAT、GSH、超氧化物歧化酶（SOD）及總抗氧化能力（T-AOC）水平並減少丙二醛（MDA）的累積，來增強抗氧化狀態。同時，AB4 透過上調 IL-10、閉鎖蛋白（Occludin）、同源黏附蛋白-14（Claudin-14）和同源黏附蛋白-15（Claudin-15）以及下調 IL-6 的表達，改善了腸道免疫與屏障功能。腸道代謝體學分析顯示，飼料中補充 4 毫克/公斤的 AB4 顯著改變了胺基酸代謝、果糖與甘露糖代謝以及維生素 B6 代謝途徑，以改善腸道健康。此外，曼特爾檢定（Mantel’s test）與斯皮爾曼相關性分析（Spearman correlation analysis）顯示，L-丙胺酸與 4-羥基苯丙酮酸（4-HPPA）與所有三項生長指標均顯著相關，暗示其可能調節魚體的生長性能。綜上所述，飼料中補充 4 毫克/公斤的 AB4 可透過改善肝臟與腸道形態、抗氧化防禦、免疫反應、屏障功能及代謝調節，有效提升大刺鰍的生長性能與健康狀態。"
-  },
-  {
-   "doi": "10.3390/ani16233849",
-   "title": "Evaluation of Percoll Density Gradient Centrifugation for Enrichment of X- and Y-Bearing Ram Spermatozoa: Independent Assessment by Quantitative PCR and Flow Cytometry",
-   "abstract": "Percoll density-gradient centrifugation may offer an accessible and cost-effective alternative to high-speed cell sorting for sperm sex enrichment in sheep; however, its efficacy in ram spermatozoa remains insufficiently characterized. Fifteen ejaculates from five mature Lacaune rams were separated using a five-layer discontinuous Percoll gradient (20–60%). Post-separation sperm quality was assessed via computer-assisted sperm analysis (CASA), while the proportions of X- and Y-bearing sperm were quantified by qPCR targeting the ZFX and ZFY genes. Additionally, a selected subset of Percoll-separated samples underwent Hoechst 33342-based flow cytometry to provide a complementary cellular assessment. Sperm concentration, total motility, and progressive motility decreased significantly following separation (p &lt; 0.0001, p &lt; 0.0001, and p = 0.0007, respectively). Most assessed sperm motility and kinematic parameters did not differ significantly between the recovered fractions; however, curvilinear velocity (VCL) was significantly higher in the putative Y-enriched fraction than in the putative X-enriched fraction (Tukey-adjusted p = 0.038). Molecular analysis revealed 64.70 ± 7.46% X-bearing sperm in the putative X-enriched fraction versus 46.80 ± 8.80% in unseparated controls; however, this difference was not statistically significant (p = 0.132). Conversely, the putative Y-enriched fraction contained 89.20 ± 2.75% Y-bearing sperm, significantly higher than the 53.20 ± 8.80% observed in controls (p = 0.0005). Flow cytometric profiling provided complementary information on sperm DNA-content-associated fluorescence distributions, showing 70.37 ± 1.86% X-associated events in the X-enriched fraction and a more variable, balanced profile in the Y-enriched fraction. Discontinuous Percoll centrifugation demonstrates significant enrichment of Y-bearing spermatozoa, whereas statistically significant enrichment of X-bearing spermatozoa was not demonstrated. Despite the reduction in sperm motility following separation, the method may offer potential for selective Y-bearing sperm enrichment. Further protocol optimization and broader functional validation are required to establish its reproducibility and practical applicability in sheep breeding programs.",
-   "authors": [
-    "Krasimir Kotzev",
-    "Andrey Velichkov",
-    "Nikola Metodiev",
-    "Desislava Abadjieva"
-   ],
-   "journal": "Animals",
-   "url": "https://doi.org/10.3390/ani16233849",
-   "date": "2026-12-02",
-   "first_seen": "2026-12-02",
-   "score": 4.0,
-   "matched": [
-    "sheep",
-    "breeding"
-   ],
-   "abstract_zh": "Percoll密度梯度離心法可能是綿羊精子性別分離中，相較於高速細胞分選技術更為親民且具成本效益的替代方案；然而，其對公羊精子的分離效能仍未得到充分的特性分析。本研究使用五層不連續Percoll梯度（20–60%）分離來自五隻成熟拉科恩（Lacaune）公羊的十五份精液。透過計算機輔助精子分析（CASA）評估分離後的精子品質，同時利用標靶ZFX和ZFY基因的即時定量PCR（qPCR）定量X和Y染色體精子的比例。此外，對部分選定的Percoll分離樣本進行基於Hoechst 33342的流式細胞術，以提供互補的細胞評估。分離後，精子濃度、總運動能力和前進運動能力顯著下降（分別為 $p < 0.0001$、$p < 0.0001$ 和 $p = 0.0007$）。回收各層之間的大多數精子運動和運動學參數無顯著差異；然而，推測的富含Y精子層之曲線運動速率（VCL）顯著高於推測的富含X精子層（Tukey調整後 $p = 0.038$）。分子分析顯示，在推測的富含X精子層中，X精子佔 $64.70 \\pm 7.46\\%$，未分離對照組則為 $46.80 \\pm 8.80\\%$；然而此差異未達統計顯著性（$p = 0.132$）。相反地，推測的富含Y精子層包含 $89.20 \\pm 2.75\\%$ 的Y精子，顯著高於對照組的 $53.20 \\pm 8.80\\%$（$p = 0.0005$）。流式細胞儀分析提供了與精子DNA含量相關的螢光分佈之互補資訊，顯示富含X精子層中具X相關特徵的事件佔 $70.37 \\pm 1.86\\%$，而富含Y精子層則呈現較具變異性且平衡的分布態樣。不連續Percoll離心法展現了對Y染色體精子的顯著富集效果，但未能證明對X染色體精子達到具統計顯著性的富集。儘管分離後精子運動能力下降，該方法仍具備選擇性富集Y染色體精子的潛力。未來仍需進行進一步的實驗協定優化與更廣泛的功能性驗證，以確立其在綿羊育種計畫中的再現性與實務應用性。"
   },
   {
    "doi": "10.1002/age.70217",
@@ -20108,24 +20108,38 @@
    "abstract_zh": "獸醫骨科植入物之元素組成的獨立數據仍然有限。我們將被標榜為316LVM不鏽鋼之100枚植入物中的五種元素濃度，與選定的ISO 5832-1限量標準進行比較。樣本包含從預先定義的200枚植入物庫存中挑選出的骨板、骨釘與骨螺絲。研究記錄中將選樣描述為隨機抽樣，但該程序無法被獨立驗證；因此不能排除潛在的選擇偏差，且其市場代表性尚未確立。碳、硫、鉻、鎳與鉬的測定係使用光學發射光譜法，並視試體幾何形狀與分析物濃度，輔以燃燒分析法測定碳與硫、電感耦合電漿光學發射光譜法測定鉬，以及濕式化學分析法測定鎳與鉻。有17枚植入物（17%；確切95%信賴區間為10.2–25.8%）至少有一項測得濃度超出選定的限量標準。其中13個試體的鎳含量低於其限量；14個試體的鉬含量超出其範圍；鉻、硫與碳則分別有11個、5個與2個試體的含量超出其限量。在使用實驗室通報公差進行的以區間為基礎的敏感度分析中，有15個試體仍至少有一項檢驗結果完全落在容許範圍之外；試體17與83的鉬含量區間與上限重疊。這些發現指出所採樣庫存中存在元素偏差，而非確立完整的ISO符合性、真空熔煉歷史或臨床安全性。在進行最終判讀前，實驗室公差定義與試體可追溯性尚待確認。就獸醫臨床實務而言，這些發現支持可追溯的材料文件記錄與進一步的獨立測試；其對植入物性能與病患安全之影響仍有待確立。"
   },
   {
-   "doi": "10.3390/ani16233846",
-   "title": "Preliminary Evaluation of Equine Welfare in High-Level Dressage: Assessment of Conflict Behaviours by Ethogram Analysis",
-   "abstract": "This study aimed to adapt an ethogram of conflict behaviours in ridden horses and describe their occurrence in Grand Prix dressage. A retrospective observational study analysed 105 tests from 89 horse–rider combinations across six international competitions. Assessments were conducted by a single observer using high-definition commercial footage. A weighted ethogram, based on previously published tools and incorporating additional indicators potentially associated with stress, confusion and/or pain, was used to record conflict behaviours throughout each test. Behaviour counts were weighted according to their potential association with discomfort and summed to obtain an overall score. Scores varied across competitions and combinations (median: 213 points). No statistically significant differences were found between competitions’ scores (p = 0.930), although differences of up to 127 points occurred in some combinations. Repeatability was moderate (ICC = 0.508), with heterogeneous within-combination variability (median CV: 6.1%; range: 1.1–44.6%). The preliminary findings document the occurrence of conflict behaviours in Grand Prix dressage and support further investigation of their relationship with equine welfare.",
+   "doi": "10.3390/ani16233847",
+   "title": "Advancing Equine Sports Medicine: From Diagnostics and Rehabilitation to Regenerative Therapies",
+   "abstract": "Equine sports medicine continues to evolve, due to advances in diagnostic imaging, biomechanical assessment, rehabilitation technologies and regenerative medicine [...]",
    "authors": [
-    "Alba Ibáñez-López",
-    "César López-Císcar",
-    "Ana Muñoz",
-    "José-Luis L. Rivero",
-    "Estrella I. Agüera",
-    "Francisco Requena"
+    "Roberta Blake",
+    "David Marlin"
    ],
    "journal": "Animals",
-   "url": "https://doi.org/10.3390/ani16233846",
+   "url": "https://doi.org/10.3390/ani16233847",
    "date": "2026-12-02",
    "first_seen": "2026-12-02",
    "score": 0.0,
    "matched": [],
-   "abstract_zh": "本研究旨在改編乘騎馬匹衝突行為的行為譜（ethogram），並描述其在大獎賽（Grand Prix）馬場馬術中的發生情形。本回溯性觀察研究分析了來自6場國際賽事、89組人馬組合的105場測驗。評估工作由單一觀察員使用高畫質商業影像進行。研究採用以先前發表之工具為基礎並納入可能與壓力、困惑及／或疼痛相關之額外指標的加權行為譜，以記錄整場測驗中的衝突行為。行為次數根據其與不適感的潛在關聯性進行加權，並加總以獲得總分。各賽事與人馬組合的分數有所不同（中位數：213分）。儘管某些人馬組合之間出現高達127分的差異，但各賽事的分數並未達統計學上的顯著差異（$p = 0.930$）。重複性為中等（$\\text{ICC} = 0.508$），組合內變異具有異質性（中位數變異係數 $\\text{CV}$：6.1%；範圍：1.1–44.6%）。這些初步研究結果記錄了大獎賽馬場馬術中衝突行為的發生情形，並支持進一步探討其與馬匹福利之關係的研究。"
+   "abstract_zh": "馬匹運動醫學持續發展，歸功於診斷影像、生物力學評估、復健技術與再生醫學等領域的進步[...]"
+  },
+  {
+   "doi": "10.3390/ani16233844",
+   "title": "Association Between Individual Behavioural Profiles and Pain Expression in Donkeys (Equus asinus)",
+   "abstract": "Donkeys often mask signs of pain, and individual behavioural characteristics may influence its expression. Although donkey-specific pain-assessment tools have been developed, the relationship between behavioural profiles and pain expression remains poorly understood. This preliminary study explored associations between caretaker-assessed behavioural profiles and pain-related indicators in 20 Standard donkeys. Familiar handlers completed a behavioural questionnaire, and trained observers assessed pain-related behaviours from standardised images and videos using 12 assessment items. Associations between behavioural profiles and individual pain-related indicators were examined, alongside multivariate relationships using redundancy analysis. Significant associations (p &lt; 0.001) were identified between lower-scoring profiles, operationally termed introverted, and specific pain-related indicators, including ears held backwards, orbital tightening, and flattening of the facial profile. Redundancy analysis showed that behavioural-profile variables accounted for 8.2% of the variance in the pain-related behavioural set, whereas pain-related variables accounted for 3.4% of the variance in the behavioural-profile set. These results indicate a modest multivariate association. However, the small sample size, unequal distribution of behavioural-profile categories, and lack of independent validation of the questionnaire limit interpretation. The findings should therefore be considered preliminary and provide an initial basis for further investigation and validation of the proposed behavioural scoring approach across larger and more diverse populations.",
+   "authors": [
+    "Madison S. Snow",
+    "Francisco Javier Navas González",
+    "Essam Mahmoud Abdelfattah",
+    "Amy K. McLean"
+   ],
+   "journal": "Animals",
+   "url": "https://doi.org/10.3390/ani16233844",
+   "date": "2026-12-02",
+   "first_seen": "2026-12-02",
+   "score": 0.0,
+   "matched": [],
+   "abstract_zh": "驢子經常掩飾疼痛的跡象，且個體行為特徵可能會影響其疼痛的表現。儘管已開發出針對驢子的疼痛評估工具，但行為特質與疼痛表現之間的關係仍所知有限。本先導性研究探討了由飼養員評估的行為特質與20隻標準驢之疼痛相關指標間的關聯。熟悉驢子的照顧者填寫了行為問卷，受過訓練的觀察員則使用12個評估項目，從標準化圖像和影片中評估與疼痛相關的行為。本研究檢視了行為特質與各項疼痛指標之間的關聯，並利用冗餘分析（redundancy analysis）探討多變量關係。研究識別出低分特質（在操作型定義上稱為內向型）與特定疼痛指標之間具有顯著關聯（p < 0.001），這些指標包括耳朵向後傾斜、眼眶收緊以及面部輪廓平坦化。冗餘分析顯示，行為特質變數占疼痛相關行為變數變異數的8.2%，而疼痛相關變數則占行為特質變數變異數的3.4%。這些結果顯示出適度的多變量關聯。然而，樣本數較小、行為特質類別分佈不均，以及問卷缺乏獨立驗證，限制了解釋性。因此，這些發現應被視為先導性的，並為未來在更大且更多樣化的族群中進一步研究和驗證所提出的行為評分方法提供了初步基礎。"
   },
   {
    "doi": "10.3390/ani16233845",
@@ -20182,38 +20196,24 @@
    "abstract_zh": "短蛸（Amphioctopus fangsiao）是一種具有重要經濟價值的頭足類動物。其龐大的市場需求使其成為具發展潛力的水產養殖候選物種。然而，目前關於其人工養殖過程中飼料選擇的研究仍然有限。本研究選取了六種獵物物種：菲律濱蛤仔（Ruditapes philippinarum）、太平洋牡蠣（Crassostrea gigas）、海灣扇貝（Argopecten irradians）、地中海貽貝（Mytilus galloprovincialis）、南美白蝦（Litopenaeus vannamei）及相手蟹（Hemigrapsus sanguineus）。將這些獵物分為活體組與冷凍組，以探討短蛸的攝食偏好及冷凍處理對此偏好的影響。結果顯示，短蛸對甲殼類獵物表現出較高的偏好，其中以南美白蝦最受偏好。在雙殼類中，短蛸的偏好順序為：地中海貽貝 > 菲律濱蛤仔 > 海灣扇貝 > 太平洋牡蠣。此外，相較於活體雙殼類，短蛸對冷凍雙殼類表現出更高的偏好。攝食時間與能量獲取率的測定表明，僅憑這些因素尚無法完全解釋短蛸的攝食偏好。除了菲律濱蛤仔外，短蛸對雙殼類的攝食偏好在一定程度上與雙殼類的開殼阻力（拉力）有關。鑑於地中海貽貝比甲殼類更容易取得且明顯受短蛸偏好，本研究認為其可作為短蛸人工養殖的潛在替代飼料資源。研究結果為短蛸水產養殖中的飼料選擇與適當保存方法提供了科學指導與實務解決方案。"
   },
   {
-   "doi": "10.3390/ani16233847",
-   "title": "Advancing Equine Sports Medicine: From Diagnostics and Rehabilitation to Regenerative Therapies",
-   "abstract": "Equine sports medicine continues to evolve, due to advances in diagnostic imaging, biomechanical assessment, rehabilitation technologies and regenerative medicine [...]",
+   "doi": "10.3390/ani16233846",
+   "title": "Preliminary Evaluation of Equine Welfare in High-Level Dressage: Assessment of Conflict Behaviours by Ethogram Analysis",
+   "abstract": "This study aimed to adapt an ethogram of conflict behaviours in ridden horses and describe their occurrence in Grand Prix dressage. A retrospective observational study analysed 105 tests from 89 horse–rider combinations across six international competitions. Assessments were conducted by a single observer using high-definition commercial footage. A weighted ethogram, based on previously published tools and incorporating additional indicators potentially associated with stress, confusion and/or pain, was used to record conflict behaviours throughout each test. Behaviour counts were weighted according to their potential association with discomfort and summed to obtain an overall score. Scores varied across competitions and combinations (median: 213 points). No statistically significant differences were found between competitions’ scores (p = 0.930), although differences of up to 127 points occurred in some combinations. Repeatability was moderate (ICC = 0.508), with heterogeneous within-combination variability (median CV: 6.1%; range: 1.1–44.6%). The preliminary findings document the occurrence of conflict behaviours in Grand Prix dressage and support further investigation of their relationship with equine welfare.",
    "authors": [
-    "Roberta Blake",
-    "David Marlin"
+    "Alba Ibáñez-López",
+    "César López-Císcar",
+    "Ana Muñoz",
+    "José-Luis L. Rivero",
+    "Estrella I. Agüera",
+    "Francisco Requena"
    ],
    "journal": "Animals",
-   "url": "https://doi.org/10.3390/ani16233847",
+   "url": "https://doi.org/10.3390/ani16233846",
    "date": "2026-12-02",
    "first_seen": "2026-12-02",
    "score": 0.0,
    "matched": [],
-   "abstract_zh": "馬匹運動醫學持續發展，歸功於診斷影像、生物力學評估、復健技術與再生醫學等領域的進步[...]"
-  },
-  {
-   "doi": "10.3390/ani16233844",
-   "title": "Association Between Individual Behavioural Profiles and Pain Expression in Donkeys (Equus asinus)",
-   "abstract": "Donkeys often mask signs of pain, and individual behavioural characteristics may influence its expression. Although donkey-specific pain-assessment tools have been developed, the relationship between behavioural profiles and pain expression remains poorly understood. This preliminary study explored associations between caretaker-assessed behavioural profiles and pain-related indicators in 20 Standard donkeys. Familiar handlers completed a behavioural questionnaire, and trained observers assessed pain-related behaviours from standardised images and videos using 12 assessment items. Associations between behavioural profiles and individual pain-related indicators were examined, alongside multivariate relationships using redundancy analysis. Significant associations (p &lt; 0.001) were identified between lower-scoring profiles, operationally termed introverted, and specific pain-related indicators, including ears held backwards, orbital tightening, and flattening of the facial profile. Redundancy analysis showed that behavioural-profile variables accounted for 8.2% of the variance in the pain-related behavioural set, whereas pain-related variables accounted for 3.4% of the variance in the behavioural-profile set. These results indicate a modest multivariate association. However, the small sample size, unequal distribution of behavioural-profile categories, and lack of independent validation of the questionnaire limit interpretation. The findings should therefore be considered preliminary and provide an initial basis for further investigation and validation of the proposed behavioural scoring approach across larger and more diverse populations.",
-   "authors": [
-    "Madison S. Snow",
-    "Francisco Javier Navas González",
-    "Essam Mahmoud Abdelfattah",
-    "Amy K. McLean"
-   ],
-   "journal": "Animals",
-   "url": "https://doi.org/10.3390/ani16233844",
-   "date": "2026-12-02",
-   "first_seen": "2026-12-02",
-   "score": 0.0,
-   "matched": [],
-   "abstract_zh": "驢子經常掩飾疼痛的跡象，且個體行為特徵可能會影響其疼痛的表現。儘管已開發出針對驢子的疼痛評估工具，但行為特質與疼痛表現之間的關係仍所知有限。本先導性研究探討了由飼養員評估的行為特質與20隻標準驢之疼痛相關指標間的關聯。熟悉驢子的照顧者填寫了行為問卷，受過訓練的觀察員則使用12個評估項目，從標準化圖像和影片中評估與疼痛相關的行為。本研究檢視了行為特質與各項疼痛指標之間的關聯，並利用冗餘分析（redundancy analysis）探討多變量關係。研究識別出低分特質（在操作型定義上稱為內向型）與特定疼痛指標之間具有顯著關聯（p < 0.001），這些指標包括耳朵向後傾斜、眼眶收緊以及面部輪廓平坦化。冗餘分析顯示，行為特質變數占疼痛相關行為變數變異數的8.2%，而疼痛相關變數則占行為特質變數變異數的3.4%。這些結果顯示出適度的多變量關聯。然而，樣本數較小、行為特質類別分佈不均，以及問卷缺乏獨立驗證，限制了解釋性。因此，這些發現應被視為先導性的，並為未來在更大且更多樣化的族群中進一步研究和驗證所提出的行為評分方法提供了初步基礎。"
+   "abstract_zh": "本研究旨在改編乘騎馬匹衝突行為的行為譜（ethogram），並描述其在大獎賽（Grand Prix）馬場馬術中的發生情形。本回溯性觀察研究分析了來自6場國際賽事、89組人馬組合的105場測驗。評估工作由單一觀察員使用高畫質商業影像進行。研究採用以先前發表之工具為基礎並納入可能與壓力、困惑及／或疼痛相關之額外指標的加權行為譜，以記錄整場測驗中的衝突行為。行為次數根據其與不適感的潛在關聯性進行加權，並加總以獲得總分。各賽事與人馬組合的分數有所不同（中位數：213分）。儘管某些人馬組合之間出現高達127分的差異，但各賽事的分數並未達統計學上的顯著差異（$p = 0.930$）。重複性為中等（$\\text{ICC} = 0.508$），組合內變異具有異質性（中位數變異係數 $\\text{CV}$：6.1%；範圍：1.1–44.6%）。這些初步研究結果記錄了大獎賽馬場馬術中衝突行為的發生情形，並支持進一步探討其與馬匹福利之關係的研究。"
   },
   {
    "doi": "10.3390/ani16233870",
@@ -20261,24 +20261,6 @@
    "abstract_zh": ""
   },
   {
-   "doi": "10.3390/ani16233863",
-   "title": "Effects of Human Stress on Horse Behavior and Interaction Quality: A Preliminary Study",
-   "abstract": "Human emotional state may be associated with changes in human–horse interactions, but the physiological and behavioral pathways remain uncertain. This preliminary crossover study involved seven adults and seven horses. Participants viewed stressful and relaxing videos on separate days before completing standardized horse-related activities. Human electroencephalography (EEG), heart rate variability (HRV), and salivary cortisol were assessed alongside interaction scores and horse behavior. Within-condition temporal changes in EEG and HRV were analyzed using repeated-measures analysis of variance with Greenhouse–Geisser correction; post hoc comparisons were interpreted only following a significant time effect and were Holm-adjusted. A beta time effect was identified in the stressful video condition, but no eligible EEG post hoc comparison was significant. Low frequency power increased and high-frequency power decreased after the stressful video, followed by changes in the opposite direction after the activities (adjusted p = 0.024 for each comparison). Lower Human–Animal Interaction Scale scores, higher post-video human cortisol, and less frequent lip-licking were identified in domain-adjusted paired t analyses, but were not confirmed by adjusted exact sign-flip sensitivity analyses. Pushing frequency, horse cortisol, and recorded task times did not differ significantly after adjustment. The results suggest possible changes in interaction patterns and human physiological measures, but do not establish increased equine stress or a stress-reducing effect of horse-related activities in humans.",
-   "authors": [
-    "Yeonju Choi",
-    "Youngwook Jung",
-    "Carissa L. Wickens",
-    "Minjung Yoon"
-   ],
-   "journal": "Animals",
-   "url": "https://doi.org/10.3390/ani16233863",
-   "date": "2026-12-03",
-   "first_seen": "2026-12-03",
-   "score": 0.0,
-   "matched": [],
-   "abstract_zh": ""
-  },
-  {
    "doi": "10.3390/ani16233855",
    "title": "River Impoundment Is Associated with Biotic Differentiation and Multidimensional Biodiversity Changes in Headwater Macroinvertebrate Communities",
    "abstract": "River regulation can reshape freshwater biodiversity in ways that extend beyond changes in local taxonomic richness, yet the relationships among different dimensions of biodiversity responses remain poorly understood. We investigated benthic macroinvertebrate assemblages across 30 dam-impacted headwater reaches in the Lianjiang River basin and 30 free-flowing reference reaches in the neighboring Hengjiang River basin, both within the Xin’anjiang River system. We quantified changes in local diversity, among-community differentiation, and relative compositional differentiation using log-response ratios, and examined their relationships with environmental gradients through regression analyses and piecewise structural equation modeling (SEM). Compared with reference reaches, dam-impacted reaches exhibited lower mean taxon richness (9.1 vs. 19.4 taxa), greater among-community Bray–Curtis dissimilarity (0.910 vs. 0.824), and increased relative compositional differentiation. Greater local richness loss was associated with stronger community differentiation (R2 = 0.362, p &lt; 0.001), whereas no significant linear association was detected between local diversity change and relative compositional differentiation (R2 = 0.002, p = 0.807). The SEM revealed a strong association between hydromorphological and substrate gradients (β = −0.590, p &lt; 0.001), while water-chemistry PC1 was associated with local diversity change (β = 0.367, p = 0.046) and relative compositional differentiation (β = 0.384, p = 0.036). Jackknife analysis supported the robustness of the hydromorphology–substrate and diversity–differentiation relationships, whereas the water-chemistry associations did not retain statistical significance. Although basin-level differences may have contributed to the observed patterns, these findings highlight that local biodiversity loss can coexist with increased spatial community differentiation. Integrating local richness and complementary compositional metrics therefore provides a more comprehensive understanding of biodiversity variation in impounded headwater streams.",
@@ -20291,6 +20273,24 @@
    ],
    "journal": "Animals",
    "url": "https://doi.org/10.3390/ani16233855",
+   "date": "2026-12-03",
+   "first_seen": "2026-12-03",
+   "score": 0.0,
+   "matched": [],
+   "abstract_zh": ""
+  },
+  {
+   "doi": "10.3390/ani16233863",
+   "title": "Effects of Human Stress on Horse Behavior and Interaction Quality: A Preliminary Study",
+   "abstract": "Human emotional state may be associated with changes in human–horse interactions, but the physiological and behavioral pathways remain uncertain. This preliminary crossover study involved seven adults and seven horses. Participants viewed stressful and relaxing videos on separate days before completing standardized horse-related activities. Human electroencephalography (EEG), heart rate variability (HRV), and salivary cortisol were assessed alongside interaction scores and horse behavior. Within-condition temporal changes in EEG and HRV were analyzed using repeated-measures analysis of variance with Greenhouse–Geisser correction; post hoc comparisons were interpreted only following a significant time effect and were Holm-adjusted. A beta time effect was identified in the stressful video condition, but no eligible EEG post hoc comparison was significant. Low frequency power increased and high-frequency power decreased after the stressful video, followed by changes in the opposite direction after the activities (adjusted p = 0.024 for each comparison). Lower Human–Animal Interaction Scale scores, higher post-video human cortisol, and less frequent lip-licking were identified in domain-adjusted paired t analyses, but were not confirmed by adjusted exact sign-flip sensitivity analyses. Pushing frequency, horse cortisol, and recorded task times did not differ significantly after adjustment. The results suggest possible changes in interaction patterns and human physiological measures, but do not establish increased equine stress or a stress-reducing effect of horse-related activities in humans.",
+   "authors": [
+    "Yeonju Choi",
+    "Youngwook Jung",
+    "Carissa L. Wickens",
+    "Minjung Yoon"
+   ],
+   "journal": "Animals",
+   "url": "https://doi.org/10.3390/ani16233863",
    "date": "2026-12-03",
    "first_seen": "2026-12-03",
    "score": 0.0,
@@ -20352,23 +20352,6 @@
    "abstract_zh": ""
   },
   {
-   "doi": "10.3390/ani16233872",
-   "title": "Home Range Dynamics and Spatial Stabilization of Reintroduced Cheetahs (Acinonyx jubatus) in Maputo National Park",
-   "abstract": "Information on home-range (HR) stabilization following cheetah reintroductions in Mozambique remains limited. We assessed HR size and stabilization in four reintroduced, GPS-collared cheetahs (Acinonyx jubatus) (n = 4) in Maputo National Park. GPS data collected from October 2021 to June 2022 were analyzed using 95% kernel density estimation. Stabilization was defined as a ≤5% relative change between consecutive HR estimates. HR estimates ranged from 64 km2 for M3 in the dry season to 897 km2 for F1 in the wet season. F1’s HR increased from 97 km2 in the dry season to 897 km2 in the wet season. Stabilization occurred after 20 and 80 locations for F1 in the dry and wet seasons, respectively, and after 1462 and 131 locations for M1 and M2, respectively. M3 did not reach the criterion. HR comparisons showed individual-and season-specific differences. Despite sharing a source reserve, M1 and M2 showed contrasting stabilization trajectories, indicating that provenance alone cannot explain individual variation. Age may also have contributed. Statistical stabilization reflects consistency between successive estimates, not necessarily behavioural settlement, adaptation, or reintroduction success. Combining HR estimation with stabilization analysis can inform post-release monitoring. Larger, balanced samples and independent behavioural and ecological data are needed to clarify HR development.",
-   "authors": [
-    "Rixio Félix Vilanculos",
-    "Cornélio Pedro Ntumi",
-    "Valério António Macandza"
-   ],
-   "journal": "Animals",
-   "url": "https://doi.org/10.3390/ani16233872",
-   "date": "2026-12-04",
-   "first_seen": "2026-12-05",
-   "score": 0.0,
-   "matched": [],
-   "abstract_zh": ""
-  },
-  {
    "doi": "10.3390/ani16233873",
    "title": "Canine American Trypanosomiasis in Mexico: A Scoping Review of Epidemiological Distribution and Clinical Evidence",
    "abstract": "Canine infection with Trypanosoma cruzi, the causative agent of American trypanosomiasis (AT), has been documented in multiple regions of Mexico. Dogs may contribute to domestic and peridomestic transmission and may serve as indicators of T. cruzi exposure in human communities. The objective of this review was to summarize the published evidence on the epidemiological distribution, diagnostic approaches, and clinical manifestations of canine T. cruzi infection in Mexico, and to identify important gaps in surveillance and research. For this, a scoping review of published studies concerning canine AT in Mexico was conducted with defined inclusion criteria. Reported estimates identify uneven distribution of canine T. cruzi infection geographically and heterogeneity in diagnostic and sampling methodology. The apparent concentration of reports in southern and central Mexico should not be interpreted as evidence that transmission is absent or substantially lower in regions with limited canine surveillance. Standardized diagnostic approaches, coordinated canine, human, vector, and environmental surveillance, and further molecular and clinical studies are needed to clarify the epidemiology and clinical significance of canine AT in Mexico.",
@@ -20399,6 +20382,23 @@
    ],
    "journal": "Animals",
    "url": "https://doi.org/10.3390/ani16233875",
+   "date": "2026-12-04",
+   "first_seen": "2026-12-05",
+   "score": 0.0,
+   "matched": [],
+   "abstract_zh": ""
+  },
+  {
+   "doi": "10.3390/ani16233872",
+   "title": "Home Range Dynamics and Spatial Stabilization of Reintroduced Cheetahs (Acinonyx jubatus) in Maputo National Park",
+   "abstract": "Information on home-range (HR) stabilization following cheetah reintroductions in Mozambique remains limited. We assessed HR size and stabilization in four reintroduced, GPS-collared cheetahs (Acinonyx jubatus) (n = 4) in Maputo National Park. GPS data collected from October 2021 to June 2022 were analyzed using 95% kernel density estimation. Stabilization was defined as a ≤5% relative change between consecutive HR estimates. HR estimates ranged from 64 km2 for M3 in the dry season to 897 km2 for F1 in the wet season. F1’s HR increased from 97 km2 in the dry season to 897 km2 in the wet season. Stabilization occurred after 20 and 80 locations for F1 in the dry and wet seasons, respectively, and after 1462 and 131 locations for M1 and M2, respectively. M3 did not reach the criterion. HR comparisons showed individual-and season-specific differences. Despite sharing a source reserve, M1 and M2 showed contrasting stabilization trajectories, indicating that provenance alone cannot explain individual variation. Age may also have contributed. Statistical stabilization reflects consistency between successive estimates, not necessarily behavioural settlement, adaptation, or reintroduction success. Combining HR estimation with stabilization analysis can inform post-release monitoring. Larger, balanced samples and independent behavioural and ecological data are needed to clarify HR development.",
+   "authors": [
+    "Rixio Félix Vilanculos",
+    "Cornélio Pedro Ntumi",
+    "Valério António Macandza"
+   ],
+   "journal": "Animals",
+   "url": "https://doi.org/10.3390/ani16233872",
    "date": "2026-12-04",
    "first_seen": "2026-12-05",
    "score": 0.0,
