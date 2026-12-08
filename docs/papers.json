@@ -1,10 +1,10 @@
 {
- "updated": "2026-12-07T03:15:55+00:00",
+ "updated": "2026-12-08T07:45:55+00:00",
  "papers": [
   {
    "doi": "10.1186/s12711-026-01108-y",
    "title": "Selecting feeding behavior would enhance feed efficiency in slow-growing free-range broiler",
-   "abstract": "Background In the free-range poultry industry, commercial birds have access to outdoor environments where climatic conditions are variable and uncontrolled. However, breeding animals must be selected under confined and controlled conditions for sanitary reasons. These environmental differences can reduce selection efficiency due to genotype-by-environment (G×E) interactions, particularly affecting feed efficiency—a key trait for sustainability that impacts both economic performance and environmental footprint. Therefore, selection based solely on performance in confined conditions may not be optimal for free-range systems. To enhance sustainability in such systems, it is important to identify indoor traits genetically correlated with outdoor feed conversion ratios. This study investigates the potential for integrating feeding behavior traits into selection schemes for slow-growing broiler chickens raised outdoors during summer. Results We analyzed various feeding behaviors expressed indoors, including the number of meals, the timing and distribution of intake, and their variability both within and across days, as well as the correlation between these feeding behaviors and temperature. Many traits exhibited moderate to high heritability and were genetically correlated with outdoor feed conversion ratios. However, the correlations between traits were not always favorable: some behavioral traits were positively correlated with feed conversion ratio but they were negatively correlated with each other. To address these interactions, we summarized the G matrix of genetic variances and covariances among traits by its first two eigen vectors, g max and g 2 , accounting for 74% of the genetic variance in feeding behaviors. The g max axis included meal frequency, day-to-day variation in early-day intake, and meal number, while g 2 axis was mainly correlated with traits related to early-day feeding behaviors and their variation. Selection on the gmax axis could enhance feed efficiency and meat quality without compromising carcass yield, unlike selection on g 2 , which would improve feed efficiency at the expense of meat quality and carcass composition. Conclusions These findings suggest that incorporating feeding behavior traits, particularly those aligned with gmax, into indoor selection schemes could contribute to enhancing feed efficiency in outdoor environments.",
+   "abstract": "Background In the free-range poultry industry, commercial birds have access to outdoor environments where climatic conditions are variable and uncontrolled. However, breeding animals must be selected under confined and controlled conditions for sanitary reasons. These environmental differences can reduce selection efficiency due to genotype-by-environment (G×E) interactions, particularly affecting feed efficiency—a key trait for sustainability that impacts both economic performance and environmental footprint. Therefore, selection based solely on performance in confined conditions may not be optimal for free-range systems. To enhance sustainability in such systems, it is important to identify indoor traits genetically correlated with outdoor feed conversion ratios. This study investigates the potential for integrating feeding behavior traits into selection schemes for slow-growing broiler chickens raised outdoors during summer. Results We analyzed various feeding behaviors expressed indoors, including the number of meals, the timing and distribution of intake, and their variability both within and across days, as well as the correlation between these feeding behaviors and temperature. Many traits exhibited moderate to high heritability and were genetically correlated with outdoor feed conversion ratios. However, the correlations between traits were not always favorable: some behavioral traits were positively correlated with feed conversion ratio but they were negatively correlated with each other. To address these interactions, we summarized the G matrix of genetic variances and covariances among traits by its first two eigen vectors, g max and g 2 , accounting for 74% of the genetic variance in feeding behaviors. The g max axis included meal frequency, day-to-day variation in early-day intake, and meal number, while g 2 axis was mainly correlated with traits related to early-day feeding behaviors and their variation. Selection on the g max axis could enhance feed efficiency and meat quality without compromising carcass yield, unlike selection on g 2 , which would improve feed efficiency at the expense of meat quality and carcass composition. Conclusions These findings suggest that incorporating feeding behavior traits, particularly those aligned with g max , into indoor selection schemes could contribute to enhancing feed efficiency in outdoor environments.",
    "authors": [
     "Salomé Chaumont",
     "Sandrine V. Mignon",
@@ -3119,6 +3119,32 @@
    "abstract_zh": ""
   },
   {
+   "doi": "10.3390/ani16233902",
+   "title": "Mitochondrial Haplogroup C, Rare in Sheep Breeds Native to the Balkans, Occurs at a Relatively High Frequency in the Lipe Sheep from Central Serbia",
+   "abstract": "Autochthonous Pramenka-type sheep breeds from the Balkans are vital for rural food security and possess valuable traits for breeding. Understanding their origin and genetic structure is essential for preserving this cultural and intangible heritage. We investigate matrilineal landscape in Lipe sheep, a Pramenka-type breed from central Serbia, by analyzing mitochondrial diversity in Cyt-B, control region, tRNA-Phe and partial 12s rRNA in 62 unrelated females. Lipe sheep harbors relatively high levels of genetic diversity at the population level (Hd = 0.947 ± 0.017; π = 0.01217 ± 0.00084) as well as at the flock level. It harbors not only HA and HB haplogroups in proportions typical for European sheep breeds, but also HC, which is even more abundant than HA (20.1% vs. 16.1%). Although multiple origins of HC haplotypes in sheep breeds native to the Balkans are possible, we hypothesize that their occurrence in the Lipe sheep may be due to the admixture of local stock (rams) with sheep (ewes, potential HC carriers) introduced into the Balkans by Celtic conquerors via the Pannonian Plain ca. 2.4 thousand years ago. Historic environmentally conditioned geographic isolation and lack of crossbreeding with other exotic/local breeds may have prevented further regional expansion of the Lipe sheep HC haplotypes. We set foundation for Lipe sheep conservation which will be improved by further studies that integrate high-resolution data from multiple genomic sources.",
+   "authors": [
+    "Sara Kovačević",
+    "András Gáspárdy",
+    "Jelena M. Aleksić",
+    "Vladimir Dimitrijević",
+    "Bogdan Cekić",
+    "Radoš Knežević",
+    "Zsolt Becskei"
+   ],
+   "journal": "Animals",
+   "url": "https://doi.org/10.3390/ani16233902",
+   "date": "2026-12-07",
+   "first_seen": "2026-12-08",
+   "score": 17.0,
+   "matched": [
+    "sheep",
+    "crossbreeding",
+    "genetic diversity",
+    "breeding"
+   ],
+   "abstract_zh": ""
+  },
+  {
    "doi": "10.1080/00439339.2026.2734924",
    "title": "Gene editing technologies in poultry: advances, applications, and future prospects",
    "abstract": "SUMMARYThe chicken is an important model organism for research and a major global source of animal protein (eggs and meat). Recently developed genome-editing technologies have allowed the production of genetically engineered animals for agriculture and food production. Genome editing in chicken is a promising approach to enhance growth, disease resistance, productivity, and welfare traits. In this review, we explore the recent progress of gene-editing technologies in poultry production, such as CRISPR/Cas9 and base editing. Genome editing in poultry has been applied to improve traits, analyse gene function and boost resistance to disease. While significant progress has been made, there are still bottlenecks in the scaling up and regulatory approval of gene-edited poultry. This review highlights the latest developments in genome editing technologies and discusses ethical, regulatory and biosafety issues, such as animal welfare, food safety and environmental risks.",
@@ -4698,6 +4724,35 @@
    "abstract_zh": ""
   },
   {
+   "doi": "10.3390/ani16233891",
+   "title": "Genome-Wide Association and Selection Signal Analysis of Black and Non-Black Coat Colors in Tianfu White Pigs",
+   "abstract": "Uniform white coat color is a breeding objective in Tianfu White pigs. Identifying regions associated with coat color segregation may inform selection. We performed multi-model genome-wide association studies (GWAS) of black versus non-black coat color in an exploratory 291-pig multi-breed cohort and a 72-pig Tianfu White breeding cohort. Candidate genes were prioritized using regional annotation, allele frequencies, QTL comparisons, and differentiation scans between black and white pigs. After quality control, 25,905,201 and 22,583,616 autosomal SNPs remained in the two cohorts, respectively. Mean VCF DP was 14.34 and 6.48, respectively; the 72-pig cohort had a mean BAM depth of 6.67 × and 97.97% genome coverage. In the exploratory cohort, FarmCPU and GEMMA identified 21 and 68 significant SNPs, respectively, with both methods showing their strongest signal at SSC8:42,108,327. In the 72-pig breeding cohort, the methods identified 7 and 4 significant SNPs, respectively. The strongest FarmCPU signal (SSC8:37,679,358) was located within CORIN, whereas a significant GEMMA-associated SNP (SSC8:41,466,980) was located within KIT. The ALT alleles at these sites were more frequent in black than white pigs in both cohorts. These results nominate CORIN as a candidate gene and prioritize the KIT region for further validation; the causal variants underlying these signals remain to be established, and the 291-pig cohort provides exploratory rather than independent validation evidence.",
+   "authors": [
+    "Junxiang Mao",
+    "Yiting Yang",
+    "Taizeng Zhou",
+    "Songquan Guan",
+    "Jinkai Tu",
+    "Suxian Zhang",
+    "Linyuan Shen",
+    "Kangping Zhu",
+    "Yi Luo",
+    "Mailin Gan",
+    "Li Zhu"
+   ],
+   "journal": "Animals",
+   "url": "https://doi.org/10.3390/ani16233891",
+   "date": "2026-12-07",
+   "first_seen": "2026-12-08",
+   "score": 13.0,
+   "matched": [
+    "pig",
+    "gwas",
+    "breeding"
+   ],
+   "abstract_zh": ""
+  },
+  {
    "doi": "10.1080/00439339.2026.2731346",
    "title": "Opportunities for creating a circular economy in the Australian poultry industry",
    "abstract": "SUMMARYApproximately one third of the world’s food production is ultimately wasted. Current estimates suggest that the amount of land used to grow food that is wasted is greater than twice the landmass of Australia, and Australia itself wastes a landmass larger than the state of Victoria. With over 2 billion people suffering from food insecurity, an estimated world population of 9.7 billion by 2050, and ongoing detrimental environmental damage caused by industrialisation, there is ever increasing motivation to develop new and effective strategies to maximise efficiency in utilising the world’s available natural resources. In order to begin planning, an understanding of the present is required. Over the last 25 years, the idea of recycling food waste as animal feed on an industrial scale has become a focus for many researchers and agricultural industries. In particular, the poultry industry is well situated to take advantage, as it is an industry that already uses by-products and is intensive in nature and often integrated. A literature review was conducted to compare existing studies on the amount and value of wasted food and resources, the nutritional composition of various streams of food waste, and its potential application as poultry feed. This review explored global studies, ultimately focusing on an Australian context; a country in which poultry is the highest consumed protein source per capita. Many causes of food waste were identified, as well as several emerging strategies to combat this. While nutritional variability is a commonly noted issue, the consensus among researchers is that, depending on the source, food waste could feasibly be used to substitute conventional ingredients such as corn and soybean meal in poultry diets without production loss, with likely economic advantages.",
@@ -5627,6 +5682,35 @@
    "matched": [
     "livestock",
     "methane"
+   ],
+   "abstract_zh": ""
+  },
+  {
+   "doi": "10.3390/ani16233903",
+   "title": "Effects of Fish Meal Replacement with a Mixture of Corn Protein Concentrate and Poultry By-Product Meal on Growth Performance, Physiological Responses, and Economic Efficiency in Juvenile Black Rockfish (Sebastes schlegelii)",
+   "abstract": "This study evaluated the effects of replacing fish meal (FM) with a mixture of corn protein concentrate (CPC) and poultry by-product meal (PBM), designated as MCP (1:2 ratio), on growth performance, physiological responses, and economic efficiency in juvenile black rockfish (Sebastes schlegelii). A total of 1440 fish [initial body weight, 6.0 ± 0.01 g (mean ± SE)] were randomly distributed among 24 tanks (60 fish per tank; three replicate tanks per treatment) and fed eight isonitrogenous and isolipidic diets with graded FM replacement levels (0–70%) for eight weeks. Final body weight, weight gain (WG), specific growth rate, feed consumption, and condition factor did not differ significantly between the control (MCP0) and MCP10–MCP40 groups but were significantly lower in MCP50–MCP70 (p &lt; 0.05). Although treatment-wise comparisons showed no significant growth differences from MCP0 through MCP40, WG-based broken-line regression estimated a breakpoint at 34.51% FM replacement. Feed efficiency, protein efficiency ratio, intestinal trypsin activity, whole-body isoleucine, lysine, and methionine contents, and plasma superoxide dismutase and catalase activities decreased linearly with increasing MCP replacement levels. Serum lysozyme activity and plasma immunoglobulin M, interleukin-1, and myeloperoxidase concentrations also declined linearly, with significant changes occurring at replacement levels below those affecting growth performance. Diet price decreased from 3.06 to 2.54 USD/kg, while both the economic conversion ratio and economic profit index (EPI) exhibited significant negative linear trends. EPI was significantly lower than the control only in MCP70. Although FM replacement with MCP at levels of up to 40% did not significantly reduce growth performance or EPI, a replacement level of ≤20% may be more appropriate when immune and antioxidant responses are also considered.",
+   "authors": [
+    "Tae Hoon Lee",
+    "Hwa Yong Oh",
+    "Da Ye Kang",
+    "Young Wook Kim",
+    "Do Hyun Kwon",
+    "Bo Seong Gu",
+    "Dona Thilini Udarika Samaraweera",
+    "Dong Yeop Jeong",
+    "Hae Sol Lee",
+    "Junhyuk Seo",
+    "Hae Seung Jeong",
+    "Hee Sung Kim"
+   ],
+   "journal": "Animals",
+   "url": "https://doi.org/10.3390/ani16233903",
+   "date": "2026-12-07",
+   "first_seen": "2026-12-08",
+   "score": 11.0,
+   "matched": [
+    "feed efficiency",
+    "poultry"
    ],
    "abstract_zh": ""
   },
@@ -6673,31 +6757,6 @@
    "abstract_zh": "細菌汙染與精液尿症是導致冷藏公馬精液劑量中精子壽命縮短的常見原因。微流體精子篩選技術可透過去除汙染物、精漿與低品質精子亞群來改善精子品質。本研究包含三個互補的實驗。實驗一評估了微流體篩選對經由或未經由陰莖清洗所採集之射出精液中細菌負荷量與精子運動能力之影響。十六匹純種埃及阿拉伯公馬被隨機分配至清洗組或未清洗組。精液使用 3000 µL 馬科專用微流體裝置進行處理，並與未處理之對照組進行比較。實驗二透過在十匹公馬之稀釋射出精液中添加新鮮尿液（9.1% 至 33%），評估尿液汙染之影響，並在長達 12 小時的特定時間間隔內測量運動能力。實驗三測試微流體處理是否能在汙染後 30 分鐘內應用時，減輕尿液引起的損傷；使用 16 份射出精液進行三種處理：對照組（已稀釋）、尿液組（33% 尿液）及篩選組（33% 尿液 + 微流體處理）。微流體篩選改善了總運動能力與前進運動能力，並降低了細菌負荷量。尿液汙染導致精子運動能力迅速喪失（尤其在 33% 濃度下），而微流體篩選則將運動能力恢復至與未汙染對照組相當的數值，可維持長達 6 小時的保存時間。微流體精子篩選能有效改善因細菌汙染或精液尿症而受損之精液品質，並延長樣本壽命。"
   },
   {
-   "doi": "10.3390/ani16233864",
-   "title": "Antimicrobial-Resistant Bacteria and Resistance Genes in Livestock Drinking Water: A Systematic Review and Meta-Analysis",
-   "abstract": "Antimicrobial resistance (AMR) is a major One Health concern, and livestock drinking water systems may harbor resistant bacteria and resistance genes at the interface between animals and farm environments. This systematic review and meta-analysis synthesized evidence on phenotypic resistance and antimicrobial resistance genes (ARGs) in drinking water from poultry, cattle and swine farms. Scopus, Web of Science, MEDLINE via PubMed, and AGRICOLA via EBSCOhost were searched; only studies at low or moderate risk of bias were eligible for quantitative synthesis. Of 3994 records screened, 70 studies were included, and 69 remained eligible for quantitative synthesis. Across bacterial taxa, pooled phenotypic resistance was 77.8% (95% CI: 17.4–98.3%) for cefalexin and 77.1% (95% CI: 32.0–96.0%) for sulfisoxazole; in Escherichia coli, pooled ampicillin resistance was 85.6% (64.3–95.2%). The pooled multidrug-resistance proportion was 67.9% (51.9–80.6%). Molecular investigation of ARGs or resistance determinants was confirmed in 35 studies, with blaSHV, blaCTX-M, and blaTEM reported in E. coli, and tet(A) reported in Klebsiella spp. Under the primary all-isolate estimand, no bacterium–gene combination had comparable quantitative data from at least three independent studies; therefore, no gene-specific prevalence meta-analysis was performed. Livestock drinking water should be considered in AMR surveillance, while standardized methods and reporting are needed.",
-   "authors": [
-    "Giorgia Carollo",
-    "Ronald Vougat Ngom",
-    "Zehra Irshad",
-    "Alessandra Piccirillo",
-    "Andrea Laconi"
-   ],
-   "journal": "Animals",
-   "url": "https://doi.org/10.3390/ani16233864",
-   "date": "2026-12-03",
-   "first_seen": "2026-12-03",
-   "score": 10.0,
-   "matched": [
-    "swine",
-    "cattle",
-    "antimicrobial resistance",
-    "poultry",
-    "livestock"
-   ],
-   "abstract_zh": ""
-  },
-  {
    "doi": "10.3390/ani16233854",
    "title": "Rhoifolin Attenuates LPS-Induced Inflammatory Activation and Modulates Polarization-Associated Phenotypes in Chicken HD11 Macrophages",
    "abstract": "Rhoifolin (RH), a major flavonoid constituent of Turpiniae Folium extract, may contribute to its reported protective effects in lipopolysaccharide (LPS)-challenged broilers. This study investigated the effects of RH on inflammatory activation and polarization-associated phenotypes in chicken HD11 macrophages. Cell viability was first assessed following treatment with RH at different concentrations. Cells were then assigned to six groups: control, LPS (100 ng/mL), RH (20 μg/mL), RH + LPS, pyrrolidine dithiocarbamate (PDTC; 1 μM) + LPS, and PDTC + RH + LPS. Cells were pretreated with PDTC for 2 h, incubated with RH for 22 h, and exposed to LPS during the final 6 h. RH concentrations up to 20 μg/mL did not significantly affect cell viability, whereas concentrations of 50 μg/mL or higher significantly reduced viability compared with the control (p &lt; 0.05). LPS significantly increased nitric oxide (NO), interleukin (IL)-6, IL-1β, and tumor necrosis factor-α (TNF-α), and decreased interferon-β (IFN-β) and IL-10 compared with the control (p &lt; 0.05). RH pretreatment significantly attenuated these LPS-induced changes (p &lt; 0.05). RH also significantly reduced the expression of Toll-like receptor 4 (TLR4), myeloid differentiation primary response 88 (MyD88), and phosphorylated nuclear factor kappa B (NF-κB) p65 (p-p65), and reduced LPS-induced nuclear accumulation of p65 (p &lt; 0.05). In addition, RH significantly decreased the M1-associated markers cluster of differentiation 86 (CD86) and inducible nitric oxide synthase (iNOS), while increasing the M2-associated markers cluster of differentiation 206 (CD206) and cluster of differentiation 163 (CD163), compared with the LPS group (p &lt; 0.05). PDTC produced broadly similar effects, and combined PDTC and RH pretreatment further altered selected inflammatory and polarization-associated endpoints compared with either treatment alone (p &lt; 0.05). Total p65 and cytoplasmic p65 levels did not differ significantly among groups (p &gt; 0.05). Molecular docking and molecular dynamics simulations suggested a potential interaction between RH and a p65-containing NF-κB/inhibitor of nuclear factor kappa B α (IκBα) assembly. These findings indicate that RH attenuates LPS-induced inflammatory activation and modulates polarization-associated phenotypes in chicken HD11 macrophages, accompanied by changes in TLR4/NF-κB signaling.",
@@ -6722,6 +6781,31 @@
    "matched": [
     "chicken",
     "broiler"
+   ],
+   "abstract_zh": ""
+  },
+  {
+   "doi": "10.3390/ani16233864",
+   "title": "Antimicrobial-Resistant Bacteria and Resistance Genes in Livestock Drinking Water: A Systematic Review and Meta-Analysis",
+   "abstract": "Antimicrobial resistance (AMR) is a major One Health concern, and livestock drinking water systems may harbor resistant bacteria and resistance genes at the interface between animals and farm environments. This systematic review and meta-analysis synthesized evidence on phenotypic resistance and antimicrobial resistance genes (ARGs) in drinking water from poultry, cattle and swine farms. Scopus, Web of Science, MEDLINE via PubMed, and AGRICOLA via EBSCOhost were searched; only studies at low or moderate risk of bias were eligible for quantitative synthesis. Of 3994 records screened, 70 studies were included, and 69 remained eligible for quantitative synthesis. Across bacterial taxa, pooled phenotypic resistance was 77.8% (95% CI: 17.4–98.3%) for cefalexin and 77.1% (95% CI: 32.0–96.0%) for sulfisoxazole; in Escherichia coli, pooled ampicillin resistance was 85.6% (64.3–95.2%). The pooled multidrug-resistance proportion was 67.9% (51.9–80.6%). Molecular investigation of ARGs or resistance determinants was confirmed in 35 studies, with blaSHV, blaCTX-M, and blaTEM reported in E. coli, and tet(A) reported in Klebsiella spp. Under the primary all-isolate estimand, no bacterium–gene combination had comparable quantitative data from at least three independent studies; therefore, no gene-specific prevalence meta-analysis was performed. Livestock drinking water should be considered in AMR surveillance, while standardized methods and reporting are needed.",
+   "authors": [
+    "Giorgia Carollo",
+    "Ronald Vougat Ngom",
+    "Zehra Irshad",
+    "Alessandra Piccirillo",
+    "Andrea Laconi"
+   ],
+   "journal": "Animals",
+   "url": "https://doi.org/10.3390/ani16233864",
+   "date": "2026-12-03",
+   "first_seen": "2026-12-03",
+   "score": 10.0,
+   "matched": [
+    "swine",
+    "cattle",
+    "antimicrobial resistance",
+    "poultry",
+    "livestock"
    ],
    "abstract_zh": ""
   },
@@ -6770,6 +6854,31 @@
     "amino acid",
     "microrna",
     "omics"
+   ],
+   "abstract_zh": ""
+  },
+  {
+   "doi": "10.3390/ani16233895",
+   "title": "Advances in the Nutritional and Non-Coding RNA-Mediated Regulation of Unsaturated Fatty Acid Composition in Livestock",
+   "abstract": "The fatty acid composition of meat, milk, and eggs affects their nutritional value and is influenced by both dietary and genetic factors. The contribution of these factors varies among livestock species, partly because ruminants and monogastric animals differ in how they digest and metabolize dietary fats. This review examines the metabolic pathways involved in unsaturated fatty acid synthesis and deposition, along with the effects of dietary interventions and genetic regulation. Particular attention is given to non-coding RNAs, including microRNAs, long non-coding RNAs, and circular RNAs, which have been implicated in the regulation of genes involved in fatty acid metabolism. The review also considers genomic prediction of fatty acid traits and their genetic relationships with economically important production traits. Although studies of non-coding RNAs have provided insights into the regulation of fatty acid metabolism, it remains unclear whether this information can improve genomic prediction. Further research in livestock populations is needed to determine its potential value for genetic improvement.",
+   "authors": [
+    "Haopeng Wang",
+    "Ruirui Zhu",
+    "Hao Tian",
+    "Yun Ma",
+    "Yulian Xi",
+    "Fen Li",
+    "Jieping Huang"
+   ],
+   "journal": "Animals",
+   "url": "https://doi.org/10.3390/ani16233895",
+   "date": "2026-12-07",
+   "first_seen": "2026-12-08",
+   "score": 10.0,
+   "matched": [
+    "nutrition",
+    "livestock",
+    "microrna"
    ],
    "abstract_zh": ""
   },
@@ -8292,6 +8401,31 @@
    "abstract_zh": ""
   },
   {
+   "doi": "10.3390/ani16233908",
+   "title": "Effects of Dietary Glutamate-to-Serine Ratios on Serum Antioxidant Indices and Colonic Microbial and Metabolite Profiles in Finishing Pigs",
+   "abstract": "This study investigated the effects of dietary glutamate-to-serine (Glu:Ser) ratios on carcass traits, serum metabolic indices, intestinal gene expression, and colonic microbial and metabolite profiles. Thirty-two healthy crossbred barrows were randomly assigned to 4 dietary treatments with Glu:Ser ratios of 10:1, 5:1, 2.5:1, and 1:1, with 8 replicates per treatment. The trial lasted 68 d. Pigs fed the 10:1 diet had greater carcass weight than those fed the 2.5:1 and 1:1 diets (p &lt; 0.05). The 10:1 group had higher valine, isoleucine, leucine, phenylalanine, and tryptophan concentrations than all other groups, higher total antioxidant capacity than the 2.5:1 and 1:1 groups, and lower triglyceride and malondialdehyde concentrations than the 5:1 and 2.5:1 groups (p &lt; 0.05). Compared with the 2.5:1 and 1:1 diets, the 10:1 diet resulted in higher jejunal L-type amino acid transporter 1 (LAT1), broad neutral amino acid transporter 1 (B0AT1), peptide transporter 1 (PepT1), and 4F2 heavy chain (4F2hc) messenger RNA (mRNA) expression and higher ileal LAT1 and B0AT1 mRNA expression. The 1:1 diet resulted in higher jejunal alanine-serine-cysteine transporter 2 (ASCT2), sodium-coupled neutral amino acid transporter 2 (SNAT2), cationic amino acid transporter 1 (CAT1), and excitatory amino acid transporter 3 (EAAT3) mRNA expression than the 10:1 diet. Colonic microbiota analysis and metabolomics showed that dietary Glu:Ser ratios altered microbial community structure and metabolite profiles, with differential metabolites enriched in primary bile acid biosynthesis, cholesterol metabolism, linoleic acid metabolism, and oxidative phosphorylation. Correlation analysis showed associations between differential bacterial genera, key metabolites, and host metabolic traits. Overall, dietary Glu:Ser ratios affected serum biochemical and antioxidant-related indices, circulating amino acid profiles, intestinal gene expression, and colonic microbial and metabolite profiles under the experimental conditions tested.",
+   "authors": [
+    "Saipeng Han",
+    "Jin Deng",
+    "Xin Lin",
+    "Qi Deng",
+    "Riqian Luo",
+    "Qiuping Guo",
+    "Can Yang"
+   ],
+   "journal": "Animals",
+   "url": "https://doi.org/10.3390/ani16233908",
+   "date": "2026-12-07",
+   "first_seen": "2026-12-08",
+   "score": 8.0,
+   "matched": [
+    "amino acid",
+    "carcass",
+    "omics"
+   ],
+   "abstract_zh": ""
+  },
+  {
    "doi": "10.1080/00071668.2026.2721464",
    "title": "In silico evaluation of selected plant-based compounds as potent dual target inhibitors against highly pathogenic avian influenza H5N1 virus",
    "abstract": "1. Influenza viruses remain a serious global health issue due to their high morbidity and mortality rates. Among them, avian influenza H5N1 virus is highly pathogenic, causing up to 100% mortality in poultry. As the avian influenza H5N1 virus continues to mutate across different regions, understanding multiple viral proteins, particularly the mutated haemagglutinin (HA) and neuraminidase (NA), is crucial for effective control.2. In this study, dual-target inhibitors capable of neutralising both HA and NA were developed, and a comprehensive in silico analysis was performed on different variants collected over the past decade. Structural modelling revealed conserved domains in NA (A0A1I9QM14, China) and HA (A0A0A0V4U2, Bali), which were selected for ligand docking.3. Twenty active compounds, traditionally used as natural feed additives in broiler chicken diets, were screened using protein-ligand docking, ADME profiling, and molecular dynamics (MD) simulations. Quercetin and luteolin emerged as promising dual-target inhibitors, showing high binding affinity, drug-likeness, and favourable toxicity profiles. The binding free energy (ΔG = −8 ± 0.2 kcal/mol) from docking studies confirmed their inhibitory potential against avian influenza H5N1 virus HA and NA.4. The results demonstrated that virtual screening of natural compounds can effectively identify those effective against influenza virus surface proteins. This integrative computational-experimental strategy supported the development of novel plant-derived antiviral agents with potential applications for disease control.",
@@ -9732,6 +9866,52 @@
    "abstract_zh": ""
   },
   {
+   "doi": "10.1111/jbg.70091",
+   "title": "Multinomial Logistic Modelling of Breeder Catalogue Classification and Rank Dynamics in the Hispano‐Arabian Horse",
+   "abstract": "This study investigates the factors associated with breeders' catalogue ranking and dynamic category transitions in the Hispano‐Arabian (Há) horse breeding programme using 210,367 pedigree records and 712 catalogue observations published between 2016 and 2023. A set of seven bias‐reduced multinomial logistic regression models was implemented to capture both static classification (gender‐stratified and unified) and dynamic processes, including promotion pathways, transition states, recurrence patterns, persistence outcomes and category expansion. Across models, performing offspring and repeatability showed the most consistent associations with catalogue outcomes, being associated with promotion, persistence and recurrence and with a lower probability of exit. The particularly strong associations observed for performing offspring should, however, be interpreted in light of its overlap with progeny‐performance information incorporated into catalogue eligibility and should not be interpreted as evidence of an independent causal effect on catalogue advancement. In contrast, genetic merit (predicted breeding values) showed moderate but context‐dependent associations with catalogue outcomes, with comparatively stronger associations in specific transitions and classification contrasts. These findings suggest that genetic merit contributed to catalogue differentiation but did not consistently explain catalogue outcomes independently of empirical performance information. Morphological traits, especially gait‐related phenotypes and structural conformation, showed consistent secondary associations. The results further reveal strong heterogeneity in predictor effects across outcome categories, indicating distinct underlying processes. Competition‐related variables exhibited context‐dependent behaviour, reflecting both performance validation and environmental exposure. Predictive performance, assessed using approximate leave‐one‐out cross‐validation, varied across processes, with recurrence and transition models showing lower predictive loss than promotion pathways, which were characterized by greater structural complexity and data sparsity. By explicitly modelling category‐specific effects and dynamic transitions, this study establishes a framework extending static genetic evaluations and provides new insight into selection processes in equine breeding. The results suggest that genetic merit should be considered alongside empirical performance information when interpreting catalogue status and breeding success, particularly where performance‐related variables are closely connected to the information structure of the selection system.",
+   "authors": [
+    "Carmen Marín Navas",
+    "Juan Vicente Delgado Bermejo",
+    "Amy Katherine McLean",
+    "José Manuel León Jurado",
+    "Francisco Javier Navas González"
+   ],
+   "journal": "Journal of Animal Breeding and Genetics",
+   "url": "https://doi.org/10.1111/jbg.70091",
+   "date": "2026-12-07",
+   "first_seen": "2026-12-08",
+   "score": 6.0,
+   "matched": [
+    "breeding"
+   ],
+   "abstract_zh": ""
+  },
+  {
+   "doi": "10.3390/ani16233901",
+   "title": "Individual Assignment in Closed Chicken Conservation Flocks Using 30 Microsatellite Loci",
+   "abstract": "Microsatellite-based assignment may support population-record verification in chicken conservation programs. We evaluated 500 birds from 21 conserved closed populations using an established 30-locus panel, an allele-frequency likelihood baseline, and five supervised classifiers under stratified fivefold cross-validation. The baseline agreed with 498 recorded labels (99.6%); classifiers achieved 98.4–99.2%. With test folds fixed, reference birds were randomly selected from training folds within each population across 100 repetitions. Median accuracies were 97.6%, 98.8%, and 99.2% with 5, 10, and 15 references per population, respectively; 409, 467, and 489 birds, respectively, matched their recorded labels in all 100 repetitions. Across repeated allele-sharing-blocked allocations after the exclusion of Hoengseong Yakdak at a cutoff of 0.70, median accuracy among represented populations was 90.6% compared with 96.0% for matched-random medians. Across 21 shared stratified partitions, leading-method rankings varied; repeated baseline assignments disagreed with records for eight birds from the three genetically closest population pairs. Single-locus deletion preserved the leading assignment across all deletions for 99.0% of birds, but preserved the highest-scoring alternative for only 56.4%. These results support prioritizing population records for review, rather than independently confirming genetic origin. Independent validation across generations and flocks, incorporating pedigree information, is needed before routine application.",
+   "authors": [
+    "Huimang Song",
+    "Donghwa Jang",
+    "Incheol Cho",
+    "Jihye Kim",
+    "Seungchang Kim",
+    "Sunkyu Byun",
+    "Yeongcheol Cho",
+    "Seongsil Mun",
+    "Jinhyeon Yun"
+   ],
+   "journal": "Animals",
+   "url": "https://doi.org/10.3390/ani16233901",
+   "date": "2026-12-07",
+   "first_seen": "2026-12-08",
+   "score": 6.0,
+   "matched": [
+    "chicken"
+   ],
+   "abstract_zh": ""
+  },
+  {
    "doi": "10.1186/s40104-026-01494-9",
    "title": "Magnolol enhances yak oocyte maturation and blastocyst quality by improving lipid metabolism and redox homeostasis through a PPARγ-dependent mechanism",
    "abstract": "Background Reproductive efficiency in yaks is limited by the poor developmental competence of their oocytes during in vitro maturation (IVM). Magnolol (MAG), a natural polyphenolic compound with potent antioxidant activity, has been reported to regulate cellular metabolism and oxidative stress; however, its role in oocyte maturation and early embryonic development remains unclear. Therefore, this study investigated the effects and molecular mechanisms of MAG on yak oocyte maturation and developmental competence. Methods Yak cumulus–oocyte complexes were cultured in IVM medium supplemented with different concentrations of MAG (0, 0.5, 1, 5, and 10 μmol/L). Oocyte maturation, cumulus expansion, oxidative stress indicators, mitochondrial function, apoptosis, and lipid metabolism were evaluated using fluorescence staining, qPCR, and immunofluorescence analysis. Network pharmacology and molecular docking were used to predict potential targets of MAG, and the peroxisome proliferator-activated receptor gamma (PPARγ) antagonist GW9662 was applied to verify the regulatory mechanism occurring during IVM and subsequent embryo development. Results Based on the concentration-screening results, 1 μmol/L MAG was selected for subsequent mechanistic and embryo-development analyses. MAG supplementation significantly improved oocyte maturation and cumulus expansion, enhanced glutathione levels and mitochondrial membrane potential, and reduced reactive oxygen species accumulation and apoptosis. MAG also promoted lipid droplet accumulation and upregulated the expression of lipid metabolism–related genes, including PPARG , CD36 , FABP3 , and FABP4 . Network pharmacology identified PPARγ as a key target of MAG. Pharmacological inhibition of PPARγ with GW9662 markedly reversed MAG-induced improvements in lipid metabolism, antioxidant capacity, and oocyte developmental competence. Furthermore, MAG increased blastocyst formation rate, total cell number, and CDX2 expression while reducing the blastocyst apoptosis. Conclusion MAG improves yak oocyte quality and embryonic developmental competence by promoting lipid homeostasis, maintaining redox balance, and enhancing mitochondrial function. The beneficial effects of MAG are closely associated with the involvement of PPARγ signaling in the regulation of lipid homeostasis. These findings provide a potential strategy for improving the efficiency of yak assisted reproductive technologies.",
@@ -10852,6 +11032,54 @@
    "abstract_zh": ""
   },
   {
+   "doi": "10.3390/ani16233898",
+   "title": "Effects of In Ovo Injection of Small Peptide Chelated Manganese on Intestinal Manganese Deposition, Antioxidant Capacity, Inflammatory Response, and Cell Apoptosis in Chicks",
+   "abstract": "The experiment aimed to investigate the effects of in ovo injection of different doses of small peptide chelated manganese (SPCM) on intestinal manganese (Mn) deposition, antioxidant capacity, and the expression of genes associated with intestinal inflammatory responses, barrier function, and cell survival in chicks, so as to provide a basis for the application of SPCM in poultry embryonic nutrition. A total of 360 Hy-Line White hatching eggs of similar egg weight were randomly selected and randomly divided into 3 groups: a normal saline control group, an SPCM20 group (20 μg Mn/egg), and an SPCM40 group (40 μg Mn/egg), with 6 replicates per group and 20 eggs per replicate. In ovo injection was performed on day 17.5 of incubation. The results showed that in ovo injection of SPCM significantly increased the Mn content in the intestine of chicks, and the SPCM20 group significantly improved hatching weight (p &lt; 0.05). Compared with the control group, the SPCM20 group showed significantly increased T-SOD activity and H2O2 content, significantly decreased MDA content, and significantly upregulated gene expression of GPX1, Hsp90, MT4, and IL-8 in the jejunum of chicks; the SPCM40 group showed significantly decreased MDA content, significantly upregulated gene expression of GPX1, TLR4, and BCL-2, and significantly downregulated gene expression of SOD2, Hsp90, and BAK (p &lt; 0.05). In the ileum of chicks, the SPCM20 group showed significantly decreased GSH and MDA contents and GSH-Px activity, significantly increased H2O2 content, and significantly upregulated MT4 gene expression; the SPCM40 group showed significantly increased T-SOD and MnSOD activities, H2O2 and MDA contents, and O2−• scavenging capacity, significantly upregulated gene expression of SOD2 and CLDN1, and significantly downregulated CLDN3 gene expression; both the SPCM20 and SPCM40 groups showed significantly downregulated gene expression of CAT, Nrf2, Hsp70, and TLR4, and significantly upregulated gene expression of GPX1, Hsp90, and IL-8 (p &lt; 0.05). In summary, in ovo injection of SPCM effectively increased intestinal Mn deposition in laying hen chicks, and the 20 μg Mn dose was beneficial for improving hatching weight. SPCM regulated intestinal antioxidant status and the expression of genes associated with inflammatory response, intestinal barrier function, and cell survival, suggesting its potential role in intestinal physiological regulation.",
+   "authors": [
+    "Ruixin Su",
+    "Qiao Shi",
+    "Xin Zhang",
+    "Pengan Lv",
+    "Yuan He",
+    "Xiaoli Wan",
+    "Daoqing Gong",
+    "Minmeng Zhao"
+   ],
+   "journal": "Animals",
+   "url": "https://doi.org/10.3390/ani16233898",
+   "date": "2026-12-07",
+   "first_seen": "2026-12-08",
+   "score": 5.0,
+   "matched": [
+    "laying hen",
+    "nutrition",
+    "poultry"
+   ],
+   "abstract_zh": ""
+  },
+  {
+   "doi": "10.3390/ani16233900",
+   "title": "Molecular Detection and Phylogenetic Analysis of Theileria spp. in Dairy Cattle from Northeastern Thailand Across Two Survey Periods",
+   "abstract": "Theileria spp. are tick-borne pathogens of veterinary importance in tropical and subtropical cattle production systems, but comparable molecular epidemiology data from dairy cattle in northeastern Thailand remain limited. We compared Theileria spp. detection across two independent surveys conducted approximately five years apart in five districts of Khon Kaen Province, analyzing 736 cattle (385 in 2020–2021; 351 in 2025–2026). Nested PCR targeting 18S rRNA was used for detection, and selected positive amplicons were directly Sanger-sequenced for phylogenetic analysis. Associated factors were evaluated in 286 cattle with complete 2025–2026 questionnaire data from 19 farms. Overall molecular prevalence was 62.1% (457/736) and did not differ between surveys (61.0% vs. 63.2%; p = 0.54), whereas district-level variation was significant in both periods (p &lt; 0.001). Direct Sanger sequencing of selected positive amplicons yielded 49 high-quality partial 18S rRNA sequences, which grouped into two major lineages associated with the T. orientalis/T. buffeli/T. sergenti complex and T. sinensis. In conventional multivariable models, tick presence (aOR 9.87) and non-daily barn cleaning (aOR 5.78) were associated with higher PCR positivity, whereas antiparasitic treatment history was associated with lower PCR positivity (aOR 0.15); however, none retained statistical significance after accounting for farm-level clustering using CR2 standard errors, indicating that these associations should be interpreted as exploratory trends. These findings indicate sustained high molecular detection with local heterogeneity and support district-specific surveillance, while the associated-factor patterns require confirmation in larger farm-based studies.",
+   "authors": [
+    "Ling Wu",
+    "Sarthorn Porntrakulpipat",
+    "Somboon Sangmaneedet",
+    "I Putu Gede Yudhi Arjentinia",
+    "Zhao Li",
+    "Weerapol Taweenan"
+   ],
+   "journal": "Animals",
+   "url": "https://doi.org/10.3390/ani16233900",
+   "date": "2026-12-07",
+   "first_seen": "2026-12-08",
+   "score": 5.0,
+   "matched": [
+    "cattle"
+   ],
+   "abstract_zh": ""
+  },
+  {
    "doi": "10.1002/age.70207",
    "title": "Genome‐Wide SNP Discovery and Population Genomic Characterisation in Indian Major Carp Labeo catla (Hamilton, 1822) Through Low‐Depth Whole‐Genome Resequencing",
    "abstract": "Single nucleotide polymorphisms (SNPs) are key markers for population and conservation genetics in aquaculture species. Using low‐depth whole‐genome resequencing of 35 Labeo catla individuals from seven populations (three wild riverine, four hatchery), we generated the first genome‐wide SNP catalogue for this Indian major carp. Filtering against the L. catla reference genome (GCA_012976165.1) yielded 2.05 million high‐quality bi‐allelic SNPs (467 291–1 221 268 per population), with 27 000 shared across all populations. Heterozygosity (He = 0.4477–0.4532) and nucleotide diversity ( π = 0.4703–0.4816) were broadly comparable across populations. Pairwise F ST (0.079–0.106) and UPGMA clustering resolved Cauvery as most divergent population, grouping the remaining six into two clusters (PCA: PC1 = 21.4%, PC2 = 16.8%). A differentiation scan identified 270 candidate high‐differentiation SNPs (top 1%; score &gt; 0.222) enriched for missense variants (~2.05‐fold; p = 0.021), implicating cell‐adhesion, extracellular‐matrix and muscle‐development genes in population differentiation. An independent chi‐square test of allele‐frequency heterogeneity, corrected for multiple testing ( q &lt; 0.05), retained 114 of these 270 SNPs, mapping to 30 genes whose GO profile (endosome, granule and endolysosome lumen) differed from the broader 270‐SNP set indicating exploratory, hypothesis generating candidates rather than confirmed selection targets. Genome‐wide annotation of 2 521 013 SNPs classified 108 113 (1.14%) as moderate‐impact missense and 5266 (0.06%) as high‐impact variants. These findings align with prior genotyping‐by‐sequencing data but extend marker density ~200‐fold, providing the first genome‐wide diversity, differentiation and functional profile for L. catla . The dataset (BioProject PRJNA1441081; Figshare doi: https://doi.org/10.6084/m9.figshare.31829770 ) supports SNP array design, GWAS and conservation monitoring of Catla riverine stocks.",
@@ -11844,6 +12072,71 @@
    "abstract_zh": "本研究使用總計 360 尾大刺鰍（Mastacembelus armatus，體重 3.5 ± 0.5 克，體長 8.0 ± 2.0 公分）進行為期 8 週的餵養試驗，以評估飼料中添加不同劑量（0、1、2、4、8 和 16 毫克/公斤）的白頭翁皂苷 B4（Anemoside B4, AB4）對其生長性能以及肝臟和腸道健康的影響。研究結果顯示，飼料中添加 4 毫克/公斤的 AB4 可顯著提高大刺鰍的體重增加率（WGR）與特定生長率（SGR），並降低飼料係數（FCR）（p < 0.05）。此外，飼料中補充 AB4（4 和 8 毫克/公斤）能顯著減輕肝細胞空泡化、改善肝臟組織學結構、增強抗氧化能力（過氧化氫酶 [CAT] 與麩胱甘肽 [GSH]）、降低丙胺酸轉胺酶（ALT）與天門冬胺酸轉胺酶（AST）活性，並透過抑制介白素-6（IL-6）及腫瘤壞死因子-α（TNF-α）之表達、促進介白素-10（IL-10）之表達，來減輕肝臟發育的發炎反應。再者，添加 4 毫克/公斤的 AB4 可透過增加絨毛高度、肌肉厚度及杯狀細胞豐度來改善腸道形態，進而維持腸道完整性。AB4 能透過提高 CAT、GSH、超氧化物歧化酶（SOD）及總抗氧化能力（T-AOC）水平並減少丙二醛（MDA）的累積，來增強抗氧化狀態。同時，AB4 透過上調 IL-10、閉鎖蛋白（Occludin）、同源黏附蛋白-14（Claudin-14）和同源黏附蛋白-15（Claudin-15）以及下調 IL-6 的表達，改善了腸道免疫與屏障功能。腸道代謝體學分析顯示，飼料中補充 4 毫克/公斤的 AB4 顯著改變了胺基酸代謝、果糖與甘露糖代謝以及維生素 B6 代謝途徑，以改善腸道健康。此外，曼特爾檢定（Mantel’s test）與斯皮爾曼相關性分析（Spearman correlation analysis）顯示，L-丙胺酸與 4-羥基苯丙酮酸（4-HPPA）與所有三項生長指標均顯著相關，暗示其可能調節魚體的生長性能。綜上所述，飼料中補充 4 毫克/公斤的 AB4 可透過改善肝臟與腸道形態、抗氧化防禦、免疫反應、屏障功能及代謝調節，有效提升大刺鰍的生長性能與健康狀態。"
   },
   {
+   "doi": "10.1080/00439339.2026.2768204",
+   "title": "Chia seed ( Salvia hispanica L.) as a dietary strategy for poultry feed Safety: a mechanistic Review on Mitigating aflatoxicosis",
+   "abstract": "",
+   "authors": [
+    "Funmilayo Temidayo Azeez",
+    "Akinlolu Oluwafemi Ayeni",
+    "Olufemi Adesanya Adu"
+   ],
+   "journal": "World's Poultry Science Journal",
+   "url": "https://doi.org/10.1080/00439339.2026.2768204",
+   "date": "2026-12-07",
+   "first_seen": "2026-12-08",
+   "score": 4.0,
+   "matched": [
+    "poultry"
+   ],
+   "abstract_zh": ""
+  },
+  {
+   "doi": "10.3390/ani16233904",
+   "title": "GRL-Ref: Constructing Customized Reference Panels for Pig Genotype Imputation Using Graph Representation Learning",
+   "abstract": "Reference panel composition affects pig genotype imputation. In this study, we developed GRL-Ref, which integrates principal component analysis (PCA) features and identity-by-state (IBS) neighbor relationships using a graph convolutional autoencoder to select customized reference panels. Using 1602 resequenced samples, we simulated low-density inputs for five target groups with 35,662 array markers, including 12,050 used for reference selection. Non-array target genotypes were reserved for evaluation. Using GRL-200, a higher mean sample-level dosage r2 than Random-200 was achieved in all groups, with differences of 0.0280–0.1300; all five paired comparisons had a Holm-adjusted p&lt;0.001. Compared with the full panel, sample-level improvements in Danish Large White, Duroc, and Meishan pigs were supported by adjusted tests, whereas differences in crossbred and multi-breed groups were not. Performance relative to PCA and IBS varied by population. For two crossbred targets, Beagle runtimes were 2.7 min with GRL-200 and 14.5 min with the full panel, but end-to-end runtimes were 51.1 and 39.6 min, respectively. This computational case study of pig genotype imputation evaluates GRL-Ref for the customized use of multi-population reference resources and provides empirical evidence for comparing the accuracy and computational cost of reference selection strategies.",
+   "authors": [
+    "Mengyang Yu",
+    "Yu Yang",
+    "Mengling Han",
+    "Jiuxuan Lin",
+    "Chengzhen Xu",
+    "Xiaomin Wu",
+    "Kaili Zhang"
+   ],
+   "journal": "Animals",
+   "url": "https://doi.org/10.3390/ani16233904",
+   "date": "2026-12-07",
+   "first_seen": "2026-12-08",
+   "score": 4.0,
+   "matched": [
+    "pig"
+   ],
+   "abstract_zh": ""
+  },
+  {
+   "doi": "10.3390/ani16233892",
+   "title": "Nasal Carriage and Antimicrobial Resistance of Methicillin-Resistant Staphylococcus pseudintermedius and Staphylococcus aureus in Healthy Shelter Dogs in Serbia",
+   "abstract": "Methicillin-resistant Staphylococcus pseudintermedius (MRSP) and Staphylococcus aureus (MRSA) are important antimicrobial-resistant bacteria in companion animals, with potential public health implications. Data on their carriage in clinically healthy dogs remain limited, particularly in Southeastern Europe. This study investigated nasal carriage and antimicrobial resistance in clinically healthy shelter dogs in Serbia. From November 2020 to November 2022, 312 nasal swabs from 156 dogs were examined using matrix-assisted laser desorption/ionization time-of-flight mass spectrometry (MALDI-TOF MS), antimicrobial susceptibility testing, and mecA gene detection. MRSP was recovered from 17 swabs (5.4%), corresponding to 14 dogs (9.0%), while MRSA was detected in 2 dogs (1.3%). All 19 isolates were mecA-positive. Multidrug resistance was identified in 13 MRSP and two MRSA isolates. Among MRSP isolates, resistance was highest to tetracyclines (82.4%) and aminoglycosides (70.6%), followed by lincosamides (52.9%) and macrolides (47.1%). To our knowledge, this is the first study to report nasal carriage of methicillin-resistant staphylococci in clinically healthy shelter dogs in Serbia. These findings support the need for antimicrobial resistance surveillance and infection prevention in companion-animal settings. Further studies involving multiple shelters and molecular typing are needed to clarify the epidemiology and potential transmission pathways of these bacteria.",
+   "authors": [
+    "Dalibor Todorović",
+    "Milan Đilas",
+    "Ljubica Andrić",
+    "Katarina Pajić",
+    "Đorđe Marjanović",
+    "Sava Leđanac",
+    "Dragana Ljubojević Pelić"
+   ],
+   "journal": "Animals",
+   "url": "https://doi.org/10.3390/ani16233892",
+   "date": "2026-12-07",
+   "first_seen": "2026-12-08",
+   "score": 4.0,
+   "matched": [
+    "antimicrobial resistance"
+   ],
+   "abstract_zh": ""
+  },
+  {
    "doi": "10.1002/age.70217",
    "title": "Breed Composition and Heterozygosity in Brangus and Braford Composite Cattle Breeds",
    "abstract": "Composite cattle breeds are developed to combine favorable traits from parental populations and to exploit heterosis across diverse production environments. However, their genomic structure becomes progressively more complex across generations, and it remains unclear to what extent patterns of local ancestry and heterozygosity are conserved across breeds. The objective of this study was to characterize genomic breed composition in Argentine Brangus and Braford at both global and local levels, and to identify shared genomic segments with extreme values of indicine ancestry and heterozygosity. A total of 783 animals from six breeds were analyzed using SNP data. Global ancestry proportions were estimated using STRUCTURE, whereas local ancestry was inferred through haplotype phasing (Shapeit5) and local ancestry inference using LOTER. Deviations between observed and expected breed composition and heterozygosity were evaluated at the SNP level using chi‐square tests with multiple testing correction. Shared genomic segments were defined as contiguous genomic intervals composed of SNPs showing significant deviations in both breeds. Brangus and Braford showed lower indicine proportions than the expected 37.5%, with reductions of 1.2% and 7.1%, respectively. Local ancestry analysis revealed heterogeneous genomic patterns, with shared segments enriched for indicine ancestry on chromosomes 3, 6, 20, and 28. In contrast, segments with reduced indicine ancestry were more broadly distributed. No SNP exceeded the expected heterozygosity; however, multiple regions showed significant reductions, particularly on chromosome 18. These results demonstrate that Brangus and Braford exhibit complex and heterogeneous genomic architectures, with shared genomic regions showing extreme patterns of ancestry and heterozygosity.",
@@ -12635,6 +12928,26 @@
    "score": 3.0,
    "matched": [
     "disease"
+   ],
+   "abstract_zh": ""
+  },
+  {
+   "doi": "10.3390/ani16233889",
+   "title": "Sheep Peripartum Behavior Score",
+   "abstract": "Early maternal behavior in sheep is a key determinant of lamb survival, welfare, and flock productivity. This study developed an exploratory integrated Peripartum Behavior Score (PBS) combining lambing and postpartum behaviors to capture individual variation in maternal profiles. Sixty ewes were continuously monitored from amniotic fluid bag appearance through lamb expulsion and three hours postpartum. A multi-step principal component analysis (PCA) identified four components (PC) explaining 69.10% of total variation: lambing arousal (PC1, 19.40%), exploration (PC2, 18.90%), maternal care (PC3, 17.20%), and vocal response (PC4, 13.50%). These components were integrated into the PBS (PC1(0.194) + PC2(0.189) − PC3(0.172) + PC4(0.135)), where higher values indicate greater arousal and lower investment of maternal behavior. Components and PBS were analyzed using GLIMMIX models with parity, litter size, and birth length as fixed effects. PC1 decreased with longer lambing (p = 0.004), which may suggest fatigue or exhaustion; PC3 was influenced by litter size (p = 0.001) and its interaction with birth length (p = 0.002), with long lambing single-bearing ewes showing the weakest maternal care. PC4 was greater in twin lambing (p = 0.009), indicating higher vocal responsiveness. Overall, the PBS provides a biologically grounded framework for quantifying peripartum behavior and identifying factors influencing maternal performance. Future studies should validate PBS against performance metrics.",
+   "authors": [
+    "Génesis Cordero-Arbelo",
+    "Eva Mainau",
+    "Maria-Teresa Paramio",
+    "Xavier Manteca"
+   ],
+   "journal": "Animals",
+   "url": "https://doi.org/10.3390/ani16233889",
+   "date": "2026-12-07",
+   "first_seen": "2026-12-08",
+   "score": 3.0,
+   "matched": [
+    "sheep"
    ],
    "abstract_zh": ""
   },
@@ -13796,6 +14109,28 @@
     "bovine"
    ],
    "abstract_zh": "本研究 [...]"
+  },
+  {
+   "doi": "10.3390/ani16233896",
+   "title": "Late Gestation Maternal Feed Restriction and Mineral Supplementation Effects on Performance, Gut Microbiota, and Volatile Fatty Acid Production in the Cow and Calf",
+   "abstract": "Inadequate gestational nutrition can affect maternal gut health; however, its programming effects on offspring gut microbiota remain poorly understood. During the final 60 d of gestation, cows received either 100% (CON) or 70% (FR) of global feed intake requirements. During the final 30 d, half of the cows within each group received mineral supplementation. Cow rumen fluid was collected 14 d before expected calving, while calf meconium and rumen fluid samples were collected at birth, d 7, and d 28. DNA was isolated for 16S rRNA V4 sequencing, and data were analyzed using QIIME2. Volatile fatty acids (VFA) were measured in rumen fluid. Feed restriction decreased (q ≤ 0.01) diversity and altered microbial composition (q ≤ 0.01) in cow rumen fluid. Mineral supplementation increased diversity in CON cows (q &lt; 0.01), but not FR cows (q = 0.60). At birth, calf rumen communities tended to differ between CON and FR groups based on unweighted UniFrac (q = 0.08). Differences persisted through d 7 and 28 (q ≤ 0.02). While differences were observed in CON cows fed the supplement, minimal differences were observed in the calf. A longer duration of mineral supplementation before calving should be considered in the future. These findings suggest that maternal feed restriction during late gestation alters offspring rumen microbiota through one month of age, supporting the potential for maternal nutritional programming of the developing calf rumen microbiota.",
+   "authors": [
+    "Kelly Woodruff",
+    "Gwendolynn Hummel",
+    "Kathleen Austin",
+    "Ryan Knuth",
+    "Cody Gifford",
+    "Hannah Cunningham-Hollinger"
+   ],
+   "journal": "Animals",
+   "url": "https://doi.org/10.3390/ani16233896",
+   "date": "2026-12-07",
+   "first_seen": "2026-12-08",
+   "score": 2.0,
+   "matched": [
+    "nutrition"
+   ],
+   "abstract_zh": ""
   },
   {
    "doi": "10.1186/s40104-026-01504-w",
@@ -15262,6 +15597,71 @@
    "score": 1.0,
    "matched": [
     "disease"
+   ],
+   "abstract_zh": ""
+  },
+  {
+   "doi": "10.3390/ani16233893",
+   "title": "Effect of Dietary L-Citrulline Supplementation on the Growth Performance, Rumen Fermentation Parameters, and Rumen Microbiota of Lambs",
+   "abstract": "This study investigated the effect of L-citrulline on growth performance, rumen fermentation parameters, rumen microbiota, and their potential regulatory mechanisms in fattening lambs. Forty healthy male lambs of the small-tailed Han sheep were randomly assigned into CON and L-Cit groups. The CON group was fed a basal diet, while the L-Cit group received an additional 10 g/d of L-citrulline per animal. The formal experimental period was 30 days. The body weights of lambs were measured on the morning of the 0th and 30th day. Blood samples and rumen fluid from lambs were collected on the morning of the 30th day. The results showed that L-citrulline increased the average daily weight gain (ADG), the blood concentration of 3-MH, cystine and the ruminal concentration of microbial crude protein (MCP) (p &lt; 0.05), while decreasing the concentrations of Asn, Thr, Tau, Tyr, Trp, and blood urea nitrogen (BUN) (p &lt; 0.05). In addition, L-citrulline significantly altered the diversity, composition, and functional profile of rumen microorganisms. LEfSe analysis identified 11 and 21 potential microbial biomarkers in the CON and L-Cit groups, respectively. Spearman correlation analysis revealed a significant positive correlation between Intestinibacter and BUN, and a significant negative correlation between Solobacterium and BUN. Oribacterium was significantly positively correlated with MCP, while transport and catabolism showed a significant positive correlation with BUN. Functional pathway analysis further indicated that microbial pathways related to environmental adaptation and cellular processes were negatively associated with growth performance, whereas pathways involved in secondary metabolism were positively associated with nitrogen metabolism. Simultaneously, the mediating effect model showed that the independent variable L-citrulline was correlated with mediating variables including Lachnospiraceae_ND3007_group and Succinivibrio, which eventually correlated with MCP and BUN. In conclusion, these findings indicate that dietary L-citrulline supplementation was associated with an improved growth performance, lower blood urea nitrogen concentration, increased microbial crude protein concentration in rumen fluid, and the substantial remodeling of the rumen microbial community.",
+   "authors": [
+    "Wen Zhao",
+    "Hanjie Xiao",
+    "Ao Li",
+    "Jiaxin Chen",
+    "Xiaona Liu",
+    "Yueqin Liu",
+    "Yingjie Zhang",
+    "Chunhui Duan"
+   ],
+   "journal": "Animals",
+   "url": "https://doi.org/10.3390/ani16233893",
+   "date": "2026-12-07",
+   "first_seen": "2026-12-08",
+   "score": 1.0,
+   "matched": [
+    "sheep"
+   ],
+   "abstract_zh": ""
+  },
+  {
+   "doi": "10.3390/ani16233888",
+   "title": "Anaesthetic Management and Intraoperative Monitoring in Six African Pygmy Hedgehogs Undergoing Femoral Head and Neck Ostectomy: A Retrospective Case Series of Two Analgesic Protocols",
+   "abstract": "Femoral head and neck ostectomy (FHO) is a painful orthopaedic procedure, and data on intraoperative analgesia in African pygmy hedgehogs (Atelerix albiventris) are lacking. This case series describes anaesthetic management in six hedgehogs (two males, four females; 1–7 years; 350–500 g) undergoing FHO for hip luxation (n = 3), femoral head fracture (n = 2) or severe degenerative joint disease (n = 1). All animals received subcutaneous alfaxalone (2 mg/kg) and midazolam (0.5 mg/kg), with isoflurane maintenance via a face mask. Variant A (n = 3) included methadone 0.5 mg/kg; Variant B (n = 3) included methadone 0.4 mg/kg and a fentanyl constant rate infusion (CRI) of 3 µg/kg/h. Heart rate (HR), respiratory rate (RR), SpO2, end-tidal carbon dioxide (EtCO2), mean arterial pressure (MAP) and temperature were recorded every 5 min. All Variant A hedgehogs showed a simultaneous increase in HR (14.5–35.7%), RR (29.0–63.3%) and MAP (18.9–44.3%) between 35 and 50 min, after which a ketamine bolus (0.5 mg/kg IV) was administered; at the next measurement, the parameters approached pre-episode values. Recovery was uneventful (25–45 min), and all hedgehogs showed very good mobility at 4 and 6 weeks. In Variant B, cardiorespiratory parameters remained stable and no rescue analgesia was recorded. Owing to the retrospective, non-randomised design, the small sample size and the difference in methadone dose, these observations are descriptive and do not demonstrate a beneficial effect of fentanyl CRI.",
+   "authors": [
+    "Magdalena Morawska",
+    "Korina Michalska",
+    "Yauheni Zhalniarovich"
+   ],
+   "journal": "Animals",
+   "url": "https://doi.org/10.3390/ani16233888",
+   "date": "2026-12-07",
+   "first_seen": "2026-12-08",
+   "score": 1.0,
+   "matched": [
+    "disease"
+   ],
+   "abstract_zh": ""
+  },
+  {
+   "doi": "10.3390/ani16233899",
+   "title": "Effect of Standard and Diverse Pastures and Management Type on Ewe and Lamb Performance in a New Zealand Farmlet Study",
+   "abstract": "Diverse pastures containing more than nine species managed under regenerative grazing have been proposed to alter sheep production systems. To investigate this, data were collected over a two-year period from four farmlets: standard pasture under contemporary management (Std-Con), standard pasture under regenerative management (Std-Reg), diverse pasture under contemporary management (Div-Con), and diverse pasture under regenerative management (Div-Reg) each treated as experimental units, stocked at 14, 12, 13 and 12 ewes/ha, respectively. Ewes grazing the Div-Reg and Div-Con farmlets were heavier (p &lt; 0.05) at pregnancy diagnosis, set stocking, docking and pre-weaning than those grazing the Std-Con farmlet. Farmlet had no effect (p &gt; 0.05) on lamb birth weight, fleece yield, fleece quality, faecal egg count or dag scores in either year. While it is generally proposed that ewe and lamb performance on diverse pastures are greater than on standard pastures, this study found no consistent advantage to any of the treatments Further studies are required before firm conclusions can be drawn.",
+   "authors": [
+    "Thomas K. Mutunga",
+    "Paul R. Kenyon",
+    "Nicholas W. Sneddon",
+    "Sarah J. Pain",
+    "Lydia M. Cranston",
+    "Daniel J. Donaghy"
+   ],
+   "journal": "Animals",
+   "url": "https://doi.org/10.3390/ani16233899",
+   "date": "2026-12-07",
+   "first_seen": "2026-12-08",
+   "score": 1.0,
+   "matched": [
+    "sheep"
    ],
    "abstract_zh": ""
   },
@@ -20261,18 +20661,15 @@
    "abstract_zh": ""
   },
   {
-   "doi": "10.3390/ani16233855",
-   "title": "River Impoundment Is Associated with Biotic Differentiation and Multidimensional Biodiversity Changes in Headwater Macroinvertebrate Communities",
-   "abstract": "River regulation can reshape freshwater biodiversity in ways that extend beyond changes in local taxonomic richness, yet the relationships among different dimensions of biodiversity responses remain poorly understood. We investigated benthic macroinvertebrate assemblages across 30 dam-impacted headwater reaches in the Lianjiang River basin and 30 free-flowing reference reaches in the neighboring Hengjiang River basin, both within the Xin’anjiang River system. We quantified changes in local diversity, among-community differentiation, and relative compositional differentiation using log-response ratios, and examined their relationships with environmental gradients through regression analyses and piecewise structural equation modeling (SEM). Compared with reference reaches, dam-impacted reaches exhibited lower mean taxon richness (9.1 vs. 19.4 taxa), greater among-community Bray–Curtis dissimilarity (0.910 vs. 0.824), and increased relative compositional differentiation. Greater local richness loss was associated with stronger community differentiation (R2 = 0.362, p &lt; 0.001), whereas no significant linear association was detected between local diversity change and relative compositional differentiation (R2 = 0.002, p = 0.807). The SEM revealed a strong association between hydromorphological and substrate gradients (β = −0.590, p &lt; 0.001), while water-chemistry PC1 was associated with local diversity change (β = 0.367, p = 0.046) and relative compositional differentiation (β = 0.384, p = 0.036). Jackknife analysis supported the robustness of the hydromorphology–substrate and diversity–differentiation relationships, whereas the water-chemistry associations did not retain statistical significance. Although basin-level differences may have contributed to the observed patterns, these findings highlight that local biodiversity loss can coexist with increased spatial community differentiation. Integrating local richness and complementary compositional metrics therefore provides a more comprehensive understanding of biodiversity variation in impounded headwater streams.",
+   "doi": "10.3390/ani16233860",
+   "title": "Acute Physiological Responses to Human–Dog and Human–Horse Interactions: A Narrative Review",
+   "abstract": "Stress is a major public health concern, and animal-assisted services (AAS) are increasingly recognized as a strategy for stress reduction. Reported physiological responses vary across studies and may depend on the level and context of stress. This review synthesizes evidence on acute physiological responses to human–dog and human–horse interactions in nonclinical human populations across settings with no designated stressor, naturally occurring stress, or experimentally induced stress. We also examine acute physiological responses in dogs and horses participating in AAS. Among the indicators assessed under elevated stress, cortisol showed the clearest pattern consistent with stress attenuation. In some psychosocial stress experiments, dog support was associated with lower cortisol concentrations or smaller increases relative to comparison conditions. In naturalistic studies, cortisol decreased after both animal contact and some non-animal activities. Findings for heart rate, heart rate variability, and blood pressure varied across studies. Acute physiological responses in dogs and horses varied across activities and study conditions. Assessing overall animal welfare requires interpreting these responses alongside behavioral observations and information on the interaction context. Few studies used multimodal assessments or measured neural activity, and evidence on equine-assisted services under stress remains limited. Future studies could use multimodal physiological assessments to examine how responses to human–animal interactions vary across settings with naturally occurring or experimentally induced stress.",
    "authors": [
-    "Yan Xue",
-    "Yuzhou Zhang",
-    "Xiaoyue Chen",
-    "Yunzhi Yan",
-    "Yihao Ge"
+    "Youngwook Jung",
+    "Minjung Yoon"
    ],
    "journal": "Animals",
-   "url": "https://doi.org/10.3390/ani16233855",
+   "url": "https://doi.org/10.3390/ani16233860",
    "date": "2026-12-03",
    "first_seen": "2026-12-03",
    "score": 0.0,
@@ -20298,15 +20695,18 @@
    "abstract_zh": ""
   },
   {
-   "doi": "10.3390/ani16233860",
-   "title": "Acute Physiological Responses to Human–Dog and Human–Horse Interactions: A Narrative Review",
-   "abstract": "Stress is a major public health concern, and animal-assisted services (AAS) are increasingly recognized as a strategy for stress reduction. Reported physiological responses vary across studies and may depend on the level and context of stress. This review synthesizes evidence on acute physiological responses to human–dog and human–horse interactions in nonclinical human populations across settings with no designated stressor, naturally occurring stress, or experimentally induced stress. We also examine acute physiological responses in dogs and horses participating in AAS. Among the indicators assessed under elevated stress, cortisol showed the clearest pattern consistent with stress attenuation. In some psychosocial stress experiments, dog support was associated with lower cortisol concentrations or smaller increases relative to comparison conditions. In naturalistic studies, cortisol decreased after both animal contact and some non-animal activities. Findings for heart rate, heart rate variability, and blood pressure varied across studies. Acute physiological responses in dogs and horses varied across activities and study conditions. Assessing overall animal welfare requires interpreting these responses alongside behavioral observations and information on the interaction context. Few studies used multimodal assessments or measured neural activity, and evidence on equine-assisted services under stress remains limited. Future studies could use multimodal physiological assessments to examine how responses to human–animal interactions vary across settings with naturally occurring or experimentally induced stress.",
+   "doi": "10.3390/ani16233855",
+   "title": "River Impoundment Is Associated with Biotic Differentiation and Multidimensional Biodiversity Changes in Headwater Macroinvertebrate Communities",
+   "abstract": "River regulation can reshape freshwater biodiversity in ways that extend beyond changes in local taxonomic richness, yet the relationships among different dimensions of biodiversity responses remain poorly understood. We investigated benthic macroinvertebrate assemblages across 30 dam-impacted headwater reaches in the Lianjiang River basin and 30 free-flowing reference reaches in the neighboring Hengjiang River basin, both within the Xin’anjiang River system. We quantified changes in local diversity, among-community differentiation, and relative compositional differentiation using log-response ratios, and examined their relationships with environmental gradients through regression analyses and piecewise structural equation modeling (SEM). Compared with reference reaches, dam-impacted reaches exhibited lower mean taxon richness (9.1 vs. 19.4 taxa), greater among-community Bray–Curtis dissimilarity (0.910 vs. 0.824), and increased relative compositional differentiation. Greater local richness loss was associated with stronger community differentiation (R2 = 0.362, p &lt; 0.001), whereas no significant linear association was detected between local diversity change and relative compositional differentiation (R2 = 0.002, p = 0.807). The SEM revealed a strong association between hydromorphological and substrate gradients (β = −0.590, p &lt; 0.001), while water-chemistry PC1 was associated with local diversity change (β = 0.367, p = 0.046) and relative compositional differentiation (β = 0.384, p = 0.036). Jackknife analysis supported the robustness of the hydromorphology–substrate and diversity–differentiation relationships, whereas the water-chemistry associations did not retain statistical significance. Although basin-level differences may have contributed to the observed patterns, these findings highlight that local biodiversity loss can coexist with increased spatial community differentiation. Integrating local richness and complementary compositional metrics therefore provides a more comprehensive understanding of biodiversity variation in impounded headwater streams.",
    "authors": [
-    "Youngwook Jung",
-    "Minjung Yoon"
+    "Yan Xue",
+    "Yuzhou Zhang",
+    "Xiaoyue Chen",
+    "Yunzhi Yan",
+    "Yihao Ge"
    ],
    "journal": "Animals",
-   "url": "https://doi.org/10.3390/ani16233860",
+   "url": "https://doi.org/10.3390/ani16233855",
    "date": "2026-12-03",
    "first_seen": "2026-12-03",
    "score": 0.0,
@@ -20352,25 +20752,6 @@
    "abstract_zh": ""
   },
   {
-   "doi": "10.3390/ani16233873",
-   "title": "Canine American Trypanosomiasis in Mexico: A Scoping Review of Epidemiological Distribution and Clinical Evidence",
-   "abstract": "Canine infection with Trypanosoma cruzi, the causative agent of American trypanosomiasis (AT), has been documented in multiple regions of Mexico. Dogs may contribute to domestic and peridomestic transmission and may serve as indicators of T. cruzi exposure in human communities. The objective of this review was to summarize the published evidence on the epidemiological distribution, diagnostic approaches, and clinical manifestations of canine T. cruzi infection in Mexico, and to identify important gaps in surveillance and research. For this, a scoping review of published studies concerning canine AT in Mexico was conducted with defined inclusion criteria. Reported estimates identify uneven distribution of canine T. cruzi infection geographically and heterogeneity in diagnostic and sampling methodology. The apparent concentration of reports in southern and central Mexico should not be interpreted as evidence that transmission is absent or substantially lower in regions with limited canine surveillance. Standardized diagnostic approaches, coordinated canine, human, vector, and environmental surveillance, and further molecular and clinical studies are needed to clarify the epidemiology and clinical significance of canine AT in Mexico.",
-   "authors": [
-    "Antonio Ortega-Pacheco",
-    "Nisha J. Garg",
-    "Gandhi S. Hernández-Chan",
-    "Eduardo Gutiérrez-Blanco",
-    "Matilde Jiménez-Coello"
-   ],
-   "journal": "Animals",
-   "url": "https://doi.org/10.3390/ani16233873",
-   "date": "2026-12-04",
-   "first_seen": "2026-12-05",
-   "score": 0.0,
-   "matched": [],
-   "abstract_zh": ""
-  },
-  {
    "doi": "10.3390/ani16233875",
    "title": "Framing Invasive Alien Species in Invasion Biology Scholarship: A Longitudinal Automated Sentence Classification Study (2020–2025)",
    "abstract": "The goal of this study is to examine the discursive treatment concerning the scientific literature of Invasion Biology (IB) on 12 species classified as invasive alien species (IAS) in Spain’s official Catalogue of Invasive Alien Species. To this end, we have analyzed 242,478 sentences from 1013 IB academic papers from 2020 to 2025. To work with this volume of data, we used a specifically trained text classification model, a computational methodology using a quantitative approach for the field of Critical Animal Studies (CAS). The model was trained using over 1000 sentences from 16 foundational IB handbooks to discern five computationally identifiable frames: (1) Threat, (2) Militarism, (3) Emergency, (4) Devaluation, and (5) Othering. Devaluation was the most prevalent frame across the corpus, with its relative presence decreasing over the study period. Threat, Militarism and Othering increased, while Emergency was comparatively infrequent and showed no temporal trend. These findings indicate that contemporary IB scholarship predominantly frames IAS through their effects and management, and, simultaneously, it increasingly employs discourses of harm, conflict and non-belonging. From a CAS perspective, the results provide empirical evidence useful for understanding how scientific discourse can contribute to the construction of nonhuman animals as objects of environmental management.",
@@ -20401,6 +20782,189 @@
    "url": "https://doi.org/10.3390/ani16233872",
    "date": "2026-12-04",
    "first_seen": "2026-12-05",
+   "score": 0.0,
+   "matched": [],
+   "abstract_zh": ""
+  },
+  {
+   "doi": "10.3390/ani16233873",
+   "title": "Canine American Trypanosomiasis in Mexico: A Scoping Review of Epidemiological Distribution and Clinical Evidence",
+   "abstract": "Canine infection with Trypanosoma cruzi, the causative agent of American trypanosomiasis (AT), has been documented in multiple regions of Mexico. Dogs may contribute to domestic and peridomestic transmission and may serve as indicators of T. cruzi exposure in human communities. The objective of this review was to summarize the published evidence on the epidemiological distribution, diagnostic approaches, and clinical manifestations of canine T. cruzi infection in Mexico, and to identify important gaps in surveillance and research. For this, a scoping review of published studies concerning canine AT in Mexico was conducted with defined inclusion criteria. Reported estimates identify uneven distribution of canine T. cruzi infection geographically and heterogeneity in diagnostic and sampling methodology. The apparent concentration of reports in southern and central Mexico should not be interpreted as evidence that transmission is absent or substantially lower in regions with limited canine surveillance. Standardized diagnostic approaches, coordinated canine, human, vector, and environmental surveillance, and further molecular and clinical studies are needed to clarify the epidemiology and clinical significance of canine AT in Mexico.",
+   "authors": [
+    "Antonio Ortega-Pacheco",
+    "Nisha J. Garg",
+    "Gandhi S. Hernández-Chan",
+    "Eduardo Gutiérrez-Blanco",
+    "Matilde Jiménez-Coello"
+   ],
+   "journal": "Animals",
+   "url": "https://doi.org/10.3390/ani16233873",
+   "date": "2026-12-04",
+   "first_seen": "2026-12-05",
+   "score": 0.0,
+   "matched": [],
+   "abstract_zh": ""
+  },
+  {
+   "doi": "10.3390/ani16233890",
+   "title": "Observation of Sex-Related Morphological Differences in the Trachea of the Red-Crowned Crane (Grus japonensis)",
+   "abstract": "While the trachea of cranes exhibits extensive intrasternal looping, sex differences in its precise anatomical pathway and tracheal ring morphology remain poorly understood. Here, using bone and cartilage staining, we characterized the sternum, tracheal trajectory, surrounding tissues, and tracheal ring morphology in male and female red-crowned cranes (Grus japonensis). Tracheal rings were fully mineralized throughout the entire length, with the junctions between adjacent rings also largely mineralized within the sternum, unlike in the pre- and post-sternal regions. After entering the sternum cranially, the trachea completed three major turns before exiting adjacent to the entry site. Although the gross looping trajectory was shared between the sexes, loops in males were tightly packed, whereas females exhibited a conspicuous space between the third turn and the overlying trachea. Additionally, the degree of cross-sectional flattening of the trachea at the third turn was substantially greater in females. Collectively, these findings indicate localized sex-related differences in both the tracheal course and ring morphology in red-crowned cranes.",
+   "authors": [
+    "Hiroki Teraoka",
+    "Shinsuke Mizuta",
+    "Tomoo Yoshino",
+    "Takeo Hiraga"
+   ],
+   "journal": "Animals",
+   "url": "https://doi.org/10.3390/ani16233890",
+   "date": "2026-12-07",
+   "first_seen": "2026-12-08",
+   "score": 0.0,
+   "matched": [],
+   "abstract_zh": ""
+  },
+  {
+   "doi": "10.3390/ani16233907",
+   "title": "Covalent Organic Framework TpPa Induces Multi-Level Toxicity and Microbiota Dysbiosis in Daphnia magna",
+   "abstract": "TpPa (Tp = 1,3,5-triformylphloroglucinol, Pa = p-phenylenediamine), a typical covalent organic framework (COF) material, may be released into water bodies during practical applications, and its toxicity to aquatic organisms remains poorly understood. In this study, the acute hazard of TpPa to Daphnia magna was systematically characterized at nominal concentrations of 0–200 mg/L over 48 h. The results showed that TpPa significantly increased mortality, induced biphasic alterations in heart rate, inhibited body length growth, and reduced jumping frequency. TpPa disrupted the antioxidant system, as evidenced by elevated superoxide dismutase levels at 10–50 mg/L, elevated catalase at ≥50 mg/L, and elevated malondialdehyde at ≥200 mg/L. Concurrently, lipase activity in D. magna was suppressed and α-amylase activity exhibited a biphasic response, with increased activity at 10–50 mg/L and a return to control levels at 100 mg/L and 200 mg/L, suggesting impaired digestive function. Gene expression analysis revealed abnormal expression of key genes involved in endocrine regulation, antioxidation, lipid metabolism, and energy supply. Furthermore, TpPa perturbed the whole-body microbial community. This study provides experimental data that may inform hazard assessment of TpPa and other COF materials, and may also serve as a reference for early-warning screening and risk monitoring of emerging COF contaminants in aquaculture systems.",
+   "authors": [
+    "Cuiming Huang",
+    "Jingui Lin",
+    "Yanhong Li",
+    "Lu Gan",
+    "Lijie Xu",
+    "Muting Yan",
+    "Han Gong"
+   ],
+   "journal": "Animals",
+   "url": "https://doi.org/10.3390/ani16233907",
+   "date": "2026-12-07",
+   "first_seen": "2026-12-08",
+   "score": 0.0,
+   "matched": [],
+   "abstract_zh": ""
+  },
+  {
+   "doi": "10.3390/ani16233897",
+   "title": "Clinical Feasibility of Low-Volume Indirect Iohexol Lymphography for Preoperative Lymphatic Mapping in Dogs with Suspected Mast Cell Tumors",
+   "abstract": "Accurate assessment of lymphatic drainage is important in canine oncology, as drainage may differ from anatomical predictions. This prospective study evaluated the clinical feasibility of low-volume indirect iohexol lymphography (IIL) for preoperative lymphatic mapping in dogs with suspected mast cell tumours (MCTs). Iohexol was administered peritumorally using four-quadrant injection in 42 dogs (including injection around a postoperative scar in one case) and intratumorally in two dogs, followed by digital radiography. Lymphographic findings were compared with anatomically predicted drainage patterns and excised lymph nodes underwent histopathological examination. IIL yielded diagnostic or partially diagnostic findings in 50% of cases (22/44; 95% confidence interval [CI]: 36%–64%), with significantly higher rates in dogs weighing ≤12 kg (p = 0.002). Concordance between IIL-mapped drainage and anatomically predicted lymph node locations was 86% (19/22; 95% CI: 67%–95%). Although visualization rates were lower than those reported with larger contrast volumes, low-volume IIL may offer potential advantages, including reduced iodine exposure, less peritumoral tissue distension, and a lower risk of contrast extravasation at the injection site. However, these potential benefits were not directly evaluated and must be weighed against the relatively low visualization yield, which limits the reliability of the technique for surgical planning. Further studies comparing different contrast volumes and using an independent reference mapping method are needed to establish the optimal protocol and accuracy of sentinel lymph node identification.",
+   "authors": [
+    "Marta Romańska",
+    "Jan Frymus",
+    "Michał Czopowicz",
+    "Maciej Kiełbowicz",
+    "Marek Galanty",
+    "Piotr Trębacz"
+   ],
+   "journal": "Animals",
+   "url": "https://doi.org/10.3390/ani16233897",
+   "date": "2026-12-07",
+   "first_seen": "2026-12-08",
+   "score": 0.0,
+   "matched": [],
+   "abstract_zh": ""
+  },
+  {
+   "doi": "10.3390/ani16233905",
+   "title": "From Living Symbols to Excess Animals: Legislative Framing of Wild Horses in the American West",
+   "abstract": "Wild free-roaming horses (Equus ferus caballus) and burros (Equus asinus) on U.S. public lands occupy a contested position: they are celebrated as symbols of American freedom while also being described as feral, non-native, ecologically harmful, or administratively “excess.” This paper examines how federal law constructs these competing identities and how broader agency, scientific, and public discourse overlays statutory categories with an invasive-species frame. Drawing on critical discourse analysis and Entman’s framing framework, we analyze the Wild Free-Roaming Horses and Burros Act of 1971; amendments enacted in 1976, 1978, 1996, and 2004; and the pending Wild Horse and Burro Protection Act of 2025. The statutory texts do not expressly classify wild equines as invasive. Instead, they move from symbolic protection toward administrative categories of inventory, overpopulation, appropriate management level, removal, and sale. The 2025 bill introduces a method-level welfare and transparency frame without reconsidering the underlying categories of “excess” or appropriate management level. We argue that these classifications are not ecologically or politically neutral: they shape which animals are treated as belonging on public lands, which land uses remain largely unexamined, and which remedies appear legitimate. The implications for science communication, animal advocacy, journalism, and public-lands policy are discussed.",
+   "authors": [
+    "Debra Merskin",
+    "Scott Beckstead"
+   ],
+   "journal": "Animals",
+   "url": "https://doi.org/10.3390/ani16233905",
+   "date": "2026-12-07",
+   "first_seen": "2026-12-08",
+   "score": 0.0,
+   "matched": [],
+   "abstract_zh": ""
+  },
+  {
+   "doi": "10.3390/ani16233887",
+   "title": "Kinematic Differences Between Marcha Batida and Marcha Picada in Mangalarga Marchador Horses",
+   "abstract": "The objective was to compare the linear, spatial, and temporal variables of the Marcha Batida (MB) and Marcha Picada (MP) gaits, aiming to characterize and identify their differences. 135 ridden Mangalarga Marchador horses were evaluated. The following variables were measured: speed, length, frequency, and duration of strides; distribution of stride time in each type of support; time and position of the diagonal dissociation; type and distance of the lateral limb footprints. At the same speed, MB and MP presented the same frequency, duration, and length of strides. MB showed a predominance of diagonal supports, followed by thoracic tripedal, pelvic tripedal, lateral bipedal, quadrupedal and pelvic monopedal supports, while MP showed a predominance of lateral supports, followed by diagonal supports, thoracic and pelvic tripedal supports, and pelvic unipedal support. All MP animals showed dissociation starting with the thoracic limb and were more dissociated than the MB (p &lt; 0.05). Most MB horses showed overstepping, while in the MP, the predominance was of animals with overstepping and an average distance of 17.68 cm. It is concluded that MB and MP presented differences in the kinematic variables analyzed, and the values found showed divergence from the description of the current breed standard. These findings may support clinical locomotor assessment and improve gait evaluation criteria in Mangalarga Marchador horses.",
+   "authors": [
+    "Felipe César Álvares Santos",
+    "Adalgiza Souza Carneiro Rezende",
+    "Andressa Batista da Silveira Xavier",
+    "Ângela Maria Quintão Lana",
+    "Raphael Rocha Wenceslau",
+    "Amaranta Sanches Gontijo",
+    "Henrique Poppius Cruz",
+    "Helena Sasdelli Miranda",
+    "Matheus Camilo Vicente Santos",
+    "Pedro Machado de Fátima",
+    "Thaísa Hasen Silva",
+    "Priscila Fantini"
+   ],
+   "journal": "Animals",
+   "url": "https://doi.org/10.3390/ani16233887",
+   "date": "2026-12-07",
+   "first_seen": "2026-12-08",
+   "score": 0.0,
+   "matched": [],
+   "abstract_zh": ""
+  },
+  {
+   "doi": "10.3390/ani16233894",
+   "title": "Dietary Supplementation of Essential Oils, Saccharomyces cerevisiae, and Isomaltooligosaccharides Optimizes Growth and Antioxidant Defense in Weaned Piglets",
+   "abstract": "This study aimed to evaluate whether essential oils (EOs), Saccharomyces cerevisiae (SC), and isomaltooligosaccharides (IMOs) improve growth and antioxidant status in weaned piglets. A total of 432 weaned piglets (Duroc × (Landrace × Yorkshire), 24 d of age) were used in a factorial trial with six dietary treatments at two commercial farms. Piglets within each farm were randomly assigned to one of six groups: CON, basal diet; ANTI, basal diet supplemented with antibiotics; SI, basal diet containing SC and IMO; EI, basal diet containing EOs and IMO; ES, basal diet containing EOs and SC; and ESI, basal diet containing all three additives. The inclusion levels of EOs, SC, and IMO were 0.1, 0.3, and 1 kg/t, respectively. Each treatment was replicated in six pens (three pens per farm), with 12 piglets per pen (6 barrows and 6 gilts). The experiment lasted for 28 days. The growth performance was detected, and one piglet nearest the mean pen body weight from the CON, ANTI, and ESI groups on d 28 was selected for antioxidant assays. The findings showed that ESI or antibiotic treatment significantly increasing the average daily gain during days 1–28 and days 15–28 and reducing the feed-to-gain ratio during days 15 to 28 of piglets (p &lt; 0.05). Additionally, ESI notably enhanced liver GSH-Px activity and decreased jejunal mucosal MDA content (p &lt; 0.05). Meanwhile, ESI upregulated the expression of hepatic SOD1, SOD2, and GPX1 genes, and jejunal mucosal SOD1, CAT, and GPX1 genes (p &lt; 0.001). Furthermore, ESI downregulated the expression of the KEAP1 gene while enhancing the expression of the HMOX1 gene in the liver and jejunal mucosa (p &lt; 0.05). Regarding farm effects, Farm I exhibited superior growth performance and antioxidant capacity compared with Farm II generally (p &lt; 0.05). Overall, the combination of EOs, SC, and IMO improved growth performance together with antioxidant capacity in weaned piglets across different farm environments, offering a viable antibiotic-free strategy to combat post-weaning growth delays and oxidative stress in intensive farming.",
+   "authors": [
+    "Pingting Guo",
+    "Jianxing Qiu",
+    "Chengyong Lv",
+    "Kang Liu",
+    "Chengwei Zhang",
+    "Xiaohan Zhang",
+    "Zhiheng Yang",
+    "Luwei Zhu",
+    "Tangting Wei",
+    "Tianfang Xiao",
+    "Zhengchao Wang",
+    "Dingcheng Ye"
+   ],
+   "journal": "Animals",
+   "url": "https://doi.org/10.3390/ani16233894",
+   "date": "2026-12-07",
+   "first_seen": "2026-12-08",
+   "score": 0.0,
+   "matched": [],
+   "abstract_zh": ""
+  },
+  {
+   "doi": "10.3390/ani16233886",
+   "title": "Response of the Skeletal Muscle Transcriptome to Growth and Exercise in Young Foals",
+   "abstract": "Exercise is considered beneficial from a young age, but there has been little investigation of the effects of exercise on gene expression in juvenile skeletal muscle. This study evaluated the impact of an exercise intervention in foals starting at 2 months of age on the gene expression of opposing muscles in the forelimb, the deep digital flexor muscle (DDF) and common digital extensor muscle (CDE). Muscle biopsies for RNA sequencing were collected prior to, 4 weeks after and 4 months after the 8-week exercise intervention in 5 exercised foals and 6 age-matched pasture-raised controls. Structural and functional differences of the DDF and CDE were reflected in divergent gene expression patterns. The period of rapid growth from 2–5 months of age demonstrated enriched gene pathways important in normal maturation and aerobic metabolism, particularly in the DDF, while gene expression consistent with tissue remodeling was evident from 5–8 months of age. The CDE responded more robustly to exercise than the DDF, with transcriptomic signatures consistent with structural remodeling sustained through the 8-month time point. Muscle sampling strategies should be carefully considered in future work. Knowledge of how different muscles respond to exercise could lead to targeted exercise interventions to reduce injury risk.",
+   "authors": [
+    "Samantha M. Hammack",
+    "Sara G. Moshage",
+    "Jenny Drnevich",
+    "Mariana E. Kersh",
+    "Annette M. McCoy"
+   ],
+   "journal": "Animals",
+   "url": "https://doi.org/10.3390/ani16233886",
+   "date": "2026-12-07",
+   "first_seen": "2026-12-08",
+   "score": 0.0,
+   "matched": [],
+   "abstract_zh": ""
+  },
+  {
+   "doi": "10.3390/ani16233906",
+   "title": "From Species Discovery to Molecular Heterogeneity:Integrative Taxonomy of Acanthopharynx koreensis sp. nov. and Monoposthia costata (Nematoda: Desmodorida) from the East Sea, Korea",
+   "abstract": "Free-living marine nematodes from intertidal algal holdfasts in Uljin, on the east coast of Korea, were examined using differential interference contrast (DIC) microscopy, scanning electron microscopy, and partial 18S and 28S rRNA gene sequence analyses. Acanthopharynx koreensis sp. nov. is characterized by four cephalic setae and two closely spaced subcephalic circles of eight setae each, a relatively short pharynx that gradually widens posteriorly, an elongate midventral precloacal ridge bearing 11–14 pore-like structures, and a distinct wart-like organ immediately anterior to the cloaca. In both 18S and 28S phylogenetic analyses, the Korean sequences formed distinct clades separated from those of a previously studied sponge-dwelling A. micans population, with uncorrected pairwise p-distances of 4.80–5.08% and 7.37–7.85%, respectively. Korean specimens of Monoposthia costata closely agree with a published description of a Japanese population in cuticular ornamentation and male precloacal structures. Although the Korean sequences clustered with M. costata reference sequences in both phylogenies, substantial 28S sequence heterogeneity among Korean specimens (up to 7.14% pairwise divergence) remains taxonomically unresolved, with no consistent corresponding morphological differences identified in the available pre-extraction DIC images. These contrasting findings highlight the importance of integrating morphological and molecular evidence for species delimitation.",
+   "authors": [
+    "Hyo Jin Lee",
+    "Heegab Lee",
+    "Seungyeop Han",
+    "Hyun Soo Rho"
+   ],
+   "journal": "Animals",
+   "url": "https://doi.org/10.3390/ani16233906",
+   "date": "2026-12-07",
+   "first_seen": "2026-12-08",
    "score": 0.0,
    "matched": [],
    "abstract_zh": ""
