@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-09T06:52:44+00:00",
+ "updated": "2026-12-10T10:38:20+00:00",
  "papers": [
   {
    "doi": "10.1186/s12711-026-01108-y",
@@ -2451,6 +2451,34 @@
    "abstract_zh": "家禽生產系統中的環境控制直接影響生產力、動物福利以及雞群的生物學發育。本研究旨在從以使用者為中心的角度，開發並驗證一個名為 Poultry Ambience 的數位平臺，用於即時視覺化與分類肉雞、商業蛋雞及種雞等家禽舍內的環境條件。該平臺將感測器蒐集的環境數據與畜牧技術資訊相結合，以支援與雞舍管理相關的決策。平臺的驗證是透過兩個階段的可用性測試進行。首先，根據參與者回報執行標準化任務時的困難度，來評估使用者回報的任務完成表現；其次，使用結構化問卷評估使用者的滿意度與感知可用性。該平臺由 95 名獸醫系大學部學生進行評估。超過 90% 的參與者回報在無困難的情況下完成了所提出的任務，這表明該平臺的操作工作流程普遍易於理解和使用。可用性評分主要呈正向，所有評估標準在五點 Likert 量表上的平均分數均大於或等於 3 分。除了提供旨在將家禽維持在熱舒適區內 管理建議外，該平臺還能進行環境評估、監控、數據儲存以及雞舍條件的自動分類。總體而言，研究結果表明，在精準畜牧業的背景下，Poultry Ambience 具有良好的可用性，並具備作為家禽生產系統環境管理決策支援工具的潛力。"
   },
   {
+   "doi": "10.3390/ani16243927",
+   "title": "Effect of Nutritional Strategies on Enteric Modeling Methane Emissions in Smallholder Sheep Systems in Rural Areas of Mexico City",
+   "abstract": "Fifteen conventional sheep production units, each comprising an average of 16.3 sheep (range: 6–28), were included in the study, covering a total of 255 sheep. Five feeding strategies were evaluated: an unsupplemented control (no supplementation), mineral supplementation, a mineral block, a protein block, and a formulated concentrate containing antimethanogenic compounds. The objective was to identify the most suitable supplementation strategy for production units characterized by limited feeding resources and poor dietary quality. Sheep live weight, basal diets, and feed quantities supplied were systematically recorded at each farm. Lamb average daily gain was modeled using the Small Ruminant Nutrition System, while methane production was estimated using mechanistic equations. The basal diets were characterized by low crude protein content and high neutral detergent fiber (NDF) levels. Supplementation was associated with significantly greater live weight than the unsupplemented control (p &lt; 0.05). Model predictions indicated that concentrate supplementation increased average daily gain by 1.78-fold, whereas the other supplementation strategies increased it by 1.15- to 1.30-fold. These improvements were associated with shorter finishing periods and fewer days of methane emissions per lamb, decreasing from 308 days in the control group to 235 days with mineral supplementation, 267 days with mineral blocks, 244 days with protein blocks, and 172 days with concentrate supplementation. Estimated methane emissions per lamb, expressed in CH4 g/kg of lamb produced, were decreased only by up to 13.84% with protein blocks, and 25.3% with concentrate supplementation. Overall, the findings suggest that improving supplementation strategies in sheep production units with nutritionally inadequate basal diets may enhance animal performance and reduce estimated enteric methane emissions per unit of product. The formulated concentrate showed the greatest predicted improvement in average daily gain and reduction in the duration of the finishing period, whereas the protein block produced the largest estimated reduction in methane emissions among the supplementation strategies evaluated.",
+   "authors": [
+    "Nallely Sánchez-López",
+    "Germán David Mendoza-Martínez",
+    "Augusto Cesar Lizarazo-Chaparro",
+    "Angélica Valeria Lorenzana-Moreno",
+    "Pedro Abel Hernández-García",
+    "Cesar Díaz-Galván",
+    "Pablo Benjamín Razo-Ortíz",
+    "Abel Jaime Leal-González",
+    "Santiago López-Ridaura",
+    "Jelle Van Loon"
+   ],
+   "journal": "Animals",
+   "url": "https://doi.org/10.3390/ani16243927",
+   "date": "2026-12-09",
+   "first_seen": "2026-12-10",
+   "score": 19.0,
+   "matched": [
+    "sheep",
+    "nutrition",
+    "methane"
+   ],
+   "abstract_zh": ""
+  },
+  {
    "doi": "10.1080/00071668.2026.2719998",
    "title": "Genomic characterisation and lytic potential of phage SF01 against multidrug-resistant Salmonella enterica subsp. enterica , a key agent of infection in poultry",
    "abstract": "1. Salmonella enterica remains the key cause of salmonellosis in poultry, causing high morbidity and mortality. Due to the unprecedented resistance of S. enterica to antibiotics, bacteriophages have emerged as a powerful alternative to conventional antibiotics treatment for salmonellosis.2. In this study, a strain was isolated from infected broiler chickens and whole-genome sequencing (WGS) identified the strain SFD-01 as S. enterica subsp. enterica. Bioinformatics analyses revealed that the genome was 4.6 Mb in size with 4559 coding sequences (CDS), 77 tRNAs and 4 rRNAs. Additionally, 119 virulence genes, 125 antimicrobial resistance genes, 5 mobile genetic elements, 2 prophages and multiple copies of pathogenicity islands (SPI) were identified in the genome.3. To address this, bacteriophage SF01 was isolated from wastewater near a chicken slaughterhouse against host strain SFD-01. Transmission electron microscopy revealed that the phage had an 85-nm icosahedral head and a 130-nm long contractile tail. The Felixounavirus SF01 exhibited high stability across pH 3–9. Phage lytic activity at a multiplicity of infection of 0.01 restricted the bacterial growth.4. Whole genome analysis (WGS) identified phage SF01 as a Felixounavirus with 88-kb genome composed of 174 CDS, 20 tRNA genes and with no lysogenic markers, resistance genes or virulence factors. The strict lytic potential of phage SF01 makes it a highly viable option for use in the potential biocontrol of the novel strain S. enterica subsp. enterica serotype 42:z4,z23.",
@@ -2870,6 +2898,33 @@
     "chicken",
     "genetic diversity",
     "breeding"
+   ],
+   "abstract_zh": ""
+  },
+  {
+   "doi": "10.1186/s40104-026-01522-8",
+   "title": "Chicken embryonic stem cells as a novel bioactive in ovo supplement promote post-hatch growth through developmental metabolic regulation",
+   "abstract": "Background Embryonic development is a critical period for metabolic programming and post-hatch growth in poultry. Chicken embryonic stem cells (cESC) possess potent developmental regulatory potential; however, whether cESC can function as bioactive embryonic supplements to regulate embryonic metabolism and developmental growth remains largely unknown. Results In ovo feeding with cESC at embryonic day 3 significantly improved post-hatch body weight gain in chickens. Transcriptomic analysis of embryonic pectoral muscle revealed that cESC supplementation activated pathways associated with lipid metabolism, steroid biosynthesis, amino acid metabolism, and muscle development. Untargeted metabolomic profiling of allantoic fluid further demonstrated dynamic metabolic remodeling during embryogenesis, particularly involving glycerophospholipid metabolism, arginine metabolism, purine metabolism, and biotin metabolism. Proteomic analysis showed that cESC possessed a bioactive molecular composition enriched in proteins associated with translational activity, mitochondrial metabolism, and extracellular regulation. Integrated multi-omics analyses further identified coordinated metabolic regulatory networks associated with developmental enhancement, with lipid metabolism-related pathways consistently enriched across developmental stages. Validation analyses further confirmed altered expression of representative lipid metabolism-related genes, including APOA1 , LCAT , and MSMO1 , following cESC supplementation. Conclusions Collectively, these findings demonstrate that cESC function as a bioactive embryonic supplement capable of reshaping embryonic metabolic programs to support developmental enhancement and post-hatch growth. This study provides new insights into stem cell-mediated developmental metabolic programming in poultry and highlights the potential application of cESC-based embryonic supplementation strategies for improving poultry growth performance.",
+   "authors": [
+    "Sheng Chen",
+    "Ruonan Wang",
+    "Xuan Zhou",
+    "Hongxin Li",
+    "Xinheng Zhang",
+    "Feng Chen",
+    "Weiguo Chen",
+    "Qingmei Xie"
+   ],
+   "journal": "Journal of Animal Science and Biotechnology",
+   "url": "https://doi.org/10.1186/s40104-026-01522-8",
+   "date": "2026-12-09",
+   "first_seen": "2026-12-10",
+   "score": 18.0,
+   "matched": [
+    "chicken",
+    "amino acid",
+    "poultry",
+    "omics"
    ],
    "abstract_zh": ""
   },
@@ -4601,6 +4656,31 @@
     "amino acid",
     "meat quality",
     "carcass"
+   ],
+   "abstract_zh": ""
+  },
+  {
+   "doi": "10.3390/ani16243928",
+   "title": "Segment Specific Profiles of the Broiler Small-Intestinal Microbiota, Antibiotic Resistance Genes, and Virulence Factors",
+   "abstract": "Antimicrobial resistance genes (ARGs) and virulence factors (VFs) in poultry gut microbiota are important for animal and public health, but their distribution along the broiler small intestine remains insufficiently understood. Whole-metagenome shotgun sequencing was performed on 60 digesta samples collected from the duodenum, jejunum, and ileum of the same 20 broilers. Alpha-diversity indices (Chao1, Sobs, and ACE) indicated significantly greater microbial richness at the genus and species levels in the ileum than in the duodenum and jejunum (p &lt; 0.01). A total of 156 ARGs and 238 VFs were annotated. Multidrug resistance (85 ARGs) and antibiotic target alteration (51 ARGs) were the predominant resistance categories, and Escherichia coli EF-Tu mutants conferring kirromycin resistance (Ecol_EFTu_KIR), tet(W), and Ermc were among the most abundant ARGs detected. Co-occurrence analysis revealed positive associations of Helicobacter sp. and Candidatus Helicobacter avistercoris with multiple ARGs, including Helicobacter pylori rpoB mutations conferring rifampicin resistance (Hpyl_rpoB_RIF) and Mycobacterium tuberculosis rpsL mutations conferring streptomycin resistance (Mtub_rpsL_STR) (|r| &gt; 0.6, p &lt; 0.05). Escherichia coli and Escherichia sp. KS167_9B were associated with VFs related to type II and III secretion systems, allantoin utilization, and enterobactin (|r| &gt; 0.6, p &lt; 0.05). Similarly, Campylobacter jejuni and Campylobacter sp. were associated with VFs related to lipooligosaccharide, capsule, and flagella (|r| &gt; 0.6, p &lt; 0.05). These findings reveal segment-specific microbial patterns and associations between bacterial taxa and ARGs/VFs in the broiler small intestine, informing antimicrobial resistance surveillance and gut health management.",
+   "authors": [
+    "Shuai Liu",
+    "Jiarui He",
+    "Tianqi Wang",
+    "Li Leng",
+    "Peng Luan",
+    "Yumao Li",
+    "Yang Jing"
+   ],
+   "journal": "Animals",
+   "url": "https://doi.org/10.3390/ani16243928",
+   "date": "2026-12-09",
+   "first_seen": "2026-12-10",
+   "score": 14.0,
+   "matched": [
+    "broiler",
+    "antimicrobial resistance",
+    "poultry"
    ],
    "abstract_zh": ""
   },
@@ -7005,6 +7085,28 @@
    "abstract_zh": ""
   },
   {
+   "doi": "10.3390/ani16243930",
+   "title": "Modified Biochar–Zinc Oxide Nanocomposite as an Innovative Dietary Additive to Influence Rumen Fermentation, Digestibility, and Methane Emission of Acacia saligna-Based Diet In Vitro and In Vivo",
+   "abstract": "The objective of the present study was to develop and characterize sugarcane bagasse biochar modified by green synthesized nano ZnO (SC-ZnO) and evaluate its effects on ruminal fermentation and nutrient degradability in vitro and in vivo. The SC-ZnO had larger specific surface area and greater Fourier-transform infrared spectral complexity than the unmodified sugarcane bagasse biochar (U-SC). Seven treatments were evaluated in vitro: berseem-based diet (control); and A. saligna-based diets (un-supplemented A. saligna; Acacia + U-SC (2.5 g/kg DM); A. saligna + SC-ZnO at 0.5 (SC-ZnOlow) or 1.0 (SC-ZnOhigh) g/kg DM; and A. saligna + ZnO at equivalent ZnO levels present in A. saligna SC-ZnO diets (0.03 or 0.06 g/kg DM). The most promising SC-ZnO level was selected for the in vivo evaluation using thirty multiparous Barki crossbred ewes (38.47 ± 1.94 kg; n = 10/treatment) in three dietary treatments: control (berseem diet), A. saligna (un-supplemented A. saligna), and SC-ZnOlow. In vitro, SC-ZnOlow improved OM degradability compared with the un-supplemented A. saligna diet (p &lt; 0.05), while methane production remained lower than the control (p &lt; 0.05). In vivo, SC-ZnOlow increased nutrient digestibility compared with the un-supplemented A. saligna diet (p &lt; 0.05). The SC-ZnOlow reduced methane emissions and enhanced propionate proportion compared to the control (p &lt; 0.05). SC-ZnO showed promise for improving nutrient digestibility while mitigating methane emissions of A. saligna-based diets.",
+   "authors": [
+    "Yosra A. Soltan",
+    "Amr S. Morsy",
+    "Mahmoud Elazab",
+    "Amr El-Nile",
+    "Taha Taha",
+    "Adibe L. Abdalla"
+   ],
+   "journal": "Animals",
+   "url": "https://doi.org/10.3390/ani16243930",
+   "date": "2026-12-09",
+   "first_seen": "2026-12-10",
+   "score": 10.0,
+   "matched": [
+    "methane"
+   ],
+   "abstract_zh": ""
+  },
+  {
    "doi": "10.1186/s40104-026-01503-x",
    "title": "Chestnut–quebracho tannins shape the fecal metabolome of weaned pigs through microbiota-dependent urolithin production",
    "abstract": "Background Chestnut and quebracho tannins may support gut health in weaned piglets, but their efficacy likely depends on farm environment and microbial capacity to convert tannins into bioactive metabolites. This study evaluated the effects of a blend of chestnut-derived hydrolysable tannins and quebracho-derived condensed tannins on growth performance, diarrhea occurrence, gut metagenome, and fecal metabolome in piglets reared under two commercial farm conditions. A total of 160 weaned piglets (initial body weight 6.53 ± 0.13 kg) were assigned to a 2 × 2 factorial design comprising 2 weaning units (W1 and W2) and 2 dietary treatments (control diet or control diet + 2 g/kg tannin blend; 40 piglets per treatment × farm). The trial lasted 76 d, with weighings at T0 (entry into weaning, median 28 d), T1 (d 35), T2 (d 49), and T3 (d 76). Fecal scores and samples were collected at T1, T2, and T3 for shotgun metagenomics (155 samples per time point) and untargeted metabolomics, and targeted urolithin quantification was performed in tannin-treated piglets at T1 and T2. Results Tannin supplementation did not affect overall growth performance throughout the weaning phase, but reduced diarrhea occurrence at T2 in W2 ( P = 0.032). Species-level beta diversity was consistently affected by treatment across time points ( R 2 = 0.01–0.03; P &lt; 0.01), whereas alpha diversity was mainly farm-driven during the early post-weaning phase. Linear discriminant analysis effect size identified farm-dependent taxonomic markers, including Escherichia coli in control pigs from W1 at T1 and Megasphaera elsdenii , Faecalibacterium prausnitzii , and Lactobacillus amylovorus in tannin-treated pigs at later time points. Untargeted metabolomics revealed treatment-related fecal signatures, with isourolithin A and urolithin B among the most discriminant metabolites in treated pigs, especially in W2. Targeted analysis identified 3 urolithin metabotypes (metabotype B in 50.0% of samples), with higher isourolithin A, urolithin B, and urolithin A in W2 than W1 at T2 ( P &lt; 0.01). Network integration identified candidate cooperative microbial consortia associated with urolithin production, including Ellagibacter isourolithinifaciens ; these co-abundance associations are correlative and remain to be functionally validated. Conclusions Overall, chestnut–quebracho tannins were associated with a farm-dependent reduction in post-weaning diarrhea and modulated the gut ecosystem through microbiota-dependent polyphenol metabolism.",
@@ -7505,6 +7607,28 @@
    "score": 9.0,
    "matched": [
     "cattle",
+    "methane"
+   ],
+   "abstract_zh": ""
+  },
+  {
+   "doi": "10.3390/ani16243929",
+   "title": "Consequential Life Cycle Assessment of Pig Slurry Management in Italy and Denmark",
+   "abstract": "Anaerobic digestion (AD) represents a promising strategy for reducing the environmental impacts of pig slurry management, particularly greenhouse-gas emissions and nutrient losses, although its environmental performance depends strongly on system configuration. A consequential life cycle assessment was carried out in OpenLCA using ecoinvent v3.12 and ReCiPe 2016, with 1000 kg of pig slurry as the functional unit (FU). Pig slurry management in Italy and Denmark was modelled by comparing conventional storage systems with anaerobic digestion scenarios, while accounting for energy and fertilizer substitution: pressurized water scrubbing (PWS) in Italy, biological upgrading (BU) in Denmark, and water scrubbing (WS) in Denmark. All assessed AD systems achieved net climate change mitigation relative to their respective baseline systems, with reductions of 549.74 kg CO2-eq/FU for the Italian anaerobic digestion with pressurized water scrubbing (AD-PWS) scenario, 546.91 kg CO2-eq/FU for the Danish anaerobic digestion with biological upgrading (AD-BU) scenario, and 409.25 kg CO2-eq/FU for the Danish anaerobic digestion with water scrubbing (AD-WS) scenario. Within their respective national contexts, the Italian AD-PWS and Danish AD-BU scenarios showed strong overall environmental benefits, particularly through substantial reductions in climate change impacts and improvements in freshwater eutrophication, freshwater ecotoxicity, human toxicity, and water use. The Danish AD-WS scenario was also beneficial, but to a lesser extent. However, trade-offs persisted in terrestrial acidification, particulate-matter formation, marine eutrophication, land use, and fossil-resource use, underscoring the need to assess multiple environmental indicators simultaneously. Endpoint analysis identified particulate-matter formation and human toxicity as important contributors to human-health impacts, while non-renewable fossil-resource use dominated resource-scarcity impacts. The results indicate that environmental performance depends not only on anaerobic digestion technology and biomethane utilization but also on feedstock production, digestate management, and upstream supply-chain processes. Overall, anaerobic digestion with biogas upgrading offers a promising strategy for improving the sustainability of pig slurry management, provided that methane recovery is maximized and feedstock-related burdens are effectively managed.",
+   "authors": [
+    "Somindu Wachong Kum",
+    "Styrmir Gislason",
+    "Sahar Khademi",
+    "Morten Birkved",
+    "Lucrezia Lamastra"
+   ],
+   "journal": "Animals",
+   "url": "https://doi.org/10.3390/ani16243929",
+   "date": "2026-12-09",
+   "first_seen": "2026-12-10",
+   "score": 9.0,
+   "matched": [
+    "pig",
     "methane"
    ],
    "abstract_zh": ""
@@ -8544,6 +8668,35 @@
     "amino acid",
     "carcass",
     "omics"
+   ],
+   "abstract_zh": ""
+  },
+  {
+   "doi": "10.3390/ani16243931",
+   "title": "Effects of Vitamin A, D, and E and Selenium Supplementation on Reproduction, Hemoglobin Levels, and Seasonal Parasite Dynamics in Two Crane Species",
+   "abstract": "Declining habitat quality and increasing climate variability threaten the health and reproductive success of migratory cranes, underscoring the need for operative management strategies in captive populations. Our study investigated the effects of vitamin A, D, and E and selenium (ADE+Se) supplementation on reproductive performance, hemoglobin level, and parasite dynamics in captive Common Cranes (Grus grus) and Demoiselle Cranes (Grus virgo). Breeding pairs of Common and Demoiselle cranes were randomly assigned to control and supplemented groups, with 25 pairs per species in each group. The supplemented groups received supplementation once a week for four months (December 2021–March 2022). Reproductive performance improved in supplemented groups: higher hatchability (Common: 92% vs. 82%; Demoiselle: 94% vs. 84%), reduced numbers of addled eggs (Common: 4 vs. 9; Demoiselle: 3 vs. 8), lower chick mortality (Common: 3 vs. 7; Demoiselle: 2 vs. 6), increased chick survival (Common: 93.5% vs. 82.9%; Demoiselle: 95.7% vs. 85.7%), and greater breeding success (Common: 86% vs. 68%; Demoiselle: 90% vs. 72%). Supplementation significantly increased hemoglobin levels in both species (Common Cranes: 13.79 ± 0.75 vs. 15.98 ± 0.78 g/dL; Demoiselle Cranes: 12.98 ± 0.88 vs. 15.34 ± 0.64 g/dL; p &lt; 0.0001). Gastrointestinal parasite positivity varied from April to December, increasing until July and then declining; monthly patterns occurred in both species (R2 = 0.790–0.891), without establishing recurring seasonal trends or environmental causation. Eimeria spp. exhibited the highest mean monthly positivity in both crane species (12.36% in Demoiselle Cranes and 12.98% in Common Cranes). Exploratory quadratic regression provided descriptive fits to the observed data. Our findings confirmed that supplementation enhanced the reproductive success and hematological health in captive cranes and provided insight into seasonal parasite dynamics, showing its positive application in conservation and captive management programs.",
+   "authors": [
+    "Muhammad Suliman",
+    "Xueying Sun",
+    "Wenyou Deng",
+    "Tariq Ahmad",
+    "Qingming Wu",
+    "Sayantani M. Basak",
+    "Muhammad Umar Sharif",
+    "Sarir Ahmad",
+    "Muhammad Haroon Khan",
+    "Aziz Ur Rahim Bacha",
+    "Iqra Nabi",
+    "Hongfei Zou"
+   ],
+   "journal": "Animals",
+   "url": "https://doi.org/10.3390/ani16243931",
+   "date": "2026-12-09",
+   "first_seen": "2026-12-10",
+   "score": 8.0,
+   "matched": [
+    "breeding",
+    "reproduction"
    ],
    "abstract_zh": ""
   },
@@ -11228,28 +11381,6 @@
    "abstract_zh": ""
   },
   {
-   "doi": "10.3390/ani16233900",
-   "title": "Molecular Detection and Phylogenetic Analysis of Theileria spp. in Dairy Cattle from Northeastern Thailand Across Two Survey Periods",
-   "abstract": "Theileria spp. are tick-borne pathogens of veterinary importance in tropical and subtropical cattle production systems, but comparable molecular epidemiology data from dairy cattle in northeastern Thailand remain limited. We compared Theileria spp. detection across two independent surveys conducted approximately five years apart in five districts of Khon Kaen Province, analyzing 736 cattle (385 in 2020–2021; 351 in 2025–2026). Nested PCR targeting 18S rRNA was used for detection, and selected positive amplicons were directly Sanger-sequenced for phylogenetic analysis. Associated factors were evaluated in 286 cattle with complete 2025–2026 questionnaire data from 19 farms. Overall molecular prevalence was 62.1% (457/736) and did not differ between surveys (61.0% vs. 63.2%; p = 0.54), whereas district-level variation was significant in both periods (p &lt; 0.001). Direct Sanger sequencing of selected positive amplicons yielded 49 high-quality partial 18S rRNA sequences, which grouped into two major lineages associated with the T. orientalis/T. buffeli/T. sergenti complex and T. sinensis. In conventional multivariable models, tick presence (aOR 9.87) and non-daily barn cleaning (aOR 5.78) were associated with higher PCR positivity, whereas antiparasitic treatment history was associated with lower PCR positivity (aOR 0.15); however, none retained statistical significance after accounting for farm-level clustering using CR2 standard errors, indicating that these associations should be interpreted as exploratory trends. These findings indicate sustained high molecular detection with local heterogeneity and support district-specific surveillance, while the associated-factor patterns require confirmation in larger farm-based studies.",
-   "authors": [
-    "Ling Wu",
-    "Sarthorn Porntrakulpipat",
-    "Somboon Sangmaneedet",
-    "I Putu Gede Yudhi Arjentinia",
-    "Zhao Li",
-    "Weerapol Taweenan"
-   ],
-   "journal": "Animals",
-   "url": "https://doi.org/10.3390/ani16233900",
-   "date": "2026-12-07",
-   "first_seen": "2026-12-08",
-   "score": 5.0,
-   "matched": [
-    "cattle"
-   ],
-   "abstract_zh": ""
-  },
-  {
    "doi": "10.3390/ani16233898",
    "title": "Effects of In Ovo Injection of Small Peptide Chelated Manganese on Intestinal Manganese Deposition, Antioxidant Capacity, Inflammatory Response, and Cell Apoptosis in Chicks",
    "abstract": "The experiment aimed to investigate the effects of in ovo injection of different doses of small peptide chelated manganese (SPCM) on intestinal manganese (Mn) deposition, antioxidant capacity, and the expression of genes associated with intestinal inflammatory responses, barrier function, and cell survival in chicks, so as to provide a basis for the application of SPCM in poultry embryonic nutrition. A total of 360 Hy-Line White hatching eggs of similar egg weight were randomly selected and randomly divided into 3 groups: a normal saline control group, an SPCM20 group (20 μg Mn/egg), and an SPCM40 group (40 μg Mn/egg), with 6 replicates per group and 20 eggs per replicate. In ovo injection was performed on day 17.5 of incubation. The results showed that in ovo injection of SPCM significantly increased the Mn content in the intestine of chicks, and the SPCM20 group significantly improved hatching weight (p &lt; 0.05). Compared with the control group, the SPCM20 group showed significantly increased T-SOD activity and H2O2 content, significantly decreased MDA content, and significantly upregulated gene expression of GPX1, Hsp90, MT4, and IL-8 in the jejunum of chicks; the SPCM40 group showed significantly decreased MDA content, significantly upregulated gene expression of GPX1, TLR4, and BCL-2, and significantly downregulated gene expression of SOD2, Hsp90, and BAK (p &lt; 0.05). In the ileum of chicks, the SPCM20 group showed significantly decreased GSH and MDA contents and GSH-Px activity, significantly increased H2O2 content, and significantly upregulated MT4 gene expression; the SPCM40 group showed significantly increased T-SOD and MnSOD activities, H2O2 and MDA contents, and O2−• scavenging capacity, significantly upregulated gene expression of SOD2 and CLDN1, and significantly downregulated CLDN3 gene expression; both the SPCM20 and SPCM40 groups showed significantly downregulated gene expression of CAT, Nrf2, Hsp70, and TLR4, and significantly upregulated gene expression of GPX1, Hsp90, and IL-8 (p &lt; 0.05). In summary, in ovo injection of SPCM effectively increased intestinal Mn deposition in laying hen chicks, and the 20 μg Mn dose was beneficial for improving hatching weight. SPCM regulated intestinal antioxidant status and the expression of genes associated with inflammatory response, intestinal barrier function, and cell survival, suggesting its potential role in intestinal physiological regulation.",
@@ -11276,6 +11407,28 @@
    "abstract_zh": ""
   },
   {
+   "doi": "10.3390/ani16233900",
+   "title": "Molecular Detection and Phylogenetic Analysis of Theileria spp. in Dairy Cattle from Northeastern Thailand Across Two Survey Periods",
+   "abstract": "Theileria spp. are tick-borne pathogens of veterinary importance in tropical and subtropical cattle production systems, but comparable molecular epidemiology data from dairy cattle in northeastern Thailand remain limited. We compared Theileria spp. detection across two independent surveys conducted approximately five years apart in five districts of Khon Kaen Province, analyzing 736 cattle (385 in 2020–2021; 351 in 2025–2026). Nested PCR targeting 18S rRNA was used for detection, and selected positive amplicons were directly Sanger-sequenced for phylogenetic analysis. Associated factors were evaluated in 286 cattle with complete 2025–2026 questionnaire data from 19 farms. Overall molecular prevalence was 62.1% (457/736) and did not differ between surveys (61.0% vs. 63.2%; p = 0.54), whereas district-level variation was significant in both periods (p &lt; 0.001). Direct Sanger sequencing of selected positive amplicons yielded 49 high-quality partial 18S rRNA sequences, which grouped into two major lineages associated with the T. orientalis/T. buffeli/T. sergenti complex and T. sinensis. In conventional multivariable models, tick presence (aOR 9.87) and non-daily barn cleaning (aOR 5.78) were associated with higher PCR positivity, whereas antiparasitic treatment history was associated with lower PCR positivity (aOR 0.15); however, none retained statistical significance after accounting for farm-level clustering using CR2 standard errors, indicating that these associations should be interpreted as exploratory trends. These findings indicate sustained high molecular detection with local heterogeneity and support district-specific surveillance, while the associated-factor patterns require confirmation in larger farm-based studies.",
+   "authors": [
+    "Ling Wu",
+    "Sarthorn Porntrakulpipat",
+    "Somboon Sangmaneedet",
+    "I Putu Gede Yudhi Arjentinia",
+    "Zhao Li",
+    "Weerapol Taweenan"
+   ],
+   "journal": "Animals",
+   "url": "https://doi.org/10.3390/ani16233900",
+   "date": "2026-12-07",
+   "first_seen": "2026-12-08",
+   "score": 5.0,
+   "matched": [
+    "cattle"
+   ],
+   "abstract_zh": ""
+  },
+  {
    "doi": "10.3390/ani16243918",
    "title": "Population Status of Gymnocypris scleracanthus (Tsao, Wu, Chen &amp; Zhu 1992) in Lake Langcuo, Tibetan Plateau, China",
    "abstract": "The Tibetan Plateau provides a refuge for a variety of narrowly distributed endemic fish species (Tsao, Wu, Chen, and Zhu 1992). Lake Langcuo, a landlocked freshwater lake of 12.1 km2 at an altitude of 4300 m, currently represents the sole known habitat of Gymnocypris scleracanthus (Tsao, Wu, Chen &amp; Zhu 1992). To determine the current status of its population, biometric data were collected, and mathematical modelling was used to assess its growth, mortality, and population structure. This study provided the first systematic record and analysis of the status of the G. scleracanthus population resource. Using a single annual length-frequency dataset, the first estimates of growth, body condition and mortality for this species are provided. The population is characterized by a scarcity of juvenile and young individuals, potentially due to predation. The 530 specimens collected ranged from 40 to 426 mm standard length (mean 243.3 mm), with a mean body weight of 212.5 g. The length–weight relationship was W = 1.4435 × 10−5·L2.963 (R2 = 0.989; b = 2.963). The von Bertalanffy growth function gave L∞ = 446.25 mm, K = 0.33 year−1 and t0 = −0.398 year. Total mortality estimated from the length-converted catch curve was Z = 409 w year−1; the studied fish exhibited a low body condition factor and slow growth. Measures should be implemented to compensate for the ecological pressures faced by G. scleracanthus and provide support for its long-term survival in the plateau ecosystem. A minimum catch size of 300–350 mm is provisionally recommended, pending a formal maturity assessment, together with the development of artificial breeding to replenish the population and to maintain genetic diversity.",
@@ -11297,6 +11450,32 @@
    "matched": [
     "genetic diversity",
     "breeding"
+   ],
+   "abstract_zh": ""
+  },
+  {
+   "doi": "10.3390/ani16243932",
+   "title": "Effects of a Probiotic Blend on Growth Performance, Plasma Profiles, and Ruminal Fermentation in Hu Sheep Fed a Chrysanthemum Stalk Diet",
+   "abstract": "This study evaluated the effects of dietary probiotic supplementation on growth performance, plasma parameters, rumen fermentation, ruminal microbiota, and slaughter traits in Hu sheep fed diets containing a high level of chrysanthemum stalks. Thirty healthy male Hu lambs (45 days old; initial body weight 23.19 ± 2.03 kg) were randomly assigned to two groups: the CSH group received a basal diet containing 17.78% chrysanthemum stalks (dry matter basis), and the CSHP group received the same diet supplemented with 1.00 g of the probiotic blend per kilogram of concentrate as fed. Each group had five replicates of three lambs each, and the trial lasted 75 days, comprising a 15-day adaptation period followed by a 60-day measurement period. Results showed that the growth performance was greater in the CSHP group than in the CSH group (p &lt; 0.05). Compared with the CSH group, the CSHP group exhibited significantly higher plasma adrenocorticotropic hormone levels (p &lt; 0.05), enhanced antioxidant capacity (p &lt; 0.05), and markedly increased immunoglobulin G and immunoglobulin M concentrations (p &lt; 0.05). Ruminal ammonia nitrogen and microbial protein did not differ between the two groups (p &gt; 0.05), but ruminal acetate, propionate, and butyrate concentrations were significantly higher in the CSHP group (p &lt; 0.05). Carcass weight and dressing percentage were also significantly greater in the CSHP group (p &lt; 0.05). Under the dietary conditions tested, lambs receiving the probiotic blend had higher average daily gain, carcass weight, and dressing percentage than lambs receiving the same chrysanthemum stalk diet without supplementation.",
+   "authors": [
+    "Qihang Ding",
+    "Wanhao Cai",
+    "Wenwen Liang",
+    "Zhanglian Gao",
+    "Yaping Xu",
+    "Hao Shen",
+    "Wenxuan Wu",
+    "Chong Wang",
+    "Huiling Mao"
+   ],
+   "journal": "Animals",
+   "url": "https://doi.org/10.3390/ani16243932",
+   "date": "2026-12-09",
+   "first_seen": "2026-12-10",
+   "score": 5.0,
+   "matched": [
+    "sheep",
+    "carcass"
    ],
    "abstract_zh": ""
   },
@@ -12293,29 +12472,6 @@
    "abstract_zh": "本研究使用總計 360 尾大刺鰍（Mastacembelus armatus，體重 3.5 ± 0.5 克，體長 8.0 ± 2.0 公分）進行為期 8 週的餵養試驗，以評估飼料中添加不同劑量（0、1、2、4、8 和 16 毫克/公斤）的白頭翁皂苷 B4（Anemoside B4, AB4）對其生長性能以及肝臟和腸道健康的影響。研究結果顯示，飼料中添加 4 毫克/公斤的 AB4 可顯著提高大刺鰍的體重增加率（WGR）與特定生長率（SGR），並降低飼料係數（FCR）（p < 0.05）。此外，飼料中補充 AB4（4 和 8 毫克/公斤）能顯著減輕肝細胞空泡化、改善肝臟組織學結構、增強抗氧化能力（過氧化氫酶 [CAT] 與麩胱甘肽 [GSH]）、降低丙胺酸轉胺酶（ALT）與天門冬胺酸轉胺酶（AST）活性，並透過抑制介白素-6（IL-6）及腫瘤壞死因子-α（TNF-α）之表達、促進介白素-10（IL-10）之表達，來減輕肝臟發育的發炎反應。再者，添加 4 毫克/公斤的 AB4 可透過增加絨毛高度、肌肉厚度及杯狀細胞豐度來改善腸道形態，進而維持腸道完整性。AB4 能透過提高 CAT、GSH、超氧化物歧化酶（SOD）及總抗氧化能力（T-AOC）水平並減少丙二醛（MDA）的累積，來增強抗氧化狀態。同時，AB4 透過上調 IL-10、閉鎖蛋白（Occludin）、同源黏附蛋白-14（Claudin-14）和同源黏附蛋白-15（Claudin-15）以及下調 IL-6 的表達，改善了腸道免疫與屏障功能。腸道代謝體學分析顯示，飼料中補充 4 毫克/公斤的 AB4 顯著改變了胺基酸代謝、果糖與甘露糖代謝以及維生素 B6 代謝途徑，以改善腸道健康。此外，曼特爾檢定（Mantel’s test）與斯皮爾曼相關性分析（Spearman correlation analysis）顯示，L-丙胺酸與 4-羥基苯丙酮酸（4-HPPA）與所有三項生長指標均顯著相關，暗示其可能調節魚體的生長性能。綜上所述，飼料中補充 4 毫克/公斤的 AB4 可透過改善肝臟與腸道形態、抗氧化防禦、免疫反應、屏障功能及代謝調節，有效提升大刺鰍的生長性能與健康狀態。"
   },
   {
-   "doi": "10.3390/ani16233892",
-   "title": "Nasal Carriage and Antimicrobial Resistance of Methicillin-Resistant Staphylococcus pseudintermedius and Staphylococcus aureus in Healthy Shelter Dogs in Serbia",
-   "abstract": "Methicillin-resistant Staphylococcus pseudintermedius (MRSP) and Staphylococcus aureus (MRSA) are important antimicrobial-resistant bacteria in companion animals, with potential public health implications. Data on their carriage in clinically healthy dogs remain limited, particularly in Southeastern Europe. This study investigated nasal carriage and antimicrobial resistance in clinically healthy shelter dogs in Serbia. From November 2020 to November 2022, 312 nasal swabs from 156 dogs were examined using matrix-assisted laser desorption/ionization time-of-flight mass spectrometry (MALDI-TOF MS), antimicrobial susceptibility testing, and mecA gene detection. MRSP was recovered from 17 swabs (5.4%), corresponding to 14 dogs (9.0%), while MRSA was detected in 2 dogs (1.3%). All 19 isolates were mecA-positive. Multidrug resistance was identified in 13 MRSP and two MRSA isolates. Among MRSP isolates, resistance was highest to tetracyclines (82.4%) and aminoglycosides (70.6%), followed by lincosamides (52.9%) and macrolides (47.1%). To our knowledge, this is the first study to report nasal carriage of methicillin-resistant staphylococci in clinically healthy shelter dogs in Serbia. These findings support the need for antimicrobial resistance surveillance and infection prevention in companion-animal settings. Further studies involving multiple shelters and molecular typing are needed to clarify the epidemiology and potential transmission pathways of these bacteria.",
-   "authors": [
-    "Dalibor Todorović",
-    "Milan Đilas",
-    "Ljubica Andrić",
-    "Katarina Pajić",
-    "Đorđe Marjanović",
-    "Sava Leđanac",
-    "Dragana Ljubojević Pelić"
-   ],
-   "journal": "Animals",
-   "url": "https://doi.org/10.3390/ani16233892",
-   "date": "2026-12-07",
-   "first_seen": "2026-12-08",
-   "score": 4.0,
-   "matched": [
-    "antimicrobial resistance"
-   ],
-   "abstract_zh": ""
-  },
-  {
    "doi": "10.3390/ani16233904",
    "title": "GRL-Ref: Constructing Customized Reference Panels for Pig Genotype Imputation Using Graph Representation Learning",
    "abstract": "Reference panel composition affects pig genotype imputation. In this study, we developed GRL-Ref, which integrates principal component analysis (PCA) features and identity-by-state (IBS) neighbor relationships using a graph convolutional autoencoder to select customized reference panels. Using 1602 resequenced samples, we simulated low-density inputs for five target groups with 35,662 array markers, including 12,050 used for reference selection. Non-array target genotypes were reserved for evaluation. Using GRL-200, a higher mean sample-level dosage r2 than Random-200 was achieved in all groups, with differences of 0.0280–0.1300; all five paired comparisons had a Holm-adjusted p&lt;0.001. Compared with the full panel, sample-level improvements in Danish Large White, Duroc, and Meishan pigs were supported by adjusted tests, whereas differences in crossbred and multi-breed groups were not. Performance relative to PCA and IBS varied by population. For two crossbred targets, Beagle runtimes were 2.7 min with GRL-200 and 14.5 min with the full panel, but end-to-end runtimes were 51.1 and 39.6 min, respectively. This computational case study of pig genotype imputation evaluates GRL-Ref for the customized use of multi-population reference resources and provides empirical evidence for comparing the accuracy and computational cost of reference selection strategies.",
@@ -12335,6 +12491,29 @@
    "score": 4.0,
    "matched": [
     "pig"
+   ],
+   "abstract_zh": ""
+  },
+  {
+   "doi": "10.3390/ani16233892",
+   "title": "Nasal Carriage and Antimicrobial Resistance of Methicillin-Resistant Staphylococcus pseudintermedius and Staphylococcus aureus in Healthy Shelter Dogs in Serbia",
+   "abstract": "Methicillin-resistant Staphylococcus pseudintermedius (MRSP) and Staphylococcus aureus (MRSA) are important antimicrobial-resistant bacteria in companion animals, with potential public health implications. Data on their carriage in clinically healthy dogs remain limited, particularly in Southeastern Europe. This study investigated nasal carriage and antimicrobial resistance in clinically healthy shelter dogs in Serbia. From November 2020 to November 2022, 312 nasal swabs from 156 dogs were examined using matrix-assisted laser desorption/ionization time-of-flight mass spectrometry (MALDI-TOF MS), antimicrobial susceptibility testing, and mecA gene detection. MRSP was recovered from 17 swabs (5.4%), corresponding to 14 dogs (9.0%), while MRSA was detected in 2 dogs (1.3%). All 19 isolates were mecA-positive. Multidrug resistance was identified in 13 MRSP and two MRSA isolates. Among MRSP isolates, resistance was highest to tetracyclines (82.4%) and aminoglycosides (70.6%), followed by lincosamides (52.9%) and macrolides (47.1%). To our knowledge, this is the first study to report nasal carriage of methicillin-resistant staphylococci in clinically healthy shelter dogs in Serbia. These findings support the need for antimicrobial resistance surveillance and infection prevention in companion-animal settings. Further studies involving multiple shelters and molecular typing are needed to clarify the epidemiology and potential transmission pathways of these bacteria.",
+   "authors": [
+    "Dalibor Todorović",
+    "Milan Đilas",
+    "Ljubica Andrić",
+    "Katarina Pajić",
+    "Đorđe Marjanović",
+    "Sava Leđanac",
+    "Dragana Ljubojević Pelić"
+   ],
+   "journal": "Animals",
+   "url": "https://doi.org/10.3390/ani16233892",
+   "date": "2026-12-07",
+   "first_seen": "2026-12-08",
+   "score": 4.0,
+   "matched": [
+    "antimicrobial resistance"
    ],
    "abstract_zh": ""
   },
@@ -12381,6 +12560,45 @@
    "score": 4.0,
    "matched": [
     "feed conversion ratio"
+   ],
+   "abstract_zh": ""
+  },
+  {
+   "doi": "10.1080/00071668.2026.2766967",
+   "title": "Modulating gut health and nutrient utilisation in laying hens fed low‑graded digestible lysine diets with combined impact of phytase, NSPase and protease supplementation",
+   "abstract": "",
+   "authors": [
+    "B. Curabay",
+    "Y. Cufadar",
+    "E. Rey"
+   ],
+   "journal": "British Poultry Science",
+   "url": "https://doi.org/10.1080/00071668.2026.2766967",
+   "date": "2026-12-09",
+   "first_seen": "2026-12-10",
+   "score": 4.0,
+   "matched": [
+    "laying hen"
+   ],
+   "abstract_zh": ""
+  },
+  {
+   "doi": "10.3390/ani16243925",
+   "title": "Morphometric and Cardiovascular Correlates of Endurance in Siberian Huskies: A Comparative Study of Working and Show Lines",
+   "abstract": "Background: Intra-breed selection for working versus show qualities has led to phenotypic divergence in many historically working breeds, raising questions regarding functional morphology. The Siberian Husky serves as an instructive model for this process, yet quantitative morphometric and physiological data comparing breeding lines remain limited. Objectives: This study aimed to conduct quantitative morphometric comparisons between show-line and working-line Siberian Huskies while accounting for sex, evaluate resting cardiovascular parameters using the exploratory Kvass endurance coefficient (EC), and test correlations between conformation traits and EC. Methods: Thirteen morphometric measurements and oscillometric cardiovascular parameters (systolic/diastolic blood pressure, heart rate) were collected from 85 Siberian Huskies (41 working-line, 44 show-line) following standardized protocols. Nine conformation indices were calculated. EC was calculated as heart rate (HR) × 10/pulse pressure (PP). Statistical analyses included Mann–Whitney U-tests, two-way factorial general linear models (GLM; breeding line × sex), Spearman’s rank correlations with Fisher’s z-transformed 95% confidence intervals (95% CIs) and Benjamini–Hochberg false discovery rate (FDR) correction, multiple linear regression, and two-way ANCOVA. Results: Two-way GLM accounting for sex confirmed that show-line Huskies had a significantly higher stretching index (F(1, 81) = 6.46, p = 0.013), bone structure index (F(1, 81) = 7.34, p = 0.008), tall-leggedness index (F(1, 81) = 5.34, p = 0.023), and massiveness index (F(1, 81) = 4.01, p = 0.048) than working-line dogs, with no significant sex × line interactions (p &gt; 0.32). EC values ranged from 7.6 to 62.3 conventional units (c.u.) and showed no significant differences between lines (F(1, 81) = 1.43, p = 0.236) or sexes (F(1, 81) = 0.03, p = 0.873). ANCOVA confirmed no significant effect of age (F(1, 81) = 0.39, p = 0.533) or sex (F(1, 81) = 1.61, p = 0.208) on EC, with no significant sex × age interaction (p = 0.192). In the total cohort, a weak nominal negative correlation was observed between EC and tail length (r = −0.25, 95% CI: −0.45 to −0.03, p = 0.021), whereas none of the 88 subgroup correlation tests reached nominal significance or survived Benjamini–Hochberg FDR correction (all p_FDR &gt; 0.80). Overall multiple regression models were non-significant (p &gt; 0.89), providing no evidence of predictive relationships. Conclusions: This study quantitatively confirms morphometric divergence between working and show lines of Siberian Huskies independent of sex. While EC behaves as an age- and sex-independent resting cardiovascular parameter, the absence of robust morphology–EC associations underscores that it should not be used as a standalone selection criterion without direct exercise performance validation.",
+   "authors": [
+    "Elena S. Khritkina",
+    "Marina S. Akopova",
+    "Kirill A. Afrin",
+    "Ivan G. Blokhin"
+   ],
+   "journal": "Animals",
+   "url": "https://doi.org/10.3390/ani16243925",
+   "date": "2026-12-09",
+   "first_seen": "2026-12-10",
+   "score": 4.0,
+   "matched": [
+    "breeding"
    ],
    "abstract_zh": ""
   },
@@ -14449,6 +14667,28 @@
    "abstract_zh": ""
   },
   {
+   "doi": "10.3390/ani16243924",
+   "title": "Evaluation of Low-Temperature Tolerance and Physiological Responses of the Yunjin Hybrid Grouper (Epinephelus moara ♀ × E. tukula ♂)",
+   "abstract": "This study assessed the low-temperature tolerance of the recently developed Yunjin hybrid grouper (Epinephelus moara ♀ × E. tukula ♂) and characterized its physiological responses by comparing its thermal responses with those of its parental species under low-temperature stress at a cooling rate of 1 degree Celsius per day (1 °C/d). The feeding cessation temperature and the 50% loss-of-equilibrium temperature (LOE50) of the three groups were recorded, along with histological changes in the liver and gills, as well as changes in liver and serum antioxidant enzyme activities. The results showed that the feeding cessation temperature and LOE50 of the Yunjin hybrid grouper were 14 °C and 6.5 °C, respectively, 2.0 °C and 3.0 °C lower than those of paternal E. tukula but 2.0 °C and 1.0 °C higher than those of maternal E. moara. The low-temperature tolerance of the hybrid was intermediate between those of its parental species. A histological analysis under low-temperature conditions revealed that the gill and liver tissues of E. tukula showed the most severe damage, and its non-specific immune response (lysozyme, LZM) was the strongest. Compared to the paternal species, the gill and liver tissues of the hybrid had less damage, with overall responses similar to those of the maternal species. In terms of enzyme activity, as oxidative stress intensified, the response patterns of hepatic superoxide dismutase (SOD), hepatic catalase (CAT), and serum LZM of the hybrid were similar to those of the maternal species, whereas its glutathione peroxidase (GSH-Px) response pattern resembled that of the paternal species. Overall, the Yunjin hybrid grouper exhibited relatively strong low-temperature tolerance and response capacity, providing a theoretical basis for breeding cold-tolerant grouper varieties and facilitating the geographic expansion of aquaculture.",
+   "authors": [
+    "Yang Liu",
+    "Xinlu Jiao",
+    "Yongsheng Tian",
+    "Yimeng Wang",
+    "Zhentong Li",
+    "Yidan Xu"
+   ],
+   "journal": "Animals",
+   "url": "https://doi.org/10.3390/ani16243924",
+   "date": "2026-12-09",
+   "first_seen": "2026-12-10",
+   "score": 2.0,
+   "matched": [
+    "breeding"
+   ],
+   "abstract_zh": ""
+  },
+  {
    "doi": "10.1186/s40104-026-01504-w",
    "title": "ZBED6 deletion activates FNDC1-mediated PI3K/AKT and MAPK/ERK1/2 signaling pathways to promote myogenesis in pigs",
    "abstract": "Background Myogenesis is a tightly regulated biological process that is essential for skeletal muscle growth, regeneration, and livestock production. Although the transcription factor ZBED6 is a key regulator of skeletal muscle development, the downstream molecular mechanisms through which it controls myogenesis remain incompletely understood. Here, using ZBED6-deficient pigs and primary porcine skeletal muscle satellite cells, we sought to identify novel downstream targets of ZBED6 and elucidate the molecular mechanisms underlying ZBED6-mediated regulation of myogenesis. Results By integrating transcriptomic, quantitative proteomic, and ChIP-seq datasets, we identified fibronectin type III domain-containing protein 1 (FNDC1), a muscle-derived secreted factor, as a previously unrecognized direct transcriptional target of ZBED6. ChIP-qPCR and dual-luciferase reporter assays showed that ZBED6 directly binds to the FNDC1 promoter and represses its transcription. Functional analyses in primary porcine skeletal muscle satellite cells showed that ZBED6 knockdown markedly promoted myoblast proliferation, differentiation, and myotube formation, whereas FNDC1 knockdown partially attenuated these effects. Conversely, FNDC1 overexpression partially rescued the impaired myogenesis caused by ZBED6 overexpression. Mechanistically, ZBED6 deficiency promoted porcine myoblast proliferation and differentiation, at least in part, through FNDC1 -mediated activation of the PI3K/AKT and MAPK/ERK1/2 signaling pathways. Consistently, pharmacological inhibition of either pathway significantly attenuated the enhanced porcine myoblast proliferation and differentiation induced by ZBED6 deficiency, supporting that activation of these signaling pathways contributes in part to the pro-myogenic effects mediated by the ZBED6-FNDC1 regulatory axis in porcine myoblasts. Conclusions This study identifies FNDC1 as a novel direct transcriptional target of ZBED6, supporting the ZBED6-FNDC1 axis as a regulatory mechanism contributing to porcine myoblast proliferation and differentiation. These findings expand the current understanding of the ZBED6 regulatory network and provide a cellular framework for future studies investigating skeletal muscle growth in vivo.",
@@ -15941,6 +16181,25 @@
    "abstract_zh": ""
   },
   {
+   "doi": "10.3390/ani16233888",
+   "title": "Anaesthetic Management and Intraoperative Monitoring in Six African Pygmy Hedgehogs Undergoing Femoral Head and Neck Ostectomy: A Retrospective Case Series of Two Analgesic Protocols",
+   "abstract": "Femoral head and neck ostectomy (FHO) is a painful orthopaedic procedure, and data on intraoperative analgesia in African pygmy hedgehogs (Atelerix albiventris) are lacking. This case series describes anaesthetic management in six hedgehogs (two males, four females; 1–7 years; 350–500 g) undergoing FHO for hip luxation (n = 3), femoral head fracture (n = 2) or severe degenerative joint disease (n = 1). All animals received subcutaneous alfaxalone (2 mg/kg) and midazolam (0.5 mg/kg), with isoflurane maintenance via a face mask. Variant A (n = 3) included methadone 0.5 mg/kg; Variant B (n = 3) included methadone 0.4 mg/kg and a fentanyl constant rate infusion (CRI) of 3 µg/kg/h. Heart rate (HR), respiratory rate (RR), SpO2, end-tidal carbon dioxide (EtCO2), mean arterial pressure (MAP) and temperature were recorded every 5 min. All Variant A hedgehogs showed a simultaneous increase in HR (14.5–35.7%), RR (29.0–63.3%) and MAP (18.9–44.3%) between 35 and 50 min, after which a ketamine bolus (0.5 mg/kg IV) was administered; at the next measurement, the parameters approached pre-episode values. Recovery was uneventful (25–45 min), and all hedgehogs showed very good mobility at 4 and 6 weeks. In Variant B, cardiorespiratory parameters remained stable and no rescue analgesia was recorded. Owing to the retrospective, non-randomised design, the small sample size and the difference in methadone dose, these observations are descriptive and do not demonstrate a beneficial effect of fentanyl CRI.",
+   "authors": [
+    "Magdalena Morawska",
+    "Korina Michalska",
+    "Yauheni Zhalniarovich"
+   ],
+   "journal": "Animals",
+   "url": "https://doi.org/10.3390/ani16233888",
+   "date": "2026-12-07",
+   "first_seen": "2026-12-08",
+   "score": 1.0,
+   "matched": [
+    "disease"
+   ],
+   "abstract_zh": ""
+  },
+  {
    "doi": "10.3390/ani16233899",
    "title": "Effect of Standard and Diverse Pastures and Management Type on Ewe and Lamb Performance in a New Zealand Farmlet Study",
    "abstract": "Diverse pastures containing more than nine species managed under regenerative grazing have been proposed to alter sheep production systems. To investigate this, data were collected over a two-year period from four farmlets: standard pasture under contemporary management (Std-Con), standard pasture under regenerative management (Std-Reg), diverse pasture under contemporary management (Div-Con), and diverse pasture under regenerative management (Div-Reg) each treated as experimental units, stocked at 14, 12, 13 and 12 ewes/ha, respectively. Ewes grazing the Div-Reg and Div-Con farmlets were heavier (p &lt; 0.05) at pregnancy diagnosis, set stocking, docking and pre-weaning than those grazing the Std-Con farmlet. Farmlet had no effect (p &gt; 0.05) on lamb birth weight, fleece yield, fleece quality, faecal egg count or dag scores in either year. While it is generally proposed that ewe and lamb performance on diverse pastures are greater than on standard pastures, this study found no consistent advantage to any of the treatments Further studies are required before firm conclusions can be drawn.",
@@ -15963,21 +16222,26 @@
    "abstract_zh": ""
   },
   {
-   "doi": "10.3390/ani16233888",
-   "title": "Anaesthetic Management and Intraoperative Monitoring in Six African Pygmy Hedgehogs Undergoing Femoral Head and Neck Ostectomy: A Retrospective Case Series of Two Analgesic Protocols",
-   "abstract": "Femoral head and neck ostectomy (FHO) is a painful orthopaedic procedure, and data on intraoperative analgesia in African pygmy hedgehogs (Atelerix albiventris) are lacking. This case series describes anaesthetic management in six hedgehogs (two males, four females; 1–7 years; 350–500 g) undergoing FHO for hip luxation (n = 3), femoral head fracture (n = 2) or severe degenerative joint disease (n = 1). All animals received subcutaneous alfaxalone (2 mg/kg) and midazolam (0.5 mg/kg), with isoflurane maintenance via a face mask. Variant A (n = 3) included methadone 0.5 mg/kg; Variant B (n = 3) included methadone 0.4 mg/kg and a fentanyl constant rate infusion (CRI) of 3 µg/kg/h. Heart rate (HR), respiratory rate (RR), SpO2, end-tidal carbon dioxide (EtCO2), mean arterial pressure (MAP) and temperature were recorded every 5 min. All Variant A hedgehogs showed a simultaneous increase in HR (14.5–35.7%), RR (29.0–63.3%) and MAP (18.9–44.3%) between 35 and 50 min, after which a ketamine bolus (0.5 mg/kg IV) was administered; at the next measurement, the parameters approached pre-episode values. Recovery was uneventful (25–45 min), and all hedgehogs showed very good mobility at 4 and 6 weeks. In Variant B, cardiorespiratory parameters remained stable and no rescue analgesia was recorded. Owing to the retrospective, non-randomised design, the small sample size and the difference in methadone dose, these observations are descriptive and do not demonstrate a beneficial effect of fentanyl CRI.",
+   "doi": "10.3390/ani16243923",
+   "title": "Effects of Yeast Cell Walls on Rumen Fermentation, Microbial Composition, and Metabolite Profiles in Early-Weaned Simmental Calves",
+   "abstract": "This study evaluated the effects of dietary yeast cell wall (YCW) supplementation on ruminal fermentation, microbial composition, and metabolite profiles in early-weaned Simmental heifer calves. Twenty-four newborn calves (initial body weight, 37.53 ± 2.50 kg) were allocated alternately by birth order to two groups of 12. Calves received a control starter diet or the same diet supplemented with 5 g of YCW per calf daily. The trial lasted 100 days, with weaning at 70 days of age. Rumen fluid was collected from six randomly selected calves per group at weaning. Supplemented calves had higher ruminal butyrate concentrations (p &lt; 0.05). Ruminal pH, total volatile fatty acid concentrations, and overall microbial community composition did not differ significantly between groups. Metabolomic analysis identified 43 candidate differential metabolites, comprising 20 with higher and 23 with lower relative abundances in supplemented calves. Nucleotide-related metabolites, including guanosine monophosphate and deoxycytidine monophosphate, had higher relative abundances. Exploratory Spearman analyses revealed positive correlations of Ruminococcus relative abundance with butyrate and selected nucleotide-related metabolites. These findings link YCW supplementation to specific ruminal fermentation and metabolic changes and support further evaluation of its application in calf nutrition.",
    "authors": [
-    "Magdalena Morawska",
-    "Korina Michalska",
-    "Yauheni Zhalniarovich"
+    "Yunbo Wang",
+    "Yunyun Liu",
+    "Dehong Jia",
+    "Jiang Hu",
+    "Bingang Shi",
+    "Ting Liu",
+    "Huan Chen",
+    "Xuejiao Yi"
    ],
    "journal": "Animals",
-   "url": "https://doi.org/10.3390/ani16233888",
-   "date": "2026-12-07",
-   "first_seen": "2026-12-08",
+   "url": "https://doi.org/10.3390/ani16243923",
+   "date": "2026-12-09",
+   "first_seen": "2026-12-10",
    "score": 1.0,
    "matched": [
-    "disease"
+    "nutrition"
    ],
    "abstract_zh": ""
   },
@@ -18522,19 +18786,6 @@
    "abstract_zh": "犬隻急性胰臟炎會引起劇烈腹痛，通常以全身性類鴉片藥物治療，但此類藥物可能妨礙胃腸道蠕動並延遲復原。本前瞻性臨床通訊旨在評估超音波引導下腹橫肌平面阻斷術納入急性胰臟炎犬隻多模式止痛方案中的類鴉片藥物節省效果及臨床結果。12隻犬隻被分配至局部區域阻斷組（n = 6）與以類鴉片藥物治療的對照組（n = 6），兩組依入院時記錄的五項嚴重程度評分進行配對。主要評估指標為納入後最初24小時內的類鴉片藥物消耗量；次要評估指標包括同期疼痛情況、首次自主攝食時間、住院天數及發炎反應。阻斷組接受的美沙酮劑數顯著較少（中位數 0 比 4.5；p = 0.015），且6隻犬中有5隻在納入劑量後無需額外使用美沙酮。阻斷組在最初24小時內的累積疼痛評分也顯著較低（p = 0.037）。阻斷組的首次自主攝食時間較短（12比48小時；p = 0.02）。住院天數或存活率則無顯著差異。將腹橫肌平面阻斷術加入多模式方案中，與顯著的類鴉片藥物節省效果相關，並能促進較早的自主攝食，惟這些初步結果仍需大型研究進一步確認。"
   },
   {
-   "doi": "10.1080/00439339.2026.2750664",
-   "title": "Education and Training",
-   "abstract": "",
-   "authors": [],
-   "journal": "World's Poultry Science Journal",
-   "url": "https://doi.org/10.1080/00439339.2026.2750664",
-   "date": "2026-11-10",
-   "first_seen": "2026-11-11",
-   "score": 0.0,
-   "matched": [],
-   "abstract_zh": "欲了解最新資訊，請造訪網站上的行事曆 (www.wpsa.com)。WVEPAH 是「歐洲獸醫專科學會」(European Association for Veterinary Specialization, EAVS) 的分支機構，EAVS 是一個非營利組織……"
-  },
-  {
    "doi": "10.1080/00439339.2026.2750660",
    "title": "Sponsorship",
    "abstract": "",
@@ -18559,6 +18810,19 @@
    "score": 0.0,
    "matched": [],
    "abstract_zh": "欲獲取最新資訊，請造訪網站上的行事曆（www.wpsa.com）。2027年2月1日至3日澳洲雪梨雪梨大學第38屆澳洲家禽科學研討會（APSS）20..."
+  },
+  {
+   "doi": "10.1080/00439339.2026.2750664",
+   "title": "Education and Training",
+   "abstract": "",
+   "authors": [],
+   "journal": "World's Poultry Science Journal",
+   "url": "https://doi.org/10.1080/00439339.2026.2750664",
+   "date": "2026-11-10",
+   "first_seen": "2026-11-11",
+   "score": 0.0,
+   "matched": [],
+   "abstract_zh": "欲了解最新資訊，請造訪網站上的行事曆 (www.wpsa.com)。WVEPAH 是「歐洲獸醫專科學會」(European Association for Veterinary Specialization, EAVS) 的分支機構，EAVS 是一個非營利組織……"
   },
   {
    "doi": "10.3390/ani16223553",
@@ -21122,6 +21386,128 @@
    "abstract_zh": ""
   },
   {
+   "doi": "10.3390/ani16233894",
+   "title": "Dietary Supplementation of Essential Oils, Saccharomyces cerevisiae, and Isomaltooligosaccharides Optimizes Growth and Antioxidant Defense in Weaned Piglets",
+   "abstract": "This study aimed to evaluate whether essential oils (EOs), Saccharomyces cerevisiae (SC), and isomaltooligosaccharides (IMOs) improve growth and antioxidant status in weaned piglets. A total of 432 weaned piglets (Duroc × (Landrace × Yorkshire), 24 d of age) were used in a factorial trial with six dietary treatments at two commercial farms. Piglets within each farm were randomly assigned to one of six groups: CON, basal diet; ANTI, basal diet supplemented with antibiotics; SI, basal diet containing SC and IMO; EI, basal diet containing EOs and IMO; ES, basal diet containing EOs and SC; and ESI, basal diet containing all three additives. The inclusion levels of EOs, SC, and IMO were 0.1, 0.3, and 1 kg/t, respectively. Each treatment was replicated in six pens (three pens per farm), with 12 piglets per pen (6 barrows and 6 gilts). The experiment lasted for 28 days. The growth performance was detected, and one piglet nearest the mean pen body weight from the CON, ANTI, and ESI groups on d 28 was selected for antioxidant assays. The findings showed that ESI or antibiotic treatment significantly increasing the average daily gain during days 1–28 and days 15–28 and reducing the feed-to-gain ratio during days 15 to 28 of piglets (p &lt; 0.05). Additionally, ESI notably enhanced liver GSH-Px activity and decreased jejunal mucosal MDA content (p &lt; 0.05). Meanwhile, ESI upregulated the expression of hepatic SOD1, SOD2, and GPX1 genes, and jejunal mucosal SOD1, CAT, and GPX1 genes (p &lt; 0.001). Furthermore, ESI downregulated the expression of the KEAP1 gene while enhancing the expression of the HMOX1 gene in the liver and jejunal mucosa (p &lt; 0.05). Regarding farm effects, Farm I exhibited superior growth performance and antioxidant capacity compared with Farm II generally (p &lt; 0.05). Overall, the combination of EOs, SC, and IMO improved growth performance together with antioxidant capacity in weaned piglets across different farm environments, offering a viable antibiotic-free strategy to combat post-weaning growth delays and oxidative stress in intensive farming.",
+   "authors": [
+    "Pingting Guo",
+    "Jianxing Qiu",
+    "Chengyong Lv",
+    "Kang Liu",
+    "Chengwei Zhang",
+    "Xiaohan Zhang",
+    "Zhiheng Yang",
+    "Luwei Zhu",
+    "Tangting Wei",
+    "Tianfang Xiao",
+    "Zhengchao Wang",
+    "Dingcheng Ye"
+   ],
+   "journal": "Animals",
+   "url": "https://doi.org/10.3390/ani16233894",
+   "date": "2026-12-07",
+   "first_seen": "2026-12-08",
+   "score": 0.0,
+   "matched": [],
+   "abstract_zh": ""
+  },
+  {
+   "doi": "10.3390/ani16233890",
+   "title": "Observation of Sex-Related Morphological Differences in the Trachea of the Red-Crowned Crane (Grus japonensis)",
+   "abstract": "While the trachea of cranes exhibits extensive intrasternal looping, sex differences in its precise anatomical pathway and tracheal ring morphology remain poorly understood. Here, using bone and cartilage staining, we characterized the sternum, tracheal trajectory, surrounding tissues, and tracheal ring morphology in male and female red-crowned cranes (Grus japonensis). Tracheal rings were fully mineralized throughout the entire length, with the junctions between adjacent rings also largely mineralized within the sternum, unlike in the pre- and post-sternal regions. After entering the sternum cranially, the trachea completed three major turns before exiting adjacent to the entry site. Although the gross looping trajectory was shared between the sexes, loops in males were tightly packed, whereas females exhibited a conspicuous space between the third turn and the overlying trachea. Additionally, the degree of cross-sectional flattening of the trachea at the third turn was substantially greater in females. Collectively, these findings indicate localized sex-related differences in both the tracheal course and ring morphology in red-crowned cranes.",
+   "authors": [
+    "Hiroki Teraoka",
+    "Shinsuke Mizuta",
+    "Tomoo Yoshino",
+    "Takeo Hiraga"
+   ],
+   "journal": "Animals",
+   "url": "https://doi.org/10.3390/ani16233890",
+   "date": "2026-12-07",
+   "first_seen": "2026-12-08",
+   "score": 0.0,
+   "matched": [],
+   "abstract_zh": ""
+  },
+  {
+   "doi": "10.3390/ani16233897",
+   "title": "Clinical Feasibility of Low-Volume Indirect Iohexol Lymphography for Preoperative Lymphatic Mapping in Dogs with Suspected Mast Cell Tumors",
+   "abstract": "Accurate assessment of lymphatic drainage is important in canine oncology, as drainage may differ from anatomical predictions. This prospective study evaluated the clinical feasibility of low-volume indirect iohexol lymphography (IIL) for preoperative lymphatic mapping in dogs with suspected mast cell tumours (MCTs). Iohexol was administered peritumorally using four-quadrant injection in 42 dogs (including injection around a postoperative scar in one case) and intratumorally in two dogs, followed by digital radiography. Lymphographic findings were compared with anatomically predicted drainage patterns and excised lymph nodes underwent histopathological examination. IIL yielded diagnostic or partially diagnostic findings in 50% of cases (22/44; 95% confidence interval [CI]: 36%–64%), with significantly higher rates in dogs weighing ≤12 kg (p = 0.002). Concordance between IIL-mapped drainage and anatomically predicted lymph node locations was 86% (19/22; 95% CI: 67%–95%). Although visualization rates were lower than those reported with larger contrast volumes, low-volume IIL may offer potential advantages, including reduced iodine exposure, less peritumoral tissue distension, and a lower risk of contrast extravasation at the injection site. However, these potential benefits were not directly evaluated and must be weighed against the relatively low visualization yield, which limits the reliability of the technique for surgical planning. Further studies comparing different contrast volumes and using an independent reference mapping method are needed to establish the optimal protocol and accuracy of sentinel lymph node identification.",
+   "authors": [
+    "Marta Romańska",
+    "Jan Frymus",
+    "Michał Czopowicz",
+    "Maciej Kiełbowicz",
+    "Marek Galanty",
+    "Piotr Trębacz"
+   ],
+   "journal": "Animals",
+   "url": "https://doi.org/10.3390/ani16233897",
+   "date": "2026-12-07",
+   "first_seen": "2026-12-08",
+   "score": 0.0,
+   "matched": [],
+   "abstract_zh": ""
+  },
+  {
+   "doi": "10.3390/ani16233907",
+   "title": "Covalent Organic Framework TpPa Induces Multi-Level Toxicity and Microbiota Dysbiosis in Daphnia magna",
+   "abstract": "TpPa (Tp = 1,3,5-triformylphloroglucinol, Pa = p-phenylenediamine), a typical covalent organic framework (COF) material, may be released into water bodies during practical applications, and its toxicity to aquatic organisms remains poorly understood. In this study, the acute hazard of TpPa to Daphnia magna was systematically characterized at nominal concentrations of 0–200 mg/L over 48 h. The results showed that TpPa significantly increased mortality, induced biphasic alterations in heart rate, inhibited body length growth, and reduced jumping frequency. TpPa disrupted the antioxidant system, as evidenced by elevated superoxide dismutase levels at 10–50 mg/L, elevated catalase at ≥50 mg/L, and elevated malondialdehyde at ≥200 mg/L. Concurrently, lipase activity in D. magna was suppressed and α-amylase activity exhibited a biphasic response, with increased activity at 10–50 mg/L and a return to control levels at 100 mg/L and 200 mg/L, suggesting impaired digestive function. Gene expression analysis revealed abnormal expression of key genes involved in endocrine regulation, antioxidation, lipid metabolism, and energy supply. Furthermore, TpPa perturbed the whole-body microbial community. This study provides experimental data that may inform hazard assessment of TpPa and other COF materials, and may also serve as a reference for early-warning screening and risk monitoring of emerging COF contaminants in aquaculture systems.",
+   "authors": [
+    "Cuiming Huang",
+    "Jingui Lin",
+    "Yanhong Li",
+    "Lu Gan",
+    "Lijie Xu",
+    "Muting Yan",
+    "Han Gong"
+   ],
+   "journal": "Animals",
+   "url": "https://doi.org/10.3390/ani16233907",
+   "date": "2026-12-07",
+   "first_seen": "2026-12-08",
+   "score": 0.0,
+   "matched": [],
+   "abstract_zh": ""
+  },
+  {
+   "doi": "10.3390/ani16233886",
+   "title": "Response of the Skeletal Muscle Transcriptome to Growth and Exercise in Young Foals",
+   "abstract": "Exercise is considered beneficial from a young age, but there has been little investigation of the effects of exercise on gene expression in juvenile skeletal muscle. This study evaluated the impact of an exercise intervention in foals starting at 2 months of age on the gene expression of opposing muscles in the forelimb, the deep digital flexor muscle (DDF) and common digital extensor muscle (CDE). Muscle biopsies for RNA sequencing were collected prior to, 4 weeks after and 4 months after the 8-week exercise intervention in 5 exercised foals and 6 age-matched pasture-raised controls. Structural and functional differences of the DDF and CDE were reflected in divergent gene expression patterns. The period of rapid growth from 2–5 months of age demonstrated enriched gene pathways important in normal maturation and aerobic metabolism, particularly in the DDF, while gene expression consistent with tissue remodeling was evident from 5–8 months of age. The CDE responded more robustly to exercise than the DDF, with transcriptomic signatures consistent with structural remodeling sustained through the 8-month time point. Muscle sampling strategies should be carefully considered in future work. Knowledge of how different muscles respond to exercise could lead to targeted exercise interventions to reduce injury risk.",
+   "authors": [
+    "Samantha M. Hammack",
+    "Sara G. Moshage",
+    "Jenny Drnevich",
+    "Mariana E. Kersh",
+    "Annette M. McCoy"
+   ],
+   "journal": "Animals",
+   "url": "https://doi.org/10.3390/ani16233886",
+   "date": "2026-12-07",
+   "first_seen": "2026-12-08",
+   "score": 0.0,
+   "matched": [],
+   "abstract_zh": ""
+  },
+  {
+   "doi": "10.3390/ani16233906",
+   "title": "From Species Discovery to Molecular Heterogeneity: Integrative Taxonomy of Acanthopharynx koreensis sp. nov. and Monoposthia costata (Nematoda: Desmodorida) from the East Sea, Korea",
+   "abstract": "Free-living marine nematodes from intertidal algal holdfasts in Uljin, on the east coast of Korea, were examined using differential interference contrast (DIC) microscopy, scanning electron microscopy, and partial 18S and 28S rRNA gene sequence analyses. Acanthopharynx koreensis sp. nov. is characterized by four cephalic setae and two closely spaced subcephalic circles of eight setae each, a relatively short pharynx that gradually widens posteriorly, an elongate midventral precloacal ridge bearing 11–14 pore-like structures, and a distinct wart-like organ immediately anterior to the cloaca. In both 18S and 28S phylogenetic analyses, the Korean sequences formed distinct clades separated from those of a previously studied sponge-dwelling A. micans population, with uncorrected pairwise p-distances of 4.80–5.08% and 7.37–7.85%, respectively. Korean specimens of Monoposthia costata closely agree with a published description of a Japanese population in cuticular ornamentation and male precloacal structures. Although the Korean sequences clustered with M. costata reference sequences in both phylogenies, substantial 28S sequence heterogeneity among Korean specimens (up to 7.14% pairwise divergence) remains taxonomically unresolved, with no consistent corresponding morphological differences identified in the available pre-extraction DIC images. These contrasting findings highlight the importance of integrating morphological and molecular evidence for species delimitation.",
+   "authors": [
+    "Hyo Jin Lee",
+    "Heegab Lee",
+    "Seungyeop Han",
+    "Hyun Soo Rho"
+   ],
+   "journal": "Animals",
+   "url": "https://doi.org/10.3390/ani16233906",
+   "date": "2026-12-07",
+   "first_seen": "2026-12-08",
+   "score": 0.0,
+   "matched": [],
+   "abstract_zh": ""
+  },
+  {
    "doi": "10.3390/ani16233887",
    "title": "Kinematic Differences Between Marcha Batida and Marcha Picada in Mangalarga Marchador Horses",
    "abstract": "The objective was to compare the linear, spatial, and temporal variables of the Marcha Batida (MB) and Marcha Picada (MP) gaits, aiming to characterize and identify their differences. 135 ridden Mangalarga Marchador horses were evaluated. The following variables were measured: speed, length, frequency, and duration of strides; distribution of stride time in each type of support; time and position of the diagonal dissociation; type and distance of the lateral limb footprints. At the same speed, MB and MP presented the same frequency, duration, and length of strides. MB showed a predominance of diagonal supports, followed by thoracic tripedal, pelvic tripedal, lateral bipedal, quadrupedal and pelvic monopedal supports, while MP showed a predominance of lateral supports, followed by diagonal supports, thoracic and pelvic tripedal supports, and pelvic unipedal support. All MP animals showed dissociation starting with the thoracic limb and were more dissociated than the MB (p &lt; 0.05). Most MB horses showed overstepping, while in the MP, the predominance was of animals with overstepping and an average distance of 17.68 cm. It is concluded that MB and MP presented differences in the kinematic variables analyzed, and the values found showed divergence from the description of the current breed standard. These findings may support clinical locomotor assessment and improve gait evaluation criteria in Mangalarga Marchador horses.",
@@ -21157,128 +21543,6 @@
    ],
    "journal": "Animals",
    "url": "https://doi.org/10.3390/ani16233905",
-   "date": "2026-12-07",
-   "first_seen": "2026-12-08",
-   "score": 0.0,
-   "matched": [],
-   "abstract_zh": ""
-  },
-  {
-   "doi": "10.3390/ani16233897",
-   "title": "Clinical Feasibility of Low-Volume Indirect Iohexol Lymphography for Preoperative Lymphatic Mapping in Dogs with Suspected Mast Cell Tumors",
-   "abstract": "Accurate assessment of lymphatic drainage is important in canine oncology, as drainage may differ from anatomical predictions. This prospective study evaluated the clinical feasibility of low-volume indirect iohexol lymphography (IIL) for preoperative lymphatic mapping in dogs with suspected mast cell tumours (MCTs). Iohexol was administered peritumorally using four-quadrant injection in 42 dogs (including injection around a postoperative scar in one case) and intratumorally in two dogs, followed by digital radiography. Lymphographic findings were compared with anatomically predicted drainage patterns and excised lymph nodes underwent histopathological examination. IIL yielded diagnostic or partially diagnostic findings in 50% of cases (22/44; 95% confidence interval [CI]: 36%–64%), with significantly higher rates in dogs weighing ≤12 kg (p = 0.002). Concordance between IIL-mapped drainage and anatomically predicted lymph node locations was 86% (19/22; 95% CI: 67%–95%). Although visualization rates were lower than those reported with larger contrast volumes, low-volume IIL may offer potential advantages, including reduced iodine exposure, less peritumoral tissue distension, and a lower risk of contrast extravasation at the injection site. However, these potential benefits were not directly evaluated and must be weighed against the relatively low visualization yield, which limits the reliability of the technique for surgical planning. Further studies comparing different contrast volumes and using an independent reference mapping method are needed to establish the optimal protocol and accuracy of sentinel lymph node identification.",
-   "authors": [
-    "Marta Romańska",
-    "Jan Frymus",
-    "Michał Czopowicz",
-    "Maciej Kiełbowicz",
-    "Marek Galanty",
-    "Piotr Trębacz"
-   ],
-   "journal": "Animals",
-   "url": "https://doi.org/10.3390/ani16233897",
-   "date": "2026-12-07",
-   "first_seen": "2026-12-08",
-   "score": 0.0,
-   "matched": [],
-   "abstract_zh": ""
-  },
-  {
-   "doi": "10.3390/ani16233886",
-   "title": "Response of the Skeletal Muscle Transcriptome to Growth and Exercise in Young Foals",
-   "abstract": "Exercise is considered beneficial from a young age, but there has been little investigation of the effects of exercise on gene expression in juvenile skeletal muscle. This study evaluated the impact of an exercise intervention in foals starting at 2 months of age on the gene expression of opposing muscles in the forelimb, the deep digital flexor muscle (DDF) and common digital extensor muscle (CDE). Muscle biopsies for RNA sequencing were collected prior to, 4 weeks after and 4 months after the 8-week exercise intervention in 5 exercised foals and 6 age-matched pasture-raised controls. Structural and functional differences of the DDF and CDE were reflected in divergent gene expression patterns. The period of rapid growth from 2–5 months of age demonstrated enriched gene pathways important in normal maturation and aerobic metabolism, particularly in the DDF, while gene expression consistent with tissue remodeling was evident from 5–8 months of age. The CDE responded more robustly to exercise than the DDF, with transcriptomic signatures consistent with structural remodeling sustained through the 8-month time point. Muscle sampling strategies should be carefully considered in future work. Knowledge of how different muscles respond to exercise could lead to targeted exercise interventions to reduce injury risk.",
-   "authors": [
-    "Samantha M. Hammack",
-    "Sara G. Moshage",
-    "Jenny Drnevich",
-    "Mariana E. Kersh",
-    "Annette M. McCoy"
-   ],
-   "journal": "Animals",
-   "url": "https://doi.org/10.3390/ani16233886",
-   "date": "2026-12-07",
-   "first_seen": "2026-12-08",
-   "score": 0.0,
-   "matched": [],
-   "abstract_zh": ""
-  },
-  {
-   "doi": "10.3390/ani16233890",
-   "title": "Observation of Sex-Related Morphological Differences in the Trachea of the Red-Crowned Crane (Grus japonensis)",
-   "abstract": "While the trachea of cranes exhibits extensive intrasternal looping, sex differences in its precise anatomical pathway and tracheal ring morphology remain poorly understood. Here, using bone and cartilage staining, we characterized the sternum, tracheal trajectory, surrounding tissues, and tracheal ring morphology in male and female red-crowned cranes (Grus japonensis). Tracheal rings were fully mineralized throughout the entire length, with the junctions between adjacent rings also largely mineralized within the sternum, unlike in the pre- and post-sternal regions. After entering the sternum cranially, the trachea completed three major turns before exiting adjacent to the entry site. Although the gross looping trajectory was shared between the sexes, loops in males were tightly packed, whereas females exhibited a conspicuous space between the third turn and the overlying trachea. Additionally, the degree of cross-sectional flattening of the trachea at the third turn was substantially greater in females. Collectively, these findings indicate localized sex-related differences in both the tracheal course and ring morphology in red-crowned cranes.",
-   "authors": [
-    "Hiroki Teraoka",
-    "Shinsuke Mizuta",
-    "Tomoo Yoshino",
-    "Takeo Hiraga"
-   ],
-   "journal": "Animals",
-   "url": "https://doi.org/10.3390/ani16233890",
-   "date": "2026-12-07",
-   "first_seen": "2026-12-08",
-   "score": 0.0,
-   "matched": [],
-   "abstract_zh": ""
-  },
-  {
-   "doi": "10.3390/ani16233894",
-   "title": "Dietary Supplementation of Essential Oils, Saccharomyces cerevisiae, and Isomaltooligosaccharides Optimizes Growth and Antioxidant Defense in Weaned Piglets",
-   "abstract": "This study aimed to evaluate whether essential oils (EOs), Saccharomyces cerevisiae (SC), and isomaltooligosaccharides (IMOs) improve growth and antioxidant status in weaned piglets. A total of 432 weaned piglets (Duroc × (Landrace × Yorkshire), 24 d of age) were used in a factorial trial with six dietary treatments at two commercial farms. Piglets within each farm were randomly assigned to one of six groups: CON, basal diet; ANTI, basal diet supplemented with antibiotics; SI, basal diet containing SC and IMO; EI, basal diet containing EOs and IMO; ES, basal diet containing EOs and SC; and ESI, basal diet containing all three additives. The inclusion levels of EOs, SC, and IMO were 0.1, 0.3, and 1 kg/t, respectively. Each treatment was replicated in six pens (three pens per farm), with 12 piglets per pen (6 barrows and 6 gilts). The experiment lasted for 28 days. The growth performance was detected, and one piglet nearest the mean pen body weight from the CON, ANTI, and ESI groups on d 28 was selected for antioxidant assays. The findings showed that ESI or antibiotic treatment significantly increasing the average daily gain during days 1–28 and days 15–28 and reducing the feed-to-gain ratio during days 15 to 28 of piglets (p &lt; 0.05). Additionally, ESI notably enhanced liver GSH-Px activity and decreased jejunal mucosal MDA content (p &lt; 0.05). Meanwhile, ESI upregulated the expression of hepatic SOD1, SOD2, and GPX1 genes, and jejunal mucosal SOD1, CAT, and GPX1 genes (p &lt; 0.001). Furthermore, ESI downregulated the expression of the KEAP1 gene while enhancing the expression of the HMOX1 gene in the liver and jejunal mucosa (p &lt; 0.05). Regarding farm effects, Farm I exhibited superior growth performance and antioxidant capacity compared with Farm II generally (p &lt; 0.05). Overall, the combination of EOs, SC, and IMO improved growth performance together with antioxidant capacity in weaned piglets across different farm environments, offering a viable antibiotic-free strategy to combat post-weaning growth delays and oxidative stress in intensive farming.",
-   "authors": [
-    "Pingting Guo",
-    "Jianxing Qiu",
-    "Chengyong Lv",
-    "Kang Liu",
-    "Chengwei Zhang",
-    "Xiaohan Zhang",
-    "Zhiheng Yang",
-    "Luwei Zhu",
-    "Tangting Wei",
-    "Tianfang Xiao",
-    "Zhengchao Wang",
-    "Dingcheng Ye"
-   ],
-   "journal": "Animals",
-   "url": "https://doi.org/10.3390/ani16233894",
-   "date": "2026-12-07",
-   "first_seen": "2026-12-08",
-   "score": 0.0,
-   "matched": [],
-   "abstract_zh": ""
-  },
-  {
-   "doi": "10.3390/ani16233906",
-   "title": "From Species Discovery to Molecular Heterogeneity: Integrative Taxonomy of Acanthopharynx koreensis sp. nov. and Monoposthia costata (Nematoda: Desmodorida) from the East Sea, Korea",
-   "abstract": "Free-living marine nematodes from intertidal algal holdfasts in Uljin, on the east coast of Korea, were examined using differential interference contrast (DIC) microscopy, scanning electron microscopy, and partial 18S and 28S rRNA gene sequence analyses. Acanthopharynx koreensis sp. nov. is characterized by four cephalic setae and two closely spaced subcephalic circles of eight setae each, a relatively short pharynx that gradually widens posteriorly, an elongate midventral precloacal ridge bearing 11–14 pore-like structures, and a distinct wart-like organ immediately anterior to the cloaca. In both 18S and 28S phylogenetic analyses, the Korean sequences formed distinct clades separated from those of a previously studied sponge-dwelling A. micans population, with uncorrected pairwise p-distances of 4.80–5.08% and 7.37–7.85%, respectively. Korean specimens of Monoposthia costata closely agree with a published description of a Japanese population in cuticular ornamentation and male precloacal structures. Although the Korean sequences clustered with M. costata reference sequences in both phylogenies, substantial 28S sequence heterogeneity among Korean specimens (up to 7.14% pairwise divergence) remains taxonomically unresolved, with no consistent corresponding morphological differences identified in the available pre-extraction DIC images. These contrasting findings highlight the importance of integrating morphological and molecular evidence for species delimitation.",
-   "authors": [
-    "Hyo Jin Lee",
-    "Heegab Lee",
-    "Seungyeop Han",
-    "Hyun Soo Rho"
-   ],
-   "journal": "Animals",
-   "url": "https://doi.org/10.3390/ani16233906",
-   "date": "2026-12-07",
-   "first_seen": "2026-12-08",
-   "score": 0.0,
-   "matched": [],
-   "abstract_zh": ""
-  },
-  {
-   "doi": "10.3390/ani16233907",
-   "title": "Covalent Organic Framework TpPa Induces Multi-Level Toxicity and Microbiota Dysbiosis in Daphnia magna",
-   "abstract": "TpPa (Tp = 1,3,5-triformylphloroglucinol, Pa = p-phenylenediamine), a typical covalent organic framework (COF) material, may be released into water bodies during practical applications, and its toxicity to aquatic organisms remains poorly understood. In this study, the acute hazard of TpPa to Daphnia magna was systematically characterized at nominal concentrations of 0–200 mg/L over 48 h. The results showed that TpPa significantly increased mortality, induced biphasic alterations in heart rate, inhibited body length growth, and reduced jumping frequency. TpPa disrupted the antioxidant system, as evidenced by elevated superoxide dismutase levels at 10–50 mg/L, elevated catalase at ≥50 mg/L, and elevated malondialdehyde at ≥200 mg/L. Concurrently, lipase activity in D. magna was suppressed and α-amylase activity exhibited a biphasic response, with increased activity at 10–50 mg/L and a return to control levels at 100 mg/L and 200 mg/L, suggesting impaired digestive function. Gene expression analysis revealed abnormal expression of key genes involved in endocrine regulation, antioxidation, lipid metabolism, and energy supply. Furthermore, TpPa perturbed the whole-body microbial community. This study provides experimental data that may inform hazard assessment of TpPa and other COF materials, and may also serve as a reference for early-warning screening and risk monitoring of emerging COF contaminants in aquaculture systems.",
-   "authors": [
-    "Cuiming Huang",
-    "Jingui Lin",
-    "Yanhong Li",
-    "Lu Gan",
-    "Lijie Xu",
-    "Muting Yan",
-    "Han Gong"
-   ],
-   "journal": "Animals",
-   "url": "https://doi.org/10.3390/ani16233907",
    "date": "2026-12-07",
    "first_seen": "2026-12-08",
    "score": 0.0,
@@ -21348,6 +21612,76 @@
    "url": "https://doi.org/10.3390/ani16243912",
    "date": "2026-12-08",
    "first_seen": "2026-12-09",
+   "score": 0.0,
+   "matched": [],
+   "abstract_zh": ""
+  },
+  {
+   "doi": "10.1080/00071668.2026.2763521",
+   "title": "Effects of extended laying cycles and refrigerated egg storage on egg white antimicrobial activity",
+   "abstract": "",
+   "authors": [
+    "F. Baron",
+    "S. Jan",
+    "F. Gonnet",
+    "N. Bernardet",
+    "S. Réhault-Godbert",
+    "N. Guyot"
+   ],
+   "journal": "British Poultry Science",
+   "url": "https://doi.org/10.1080/00071668.2026.2763521",
+   "date": "2026-12-09",
+   "first_seen": "2026-12-10",
+   "score": 0.0,
+   "matched": [],
+   "abstract_zh": ""
+  },
+  {
+   "doi": "10.1111/jbg.70090",
+   "title": "Issue Information",
+   "abstract": "",
+   "authors": [],
+   "journal": "Journal of Animal Breeding and Genetics",
+   "url": "https://doi.org/10.1111/jbg.70090",
+   "date": "2026-12-09",
+   "first_seen": "2026-12-10",
+   "score": 0.0,
+   "matched": [],
+   "abstract_zh": ""
+  },
+  {
+   "doi": "10.1080/00439339.2026.2768213",
+   "title": "Food safety: quality Control and Management",
+   "abstract": "",
+   "authors": [
+    "Mondyaboni Mondyaboni",
+    "Sudarwan Danim",
+    "Rendy Wikrama Wardana",
+    "Fitri April Yanti",
+    "Rikas Saputra"
+   ],
+   "journal": "World's Poultry Science Journal",
+   "url": "https://doi.org/10.1080/00439339.2026.2768213",
+   "date": "2026-12-09",
+   "first_seen": "2026-12-10",
+   "score": 0.0,
+   "matched": [],
+   "abstract_zh": ""
+  },
+  {
+   "doi": "10.3390/ani16243926",
+   "title": "Takeover, Foal Death, and Maternal Responsiveness to the Corpse: A Case Report from Free-Ranging Horses",
+   "abstract": "Mother–offspring relationships are important social bonds in mammals, yet direct observations of offspring death and subsequent maternal responses are exceptionally rare, particularly in domestic species such as horses, which are seldom observed under fully unmanaged conditions. Here, we describe evidence of foal death occurring during an unobserved period of a takeover (i.e., the displacement of a resident stallion by a new stallion) in a free-ranging population of horses in the Calvana massif, Italy. Following the takeover, Fatima’s newborn foal was found dead with injuries consistent with possible infanticide; however, the fatal event was not observed, and the cause of death could not be confirmed. We quantified Fatima’s responses to the corpse and compared them with those of other harem members. Fatima spent significantly more time in close proximity to the corpse and showed significantly longer corpse-directed investigations, including sniffing, muzzle contact, nipping, and licking. Moreover, EquiFACS analysis revealed pain- or frustration-related action units in Fatima, absent in other group members. Nineteen days after the death, Fatima showed affiliative behaviour toward an unrelated foal approaching her harem, unlike other group members, which responded agonistically. Although based on a single case, these observations suggest maternal responsiveness may persist after offspring death and redirect toward unrelated infants, highlighting the value of longitudinal observations in comparative thanatology.",
+   "authors": [
+    "Alice Galotti",
+    "Agnese Santi",
+    "Paolo Baragli",
+    "Elisabetta Palagi"
+   ],
+   "journal": "Animals",
+   "url": "https://doi.org/10.3390/ani16243926",
+   "date": "2026-12-09",
+   "first_seen": "2026-12-10",
    "score": 0.0,
    "matched": [],
    "abstract_zh": ""
