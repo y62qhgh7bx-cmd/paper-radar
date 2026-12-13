@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-12T12:20:49+00:00",
+ "updated": "2026-12-13T10:05:06+00:00",
  "papers": [
   {
    "doi": "10.1186/s12711-026-01108-y",
@@ -10680,26 +10680,6 @@
    "abstract_zh": ""
   },
   {
-   "doi": "10.3390/ani16243965",
-   "title": "Effects of Rumen-Protected Choline on Metabolic and Physiological Responses of Transition Dairy Cows Under Heat Stress",
-   "abstract": "The transition period is critical for dairy cow health and productivity, and heat stress (HS) during this phase can impair feed intake and metabolic function. Choline supports hepatic lipid transport; however, its effects in transition cows exposed to HS remain poorly understood. This study evaluated rumen-protected choline (RPC) supplementation in transition Holstein cows exposed to summer HS. Eighteen multiparous Holstein cows were assigned to control and RPC (60 g/d, providing 15 g choline ion/d) groups, with nine independent biological replicates (one cow each) per group. Treatments were administered from 21 d prepartum to 28 d postpartum under summer HS conditions (mean temperature–humidity index = 75.0). RPC-supplemented cows had greater postpartum DMI (20.46 vs. 18.74 kg/d), tended to have greater prepartum DMI, and had greater milk fat and protein percentages. Total antioxidant capacity increased and malondialdehyde decreased during both periods. Postpartum serum cortisol (p = 0.03) and haptoglobin (p = 0.02) concentrations were lower, as were plasma nonesterified fatty acid and β-hydroxybutyrate concentrations; serum aspartate aminotransferase also decreased postpartum. Afternoon neck temperature was lower in RPC-supplemented cows during both periods (p = 0.04 and 0.03, respectively). During the hottest hours (1000 to 1800 h), total lying and rumination times were unaffected, whereas rumination while lying increased postpartum (p = 0.04) and tended to increase prepartum. These findings suggest that RPC supplementation may support metabolic function, antioxidant status, feed intake, and thermoregulatory responses in transition cows under summer HS conditions.",
-   "authors": [
-    "Payam Najafian",
-    "Farhang Fatehi",
-    "Abolfazl Zali",
-    "Mehdi Dehghan-Banadaky"
-   ],
-   "journal": "Animals",
-   "url": "https://doi.org/10.3390/ani16243965",
-   "date": "2026-12-11",
-   "first_seen": "2026-12-12",
-   "score": 6.0,
-   "matched": [
-    "heat stress"
-   ],
-   "abstract_zh": ""
-  },
-  {
    "doi": "10.3390/ani16243969",
    "title": "Comparative Analysis of Amino Acid, Fatty Acid, Mineral, and Volatile Profiles in Mature Milk from Three Minor Dairy Species in Xinjiang",
    "abstract": "To compare mature milk from three dairy species in Xinjiang, milk from Yili horses, Jiangyue donkeys, and Junggar Bactrian camels (n = 10 each) was collected on lactation day 60. Gross composition, minerals, hydrolyzed amino acids, and fatty acids were measured; volatile fingerprints were characterized by headspace gas chromatography–ion mobility spectrometry (HS–GC–IMS). Camel milk had the highest fat (4.76%), protein (3.81%), total measured amino acids (2889.09 mg/100 g), essential amino acids (1255.11 mg/100 g), and total fatty acids (3155.40 mg/100 g), mainly saturated and monounsaturated fatty acids. Mare and donkey milk had higher lactose (6.25% each) than camel milk (5.33%). Camel milk had higher Na, K, Ca, P, Zn, and Mn; donkey milk had the highest mean Mg and Cu, and mare milk the highest mean Mo. Mare milk had the highest polyunsaturated fatty acid proportion (35.90%), α-linolenic acid (263.57 mg/100 g), and polyunsaturated-to-saturated fatty acid ratio (1.09); monounsaturated fatty acids accounted for 37.45% of fatty acids in donkey milk. HS–GC–IMS yielded 59 volatile ion features, 42 differing significantly among milk types. The three milks showed distinct nutritional and volatile profiles. These findings provide comparative data for Xinjiang specialty milks and support selection of candidate markers for milk-source identification.",
@@ -10721,6 +10701,26 @@
    "matched": [
     "nutrition",
     "amino acid"
+   ],
+   "abstract_zh": ""
+  },
+  {
+   "doi": "10.3390/ani16243965",
+   "title": "Effects of Rumen-Protected Choline on Metabolic and Physiological Responses of Transition Dairy Cows Under Heat Stress",
+   "abstract": "The transition period is critical for dairy cow health and productivity, and heat stress (HS) during this phase can impair feed intake and metabolic function. Choline supports hepatic lipid transport; however, its effects in transition cows exposed to HS remain poorly understood. This study evaluated rumen-protected choline (RPC) supplementation in transition Holstein cows exposed to summer HS. Eighteen multiparous Holstein cows were assigned to control and RPC (60 g/d, providing 15 g choline ion/d) groups, with nine independent biological replicates (one cow each) per group. Treatments were administered from 21 d prepartum to 28 d postpartum under summer HS conditions (mean temperature–humidity index = 75.0). RPC-supplemented cows had greater postpartum DMI (20.46 vs. 18.74 kg/d), tended to have greater prepartum DMI, and had greater milk fat and protein percentages. Total antioxidant capacity increased and malondialdehyde decreased during both periods. Postpartum serum cortisol (p = 0.03) and haptoglobin (p = 0.02) concentrations were lower, as were plasma nonesterified fatty acid and β-hydroxybutyrate concentrations; serum aspartate aminotransferase also decreased postpartum. Afternoon neck temperature was lower in RPC-supplemented cows during both periods (p = 0.04 and 0.03, respectively). During the hottest hours (1000 to 1800 h), total lying and rumination times were unaffected, whereas rumination while lying increased postpartum (p = 0.04) and tended to increase prepartum. These findings suggest that RPC supplementation may support metabolic function, antioxidant status, feed intake, and thermoregulatory responses in transition cows under summer HS conditions.",
+   "authors": [
+    "Payam Najafian",
+    "Farhang Fatehi",
+    "Abolfazl Zali",
+    "Mehdi Dehghan-Banadaky"
+   ],
+   "journal": "Animals",
+   "url": "https://doi.org/10.3390/ani16243965",
+   "date": "2026-12-11",
+   "first_seen": "2026-12-12",
+   "score": 6.0,
+   "matched": [
+    "heat stress"
    ],
    "abstract_zh": ""
   },
@@ -13125,27 +13125,6 @@
    "abstract_zh": ""
   },
   {
-   "doi": "10.3390/ani16243956",
-   "title": "Artificial Intelligence and Machine Learning in Cultivated-Meat Bioprocess Design and CRISPR Guide RNA Optimization",
-   "abstract": "Cultivated meat could complement conventional animal production, but its progress is limited by the need for cell lines that proliferate stably and differentiate reliably, culture media that are affordable and animal-free, and bioprocesses that operate at food-industry scale. Each need requires slow and costly experimentation. Two computational fields address these needs from different directions: deep-learning models that predict the activity and specificity of CRISPR guide RNAs (gRNAs) for cell-line engineering, and machine-learning methods that optimize culture media, cell monitoring and bioreactor operation. These fields have developed largely in parallel, and validation in poultry cells is scarce. This review surveys published work in both areas, covering on-target and off-target gRNA prediction, models for base and prime editors, genomic-safety considerations, culture-medium optimization, image-based cell characterization and bioreactor control. A search of 2827 records yielded 452 guide-prediction and editing-outcome models, none of which was trained or benchmarked on avian data, and the one study that tested in silico guide scores in an avian system found that they did not predict the measured editing efficiency. This is a statement about a reported search, rather than a proof of absence. We propose a closed-loop design–build–test–learn framework that links edit design to process performance, and a research roadmap for cultivated poultry that centers on avian datasets, benchmarking and experimental validation. The framework is conceptual, and has not been tested experimentally.",
-   "authors": [
-    "M Khuzema Niaz",
-    "Irtqa Hassan",
-    "Emad F. Mousa",
-    "Tarek A. Ebeid",
-    "Kai Jin"
-   ],
-   "journal": "Animals",
-   "url": "https://doi.org/10.3390/ani16243956",
-   "date": "2026-12-11",
-   "first_seen": "2026-12-12",
-   "score": 4.0,
-   "matched": [
-    "poultry"
-   ],
-   "abstract_zh": ""
-  },
-  {
    "doi": "10.3390/ani16243963",
    "title": "Effects of Dietary Co-Supplementation with Landoltia punctata and Bacillus subtilis on Apparent Nutrient Digestibility, Gut Microbial Composition and Metabolism, and Fecal Odor Compounds in Growing-Finishing Pigs",
    "abstract": "This study investigated co-supplementation of duckweed (Landoltia punctata) meal and a Ningxiang pig-derived Bacillus subtilis preparation on growth, nutrient digestibility, serum indices, fecal odor compounds, and gut microbiota in growing-finishing pigs. A total of 144 pigs were allotted to four groups (6 replicates, 6 pigs each) and fed for 60 days a basal diet or diets with 2%, 4%, or 8% duckweed meal plus 0.05%, 0.10%, or 0.20% B. subtilis preparation. Growth performance did not differ among groups, except final body weight was higher in the 2% than the 8% group. Energy digestibility increased in all supplemented groups, and protein digestibility in the 2% and 4% groups. All supplemented groups showed lower serum TNF-α and higher IL-10, SOD, and GPX, and lower fecal NH3 and H2S; indole and skatole decreased in the 8% group. These findings indicate that, under the experimental conditions, co-supplementation was not associated with adverse changes in measured growth performance and was associated with improved apparent nutrient digestibility, altered serum inflammatory and antioxidant indices, and reduced fecal odor compounds. The microbiota and metabolomics results were consistent with possible involvement of gut microbial and tryptophan- and sulfur-related metabolic processes, but they do not establish a causal mechanism.",
@@ -13164,6 +13143,27 @@
    "matched": [
     "pig",
     "omics"
+   ],
+   "abstract_zh": ""
+  },
+  {
+   "doi": "10.3390/ani16243956",
+   "title": "Artificial Intelligence and Machine Learning in Cultivated-Meat Bioprocess Design and CRISPR Guide RNA Optimization",
+   "abstract": "Cultivated meat could complement conventional animal production, but its progress is limited by the need for cell lines that proliferate stably and differentiate reliably, culture media that are affordable and animal-free, and bioprocesses that operate at food-industry scale. Each need requires slow and costly experimentation. Two computational fields address these needs from different directions: deep-learning models that predict the activity and specificity of CRISPR guide RNAs (gRNAs) for cell-line engineering, and machine-learning methods that optimize culture media, cell monitoring and bioreactor operation. These fields have developed largely in parallel, and validation in poultry cells is scarce. This review surveys published work in both areas, covering on-target and off-target gRNA prediction, models for base and prime editors, genomic-safety considerations, culture-medium optimization, image-based cell characterization and bioreactor control. A search of 2827 records yielded 452 guide-prediction and editing-outcome models, none of which was trained or benchmarked on avian data, and the one study that tested in silico guide scores in an avian system found that they did not predict the measured editing efficiency. This is a statement about a reported search, rather than a proof of absence. We propose a closed-loop design–build–test–learn framework that links edit design to process performance, and a research roadmap for cultivated poultry that centers on avian datasets, benchmarking and experimental validation. The framework is conceptual, and has not been tested experimentally.",
+   "authors": [
+    "M Khuzema Niaz",
+    "Irtqa Hassan",
+    "Emad F. Mousa",
+    "Tarek A. Ebeid",
+    "Kai Jin"
+   ],
+   "journal": "Animals",
+   "url": "https://doi.org/10.3390/ani16243956",
+   "date": "2026-12-11",
+   "first_seen": "2026-12-12",
+   "score": 4.0,
+   "matched": [
+    "poultry"
    ],
    "abstract_zh": ""
   },
@@ -22445,6 +22445,24 @@
    "abstract_zh": ""
   },
   {
+   "doi": "10.3390/ani16243940",
+   "title": "Gut-Content Bacterial Communities Differ in Composition but Not Detectably in Alpha Diversity Between Two Sampled Populations of Endemic Fishes from the Lower Yarlung Zangbo River",
+   "abstract": "Gut-content bacterial communities of wild fishes from the Tibetan Plateau remain poorly characterised, and those of the two species studied here have not previously been examined. Using 16S rRNA V3–V4 amplicon sequencing of hindgut contents from 30 specimens, we compared the communities of Exostoma tenuicaudatum (n = 16), an algae-scraping sisorid, and Garra tibetana (n = 14), an omnivorous cyprinid, from the lower Yarlung Zangbo River. After removal of chloroplast and mitochondrial reads, 11,705 amplicon sequence variants were retained, of which only 886 (7.6%) occurred in both sampled populations. Composition differed between the two sampled populations (Anosim R = 0.649, p = 0.001; Adonis R2 = 0.187, p = 0.001) with no detectable difference in dispersion (betadisper p = 0.456), whereas none of the four alpha diversity indices showed a detectable difference (all p ≥ 0.129) and observed richness varied 18.5-fold among individuals. Pseudomonadota dominated both populations, but Cyanobacteriota accounted for 8.99% of reads in E. tenuicaudatum and only 0.22% in G. tibetana, while Cetobacterium was enriched in the latter (6.35% vs. 0.55%). Because each population was sampled once at one site, these differences cannot be ascribed to host or habitat alone, and the data are presented as a descriptive baseline.",
+   "authors": [
+    "Cong Wei",
+    "Feng Chen",
+    "Yanchao Liu",
+    "Jianchuan Li"
+   ],
+   "journal": "Animals",
+   "url": "https://doi.org/10.3390/ani16243940",
+   "date": "2026-12-10",
+   "first_seen": "2026-12-11",
+   "score": 0.0,
+   "matched": [],
+   "abstract_zh": ""
+  },
+  {
    "doi": "10.3390/ani16243936",
    "title": "From Rivers to Rocky Shores: The Evolutionary Transition of the Marine Otter (Lontra felina)",
    "abstract": "The Marine Otter, Lontra felina, whose origin remains unresolved, represents one of the most recent transitions to marine life among mammals. Two hypotheses have been proposed: isolation of a freshwater ancestor on the coast through the aridification of the Atacama Desert, and recent (~0.88 Ma) parapatric speciation from Lontra provocax in the Patagonian channels. We combined phylogenetic reconstruction based on mitochondrial DNA, molecular dating, ecological niche modelling, and paleoclimatic projections, including coastal and freshwater populations from southern Peru. Phylogenetic analyses recovered four geographically structured lineages within L. felina, two coastal and two riverine, that diversified during the Pleistocene. Divergence from L. provocax was estimated at ~2.0 Ma (95% HPD, 0.8–4.1 Ma), after a north–south discontinuity in climatic suitability across the Atacama Desert was already present (~3.3 Ma), which makes an origin driven by aridification less consistent with our data. Marine niche models identified a narrow, discontinuous (patchy) coastal distribution (~8–45° S) associated primarily with shallow bathymetry and secondarily with sea-surface temperature. Riverine and coastal populations occupied distinct climatic spaces. Paleoclimatic projections showed a persistent discontinuity in the Atacama Desert and a Pleistocene expansion of continuous suitable conditions along the central-southern Chilean coast. Our results are most consistent with a gradual transition to the sea, without extensive phenotypic innovation, rather than aridification-driven isolation or recent parapatric speciation in Patagonia.",
@@ -22461,6 +22479,21 @@
    ],
    "journal": "Animals",
    "url": "https://doi.org/10.3390/ani16243936",
+   "date": "2026-12-10",
+   "first_seen": "2026-12-11",
+   "score": 0.0,
+   "matched": [],
+   "abstract_zh": ""
+  },
+  {
+   "doi": "10.3390/ani16243939",
+   "title": "Projected Climate-Driven Habitat Contraction and Potential Mountain Refugia of the Invasive Feral Donkey (Equus asinus) in Saudi Arabia",
+   "abstract": "Feral donkeys (Equus asinus) are recorded as an alien species in 26 countries and territories and have been listed as invasive in Saudi Arabia since 2011, where their range appears to be expanding in the west and northwest. This study aimed to identify the main climatic and topographic factors shaping habitat suitability for feral donkeys in Saudi Arabia and to project changes in suitable habitat under future climate. An ensemble species distribution model (boosted regression trees, MaxEnt, and random forest) was built from 35 occurrence records, five bioclimatic variables, and terrain ruggedness, and projected to 2021–2040 and 2061–2080 under the SSP245 and SSP585 scenarios. The model performed well (AUC = 0.93; TSS = 0.82). The maximum temperature of the warmest month had the highest relative importance, followed by precipitation of the coldest quarter and terrain ruggedness. Suitable habitat currently covers about 510,000 km2 (24% of the country), mainly along the western mountains and in parts of the north. More than 60% of this habitat was projected to remain stable in 2021–2040, but losses reached 74% by 2061–2080 under SSP585. Mountainous habitats, some within protected areas, remained suitable under all scenarios and may act as potential climatic refugia. These areas should be prioritized for monitoring.",
+   "authors": [
+    "Abdulaziz S. Alatawi"
+   ],
+   "journal": "Animals",
+   "url": "https://doi.org/10.3390/ani16243939",
    "date": "2026-12-10",
    "first_seen": "2026-12-11",
    "score": 0.0,
@@ -22489,39 +22522,6 @@
    "abstract_zh": ""
   },
   {
-   "doi": "10.3390/ani16243940",
-   "title": "Gut-Content Bacterial Communities Differ in Composition but Not Detectably in Alpha Diversity Between Two Sampled Populations of Endemic Fishes from the Lower Yarlung Zangbo River",
-   "abstract": "Gut-content bacterial communities of wild fishes from the Tibetan Plateau remain poorly characterised, and those of the two species studied here have not previously been examined. Using 16S rRNA V3–V4 amplicon sequencing of hindgut contents from 30 specimens, we compared the communities of Exostoma tenuicaudatum (n = 16), an algae-scraping sisorid, and Garra tibetana (n = 14), an omnivorous cyprinid, from the lower Yarlung Zangbo River. After removal of chloroplast and mitochondrial reads, 11,705 amplicon sequence variants were retained, of which only 886 (7.6%) occurred in both sampled populations. Composition differed between the two sampled populations (Anosim R = 0.649, p = 0.001; Adonis R2 = 0.187, p = 0.001) with no detectable difference in dispersion (betadisper p = 0.456), whereas none of the four alpha diversity indices showed a detectable difference (all p ≥ 0.129) and observed richness varied 18.5-fold among individuals. Pseudomonadota dominated both populations, but Cyanobacteriota accounted for 8.99% of reads in E. tenuicaudatum and only 0.22% in G. tibetana, while Cetobacterium was enriched in the latter (6.35% vs. 0.55%). Because each population was sampled once at one site, these differences cannot be ascribed to host or habitat alone, and the data are presented as a descriptive baseline.",
-   "authors": [
-    "Cong Wei",
-    "Feng Chen",
-    "Yanchao Liu",
-    "Jianchuan Li"
-   ],
-   "journal": "Animals",
-   "url": "https://doi.org/10.3390/ani16243940",
-   "date": "2026-12-10",
-   "first_seen": "2026-12-11",
-   "score": 0.0,
-   "matched": [],
-   "abstract_zh": ""
-  },
-  {
-   "doi": "10.3390/ani16243939",
-   "title": "Projected Climate-Driven Habitat Contraction and Potential Mountain Refugia of the Invasive Feral Donkey (Equus asinus) in Saudi Arabia",
-   "abstract": "Feral donkeys (Equus asinus) are recorded as an alien species in 26 countries and territories and have been listed as invasive in Saudi Arabia since 2011, where their range appears to be expanding in the west and northwest. This study aimed to identify the main climatic and topographic factors shaping habitat suitability for feral donkeys in Saudi Arabia and to project changes in suitable habitat under future climate. An ensemble species distribution model (boosted regression trees, MaxEnt, and random forest) was built from 35 occurrence records, five bioclimatic variables, and terrain ruggedness, and projected to 2021–2040 and 2061–2080 under the SSP245 and SSP585 scenarios. The model performed well (AUC = 0.93; TSS = 0.82). The maximum temperature of the warmest month had the highest relative importance, followed by precipitation of the coldest quarter and terrain ruggedness. Suitable habitat currently covers about 510,000 km2 (24% of the country), mainly along the western mountains and in parts of the north. More than 60% of this habitat was projected to remain stable in 2021–2040, but losses reached 74% by 2061–2080 under SSP585. Mountainous habitats, some within protected areas, remained suitable under all scenarios and may act as potential climatic refugia. These areas should be prioritized for monitoring.",
-   "authors": [
-    "Abdulaziz S. Alatawi"
-   ],
-   "journal": "Animals",
-   "url": "https://doi.org/10.3390/ani16243939",
-   "date": "2026-12-10",
-   "first_seen": "2026-12-11",
-   "score": 0.0,
-   "matched": [],
-   "abstract_zh": ""
-  },
-  {
    "doi": "10.3390/ani16243968",
    "title": "Net4Meows: A Lightweight Convolutional Architecture for Cat Vocalization Classification on Real-Time Embedded Applications",
    "abstract": "Automatic recognition of cat vocalizations can support non-invasive welfare monitoring if it runs on low-power devices near the animals. This work presents Net4Meows, a compact, width-scalable convolutional neural network (0.71 M parameters, 27.5 MFLOPs) for classifying cat vocalizations. It was compared with YAMNet, a VGGish-based model, and lightweight baselines on the ten-class CatSound dataset, and deployed on a Raspberry Pi Zero 2W and two STM32 microcontrollers. Trained from scratch, Net4Meows matched the cross-validation accuracy of the larger models (86.2–87.0%) with 5 to 51 times fewer operations. Moreover, transfer learning from ESC-50 with a frozen backbone did not improve its accuracy. At half width, Net4Meows was as accurate as YAMNet at the same width and twice as fast on both microcontrollers. Quantized to int8, Net4Meows kept its test accuracy (84.8% segment-level and 88.9% recording-level) and took 13.4 ms per 1-s segment on the Raspberry Pi, using 23 and 2.9 times less inference energy than the VGGish-based model and YAMNet. On the STM32L475, where neither larger model fits, it ran the full pipeline at 53 mW, and its half-width version ran in real time. On the independent CatMeows dataset, Net4Meows matched the larger models.",
@@ -22540,19 +22540,18 @@
    "abstract_zh": ""
   },
   {
-   "doi": "10.3390/ani16243957",
-   "title": "Reference Intervals for Plasma Trace Element Concentrations in European Shorthair Cats",
-   "abstract": "Despite increasing interest in the clinical relevance of trace elements in feline medicine, reference intervals for circulating concentrations remain scarce. Thirteen trace elements were analysed by inductively coupled plasma mass spectrometry in plasma from 129 clinically healthy European Shorthair cats aged 6 months to 9.7 years. Reference intervals (µg/L) were established for 12 elements: arsenic (As), 0.254–3.85; cobalt (Co), 0.129–0.780; chromium (Cr), 1.61–12.0; copper (Cu), 464–1791; iron (Fe), 436–2331; mercury (Hg), 0.242–2.58; nickel (Ni), 0.875–7.22; manganese (Mn), 1.92–5.28; molybdenum (Mo), 1.85–8.43; lead (Pb), 0.262–3.32; selenium (Se), 351–808; and zinc (Zn), 454–1482. Cadmium (Cd) concentrations were below the limit of quantification in 95.3% of samples, precluding reference interval estimation. No significant associations with age or body weight were detected in the study population. Significant effects of sex were identified for As, Cu, Fe, Ni, and Se, whereas reproductive status was associated with Pb concentrations. Common reference intervals were retained, although partitioning for As and Pb warrants further investigation given small subgroup sizes and uncertain clinical relevance. These intervals provide reference data for clinical assessment of essential trace element status, characterisation of background exposure to potentially toxic elements, and future research. Their applicability to other feline populations, particularly senior cats, requires confirmation.",
+   "doi": "10.3390/ani16243949",
+   "title": "Adipose Tissue Remodeling and Thermogenesis-Related Molecular Responses in Plateau Pikas at Different Altitudes",
+   "abstract": "To investigate how adipose tissue morphology and thermogenesis-related molecular expression respond to high-altitude environments in plateau pikas (Ochotona curzoniae), wild adult plateau pikas were collected from a low-altitude site (PL, 3200 m; n = 6) and a high-altitude site (PH, 3700 m; n = 6) on the Qinghai–Tibet Plateau. Serum lipid components and leptin concentrations were measured using commercial assay kits. Hematoxylin–eosin (HE) staining and transmission electron microscopy (TEM) were used to evaluate adipocyte morphology and ultrastructure in groin and back adipose depots. Immunofluorescence and immunohistochemistry were performed to detect the mitochondrial marker cytochrome c oxidase subunit IV (COXIV), the beige adipocyte marker CD81, and the microvascular marker CD34, while qRT-PCR and Western blotting were used to quantify the mRNA and protein expression of PGC-1α, FNDC5, TGR5, Dio2, and UCP1. Compared with the PL group, the PH group exhibited significantly lower serum total cholesterol (T-CHO) and high-density lipoprotein cholesterol (HDL-C) levels (p &lt; 0.01) and significantly higher serum leptin concentrations (p &lt; 0.05). In both groin and back adipose depots, adipocyte area was significantly reduced (p &lt; 0.001) and adipocyte number per unit area was significantly increased (p &lt; 0.01) in the PH group, while lipid droplet area measured by TEM was significantly decreased in back fat (p &lt; 0.001). Although mitochondrial counts under TEM showed only a non-significant upward trend (p &gt; 0.05), COXIV fluorescence intensity was significantly elevated in both depots in the PH group (p &lt; 0.05 in groin fat; p &lt; 0.001 in back fat). CD34-positive microvascular density was significantly higher in back fat than in groin fat (p &lt; 0.01) and increased with altitude in back fat (p &lt; 0.05), whereas CD81 was constitutively expressed in both depots without altitudinal differences. At the molecular level, the PH group exhibited significantly upregulated Dio2 and UCP1 mRNA in groin fat (p &lt; 0.05), elevated FNDC5 protein in both depots (p &lt; 0.01), and significantly increased PGC-1α (p &lt; 0.01), TGR5 (p &lt; 0.01), and UCP1 (p &lt; 0.05) protein levels specifically in back fat. Collectively, these findings suggest that high-altitude plateau pikas exhibit altered circulating lipid and leptin profiles alongside depot-specific adipose remodeling and enhanced thermogenic protein expression, particularly in back fat, which may contribute to their metabolic adaptation to high-altitude environments.",
    "authors": [
-    "Belén Larrán",
-    "Manuel Fernández-Campoamor",
-    "Marta Miranda",
-    "Marta López-Alonso",
-    "María Luisa Suárez",
-    "Inmaculada Orjales"
+    "Zhifang An",
+    "Qingfei Hu",
+    "Dengbang Wei",
+    "Bo Du",
+    "Wenjuan Zhang"
    ],
    "journal": "Animals",
-   "url": "https://doi.org/10.3390/ani16243957",
+   "url": "https://doi.org/10.3390/ani16243949",
    "date": "2026-12-11",
    "first_seen": "2026-12-12",
    "score": 0.0,
@@ -22583,6 +22582,26 @@
    "abstract_zh": ""
   },
   {
+   "doi": "10.3390/ani16243952",
+   "title": "Architecture and Histochemical, Immunohistochemical and Electrophoretic Fiber Type Characteristics of the Trapezius and Rhomboideus Muscles of the Horse: New Insights into Their Potential Functional Specialization",
+   "abstract": "The trapezius and rhomboideus muscles stabilize the equine scapula, but anatomical and biomechanical sources attribute contrary actions on the limb to them, and their architecture and fiber type characteristics have not been studied together. The pars cervicalis and pars thoracica of the trapezius and the rhomboideus cervicis and thoracis of eight horses, mostly Pura Raza Española, were analyzed by dissection, myofibrillar ATPase histochemistry confirmed by immunofluorescence, morphometry, capillary staining and myosin heavy chain electrophoresis. Both parts of the trapezius had a low force-generating capacity and consisted mainly of large type I fibers (pars thoracica, 97%; pars cervicalis, 82%). The rhomboideus cervicis had the longest fascicles, and the rhomboideus thoracis the highest physiological cross-sectional area and force, the fastest fiber phenotype and the highest estimated power. Architectural and fiber variables combined discriminated the four muscle parts (97% cross-validated classification). These structural profiles support postural stabilization of the scapula, similar to that of the most postural equine muscles, as the main function of the trapezius, rather than the contrary motor roles attributed to its parts, and are consistent with active limb retraction by the rhomboideus muscles, through excursion (cervicis) and force generation (thoracis). They provide hypotheses for muscle-specific training and rehabilitation.",
+   "authors": [
+    "Fernando A. Galindo-Gálvez",
+    "Ruth I. Álvarez-Quiñónez",
+    "Lucía Lorenzo-Vicedo",
+    "César López-Císcar",
+    "Eric Barrey",
+    "José Luis L. Rivero"
+   ],
+   "journal": "Animals",
+   "url": "https://doi.org/10.3390/ani16243952",
+   "date": "2026-12-11",
+   "first_seen": "2026-12-12",
+   "score": 0.0,
+   "matched": [],
+   "abstract_zh": ""
+  },
+  {
    "doi": "10.3390/ani16243958",
    "title": "Clinical Characteristics and Management of Snakebite Envenomation in Domestic Animals in Argentina: A Multicenter Observational Survey (2025–2026)",
    "abstract": "Information on the clinical management of snakebite in domestic animals in Argentina remains limited. A multicenter observational survey analyzed 109 cases reported by 34 veterinarians from seven provinces during the 2025–2026 data collection period. Reports concerned 94 dogs, 13 cats, and two horses. Local manifestations were common across severity categories, whereas systemic and neurological signs were more frequently reported in high-severity cases. All 12 deaths occurred in this category. Syndromic identification (44.0%) and visual identification (38.5%) predominated. Human BIOL antivenom was administered in 97.2% of cases, and intravenous administration predominated (94.5%). Reported antivenom amounts differed across severity categories (p &lt; 0.001) and correlated positively with canine body weight (Spearman ρ = 0.343, p &lt; 0.001), reflecting prescribing patterns. Mild adverse reactions were reported in three animals (2.8%). Corticosteroids (94.5%) and antibiotics (76.1%) were frequently administered. To our knowledge, this is the first multicenter observational study describing veterinary snakebite management in Argentina. The findings characterize clinical practices and outcomes rather than establish therapeutic efficacy, highlighting the need for evidence-based veterinary recommendations and improved surveillance within a One Health framework, as domestic animals and humans share environments where encounters with venomous snakes occur.",
@@ -22602,38 +22621,19 @@
    "abstract_zh": ""
   },
   {
-   "doi": "10.3390/ani16243949",
-   "title": "Adipose Tissue Remodeling and Thermogenesis-Related Molecular Responses in Plateau Pikas at Different Altitudes",
-   "abstract": "To investigate how adipose tissue morphology and thermogenesis-related molecular expression respond to high-altitude environments in plateau pikas (Ochotona curzoniae), wild adult plateau pikas were collected from a low-altitude site (PL, 3200 m; n = 6) and a high-altitude site (PH, 3700 m; n = 6) on the Qinghai–Tibet Plateau. Serum lipid components and leptin concentrations were measured using commercial assay kits. Hematoxylin–eosin (HE) staining and transmission electron microscopy (TEM) were used to evaluate adipocyte morphology and ultrastructure in groin and back adipose depots. Immunofluorescence and immunohistochemistry were performed to detect the mitochondrial marker cytochrome c oxidase subunit IV (COXIV), the beige adipocyte marker CD81, and the microvascular marker CD34, while qRT-PCR and Western blotting were used to quantify the mRNA and protein expression of PGC-1α, FNDC5, TGR5, Dio2, and UCP1. Compared with the PL group, the PH group exhibited significantly lower serum total cholesterol (T-CHO) and high-density lipoprotein cholesterol (HDL-C) levels (p &lt; 0.01) and significantly higher serum leptin concentrations (p &lt; 0.05). In both groin and back adipose depots, adipocyte area was significantly reduced (p &lt; 0.001) and adipocyte number per unit area was significantly increased (p &lt; 0.01) in the PH group, while lipid droplet area measured by TEM was significantly decreased in back fat (p &lt; 0.001). Although mitochondrial counts under TEM showed only a non-significant upward trend (p &gt; 0.05), COXIV fluorescence intensity was significantly elevated in both depots in the PH group (p &lt; 0.05 in groin fat; p &lt; 0.001 in back fat). CD34-positive microvascular density was significantly higher in back fat than in groin fat (p &lt; 0.01) and increased with altitude in back fat (p &lt; 0.05), whereas CD81 was constitutively expressed in both depots without altitudinal differences. At the molecular level, the PH group exhibited significantly upregulated Dio2 and UCP1 mRNA in groin fat (p &lt; 0.05), elevated FNDC5 protein in both depots (p &lt; 0.01), and significantly increased PGC-1α (p &lt; 0.01), TGR5 (p &lt; 0.01), and UCP1 (p &lt; 0.05) protein levels specifically in back fat. Collectively, these findings suggest that high-altitude plateau pikas exhibit altered circulating lipid and leptin profiles alongside depot-specific adipose remodeling and enhanced thermogenic protein expression, particularly in back fat, which may contribute to their metabolic adaptation to high-altitude environments.",
+   "doi": "10.3390/ani16243957",
+   "title": "Reference Intervals for Plasma Trace Element Concentrations in European Shorthair Cats",
+   "abstract": "Despite increasing interest in the clinical relevance of trace elements in feline medicine, reference intervals for circulating concentrations remain scarce. Thirteen trace elements were analysed by inductively coupled plasma mass spectrometry in plasma from 129 clinically healthy European Shorthair cats aged 6 months to 9.7 years. Reference intervals (µg/L) were established for 12 elements: arsenic (As), 0.254–3.85; cobalt (Co), 0.129–0.780; chromium (Cr), 1.61–12.0; copper (Cu), 464–1791; iron (Fe), 436–2331; mercury (Hg), 0.242–2.58; nickel (Ni), 0.875–7.22; manganese (Mn), 1.92–5.28; molybdenum (Mo), 1.85–8.43; lead (Pb), 0.262–3.32; selenium (Se), 351–808; and zinc (Zn), 454–1482. Cadmium (Cd) concentrations were below the limit of quantification in 95.3% of samples, precluding reference interval estimation. No significant associations with age or body weight were detected in the study population. Significant effects of sex were identified for As, Cu, Fe, Ni, and Se, whereas reproductive status was associated with Pb concentrations. Common reference intervals were retained, although partitioning for As and Pb warrants further investigation given small subgroup sizes and uncertain clinical relevance. These intervals provide reference data for clinical assessment of essential trace element status, characterisation of background exposure to potentially toxic elements, and future research. Their applicability to other feline populations, particularly senior cats, requires confirmation.",
    "authors": [
-    "Zhifang An",
-    "Qingfei Hu",
-    "Dengbang Wei",
-    "Bo Du",
-    "Wenjuan Zhang"
+    "Belén Larrán",
+    "Manuel Fernández-Campoamor",
+    "Marta Miranda",
+    "Marta López-Alonso",
+    "María Luisa Suárez",
+    "Inmaculada Orjales"
    ],
    "journal": "Animals",
-   "url": "https://doi.org/10.3390/ani16243949",
-   "date": "2026-12-11",
-   "first_seen": "2026-12-12",
-   "score": 0.0,
-   "matched": [],
-   "abstract_zh": ""
-  },
-  {
-   "doi": "10.3390/ani16243952",
-   "title": "Architecture and Histochemical, Immunohistochemical and Electrophoretic Fiber Type Characteristics of the Trapezius and Rhomboideus Muscles of the Horse: New Insights into Their Potential Functional Specialization",
-   "abstract": "The trapezius and rhomboideus muscles stabilize the equine scapula, but anatomical and biomechanical sources attribute contrary actions on the limb to them, and their architecture and fiber type characteristics have not been studied together. The pars cervicalis and pars thoracica of the trapezius and the rhomboideus cervicis and thoracis of eight horses, mostly Pura Raza Española, were analyzed by dissection, myofibrillar ATPase histochemistry confirmed by immunofluorescence, morphometry, capillary staining and myosin heavy chain electrophoresis. Both parts of the trapezius had a low force-generating capacity and consisted mainly of large type I fibers (pars thoracica, 97%; pars cervicalis, 82%). The rhomboideus cervicis had the longest fascicles, and the rhomboideus thoracis the highest physiological cross-sectional area and force, the fastest fiber phenotype and the highest estimated power. Architectural and fiber variables combined discriminated the four muscle parts (97% cross-validated classification). These structural profiles support postural stabilization of the scapula, similar to that of the most postural equine muscles, as the main function of the trapezius, rather than the contrary motor roles attributed to its parts, and are consistent with active limb retraction by the rhomboideus muscles, through excursion (cervicis) and force generation (thoracis). They provide hypotheses for muscle-specific training and rehabilitation.",
-   "authors": [
-    "Fernando A. Galindo-Gálvez",
-    "Ruth I. Álvarez-Quiñónez",
-    "Lucía Lorenzo-Vicedo",
-    "César López-Císcar",
-    "Eric Barrey",
-    "José Luis L. Rivero"
-   ],
-   "journal": "Animals",
-   "url": "https://doi.org/10.3390/ani16243952",
+   "url": "https://doi.org/10.3390/ani16243957",
    "date": "2026-12-11",
    "first_seen": "2026-12-12",
    "score": 0.0,
