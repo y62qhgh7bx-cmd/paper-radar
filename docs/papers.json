@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-13T10:05:06+00:00",
+ "updated": "2026-12-14T10:29:43+00:00",
  "papers": [
   {
    "doi": "10.1186/s12711-026-01108-y",
@@ -1729,7 +1729,7 @@
   {
    "doi": "10.1080/00071668.2026.2773537",
    "title": "Guanidinoacetic acid improves growth performance in broilers fed adequate or reduced-energy diets formulated with full phytase-derived matrix values",
-   "abstract": "1. Improving energy utilisation in broiler diets while maintaining performance remains a key objective in poultry production, particularly under increasing feed costs.2. This study evaluated the effects of dietary guanidinoacetic acid (GAA), supplied as Creamino (CRE; ~96% GAA), on growth performance and processing characteristics of broiler chickens fed diets formulated with phytase-derived matrix values (~0.39 MJ/kg ME; phytase at 2000 FTU/kg) under adequate and reduced ME conditions.3. A total of 1536 Ross 308 broilers were assigned to one of six dietary treatments, with 16 replicate pens per treatment. Treatments included a positive control (PC; ME-adequate diet), a negative control (NC; −0.42 MJ/kg ME) and CRE-supplemented treatments; GAA1: 600 mg/kg CRE in both phases; GAA2: 900 mg/kg CRE in the starter and 600 mg/kg in the grower; GAA3: 900 mg/kg CRE in both phases under ME-adequate conditions; and GAA4: 600 mg/kg CRE in both phases under reduced-ME conditions.4. When compared with the PC, broilers fed ME-adequate diets supplemented with CRE consumed less feed (p < 0.001) but achieved higher BW gain (p < 0.001). This resulted in improved feed efficiency (p < 0.001) and production efficiency (p < 0.001).5. Reducing dietary ME impaired growth performance (p < 0.001). However, supplementation with CRE (GAA4) increased feed intake, BW gain and production efficiency to values that did not differ significantly from the PC, without further improving FCR.6. In conclusion, GAA supplementation improved broiler growth performance under adequate and reduced dietary ME conditions in diets formulated with phytase matrix values. Among the supplementation programmes evaluated, 600 mg/kg CRE (~576 mg/kg GAA) in both phases provided the most favourable overall performance.",
+   "abstract": "1. Improving energy utilisation in broiler diets while maintaining performance remains a key objective in poultry production, particularly under increasing feed costs.2. This study evaluated the effects of dietary guanidinoacetic acid (GAA), supplied as Creamino (CRE; ~96% GAA), on growth performance and processing characteristics of broiler chickens fed diets formulated with phytase-derived matrix values (~0.39 MJ/kg ME; phytase at 2000 FTU/kg) under adequate and reduced ME conditions.3. A total of 1536 Ross 308 broilers were assigned to one of six dietary treatments, with 16 replicate pens per treatment. Treatments included a positive control (PC; ME-adequate diet), a negative control (NC; -0.42 MJ/kg ME) and CRE-supplemented treatments; GAA1: 600 mg/kg CRE in both phases; GAA2: 900 mg/kg CRE in the starter and 600 mg/kg in the grower; GAA3: 900 mg/kg CRE in both phases under ME-adequate conditions; and GAA4: 600 mg/kg CRE in both phases under reduced-ME conditions.4. When compared with the PC, broilers fed ME-adequate diets supplemented with CRE consumed less feed (p < 0.001) but achieved higher BW gain (p < 0.001). This resulted in improved feed efficiency (p < 0.001) and production efficiency (p < 0.001).5. Reducing dietary ME impaired growth performance (p < 0.001). However, supplementation with CRE (GAA4) increased feed intake, BW gain and production efficiency to values that did not differ significantly from the PC, without further improving FCR.6. In conclusion, GAA supplementation improved broiler growth performance under adequate and reduced dietary ME conditions in diets formulated with phytase matrix values. Among the supplementation programmes evaluated, 600 mg/kg CRE (~576 mg/kg GAA) in both phases provided the most favourable overall performance.",
    "authors": [
     "R. A. Alhotan"
    ],
@@ -5631,7 +5631,7 @@
   {
    "doi": "10.1080/00071668.2026.2763532",
    "title": "Integrated network analysis of QTL-derived candidate genes reveals trait-specific functional modules underlying egg production traits in chickens",
-   "abstract": "1. Egg production traits, including egg number and weight and shell thickness, are economically important in poultry breeding. However, the functional relationships among candidate genes identified by genome-wide association studies (GWAS) remain poorly understood.2. This study integrated quantitative trait loci (QTL) information, protein–protein interaction (PPI) network analysis, functional enrichment, promoter motif analysis and comparative gene analysis to identify functional modules and hub genes. The SNP associations (p ≤ 0.05) were anchored to the GRCg7b assembly through their rs identifiers, and each network was rebuilt without text-mining evidence to test its robustness.3. The 1216 SNP yielded 225, 131 and 115 candidate genes for egg number, egg weight and eggshell thickness. All networks were more connected than expected, but without text-mining edges only eggshell thickness (p = 0.0011) and egg number (p = 0.015) remained significant (egg weight, p = 0.25).4. The eggshell network comprised ion-transport complexes: the ATP-sensitive potassium channel (ABCC9–KCNJ8), the epithelial sodium channel (SCNN1B–SCNN1G), the L-type calcium channel (CACNA1C–CACNA2D4) and a V-ATPase pair (ATP6V0A1–ATP6V1E1) linking two chromosomes.5. Egg number genes formed multi-chromosome modules for RNA polymerase II transcription (POLR2C, TAF8, MED23), IL-6-family cytokine receptors (CNTFR, LIFR, CRLF1) and COPI-dependent protein retrieval (COPE, KDELR2, KDELR3). No transcription factor motif was enriched in module promoters.6. These findings identified functional modules rather than isolated candidate genes and showed that network convergence was trait-specific. Most hubs detected with text-mining evidence were neighbouring genes co-reported in the literature, so text-mining evidence should be filtered before hubs are interpreted.",
+   "abstract": "1. Egg production traits, including egg number and weight and shell thickness, are economically important in poultry breeding. However, the functional relationships among candidate genes identified by genome-wide association studies (GWAS) remain poorly understood.2. This study integrated quantitative trait loci (QTL) information, protein-protein interaction (PPI) network analysis, functional enrichment, promoter motif analysis and comparative gene analysis to identify functional modules and hub genes. The SNP associations (p ≤ 0.05) were anchored to the GRCg7b assembly through their rs identifiers, and each network was rebuilt without text-mining evidence to test its robustness.3. The 1216 SNP yielded 225, 131 and 115 candidate genes for egg number, egg weight and eggshell thickness. All networks were more connected than expected, but without text-mining edges only eggshell thickness (p = 0.0011) and egg number (p = 0.015) remained significant (egg weight, p = 0.25).4. The eggshell network comprised ion-transport complexes: the ATP-sensitive potassium channel (ABCC9-KCNJ8), the epithelial sodium channel (SCNN1B-SCNN1G), the L-type calcium channel (CACNA1C-CACNA2D4) and a V-ATPase pair (ATP6V0A1-ATP6V1E1) linking two chromosomes.5. Egg number genes formed multi-chromosome modules for RNA polymerase II transcription (POLR2C, TAF8, MED23), IL-6-family cytokine receptors (CNTFR, LIFR, CRLF1) and COPI-dependent protein retrieval (COPE, KDELR2, KDELR3). No transcription factor motif was enriched in module promoters.6. These findings identified functional modules rather than isolated candidate genes and showed that network convergence was trait-specific. Most hubs detected with text-mining evidence were neighbouring genes co-reported in the literature, so text-mining evidence should be filtered before hubs are interpreted.",
    "authors": [
     "F. Ghadamgahi",
     "S. Zerehdaran",
@@ -6138,31 +6138,6 @@
    "abstract_zh": ""
   },
   {
-   "doi": "10.3390/ani16243959",
-   "title": "A Bovine Chemical Perturbation Transcriptomic Resource for Signature-Guided Compound Prioritisation",
-   "abstract": "Chemical perturbation transcriptomics links compound-induced transcriptional responses to disease-associated cellular states, but such resources are lacking for cattle. We profiled Madin–Darby bovine kidney (MDBK) cells treated with each of 395 compounds (20 μM, 24 h) by highly multiplexed and parallel sequencing (HiMAP-seq) with a bovine-specific probe panel. After quality control, profiles of 392 compounds formed the Cattle Connectivity Map (CCMap), which ranks compounds against a query signature by connectivity Z-score (positive, similar; negative, opposing responses). Relative to the solvent control, expression changes were more similar between replicates of the same compound than between libraries of different compounds, and structurally related compounds clustered together. The curcumin profile showed exploratory negative enrichment of an NF-κB-associated gene set. A ketoprofen query prioritised thymoquinone, and non-steroidal anti-inflammatory drugs were 4.0-fold more frequent among the ten highest-ranked compounds than in the library (40% vs. 9.9%; p = 0.011). Inverse connectivity to a lipopolysaccharide (LPS)-stimulated bovine mammary epithelial (MAC-T) cell signature selected scutellarin for exploratory testing. In separate experiments, curcumin in MDBK cells, and thymoquinone and scutellarin in MAC-T cells, attenuated LPS-induced loss of viability, reactive oxygen species accumulation and inflammation-related mRNA upregulation. This MDBK-based resource, generated at a single concentration and time point, supports signature-based compound prioritisation.",
-   "authors": [
-    "Jiajing Liu",
-    "Shen Duan",
-    "Mingjuan Gu",
-    "Bin Liu",
-    "Risu Na",
-    "Wenguang Zhang"
-   ],
-   "journal": "Animals",
-   "url": "https://doi.org/10.3390/ani16243959",
-   "date": "2026-12-11",
-   "first_seen": "2026-12-12",
-   "score": 11.0,
-   "matched": [
-    "cattle",
-    "bovine",
-    "disease",
-    "omics"
-   ],
-   "abstract_zh": ""
-  },
-  {
    "doi": "10.3390/ani16243961",
    "title": "Auditory Environmental Enrichment and Carcass and Meat-Quality Traits in Commercial Pigs",
    "abstract": "Auditory environmental enrichment has emerged as a potential welfare-oriented management strategy in intensive pig production systems. This study evaluated the association between auditory environmental enrichment and carcass and meat-quality traits in commercial finishing pigs exposed to functional veterinary music or pink noise. A total of 150 pigs were assigned in groups to three acoustic conditions: functional music (FM), pink noise (PN), and a non-stimulated environmental group (NE). Auditory enrichment was applied throughout the productive cycle under standardized farm conditions. Carcass traits were evaluated at slaughter in 123 pigs (41 per treatment), followed by instrumental meat-quality analyses. Because each acoustic condition was applied in a single barn, treatment and barn effects could not be separated, and treatment comparisons are therefore presented descriptively. Pigs exposed to FM and PN had higher HCW (113.29 ± 1.36 and 113.39 ± 1.35 kg, respectively) and CCW (109.93 ± 1.31 and 109.63 ± 1.30 kg, respectively) compared with NE animals (105.38 ± 1.37 and 101.57 ± 1.32 kg, respectively). Carcass-related means were similar for the two auditory stimuli. Meat-quality traits, measured in an exploratory subsample of 18 pigs, are presented descriptively, and most instrumental color, water-retention and texture variables were similar among lots. Auditory environmental enrichment was associated with heavier hot and cold carcasses, with similar lot-level carcass yields, in commercial pigs, while differences in meat-quality traits were limited. Because each treatment was applied in a single barn and individual feed intake and growth were not recorded, these results describe differences between lots and should not be interpreted as effects of auditory stimulation or as evidence of improved feed efficiency or muscle deposition.",
@@ -6217,6 +6192,31 @@
     "gwas",
     "breeding",
     "livestock"
+   ],
+   "abstract_zh": ""
+  },
+  {
+   "doi": "10.3390/ani16243959",
+   "title": "A Bovine Chemical Perturbation Transcriptomic Resource for Signature-Guided Compound Prioritisation",
+   "abstract": "Chemical perturbation transcriptomics links compound-induced transcriptional responses to disease-associated cellular states, but such resources are lacking for cattle. We profiled Madin–Darby bovine kidney (MDBK) cells treated with each of 395 compounds (20 μM, 24 h) by highly multiplexed and parallel sequencing (HiMAP-seq) with a bovine-specific probe panel. After quality control, profiles of 392 compounds formed the Cattle Connectivity Map (CCMap), which ranks compounds against a query signature by connectivity Z-score (positive, similar; negative, opposing responses). Relative to the solvent control, expression changes were more similar between replicates of the same compound than between libraries of different compounds, and structurally related compounds clustered together. The curcumin profile showed exploratory negative enrichment of an NF-κB-associated gene set. A ketoprofen query prioritised thymoquinone, and non-steroidal anti-inflammatory drugs were 4.0-fold more frequent among the ten highest-ranked compounds than in the library (40% vs. 9.9%; p = 0.011). Inverse connectivity to a lipopolysaccharide (LPS)-stimulated bovine mammary epithelial (MAC-T) cell signature selected scutellarin for exploratory testing. In separate experiments, curcumin in MDBK cells, and thymoquinone and scutellarin in MAC-T cells, attenuated LPS-induced loss of viability, reactive oxygen species accumulation and inflammation-related mRNA upregulation. This MDBK-based resource, generated at a single concentration and time point, supports signature-based compound prioritisation.",
+   "authors": [
+    "Jiajing Liu",
+    "Shen Duan",
+    "Mingjuan Gu",
+    "Bin Liu",
+    "Risu Na",
+    "Wenguang Zhang"
+   ],
+   "journal": "Animals",
+   "url": "https://doi.org/10.3390/ani16243959",
+   "date": "2026-12-11",
+   "first_seen": "2026-12-12",
+   "score": 11.0,
+   "matched": [
+    "cattle",
+    "bovine",
+    "disease",
+    "omics"
    ],
    "abstract_zh": ""
   },
@@ -22445,17 +22445,35 @@
    "abstract_zh": ""
   },
   {
-   "doi": "10.3390/ani16243940",
-   "title": "Gut-Content Bacterial Communities Differ in Composition but Not Detectably in Alpha Diversity Between Two Sampled Populations of Endemic Fishes from the Lower Yarlung Zangbo River",
-   "abstract": "Gut-content bacterial communities of wild fishes from the Tibetan Plateau remain poorly characterised, and those of the two species studied here have not previously been examined. Using 16S rRNA V3–V4 amplicon sequencing of hindgut contents from 30 specimens, we compared the communities of Exostoma tenuicaudatum (n = 16), an algae-scraping sisorid, and Garra tibetana (n = 14), an omnivorous cyprinid, from the lower Yarlung Zangbo River. After removal of chloroplast and mitochondrial reads, 11,705 amplicon sequence variants were retained, of which only 886 (7.6%) occurred in both sampled populations. Composition differed between the two sampled populations (Anosim R = 0.649, p = 0.001; Adonis R2 = 0.187, p = 0.001) with no detectable difference in dispersion (betadisper p = 0.456), whereas none of the four alpha diversity indices showed a detectable difference (all p ≥ 0.129) and observed richness varied 18.5-fold among individuals. Pseudomonadota dominated both populations, but Cyanobacteriota accounted for 8.99% of reads in E. tenuicaudatum and only 0.22% in G. tibetana, while Cetobacterium was enriched in the latter (6.35% vs. 0.55%). Because each population was sampled once at one site, these differences cannot be ascribed to host or habitat alone, and the data are presented as a descriptive baseline.",
+   "doi": "10.3390/ani16243941",
+   "title": "Dietary β-Mannanase (Hemicell HT) Is Associated with Lower Faecal Calprotectin (S100A8) mRNA in Pigs: A Meta-Analysis of 15 Field Trials Using Non-Invasive Intestinal Integrity Biomarkers",
+   "abstract": "Dietary β-mannans may induce a feed-induced immune response (FIIR) in pigs. We investigated whether a heat-stable endo-1,4-β-mannanase (Hemicell HT, Elanco) was associated with changes in faecal markers of intestinal integrity and inflammation. We combined data from 15 field trials conducted between 2020 and 2025 in Spain, France, Belgium, the Netherlands, the United Kingdom, Poland, Chile and Thailand. The dataset comprised 820 faecal samples (413 treated; 407 control). Calprotectin (S100A8 subunit), occludin, zonulin, interferon-γ (IFN-γ) and transforming growth factor-β (TGF-β) mRNA were measured by RT-qPCR in faeces preserved in RNAlater. The expression was normalised to β-actin using ΔΔCt, followed by rescaling and a log2 transformation. Within each sampling, the treatment groups were compared using the Mann–Whitney U test; the amplification frequencies were assessed using Fisher’s exact test. The standardised mean differences (Hedges’ g) were subsequently combined in a random-effects meta-analysis. Calprotectin was the only biomarker showing a consistent pooled difference, with a lower expression in the supplemented pigs (g = −0.27; 95% CI: −0.45 to −0.09; p = 0.003; I2 = 11%). Nominally significant reductions were also observed at later sampling points in individual trials. The pooled effects were not significant for occludin (g = −0.10), zonulin (g = −0.12), IFN-γ (g = −0.03) or TGF-β (g = −0.12), and the amplification frequencies did not differ consistently. The lower faecal calprotectin (S100A8) mRNA expression associated with β-mannanase supplementation is compatible with the attenuation of the FIIR.",
    "authors": [
-    "Cong Wei",
-    "Feng Chen",
-    "Yanchao Liu",
-    "Jianchuan Li"
+    "Guillermo Ramis",
+    "Laura Martínez Alarcón",
+    "Amanda Cuellar-Flores",
+    "Daniel Rabal",
+    "Sonia Ponce",
+    "Belen González-Guijarro",
+    "Pedro Sánchez-Uribe"
    ],
    "journal": "Animals",
-   "url": "https://doi.org/10.3390/ani16243940",
+   "url": "https://doi.org/10.3390/ani16243941",
+   "date": "2026-12-10",
+   "first_seen": "2026-12-11",
+   "score": 0.0,
+   "matched": [],
+   "abstract_zh": ""
+  },
+  {
+   "doi": "10.3390/ani16243939",
+   "title": "Projected Climate-Driven Habitat Contraction and Potential Mountain Refugia of the Invasive Feral Donkey (Equus asinus) in Saudi Arabia",
+   "abstract": "Feral donkeys (Equus asinus) are recorded as an alien species in 26 countries and territories and have been listed as invasive in Saudi Arabia since 2011, where their range appears to be expanding in the west and northwest. This study aimed to identify the main climatic and topographic factors shaping habitat suitability for feral donkeys in Saudi Arabia and to project changes in suitable habitat under future climate. An ensemble species distribution model (boosted regression trees, MaxEnt, and random forest) was built from 35 occurrence records, five bioclimatic variables, and terrain ruggedness, and projected to 2021–2040 and 2061–2080 under the SSP245 and SSP585 scenarios. The model performed well (AUC = 0.93; TSS = 0.82). The maximum temperature of the warmest month had the highest relative importance, followed by precipitation of the coldest quarter and terrain ruggedness. Suitable habitat currently covers about 510,000 km2 (24% of the country), mainly along the western mountains and in parts of the north. More than 60% of this habitat was projected to remain stable in 2021–2040, but losses reached 74% by 2061–2080 under SSP585. Mountainous habitats, some within protected areas, remained suitable under all scenarios and may act as potential climatic refugia. These areas should be prioritized for monitoring.",
+   "authors": [
+    "Abdulaziz S. Alatawi"
+   ],
+   "journal": "Animals",
+   "url": "https://doi.org/10.3390/ani16243939",
    "date": "2026-12-10",
    "first_seen": "2026-12-11",
    "score": 0.0,
@@ -22486,35 +22504,17 @@
    "abstract_zh": ""
   },
   {
-   "doi": "10.3390/ani16243939",
-   "title": "Projected Climate-Driven Habitat Contraction and Potential Mountain Refugia of the Invasive Feral Donkey (Equus asinus) in Saudi Arabia",
-   "abstract": "Feral donkeys (Equus asinus) are recorded as an alien species in 26 countries and territories and have been listed as invasive in Saudi Arabia since 2011, where their range appears to be expanding in the west and northwest. This study aimed to identify the main climatic and topographic factors shaping habitat suitability for feral donkeys in Saudi Arabia and to project changes in suitable habitat under future climate. An ensemble species distribution model (boosted regression trees, MaxEnt, and random forest) was built from 35 occurrence records, five bioclimatic variables, and terrain ruggedness, and projected to 2021–2040 and 2061–2080 under the SSP245 and SSP585 scenarios. The model performed well (AUC = 0.93; TSS = 0.82). The maximum temperature of the warmest month had the highest relative importance, followed by precipitation of the coldest quarter and terrain ruggedness. Suitable habitat currently covers about 510,000 km2 (24% of the country), mainly along the western mountains and in parts of the north. More than 60% of this habitat was projected to remain stable in 2021–2040, but losses reached 74% by 2061–2080 under SSP585. Mountainous habitats, some within protected areas, remained suitable under all scenarios and may act as potential climatic refugia. These areas should be prioritized for monitoring.",
+   "doi": "10.3390/ani16243940",
+   "title": "Gut-Content Bacterial Communities Differ in Composition but Not Detectably in Alpha Diversity Between Two Sampled Populations of Endemic Fishes from the Lower Yarlung Zangbo River",
+   "abstract": "Gut-content bacterial communities of wild fishes from the Tibetan Plateau remain poorly characterised, and those of the two species studied here have not previously been examined. Using 16S rRNA V3–V4 amplicon sequencing of hindgut contents from 30 specimens, we compared the communities of Exostoma tenuicaudatum (n = 16), an algae-scraping sisorid, and Garra tibetana (n = 14), an omnivorous cyprinid, from the lower Yarlung Zangbo River. After removal of chloroplast and mitochondrial reads, 11,705 amplicon sequence variants were retained, of which only 886 (7.6%) occurred in both sampled populations. Composition differed between the two sampled populations (Anosim R = 0.649, p = 0.001; Adonis R2 = 0.187, p = 0.001) with no detectable difference in dispersion (betadisper p = 0.456), whereas none of the four alpha diversity indices showed a detectable difference (all p ≥ 0.129) and observed richness varied 18.5-fold among individuals. Pseudomonadota dominated both populations, but Cyanobacteriota accounted for 8.99% of reads in E. tenuicaudatum and only 0.22% in G. tibetana, while Cetobacterium was enriched in the latter (6.35% vs. 0.55%). Because each population was sampled once at one site, these differences cannot be ascribed to host or habitat alone, and the data are presented as a descriptive baseline.",
    "authors": [
-    "Abdulaziz S. Alatawi"
+    "Cong Wei",
+    "Feng Chen",
+    "Yanchao Liu",
+    "Jianchuan Li"
    ],
    "journal": "Animals",
-   "url": "https://doi.org/10.3390/ani16243939",
-   "date": "2026-12-10",
-   "first_seen": "2026-12-11",
-   "score": 0.0,
-   "matched": [],
-   "abstract_zh": ""
-  },
-  {
-   "doi": "10.3390/ani16243941",
-   "title": "Dietary β-Mannanase (Hemicell HT) Is Associated with Lower Faecal Calprotectin (S100A8) mRNA in Pigs: A Meta-Analysis of 15 Field Trials Using Non-Invasive Intestinal Integrity Biomarkers",
-   "abstract": "Dietary β-mannans may induce a feed-induced immune response (FIIR) in pigs. We investigated whether a heat-stable endo-1,4-β-mannanase (Hemicell HT, Elanco) was associated with changes in faecal markers of intestinal integrity and inflammation. We combined data from 15 field trials conducted between 2020 and 2025 in Spain, France, Belgium, the Netherlands, the United Kingdom, Poland, Chile and Thailand. The dataset comprised 820 faecal samples (413 treated; 407 control). Calprotectin (S100A8 subunit), occludin, zonulin, interferon-γ (IFN-γ) and transforming growth factor-β (TGF-β) mRNA were measured by RT-qPCR in faeces preserved in RNAlater. The expression was normalised to β-actin using ΔΔCt, followed by rescaling and a log2 transformation. Within each sampling, the treatment groups were compared using the Mann–Whitney U test; the amplification frequencies were assessed using Fisher’s exact test. The standardised mean differences (Hedges’ g) were subsequently combined in a random-effects meta-analysis. Calprotectin was the only biomarker showing a consistent pooled difference, with a lower expression in the supplemented pigs (g = −0.27; 95% CI: −0.45 to −0.09; p = 0.003; I2 = 11%). Nominally significant reductions were also observed at later sampling points in individual trials. The pooled effects were not significant for occludin (g = −0.10), zonulin (g = −0.12), IFN-γ (g = −0.03) or TGF-β (g = −0.12), and the amplification frequencies did not differ consistently. The lower faecal calprotectin (S100A8) mRNA expression associated with β-mannanase supplementation is compatible with the attenuation of the FIIR.",
-   "authors": [
-    "Guillermo Ramis",
-    "Laura Martínez Alarcón",
-    "Amanda Cuellar-Flores",
-    "Daniel Rabal",
-    "Sonia Ponce",
-    "Belen González-Guijarro",
-    "Pedro Sánchez-Uribe"
-   ],
-   "journal": "Animals",
-   "url": "https://doi.org/10.3390/ani16243941",
+   "url": "https://doi.org/10.3390/ani16243940",
    "date": "2026-12-10",
    "first_seen": "2026-12-11",
    "score": 0.0,
@@ -22533,48 +22533,6 @@
    ],
    "journal": "Animals",
    "url": "https://doi.org/10.3390/ani16243968",
-   "date": "2026-12-11",
-   "first_seen": "2026-12-12",
-   "score": 0.0,
-   "matched": [],
-   "abstract_zh": ""
-  },
-  {
-   "doi": "10.3390/ani16243949",
-   "title": "Adipose Tissue Remodeling and Thermogenesis-Related Molecular Responses in Plateau Pikas at Different Altitudes",
-   "abstract": "To investigate how adipose tissue morphology and thermogenesis-related molecular expression respond to high-altitude environments in plateau pikas (Ochotona curzoniae), wild adult plateau pikas were collected from a low-altitude site (PL, 3200 m; n = 6) and a high-altitude site (PH, 3700 m; n = 6) on the Qinghai–Tibet Plateau. Serum lipid components and leptin concentrations were measured using commercial assay kits. Hematoxylin–eosin (HE) staining and transmission electron microscopy (TEM) were used to evaluate adipocyte morphology and ultrastructure in groin and back adipose depots. Immunofluorescence and immunohistochemistry were performed to detect the mitochondrial marker cytochrome c oxidase subunit IV (COXIV), the beige adipocyte marker CD81, and the microvascular marker CD34, while qRT-PCR and Western blotting were used to quantify the mRNA and protein expression of PGC-1α, FNDC5, TGR5, Dio2, and UCP1. Compared with the PL group, the PH group exhibited significantly lower serum total cholesterol (T-CHO) and high-density lipoprotein cholesterol (HDL-C) levels (p &lt; 0.01) and significantly higher serum leptin concentrations (p &lt; 0.05). In both groin and back adipose depots, adipocyte area was significantly reduced (p &lt; 0.001) and adipocyte number per unit area was significantly increased (p &lt; 0.01) in the PH group, while lipid droplet area measured by TEM was significantly decreased in back fat (p &lt; 0.001). Although mitochondrial counts under TEM showed only a non-significant upward trend (p &gt; 0.05), COXIV fluorescence intensity was significantly elevated in both depots in the PH group (p &lt; 0.05 in groin fat; p &lt; 0.001 in back fat). CD34-positive microvascular density was significantly higher in back fat than in groin fat (p &lt; 0.01) and increased with altitude in back fat (p &lt; 0.05), whereas CD81 was constitutively expressed in both depots without altitudinal differences. At the molecular level, the PH group exhibited significantly upregulated Dio2 and UCP1 mRNA in groin fat (p &lt; 0.05), elevated FNDC5 protein in both depots (p &lt; 0.01), and significantly increased PGC-1α (p &lt; 0.01), TGR5 (p &lt; 0.01), and UCP1 (p &lt; 0.05) protein levels specifically in back fat. Collectively, these findings suggest that high-altitude plateau pikas exhibit altered circulating lipid and leptin profiles alongside depot-specific adipose remodeling and enhanced thermogenic protein expression, particularly in back fat, which may contribute to their metabolic adaptation to high-altitude environments.",
-   "authors": [
-    "Zhifang An",
-    "Qingfei Hu",
-    "Dengbang Wei",
-    "Bo Du",
-    "Wenjuan Zhang"
-   ],
-   "journal": "Animals",
-   "url": "https://doi.org/10.3390/ani16243949",
-   "date": "2026-12-11",
-   "first_seen": "2026-12-12",
-   "score": 0.0,
-   "matched": [],
-   "abstract_zh": ""
-  },
-  {
-   "doi": "10.3390/ani16243962",
-   "title": "Single-Cell Transcriptomic Profiling of Late Fetal and Early Postnatal Porcine Testes",
-   "abstract": "Testicular cell composition and transcriptional programs change during late fetal and early postnatal development, and the transcriptional organization of porcine Leydig-lineage cells across this transition is an important developmental feature. We analyzed eight single-cell RNA sequencing libraries from porcine testes at embryonic day 90 (E90; n = 4), embryonic day 110 (E110; n = 2), and postnatal day 7 (P7; n = 2). Multi-marker annotation resolved germ, Sertoli, Leydig, stromal, vascular mural, endothelial, lymphatic endothelial, and immune lineages, and distinct germ-lineage and contractile-cell-associated profiles. Two Leydig-lineage clusters, C1 and C17, expressed canonical steroidogenic markers and displayed distinct steroidogenic, metabolic, and regulatory transcriptional profiles. Public datasets confirmed widespread expression of canonical Leydig/steroidogenic markers across independent porcine testis libraries. Germ cell, Sertoli, stromal, and predicted cell communication analyses mapped additional transcriptional heterogeneity across the developing testis. The germline cells transit from a fetal gonocyte state to a postnatal spermatogonial state. Sertoli cells exhibited a continuous maturation trajectory, with early stages expressing genes for foundational functions like blood–testis barrier formation and later stages acquiring markers for tight junction complex formation and metabolic support. Transcriptomic analysis revealed that Leydig cell populations undergo rapid postnatal proliferation and upregulate core steroidogenic genes, indicating them as the primary androgen-producing cells. Cell communication analysis identified stromal cells and peritubular myoid cells as key regulators of LC differentiation and proliferation, mediated through specific ligand–receptor interactions such as PTN-NCL. Furthermore, this study determined the developmental trajectories of somatic cells such as peritubular myoid cells, stromal cells, endothelial cells, and immune cells, uncovering stage-specific gene expression programs associated with their functional maturation. This atlas defines robust Leydig-lineage transcriptional heterogeneity during late fetal and early postnatal development and provides a cellular framework linking steroidogenic and metabolic programs to testicular organization.",
-   "authors": [
-    "Bowen Jiang",
-    "Boda Chen",
-    "Xingguo Chen",
-    "Mengmeng Zhao",
-    "Pengyun Ji",
-    "Bingyuan Wang",
-    "Shenming Zeng",
-    "Guoshi Liu",
-    "Lu Zhang"
-   ],
-   "journal": "Animals",
-   "url": "https://doi.org/10.3390/ani16243962",
    "date": "2026-12-11",
    "first_seen": "2026-12-12",
    "score": 0.0,
@@ -22621,6 +22579,25 @@
    "abstract_zh": ""
   },
   {
+   "doi": "10.3390/ani16243949",
+   "title": "Adipose Tissue Remodeling and Thermogenesis-Related Molecular Responses in Plateau Pikas at Different Altitudes",
+   "abstract": "To investigate how adipose tissue morphology and thermogenesis-related molecular expression respond to high-altitude environments in plateau pikas (Ochotona curzoniae), wild adult plateau pikas were collected from a low-altitude site (PL, 3200 m; n = 6) and a high-altitude site (PH, 3700 m; n = 6) on the Qinghai–Tibet Plateau. Serum lipid components and leptin concentrations were measured using commercial assay kits. Hematoxylin–eosin (HE) staining and transmission electron microscopy (TEM) were used to evaluate adipocyte morphology and ultrastructure in groin and back adipose depots. Immunofluorescence and immunohistochemistry were performed to detect the mitochondrial marker cytochrome c oxidase subunit IV (COXIV), the beige adipocyte marker CD81, and the microvascular marker CD34, while qRT-PCR and Western blotting were used to quantify the mRNA and protein expression of PGC-1α, FNDC5, TGR5, Dio2, and UCP1. Compared with the PL group, the PH group exhibited significantly lower serum total cholesterol (T-CHO) and high-density lipoprotein cholesterol (HDL-C) levels (p &lt; 0.01) and significantly higher serum leptin concentrations (p &lt; 0.05). In both groin and back adipose depots, adipocyte area was significantly reduced (p &lt; 0.001) and adipocyte number per unit area was significantly increased (p &lt; 0.01) in the PH group, while lipid droplet area measured by TEM was significantly decreased in back fat (p &lt; 0.001). Although mitochondrial counts under TEM showed only a non-significant upward trend (p &gt; 0.05), COXIV fluorescence intensity was significantly elevated in both depots in the PH group (p &lt; 0.05 in groin fat; p &lt; 0.001 in back fat). CD34-positive microvascular density was significantly higher in back fat than in groin fat (p &lt; 0.01) and increased with altitude in back fat (p &lt; 0.05), whereas CD81 was constitutively expressed in both depots without altitudinal differences. At the molecular level, the PH group exhibited significantly upregulated Dio2 and UCP1 mRNA in groin fat (p &lt; 0.05), elevated FNDC5 protein in both depots (p &lt; 0.01), and significantly increased PGC-1α (p &lt; 0.01), TGR5 (p &lt; 0.01), and UCP1 (p &lt; 0.05) protein levels specifically in back fat. Collectively, these findings suggest that high-altitude plateau pikas exhibit altered circulating lipid and leptin profiles alongside depot-specific adipose remodeling and enhanced thermogenic protein expression, particularly in back fat, which may contribute to their metabolic adaptation to high-altitude environments.",
+   "authors": [
+    "Zhifang An",
+    "Qingfei Hu",
+    "Dengbang Wei",
+    "Bo Du",
+    "Wenjuan Zhang"
+   ],
+   "journal": "Animals",
+   "url": "https://doi.org/10.3390/ani16243949",
+   "date": "2026-12-11",
+   "first_seen": "2026-12-12",
+   "score": 0.0,
+   "matched": [],
+   "abstract_zh": ""
+  },
+  {
    "doi": "10.3390/ani16243957",
    "title": "Reference Intervals for Plasma Trace Element Concentrations in European Shorthair Cats",
    "abstract": "Despite increasing interest in the clinical relevance of trace elements in feline medicine, reference intervals for circulating concentrations remain scarce. Thirteen trace elements were analysed by inductively coupled plasma mass spectrometry in plasma from 129 clinically healthy European Shorthair cats aged 6 months to 9.7 years. Reference intervals (µg/L) were established for 12 elements: arsenic (As), 0.254–3.85; cobalt (Co), 0.129–0.780; chromium (Cr), 1.61–12.0; copper (Cu), 464–1791; iron (Fe), 436–2331; mercury (Hg), 0.242–2.58; nickel (Ni), 0.875–7.22; manganese (Mn), 1.92–5.28; molybdenum (Mo), 1.85–8.43; lead (Pb), 0.262–3.32; selenium (Se), 351–808; and zinc (Zn), 454–1482. Cadmium (Cd) concentrations were below the limit of quantification in 95.3% of samples, precluding reference interval estimation. No significant associations with age or body weight were detected in the study population. Significant effects of sex were identified for As, Cu, Fe, Ni, and Se, whereas reproductive status was associated with Pb concentrations. Common reference intervals were retained, although partitioning for As and Pb warrants further investigation given small subgroup sizes and uncertain clinical relevance. These intervals provide reference data for clinical assessment of essential trace element status, characterisation of background exposure to potentially toxic elements, and future research. Their applicability to other feline populations, particularly senior cats, requires confirmation.",
@@ -22634,6 +22611,29 @@
    ],
    "journal": "Animals",
    "url": "https://doi.org/10.3390/ani16243957",
+   "date": "2026-12-11",
+   "first_seen": "2026-12-12",
+   "score": 0.0,
+   "matched": [],
+   "abstract_zh": ""
+  },
+  {
+   "doi": "10.3390/ani16243962",
+   "title": "Single-Cell Transcriptomic Profiling of Late Fetal and Early Postnatal Porcine Testes",
+   "abstract": "Testicular cell composition and transcriptional programs change during late fetal and early postnatal development, and the transcriptional organization of porcine Leydig-lineage cells across this transition is an important developmental feature. We analyzed eight single-cell RNA sequencing libraries from porcine testes at embryonic day 90 (E90; n = 4), embryonic day 110 (E110; n = 2), and postnatal day 7 (P7; n = 2). Multi-marker annotation resolved germ, Sertoli, Leydig, stromal, vascular mural, endothelial, lymphatic endothelial, and immune lineages, and distinct germ-lineage and contractile-cell-associated profiles. Two Leydig-lineage clusters, C1 and C17, expressed canonical steroidogenic markers and displayed distinct steroidogenic, metabolic, and regulatory transcriptional profiles. Public datasets confirmed widespread expression of canonical Leydig/steroidogenic markers across independent porcine testis libraries. Germ cell, Sertoli, stromal, and predicted cell communication analyses mapped additional transcriptional heterogeneity across the developing testis. The germline cells transit from a fetal gonocyte state to a postnatal spermatogonial state. Sertoli cells exhibited a continuous maturation trajectory, with early stages expressing genes for foundational functions like blood–testis barrier formation and later stages acquiring markers for tight junction complex formation and metabolic support. Transcriptomic analysis revealed that Leydig cell populations undergo rapid postnatal proliferation and upregulate core steroidogenic genes, indicating them as the primary androgen-producing cells. Cell communication analysis identified stromal cells and peritubular myoid cells as key regulators of LC differentiation and proliferation, mediated through specific ligand–receptor interactions such as PTN-NCL. Furthermore, this study determined the developmental trajectories of somatic cells such as peritubular myoid cells, stromal cells, endothelial cells, and immune cells, uncovering stage-specific gene expression programs associated with their functional maturation. This atlas defines robust Leydig-lineage transcriptional heterogeneity during late fetal and early postnatal development and provides a cellular framework linking steroidogenic and metabolic programs to testicular organization.",
+   "authors": [
+    "Bowen Jiang",
+    "Boda Chen",
+    "Xingguo Chen",
+    "Mengmeng Zhao",
+    "Pengyun Ji",
+    "Bingyuan Wang",
+    "Shenming Zeng",
+    "Guoshi Liu",
+    "Lu Zhang"
+   ],
+   "journal": "Animals",
+   "url": "https://doi.org/10.3390/ani16243962",
    "date": "2026-12-11",
    "first_seen": "2026-12-12",
    "score": 0.0,
