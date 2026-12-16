@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-15T16:43:31+00:00",
+ "updated": "2026-12-16T10:31:36+00:00",
  "papers": [
   {
    "doi": "10.1186/s12711-026-01108-y",
@@ -2380,6 +2380,28 @@
    "abstract_zh": ""
   },
   {
+   "doi": "10.3390/ani16244004",
+   "title": "Farm-to-Consumer Control of Salmonella and Campylobacter in Broiler Chickens. Part II: Slaughter, Processing, and Post-Harvest Control—Evidence on Transport, Slaughterhouse Operations, Chilling, Cold-Chain Integrity, and Consumer Risk",
+   "abstract": "Salmonella and Campylobacter are leading bacterial causes of foodborne illness attributable to poultry products. As Part II of a two-part review following Part I on pre-harvest flock-level controls, this narrative review addresses the post-farm continuum: transport, lairage, slaughter, chilling, further processing, cold chain, retail, and consumer handling. PubMed and Scopus were searched on 12 May 2026 across nine topics, retrieving 12,286 records before de-duplication (7276 from PubMed and 5010 from Scopus). Meta-analyses identified scalding as the step with the largest single-step Campylobacter reduction (1.27 log10 colony-forming units per carcass on neck skin; 95% confidence interval −0.01 to −2.55; −2.86 log10 colony-forming units per millilitre of rinse water in a risk-assessment exposure model). Immersion chilling with peroxyacetic acid gave the largest chemical reductions in carcass-surface counts (reductions of 2.1 and 1.7 log10 for Campylobacter and Salmonella, respectively), whereas air chilling, which is widely used in the European Union (where water-only immersion chilling is also permitted but antimicrobial additives such as peroxyacetic acid are not authorised), achieved reductions of 0.7 to 1.0 log10 for Campylobacter. Logistic slaughter (processing Campylobacter-positive flocks last) targets carcass prevalence rather than counts, and EFSA assessed its effect on human health risk as negligible. During distribution and retail, Salmonella can multiply during temperature excursions late in shelf life, whereas Campylobacter declines under refrigeration. In many quantitative risk models, consumer cross-contamination from raw chicken to ready-to-eat food was the main modelled pathway for campylobacteriosis, although most models examine a single exposure pathway, and few compare routes within the same population. Evidence is strongest for carcass-level endpoints (counts and prevalence) and weakest for human illness. No single stage eliminates both pathogens; an integrated approach across the post-harvest chain is required.",
+   "authors": [
+    "Osama K. Abou-Emera",
+    "Tarek A. Ebeid"
+   ],
+   "journal": "Animals",
+   "url": "https://doi.org/10.3390/ani16244004",
+   "date": "2026-12-15",
+   "first_seen": "2026-12-16",
+   "score": 20.0,
+   "matched": [
+    "chicken",
+    "broiler",
+    "salmonella",
+    "carcass",
+    "poultry"
+   ],
+   "abstract_zh": ""
+  },
+  {
    "doi": "10.1186/s12711-026-01090-5",
    "title": "Quantifying genetic load through joint modelling of inbreeding depression and inbreeding load for litter size in rabbits",
    "abstract": "Background Genetic load, defined as the burden of deleterious variants carried by a population, has two components: a realized one that is expressed as reduced fitness, and a hidden one that is masked in heterozygotes. The hidden component, arising from recessive (or partially recessive) deleterious alleles and from overdominant loci, constitutes the inbreeding load (IL), which is unmasked under inbreeding and observed as inbreeding depression. Conventional analyses focus on average inbreeding depression and assume homogeneous effects across ancestors. In contrast, the IL framework allows heterogeneous ancestral contributions to be modelled through Mendelian decomposition. For composite reproductive traits, such as number born alive (NBA) in rabbits, inbreeding may act through distinct biological pathways associated with both the dam and the litter. We developed and validated an integrated model that jointly partitions maternal and litter IL underlying NBA in rabbits. Results Data consisted of 33,521 kindling records from a Pannon White rabbit population and a pedigree of 43,858 individuals. Total inbreeding was decomposed into partial ancestral contributions using a tabular Mendelian decomposition, allowing IL effects to be modelled as additive genetic random effects. Bayesian linear mixed models varying in maternal and litter IL effects, inbreeding depression covariates, and genetic correlations genetic correlations between the additive effect and each of the two IL measures, as well as between the two IL measures, were compared by the Deviance Information Criterion; the model with both IL effects but no genetic correlations fitted best. Average inbreeding depression was consistently negative, with litter inbreeding showing a stronger and more precisely estimated effects on NBA than maternal inbreeding. Both maternal and litter IL variances were substantial, indicating marked heterogeneity among ancestors in their contributions to inbreeding depression. Analysis of genetic trends revealed sustained genetic progress for NBA and litter IL, accompanied by opposite temporal trends for maternal IL. Conclusions Joint modelling of maternal and litter IL provides a deeper and biologically coherent understanding of the genetic architecture of litter size in rabbits. This approach reveals hidden tensions between selection for production and biological fitness, highlighting the need for breeding strategies that balance additive genetic progress with the management of hidden genetic load.",
@@ -3986,6 +4008,30 @@
     "chicken",
     "breeding",
     "semen"
+   ],
+   "abstract_zh": ""
+  },
+  {
+   "doi": "10.1080/00439339.2026.2776120",
+   "title": "Dietary fermented soybean meal replacement in chickens nutrition and their effects on performance, gut health, nutrient digestibility, and the environment: a review",
+   "abstract": "SUMMARYA complex matrix of anti-nutritional factors (ANFs) limits the commercial utilisation of soybean meal (SBM), a fundamental protein source. Emphasising the cooperative processes of bacterial and fungal co-fermentation, this study critically synthesises the biochemical changes from raw SBM to fermented SBM (FSBM). We find that microbial proteolysis of glycinin into low-molecular-weight bioactive peptides (<1000 Da) is the main mechanism behind FSBM’s effectiveness. These peptides provide a molecular basis for the observed probiotic benefits by improving intestinal morphology (higher villus height), regulating the gut flora, and decreasing gas emissions. Additionally, we show that the fermentation-processing premium is mathematically offset by the reported 5–10% increase in feed conversion ratio (FCR) for chickens. Nevertheless, significant gaps remain in standardising solid-state fermentation procedures, particularly in choosing bacterial (Bacillus or Lactobacillus) and fungal (Aspergillus) strains, whose unique metabolic pathways greatly diversify the final FSBM’s functional profile.",
+   "authors": [
+    "Madesh Muniyappan",
+    "Sureshkumar Shanmugam",
+    "Dhrisya Chenthamara",
+    "Demin Cai",
+    "In Ho Kim"
+   ],
+   "journal": "World's Poultry Science Journal",
+   "url": "https://doi.org/10.1080/00439339.2026.2776120",
+   "date": "2026-12-15",
+   "first_seen": "2026-12-15",
+   "score": 16.0,
+   "matched": [
+    "chicken",
+    "feed conversion ratio",
+    "fcr",
+    "nutrition"
    ],
    "abstract_zh": ""
   },
@@ -6294,6 +6340,31 @@
    "abstract_zh": ""
   },
   {
+   "doi": "10.3390/ani16243959",
+   "title": "A Bovine Chemical Perturbation Transcriptomic Resource for Signature-Guided Compound Prioritisation",
+   "abstract": "Chemical perturbation transcriptomics links compound-induced transcriptional responses to disease-associated cellular states, but such resources are lacking for cattle. We profiled Madin–Darby bovine kidney (MDBK) cells treated with each of 395 compounds (20 μM, 24 h) by highly multiplexed and parallel sequencing (HiMAP-seq) with a bovine-specific probe panel. After quality control, profiles of 392 compounds formed the Cattle Connectivity Map (CCMap), which ranks compounds against a query signature by connectivity Z-score (positive, similar; negative, opposing responses). Relative to the solvent control, expression changes were more similar between replicates of the same compound than between libraries of different compounds, and structurally related compounds clustered together. The curcumin profile showed exploratory negative enrichment of an NF-κB-associated gene set. A ketoprofen query prioritised thymoquinone, and non-steroidal anti-inflammatory drugs were 4.0-fold more frequent among the ten highest-ranked compounds than in the library (40% vs. 9.9%; p = 0.011). Inverse connectivity to a lipopolysaccharide (LPS)-stimulated bovine mammary epithelial (MAC-T) cell signature selected scutellarin for exploratory testing. In separate experiments, curcumin in MDBK cells, and thymoquinone and scutellarin in MAC-T cells, attenuated LPS-induced loss of viability, reactive oxygen species accumulation and inflammation-related mRNA upregulation. This MDBK-based resource, generated at a single concentration and time point, supports signature-based compound prioritisation.",
+   "authors": [
+    "Jiajing Liu",
+    "Shen Duan",
+    "Mingjuan Gu",
+    "Bin Liu",
+    "Risu Na",
+    "Wenguang Zhang"
+   ],
+   "journal": "Animals",
+   "url": "https://doi.org/10.3390/ani16243959",
+   "date": "2026-12-11",
+   "first_seen": "2026-12-12",
+   "score": 11.0,
+   "matched": [
+    "cattle",
+    "bovine",
+    "disease",
+    "omics"
+   ],
+   "abstract_zh": ""
+  },
+  {
    "doi": "10.3390/ani16243961",
    "title": "Auditory Environmental Enrichment and Carcass and Meat-Quality Traits in Commercial Pigs",
    "abstract": "Auditory environmental enrichment has emerged as a potential welfare-oriented management strategy in intensive pig production systems. This study evaluated the association between auditory environmental enrichment and carcass and meat-quality traits in commercial finishing pigs exposed to functional veterinary music or pink noise. A total of 150 pigs were assigned in groups to three acoustic conditions: functional music (FM), pink noise (PN), and a non-stimulated environmental group (NE). Auditory enrichment was applied throughout the productive cycle under standardized farm conditions. Carcass traits were evaluated at slaughter in 123 pigs (41 per treatment), followed by instrumental meat-quality analyses. Because each acoustic condition was applied in a single barn, treatment and barn effects could not be separated, and treatment comparisons are therefore presented descriptively. Pigs exposed to FM and PN had higher HCW (113.29 ± 1.36 and 113.39 ± 1.35 kg, respectively) and CCW (109.93 ± 1.31 and 109.63 ± 1.30 kg, respectively) compared with NE animals (105.38 ± 1.37 and 101.57 ± 1.32 kg, respectively). Carcass-related means were similar for the two auditory stimuli. Meat-quality traits, measured in an exploratory subsample of 18 pigs, are presented descriptively, and most instrumental color, water-retention and texture variables were similar among lots. Auditory environmental enrichment was associated with heavier hot and cold carcasses, with similar lot-level carcass yields, in commercial pigs, while differences in meat-quality traits were limited. Because each treatment was applied in a single barn and individual feed intake and growth were not recorded, these results describe differences between lots and should not be interpreted as effects of auditory stimulation or as evidence of improved feed efficiency or muscle deposition.",
@@ -6348,31 +6419,6 @@
     "gwas",
     "breeding",
     "livestock"
-   ],
-   "abstract_zh": ""
-  },
-  {
-   "doi": "10.3390/ani16243959",
-   "title": "A Bovine Chemical Perturbation Transcriptomic Resource for Signature-Guided Compound Prioritisation",
-   "abstract": "Chemical perturbation transcriptomics links compound-induced transcriptional responses to disease-associated cellular states, but such resources are lacking for cattle. We profiled Madin–Darby bovine kidney (MDBK) cells treated with each of 395 compounds (20 μM, 24 h) by highly multiplexed and parallel sequencing (HiMAP-seq) with a bovine-specific probe panel. After quality control, profiles of 392 compounds formed the Cattle Connectivity Map (CCMap), which ranks compounds against a query signature by connectivity Z-score (positive, similar; negative, opposing responses). Relative to the solvent control, expression changes were more similar between replicates of the same compound than between libraries of different compounds, and structurally related compounds clustered together. The curcumin profile showed exploratory negative enrichment of an NF-κB-associated gene set. A ketoprofen query prioritised thymoquinone, and non-steroidal anti-inflammatory drugs were 4.0-fold more frequent among the ten highest-ranked compounds than in the library (40% vs. 9.9%; p = 0.011). Inverse connectivity to a lipopolysaccharide (LPS)-stimulated bovine mammary epithelial (MAC-T) cell signature selected scutellarin for exploratory testing. In separate experiments, curcumin in MDBK cells, and thymoquinone and scutellarin in MAC-T cells, attenuated LPS-induced loss of viability, reactive oxygen species accumulation and inflammation-related mRNA upregulation. This MDBK-based resource, generated at a single concentration and time point, supports signature-based compound prioritisation.",
-   "authors": [
-    "Jiajing Liu",
-    "Shen Duan",
-    "Mingjuan Gu",
-    "Bin Liu",
-    "Risu Na",
-    "Wenguang Zhang"
-   ],
-   "journal": "Animals",
-   "url": "https://doi.org/10.3390/ani16243959",
-   "date": "2026-12-11",
-   "first_seen": "2026-12-12",
-   "score": 11.0,
-   "matched": [
-    "cattle",
-    "bovine",
-    "disease",
-    "omics"
    ],
    "abstract_zh": ""
   },
@@ -7347,7 +7393,7 @@
   {
    "doi": "10.1186/s12711-026-01120-2",
    "title": "Correction: Genetic parameters and genomic prediction accuracy for piling behaviour using individual-level computer-vision data from ArUco-marked laying hens",
-   "abstract": "",
+   "abstract": "Correction: Genet Sel Evol 58, 89 (2026) Following publication of the original article, the authors identified an error in the author name of C. K. Anene. The incorrect author name is: C. K. Annene. The correct author name is: C. K. Anene. The author group has been updated above and the original article has been corrected.",
    "authors": [
     "T. Osorio-Gallardo",
     "A. van Putten",
@@ -11016,25 +11062,28 @@
    "abstract_zh": ""
   },
   {
-   "doi": "10.3390/ani16243992",
-   "title": "Sustainable Feeding Strategies for Pork Quality and Healthier Traditional Products",
-   "abstract": "Growing demand for healthier, more sustainable meat products has driven the development of alternative feeding strategies that improve resource efficiency while potentially enhancing meat quality. Among these strategies, incorporating agro-industrial by-products into pig diets is a promising approach to promoting circular economy principles and reducing dependence on conventional feed ingredients. This review critically examines the effects of sustainable feeding strategies, particularly those involving olive cake, grape pomace, tomato pomace, and citrus-derived by-products, on pork quality and their potential contribution to the development of healthier traditional meat products. Available evidence suggests that these ingredients can be incorporated into pig diets at appropriate inclusion levels without substantially compromising animal performance, carcass characteristics, or the physicochemical and sensory properties of pork. Certain dietary interventions may also influence fatty acid composition, antioxidant status, and oxidative stability, although these effects are inconsistent and depend on the by-product composition, inclusion level, and experimental conditions. Some diet-induced modifications, particularly in lipid composition, may persist after processing into traditional meat products, including dry-cured products. However, evidence demonstrating meaningful improvements in the nutritional quality of processed products remains limited, and potential health benefits cannot be inferred solely from changes in chemical composition. Furthermore, environmental sustainability and economic viability have not been consistently evaluated, limiting conclusions regarding the overall sustainability of these feeding strategies. Future research should adopt integrated feed-to-food approaches combining nutritional, technological, sensory, environmental, and economic assessments. Overall, agro-industrial by-products show potential as alternative feed ingredients, but their contribution to healthier and more sustainable traditional meat products requires further validation.",
+   "doi": "10.3390/ani16243978",
+   "title": "Research Advances in Resveratrol: Biological Functions and Emerging Applications in Animal Production",
+   "abstract": "Resveratrol is a natural non-flavonoid polyphenol widely found in plants (e.g., grapes, Polygonum cuspidatum) and nuts. Due to its unique chemical structure (predominantly the trans-isomer) and diverse biological activities, it has garnered considerable research interest in the life sciences. This article provides an overview of its chemical properties, natural sources, and biological activities, and systematically introduces its practical applications as a stress-mitigating rather than general growth-promoting additive in livestock and poultry production, covering swine, ruminants, poultry, and fish. At the same time, it also discusses pharmacokinetics, bioavailability, toxicity, and related aspects. As well as the regulatory mechanisms by which it enhances growth performance, strengthens immune function, regulates metabolic homeostasis and improves the quality of animal products. Furthermore, this review discusses the application prospects and challenges of resveratrol, aiming to provide a theoretical basis for the use of resveratrol as a functional food and feed additive.",
    "authors": [
-    "Ana Leite",
-    "Lia Vasconcelos",
-    "Alfredo Teixeira",
-    "Sandra Sofia Quinteiro Rodrigues"
+    "Jia Chen",
+    "Yaqi Xiong",
+    "Jiancheng Fan",
+    "Jun Chen",
+    "Tiande Zou",
+    "Xin Li",
+    "Jinming You",
+    "Xingping Chen"
    ],
    "journal": "Animals",
-   "url": "https://doi.org/10.3390/ani16243992",
+   "url": "https://doi.org/10.3390/ani16243978",
    "date": "2026-12-14",
    "first_seen": "2026-12-15",
    "score": 6.0,
    "matched": [
-    "pig",
-    "nutrition",
-    "meat quality",
-    "carcass"
+    "swine",
+    "poultry",
+    "livestock"
    ],
    "abstract_zh": ""
   },
@@ -11065,50 +11114,25 @@
    "abstract_zh": ""
   },
   {
-   "doi": "10.3390/ani16243978",
-   "title": "Research Advances in Resveratrol: Biological Functions and Emerging Applications in Animal Production",
-   "abstract": "Resveratrol is a natural non-flavonoid polyphenol widely found in plants (e.g., grapes, Polygonum cuspidatum) and nuts. Due to its unique chemical structure (predominantly the trans-isomer) and diverse biological activities, it has garnered considerable research interest in the life sciences. This article provides an overview of its chemical properties, natural sources, and biological activities, and systematically introduces its practical applications as a stress-mitigating rather than general growth-promoting additive in livestock and poultry production, covering swine, ruminants, poultry, and fish. At the same time, it also discusses pharmacokinetics, bioavailability, toxicity, and related aspects. As well as the regulatory mechanisms by which it enhances growth performance, strengthens immune function, regulates metabolic homeostasis and improves the quality of animal products. Furthermore, this review discusses the application prospects and challenges of resveratrol, aiming to provide a theoretical basis for the use of resveratrol as a functional food and feed additive.",
+   "doi": "10.3390/ani16243992",
+   "title": "Sustainable Feeding Strategies for Pork Quality and Healthier Traditional Products",
+   "abstract": "Growing demand for healthier, more sustainable meat products has driven the development of alternative feeding strategies that improve resource efficiency while potentially enhancing meat quality. Among these strategies, incorporating agro-industrial by-products into pig diets is a promising approach to promoting circular economy principles and reducing dependence on conventional feed ingredients. This review critically examines the effects of sustainable feeding strategies, particularly those involving olive cake, grape pomace, tomato pomace, and citrus-derived by-products, on pork quality and their potential contribution to the development of healthier traditional meat products. Available evidence suggests that these ingredients can be incorporated into pig diets at appropriate inclusion levels without substantially compromising animal performance, carcass characteristics, or the physicochemical and sensory properties of pork. Certain dietary interventions may also influence fatty acid composition, antioxidant status, and oxidative stability, although these effects are inconsistent and depend on the by-product composition, inclusion level, and experimental conditions. Some diet-induced modifications, particularly in lipid composition, may persist after processing into traditional meat products, including dry-cured products. However, evidence demonstrating meaningful improvements in the nutritional quality of processed products remains limited, and potential health benefits cannot be inferred solely from changes in chemical composition. Furthermore, environmental sustainability and economic viability have not been consistently evaluated, limiting conclusions regarding the overall sustainability of these feeding strategies. Future research should adopt integrated feed-to-food approaches combining nutritional, technological, sensory, environmental, and economic assessments. Overall, agro-industrial by-products show potential as alternative feed ingredients, but their contribution to healthier and more sustainable traditional meat products requires further validation.",
    "authors": [
-    "Jia Chen",
-    "Yaqi Xiong",
-    "Jiancheng Fan",
-    "Jun Chen",
-    "Tiande Zou",
-    "Xin Li",
-    "Jinming You",
-    "Xingping Chen"
+    "Ana Leite",
+    "Lia Vasconcelos",
+    "Alfredo Teixeira",
+    "Sandra Sofia Quinteiro Rodrigues"
    ],
    "journal": "Animals",
-   "url": "https://doi.org/10.3390/ani16243978",
+   "url": "https://doi.org/10.3390/ani16243992",
    "date": "2026-12-14",
    "first_seen": "2026-12-15",
    "score": 6.0,
    "matched": [
-    "swine",
-    "poultry",
-    "livestock"
-   ],
-   "abstract_zh": ""
-  },
-  {
-   "doi": "10.1080/00439339.2026.2776120",
-   "title": "Dietary fermented soybean meal replacement in chickens nutrition and their effects on performance, gut health, nutrient digestibility, and the environment: a review",
-   "abstract": "",
-   "authors": [
-    "Madesh Muniyappan",
-    "Sureshkumar Shanmugam",
-    "Dhrisya Chenthamara",
-    "Demin Cai",
-    "In Ho Kim"
-   ],
-   "journal": "World's Poultry Science Journal",
-   "url": "https://doi.org/10.1080/00439339.2026.2776120",
-   "date": "2026-12-15",
-   "first_seen": "2026-12-15",
-   "score": 6.0,
-   "matched": [
-    "chicken",
-    "nutrition"
+    "pig",
+    "nutrition",
+    "meat quality",
+    "carcass"
    ],
    "abstract_zh": ""
   },
@@ -12381,25 +12405,28 @@
    "abstract_zh": ""
   },
   {
-   "doi": "10.3390/ani16243970",
-   "title": "Species-Specific Spatial Patterns of African Swine Fever Surveillance Positivity in 23 Italian Provinces: Standardized Positivity Ratios and Exploratory Local Spatial Associations",
-   "abstract": "Background: African swine fever (ASF) continues to challenge animal health surveillance and control in Europe. This study investigated the geographical distribution of ASF surveillance positivity in wild boar and domestic swine across mainland Italy. Methods: Official Italian ASF surveillance records collected between 1 January 2022 and 10 September 2026 were analysed across 23 provinces in five mainland regions. Province-specific observed-to-expected positivity ratios were calculated using the species-specific study-area positivity as reference and smoothed using an Empirical Bayes (EB) approach. Global Moran’s I and Local Moran’s I were used to assess spatial autocorrelation and local spatial associations. Bonferroni and Benjamini–Hochberg corrections were applied to local tests. Results: The dataset included 82,704 wild boar records (4112 positive) and 80,533 domestic swine records (30,725 positive), with positivity of 5.00% and 38.16%, respectively, among eligible records. In wild boar, EB-smoothed ratios exceeded 1 in seven provinces, with the highest value in Lucca (3.63). In domestic swine, elevated ratios were identified in Pavia (1.77) and Lodi (1.78), which together accounted for 97.13% of positive records. Global spatial autocorrelation was significant in domestic swine (Moran’s I = 0.262, p = 0.0048), but not in wild boar (I = 0.106, p = 0.112). No local association remained significant after multiple-testing correction. Conclusions: ASF surveillance positivity showed distinct geographical patterns according to host species. Standardized ratios and spatial analyses provide a useful descriptive framework for identifying areas requiring further investigation. However, findings remain exploratory and may reflect differences in sampling strategies, outbreak-related testing, and surveillance intensity. The estimates do not represent population prevalence or establish transmission between neighbouring provinces.",
+   "doi": "10.3390/ani16243982",
+   "title": "Genome-Wide Selection Signature Analysis Reveals Genetic Differentiation Between Horned and Polled Xinjiang Huaxi Cattle",
+   "abstract": "Horn phenotype has practical implications for cattle management, yet the genomic differences between horned and polled Xinjiang Huaxi cattle remain poorly characterized. Whole-genome resequencing of 111 cattle (55 horned and 56 polled) yielded 12,227,669 high-quality single nucleotide polymorphisms. Population structure was examined using principal component analysis, ADMIXTURE, and neighbor-joining analysis. Selection signatures were then assessed within genetic clusters using FST, nucleotide diversity ratios (π ratios), and Tajima’s D. Integrating the three selection statistics and retaining regions supported by at least two genetic groups yielded 146 consensus candidate regions. These included 61 regions in the polled direction and 85 in the horned direction. Of these, 143 were supported by two genetic groups and the remaining three by all three groups. Annotation identified 135 overlapping genes, including 112 protein-coding genes. No Gene Ontology terms or Kyoto Encyclopedia of Genes and Genomes pathways were significantly enriched after Benjamini–Hochberg correction. These putative historical selection signals do not establish causal effects on horn development. The involvement of the candidate genes requires further genetic and functional investigation.",
    "authors": [
-    "Stefania Proietti",
-    "Laura Vitiello",
-    "Fabrizio Maggi",
-    "Guido Antonelli",
-    "Salvatore Carfì",
-    "Carlo Tomino",
-    "Patrizia Russo"
+    "Wenjuan Zhao",
+    "Yang Qiao",
+    "Mengting Han",
+    "Qian Zhang",
+    "Mengli Han",
+    "Ye Feng",
+    "Xubin Lu",
+    "Zhi Chen",
+    "Fagang Zhong",
+    "Guoliang Li"
    ],
    "journal": "Animals",
-   "url": "https://doi.org/10.3390/ani16243970",
+   "url": "https://doi.org/10.3390/ani16243982",
    "date": "2026-12-14",
    "first_seen": "2026-12-15",
    "score": 5.0,
    "matched": [
-    "swine"
+    "cattle"
    ],
    "abstract_zh": ""
   },
@@ -12427,28 +12454,47 @@
    "abstract_zh": ""
   },
   {
-   "doi": "10.3390/ani16243982",
-   "title": "Genome-Wide Selection Signature Analysis Reveals Genetic Differentiation Between Horned and Polled Xinjiang Huaxi Cattle",
-   "abstract": "Horn phenotype has practical implications for cattle management, yet the genomic differences between horned and polled Xinjiang Huaxi cattle remain poorly characterized. Whole-genome resequencing of 111 cattle (55 horned and 56 polled) yielded 12,227,669 high-quality single nucleotide polymorphisms. Population structure was examined using principal component analysis, ADMIXTURE, and neighbor-joining analysis. Selection signatures were then assessed within genetic clusters using FST, nucleotide diversity ratios (π ratios), and Tajima’s D. Integrating the three selection statistics and retaining regions supported by at least two genetic groups yielded 146 consensus candidate regions. These included 61 regions in the polled direction and 85 in the horned direction. Of these, 143 were supported by two genetic groups and the remaining three by all three groups. Annotation identified 135 overlapping genes, including 112 protein-coding genes. No Gene Ontology terms or Kyoto Encyclopedia of Genes and Genomes pathways were significantly enriched after Benjamini–Hochberg correction. These putative historical selection signals do not establish causal effects on horn development. The involvement of the candidate genes requires further genetic and functional investigation.",
+   "doi": "10.3390/ani16243970",
+   "title": "Species-Specific Spatial Patterns of African Swine Fever Surveillance Positivity in 23 Italian Provinces: Standardized Positivity Ratios and Exploratory Local Spatial Associations",
+   "abstract": "Background: African swine fever (ASF) continues to challenge animal health surveillance and control in Europe. This study investigated the geographical distribution of ASF surveillance positivity in wild boar and domestic swine across mainland Italy. Methods: Official Italian ASF surveillance records collected between 1 January 2022 and 10 September 2026 were analysed across 23 provinces in five mainland regions. Province-specific observed-to-expected positivity ratios were calculated using the species-specific study-area positivity as reference and smoothed using an Empirical Bayes (EB) approach. Global Moran’s I and Local Moran’s I were used to assess spatial autocorrelation and local spatial associations. Bonferroni and Benjamini–Hochberg corrections were applied to local tests. Results: The dataset included 82,704 wild boar records (4112 positive) and 80,533 domestic swine records (30,725 positive), with positivity of 5.00% and 38.16%, respectively, among eligible records. In wild boar, EB-smoothed ratios exceeded 1 in seven provinces, with the highest value in Lucca (3.63). In domestic swine, elevated ratios were identified in Pavia (1.77) and Lodi (1.78), which together accounted for 97.13% of positive records. Global spatial autocorrelation was significant in domestic swine (Moran’s I = 0.262, p = 0.0048), but not in wild boar (I = 0.106, p = 0.112). No local association remained significant after multiple-testing correction. Conclusions: ASF surveillance positivity showed distinct geographical patterns according to host species. Standardized ratios and spatial analyses provide a useful descriptive framework for identifying areas requiring further investigation. However, findings remain exploratory and may reflect differences in sampling strategies, outbreak-related testing, and surveillance intensity. The estimates do not represent population prevalence or establish transmission between neighbouring provinces.",
    "authors": [
-    "Wenjuan Zhao",
-    "Yang Qiao",
-    "Mengting Han",
-    "Qian Zhang",
-    "Mengli Han",
-    "Ye Feng",
-    "Xubin Lu",
-    "Zhi Chen",
-    "Fagang Zhong",
-    "Guoliang Li"
+    "Stefania Proietti",
+    "Laura Vitiello",
+    "Fabrizio Maggi",
+    "Guido Antonelli",
+    "Salvatore Carfì",
+    "Carlo Tomino",
+    "Patrizia Russo"
    ],
    "journal": "Animals",
-   "url": "https://doi.org/10.3390/ani16243982",
+   "url": "https://doi.org/10.3390/ani16243970",
    "date": "2026-12-14",
    "first_seen": "2026-12-15",
    "score": 5.0,
    "matched": [
-    "cattle"
+    "swine"
+   ],
+   "abstract_zh": ""
+  },
+  {
+   "doi": "10.3390/ani16244006",
+   "title": "A Lightweight Geometry-Aware YOLO11n-Pose Framework for Bovine Pose Estimation and Planar Body-Dimension Measurement",
+   "abstract": "Contact-based measurement can cause handling stress, whereas 3D sensing increases hardware and computational costs. We developed a lightweight monocular framework combining geometry-aware YOLO11n-Pose with local reference-scale calibration for non-contact estimation of four planar linear cattle traits. SPD-Conv, SimAM and CoordConv were integrated at complementary stages to preserve spatial detail, suppress background interference and improve coordinate-aware landmark regression. The model retains exactly 2,693,281 trainable parameters (ΔP = 0), requires 7.42 GFLOPs at 640 × 640 input, and achieves 138 FPS on the workstation. Development-site testing yielded 97.97% Pose mAP@0.5, 1.58% NME and 98.1% PCK@0.05. MREs were 0.68% for body height, 0.96% for diagonal body length, 0.97% for chest depth and 1.05% for rump length. Without fine-tuning, external validation on 60 cattle from two independent farms achieved 96.70% Pose mAP@0.5 and 1.47% pooled mean MRE. On an NVIDIA Jetson Nano, the defined embedded pose-inference pipeline achieved 20.3 FPS, with 994 MB peak memory and 7.06 W board-level power. Timing included image preprocessing, host-to-device transfer, FP16 TensorRT execution and keypoint decoding, but excluded camera capture, posture screening, reference-marker detection and metric calculation. These results demonstrate accurate, low-cost, edge-compatible cattle phenotyping under the evaluated near-lateral conditions; broader long-term deployment requires further multi-site validation.",
+   "authors": [
+    "Angfei Zhu",
+    "Yang Li",
+    "Qinghua Han",
+    "Mingdeng Shi",
+    "Hua Zou"
+   ],
+   "journal": "Animals",
+   "url": "https://doi.org/10.3390/ani16244006",
+   "date": "2026-12-15",
+   "first_seen": "2026-12-16",
+   "score": 5.0,
+   "matched": [
+    "cattle",
+    "bovine"
    ],
    "abstract_zh": ""
   },
@@ -15868,25 +15914,6 @@
    "abstract_zh": ""
   },
   {
-   "doi": "10.3390/ani16243966",
-   "title": "Cryotolerance and Functional Integrity of Ram Spermatozoa: Effects of Epididymal Origin and Antifreeze Protein III Supplementation",
-   "abstract": "Although sperm cryopreservation is an essential tool in reproductive biotechnology, the freeze–thaw process frequently impairs sperm quality, adversely affecting motility, viability, and DNA integrity. The present study investigated the effects of epididymal region and antifreeze protein (AFP; 0, 0.5, 1, and 2 µg/mL) supplementation on the cryosurvival and functional characteristics of ram epididymal spermatozoa. Sperm samples recovered from the head, body, and tail regions were evaluated before and after cryopreservation using computer-assisted semen analysis (CASA), flow cytometry, and oxidative stress assays. Native spermatozoa from the tail region exhibited significantly higher motility and kinematic parameters than those from the head and body regions (p &lt; 0.05). Similar regional differences were observed before and after cryopreservation, with tail-derived spermatozoa consistently showing superior total and progressive motility, viability, acrosome integrity, and DNA integrity (p &lt; 0.05). Furthermore, the proportion of non-apoptotic spermatozoa was highest in the tail region, whereas head-derived spermatozoa exhibited higher levels of late apoptotic/necrotic cells (p &lt; 0.05). Oxidative stress analysis revealed lower H2O2-ROS production, greater mitochondrial activity, and lower MDA concentrations in tail-derived spermatozoa, particularly following supplementation with 1 µg/mL AFP (p &lt; 0.05). Overall, epididymal region exerted a greater influence on sperm quality than AFP supplementation. Nevertheless, AFP, especially at 1 µg/mL, was associated with improvements in oxidative stress-related and mitochondrial parameters, whereas most conventional sperm quality characteristics were not significantly affected. The results demonstrate that spermatozoa recovered from the cauda epididymis possess superior cryotolerance and more favorable sperm functional biomarkers associated with fertilization potential compared with spermatozoa obtained from the caput and corpus regions.",
-   "authors": [
-    "Abbas Farshad",
-    "Lukas Trzebiatowski",
-    "Axel Wehrend"
-   ],
-   "journal": "Animals",
-   "url": "https://doi.org/10.3390/ani16243966",
-   "date": "2026-12-11",
-   "first_seen": "2026-12-12",
-   "score": 2.0,
-   "matched": [
-    "semen"
-   ],
-   "abstract_zh": ""
-  },
-  {
    "doi": "10.3390/ani16243967",
    "title": "Cute but Compromised? Awareness and Perception of Health Problems Among French Bulldog Owners in Malta",
    "abstract": "French Bulldogs are predisposed to health problems associated with brachycephaly, particularly Brachycephalic Obstructive Airway Syndrome (BOAS). This study assessed owner awareness of these problems in Malta and investigated factors associated with different dimensions of awareness. An anonymous online questionnaire was completed by a convenience sample of 100 French Bulldog owners recruited through social media in Malta. Seventy-two percent reported awareness of breed-related respiratory problems before acquiring their dog, whereas only 13% had sought pre-purchase veterinary advice. Owners frequently reported respiratory problems, allergies, skin infections, and clinical signs compatible with BOAS. Two multivariable binary logistic regression models were developed. The first assessed general awareness of respiratory problems and identified younger age as the main associated factor, with owners aged 18–44 years showing approximately threefold higher odds of awareness. The second assessed self-reported awareness of specific respiratory and anatomical features and identified previous experience with the breed as the main associated factor, with experienced owners showing 5.5-fold higher odds of high awareness. Sixty percent of respondents had heard of BOAS grading, and favourable attitudes towards its use were common among those familiar with it. In addition, 79% of all respondents stated that they would prefer puppies from BOAS-tested parents. Overall, self-reported awareness of breed-related respiratory problems was relatively high, although pre-purchase veterinary consultation remained uncommon. These findings highlight the potential value of owner education, veterinary guidance, and health-focused breeding strategies.",
@@ -15909,6 +15936,25 @@
    "abstract_zh": ""
   },
   {
+   "doi": "10.3390/ani16243966",
+   "title": "Cryotolerance and Functional Integrity of Ram Spermatozoa: Effects of Epididymal Origin and Antifreeze Protein III Supplementation",
+   "abstract": "Although sperm cryopreservation is an essential tool in reproductive biotechnology, the freeze–thaw process frequently impairs sperm quality, adversely affecting motility, viability, and DNA integrity. The present study investigated the effects of epididymal region and antifreeze protein (AFP; 0, 0.5, 1, and 2 µg/mL) supplementation on the cryosurvival and functional characteristics of ram epididymal spermatozoa. Sperm samples recovered from the head, body, and tail regions were evaluated before and after cryopreservation using computer-assisted semen analysis (CASA), flow cytometry, and oxidative stress assays. Native spermatozoa from the tail region exhibited significantly higher motility and kinematic parameters than those from the head and body regions (p &lt; 0.05). Similar regional differences were observed before and after cryopreservation, with tail-derived spermatozoa consistently showing superior total and progressive motility, viability, acrosome integrity, and DNA integrity (p &lt; 0.05). Furthermore, the proportion of non-apoptotic spermatozoa was highest in the tail region, whereas head-derived spermatozoa exhibited higher levels of late apoptotic/necrotic cells (p &lt; 0.05). Oxidative stress analysis revealed lower H2O2-ROS production, greater mitochondrial activity, and lower MDA concentrations in tail-derived spermatozoa, particularly following supplementation with 1 µg/mL AFP (p &lt; 0.05). Overall, epididymal region exerted a greater influence on sperm quality than AFP supplementation. Nevertheless, AFP, especially at 1 µg/mL, was associated with improvements in oxidative stress-related and mitochondrial parameters, whereas most conventional sperm quality characteristics were not significantly affected. The results demonstrate that spermatozoa recovered from the cauda epididymis possess superior cryotolerance and more favorable sperm functional biomarkers associated with fertilization potential compared with spermatozoa obtained from the caput and corpus regions.",
+   "authors": [
+    "Abbas Farshad",
+    "Lukas Trzebiatowski",
+    "Axel Wehrend"
+   ],
+   "journal": "Animals",
+   "url": "https://doi.org/10.3390/ani16243966",
+   "date": "2026-12-11",
+   "first_seen": "2026-12-12",
+   "score": 2.0,
+   "matched": [
+    "semen"
+   ],
+   "abstract_zh": ""
+  },
+  {
    "doi": "10.1080/00071668.2026.2763518",
    "title": "Sudden nest box exclusion disproportionately impacts poor-welfare hens in a commercial aviary system during the late laying period",
    "abstract": "1. Commercial aviary systems are equipped with nest boxes to meet the welfare requirements of laying hens. However, sudden nest box exclusion can trigger acute stress. This study investigated an acute compound stress event initiated by an incidental nest box exclusion, triggering crowding and trampling in a commercial aviary system.2. Mortality, laying rate and mislaid egg proportion were recorded from 7 d before to 7 d after the event. Blood‑staining of shells was recorded from 3 d before to 3 d after. Feather coverage and body lesions were assessed in hens that died on d 0, d 1-3 post-event, and in survivors on d 3 post-event.3. Following nest box failure, mortality peaked on the event day (d 0) and remained elevated for the following week. Egg laying rate stayed lower during the same period. The proportion of mislaid eggs increased for 2 d after the event and returned to the normal level by d 3. Before the event, eggs with blood staining on the shell occurred mainly among the nest-laid eggs; however, their number increased dramatically on the event day and the following day, particularly among the mislaid group.4. Hens that died on the event day and 3 d post-event showed significantly poorer feather and body condition than survivors. Among dead hens, those that died post-event had better head and neck feather coverage and fewer back and vent lesions than those that died on the event day, with no difference in other parameters.5. There was a disproportionate impact of acute compound stress on hens in poor welfare conditions. This highlighted that poor welfare had an impact on quality of life and directly predicted lower stress resilience and higher mortality risk under acute challenges.",
@@ -15923,6 +15969,51 @@
    "score": 2.0,
    "matched": [
     "laying hen"
+   ],
+   "abstract_zh": ""
+  },
+  {
+   "doi": "10.3390/ani16243991",
+   "title": "Mapping 3Rs Implementation in Biomedical Research Across a German Federal State: A Cross-Sectional Survey of Replacement, Reduction and Refinement at Eight Faculties of Medicine in North Rhine-Westphalia",
+   "abstract": "The use of replacement, reduction and refinement (3Rs) is legally binding in the European Union, but the implementation in biomedical research is rarely reported. We conducted a survey in which 183 persons involved in animal research at the eight faculties of medicine of the 3R Competence Network North Rhine-Westphalia, Germany (June–December 2024) were asked which of 36 specific methods (i.e., 16 replacement, 12 reduction, 8 refinement) are used in their research group. At least one reduction (99.5%) and one refinement method (94%) were reported at every site. Per person, respondents applied a median of 50% of the reduction and 63% of the refinement items, but only 19% of the replacement items (p &lt; 0.001). This describes endorsement of the listed items, not comparable levels of implementation. Established cell culture replacement (i.e., primary cells, cell lines or cells instead of whole animals) was used by 76%, and at least one of four advanced methods, defined post hoc as typically needing dedicated equipment and expertise (i.e., isolated organ, organoids, multi-organ chips, computational models) was used by 56%. Each of these four methods was used by 3–31% of respondents, so only 5% used three or four. Users of these methods applied more reduction methods (incidence rate ratio 1.10 per method, 95% CI 1.05–1.15) and a similar number of refinement methods. Each of these methods models a defined part of an organism and is suited to specific research questions. It also typically requires specific equipment, validation and expertise, which may not be available at every site. In this sample of animal-based researchers, advanced replacement was used alongside rather than instead of reduction and refinement. Whether this substitutes for animal experiments cannot be assessed from these data. Regional sharing platforms, tissue and expertise could widen access.",
+   "authors": [
+    "Lena Kistermann",
+    "Steven R. Talbot",
+    "Lisa Ernst",
+    "Michael ToVinh",
+    "Gero Hilken",
+    "Sabine J. Bischoff",
+    "René H. Tolba"
+   ],
+   "journal": "Animals",
+   "url": "https://doi.org/10.3390/ani16243991",
+   "date": "2026-12-14",
+   "first_seen": "2026-12-15",
+   "score": 2.0,
+   "matched": [
+    "semen"
+   ],
+   "abstract_zh": ""
+  },
+  {
+   "doi": "10.3390/ani16243971",
+   "title": "Why the Potential Connectivity Among Polish, Slovak and Ukrainian Populations of Wisents Is So Important for Their Future Genetic Viability",
+   "abstract": "Initial attempts towards the restitution of free-ranging populations of wisents (Bison bonasus) in the Carpathians (11 cases) were based upon animals obtained from breeding enclosures or zoos. Mostly, there were whole groups originating from the same source, so they were presumably closely related. Reintroduction programs in neighbouring countries were performed independently, and those populations were developing in mutual isolation. With growing numbers of animals (now over 1000) and expanding home ranges, there is now a chance to establish a functional metapopulation of the species within the transboundary zone of Poland, Slovakia and Ukraine. Along the Polish–Slovak border, because of continuous forest cover, there are excellent conditions for animal migrations. A different situation is along the Ukrainian border, due to a fence, effectively preventing any transboundary movements of large mammals. We compared differences in composition and origin of initial groups of wisents introduced to Bieszczady (Poland), Poloniny National Park (Slovakia) and Skolivski Beskydy N.P. Ukraine, and analysed ecological conditions along the national borders of these three countries, including the land cover and elevation above sea level, to identify crucial obstacles for animal movements. The analysis was based upon 6418 records of wisents’ presence in close proximity (150 m) to national borders. Allowing for good connectivity among these three populations could contribute to securing the future genetic viability of the species in this eco-region.",
+   "authors": [
+    "Kajetan Perzanowski",
+    "Aleksandra Wołoszyn-Gałęza",
+    "Maciej Januszczak",
+    "Oksana Maryskevych",
+    "Martina Vlasakova",
+    "Jozef Štofík"
+   ],
+   "journal": "Animals",
+   "url": "https://doi.org/10.3390/ani16243971",
+   "date": "2026-12-14",
+   "first_seen": "2026-12-15",
+   "score": 2.0,
+   "matched": [
+    "breeding"
    ],
    "abstract_zh": ""
   },
@@ -15951,51 +16042,6 @@
    "abstract_zh": ""
   },
   {
-   "doi": "10.3390/ani16243971",
-   "title": "Why the Potential Connectivity Among Polish, Slovak and Ukrainian Populations of Wisents Is So Important for Their Future Genetic Viability",
-   "abstract": "Initial attempts towards the restitution of free-ranging populations of wisents (Bison bonasus) in the Carpathians (11 cases) were based upon animals obtained from breeding enclosures or zoos. Mostly, there were whole groups originating from the same source, so they were presumably closely related. Reintroduction programs in neighbouring countries were performed independently, and those populations were developing in mutual isolation. With growing numbers of animals (now over 1000) and expanding home ranges, there is now a chance to establish a functional metapopulation of the species within the transboundary zone of Poland, Slovakia and Ukraine. Along the Polish–Slovak border, because of continuous forest cover, there are excellent conditions for animal migrations. A different situation is along the Ukrainian border, due to a fence, effectively preventing any transboundary movements of large mammals. We compared differences in composition and origin of initial groups of wisents introduced to Bieszczady (Poland), Poloniny National Park (Slovakia) and Skolivski Beskydy N.P. Ukraine, and analysed ecological conditions along the national borders of these three countries, including the land cover and elevation above sea level, to identify crucial obstacles for animal movements. The analysis was based upon 6418 records of wisents’ presence in close proximity (150 m) to national borders. Allowing for good connectivity among these three populations could contribute to securing the future genetic viability of the species in this eco-region.",
-   "authors": [
-    "Kajetan Perzanowski",
-    "Aleksandra Wołoszyn-Gałęza",
-    "Maciej Januszczak",
-    "Oksana Maryskevych",
-    "Martina Vlasakova",
-    "Jozef Štofík"
-   ],
-   "journal": "Animals",
-   "url": "https://doi.org/10.3390/ani16243971",
-   "date": "2026-12-14",
-   "first_seen": "2026-12-15",
-   "score": 2.0,
-   "matched": [
-    "breeding"
-   ],
-   "abstract_zh": ""
-  },
-  {
-   "doi": "10.3390/ani16243991",
-   "title": "Mapping 3Rs Implementation in Biomedical Research Across a German Federal State: A Cross-Sectional Survey of Replacement, Reduction and Refinement at Eight Faculties of Medicine in North Rhine-Westphalia",
-   "abstract": "The use of replacement, reduction and refinement (3Rs) is legally binding in the European Union, but the implementation in biomedical research is rarely reported. We conducted a survey in which 183 persons involved in animal research at the eight faculties of medicine of the 3R Competence Network North Rhine-Westphalia, Germany (June–December 2024) were asked which of 36 specific methods (i.e., 16 replacement, 12 reduction, 8 refinement) are used in their research group. At least one reduction (99.5%) and one refinement method (94%) were reported at every site. Per person, respondents applied a median of 50% of the reduction and 63% of the refinement items, but only 19% of the replacement items (p &lt; 0.001). This describes endorsement of the listed items, not comparable levels of implementation. Established cell culture replacement (i.e., primary cells, cell lines or cells instead of whole animals) was used by 76%, and at least one of four advanced methods, defined post hoc as typically needing dedicated equipment and expertise (i.e., isolated organ, organoids, multi-organ chips, computational models) was used by 56%. Each of these four methods was used by 3–31% of respondents, so only 5% used three or four. Users of these methods applied more reduction methods (incidence rate ratio 1.10 per method, 95% CI 1.05–1.15) and a similar number of refinement methods. Each of these methods models a defined part of an organism and is suited to specific research questions. It also typically requires specific equipment, validation and expertise, which may not be available at every site. In this sample of animal-based researchers, advanced replacement was used alongside rather than instead of reduction and refinement. Whether this substitutes for animal experiments cannot be assessed from these data. Regional sharing platforms, tissue and expertise could widen access.",
-   "authors": [
-    "Lena Kistermann",
-    "Steven R. Talbot",
-    "Lisa Ernst",
-    "Michael ToVinh",
-    "Gero Hilken",
-    "Sabine J. Bischoff",
-    "René H. Tolba"
-   ],
-   "journal": "Animals",
-   "url": "https://doi.org/10.3390/ani16243991",
-   "date": "2026-12-14",
-   "first_seen": "2026-12-15",
-   "score": 2.0,
-   "matched": [
-    "semen"
-   ],
-   "abstract_zh": ""
-  },
-  {
    "doi": "10.3390/ani16243999",
    "title": "Effects of Trans10,cis12 CLA on Lipogenesis and Gene Expression Profiles of Adipose Tissue of Holstein Cows and Cultured Primary Adipocytes",
    "abstract": "Dietary conjugated linoleic acid (CLA) reduces milk fat content and body fat mobilization in lactating dairy cows. However, the candidate genes and molecular mechanisms underlying CLA-mediated regulatory effects are not completely elucidated. Therefore, we analyzed the expression of candidate genes in adipose and muscle tissues of CLA-supplemented lactating dairy cows, as well as effects of trans10,cis12 CLA (t10,c12 CLA) on differentiation, lipid deposition, and adipogenic gene expression in cultured bovine adipocytes. CLA mixture supplementation altered the expression of genes associated with fatty acid oxidation, electron transport chain, glycolysis, transcription factors, and microlipophagy in subcutaneous fat (SCF) of lactating dairy cows (p &lt; 0.05), but not in intermuscular fat or muscle tissue. In differentiating preadipocytes, t10,c12 CLA (5–200 μM) increased the frequency of larger lipid droplets in a dose-dependent manner on day 4. While 5 and 10 μM t10,c12 CLA further supported this trend on day 6 and 8, the higher doses of 50 and 100 μM t10,c12 CLA markedly reduced lipid-droplet size (p &lt; 0.05). At mRNA level, t10,c12 CLA inhibited the expression of adipogenic biomarkers in a time- and dose-dependent manner. In addition, t10,c12 CLA increased the localization of ARL8B at the lipid-droplet surface of adipocytes (p &lt; 0.05). Thus, CLA modulated transcriptional processes in SCF and reduced lipid-droplet accumulation in adipocytes. Whether ARL8B-dependent microlipophagy is a potential pathway involved in the CLA-induced regulation of lipid metabolism in bovine adipocytes and adipose tissues, needs further investigations.",
@@ -16014,6 +16060,26 @@
    "score": 2.0,
    "matched": [
     "bovine"
+   ],
+   "abstract_zh": ""
+  },
+  {
+   "doi": "10.3390/poultry5060087",
+   "title": "The Preparation of Functional Peptides from Egg White Proteins and Their Potential Applications",
+   "abstract": "Bioactive peptides derived from egg white proteins have attracted researchers due to their diverse functions and potential applications across the food, nutraceutical, and therapeutic industries. Chicken egg white is one of the best-characterized protein sources and can yield a variety of bioactive peptides during enzymatic hydrolysis. These egg white protein-derived peptides exhibit diverse functional properties, including antimicrobial, antioxidant, anticancer, and ACE-inhibitory activities, depending on the specific enzymes and conditions used to hydrolyze the egg white proteins. This review critically examines the production of egg white protein-derived peptides, their structure–activity relationships, gastrointestinal digestion, absorption, and post-absorptive fate, as well as the broad functional applications of egg white proteins. Evidence from in vitro and in vivo studies highlights the powerful antioxidant, antihypertensive, antimicrobial, immunomodulatory, anti-inflammatory, and gut-health-promoting applications of egg white protein derivatives. Furthermore, we evaluate how food matrix interactions, transepithelial transport pathways, and peptide structural resilience influence the bioavailability of egg white proteins in functional formulations. Despite extensive research on egg white protein hydrolysis, significant knowledge gaps remain regarding the in vivo fate, organ-specific functions, and long-term safety profiles of egg white protein-derived peptides, critical factors for establishing regulatory approval and expanding commercial adoption. Ultimately, this review summarizes current protein processing and absorption pathways, identifies key challenges, and outlines future research directions to optimize the bioavailability, functionality, and practical applications of egg white proteins across the food, pharmaceutical, and healthcare sectors.",
+   "authors": [
+    "Maggonage Hasini Udeshika Maggonage",
+    "Edirisingha Dewage Nalaka Sandun Abeyrathne",
+    "Xi Huang",
+    "Dong Uk Ahn"
+   ],
+   "journal": "Poultry",
+   "url": "https://doi.org/10.3390/poultry5060087",
+   "date": "2026-12-15",
+   "first_seen": "2026-12-16",
+   "score": 2.0,
+   "matched": [
+    "chicken"
    ],
    "abstract_zh": ""
   },
@@ -17645,6 +17711,29 @@
    "abstract_zh": ""
   },
   {
+   "doi": "10.3390/ani16243979",
+   "title": "Dispersion of the Active Pharmaceutical Ingredient Across Feeds Manufactured Using Different Sources of Amoxicillin",
+   "abstract": "Ensuring homogeneous distribution of antimicrobials in medicated feeds is critical for therapeutic efficacy. This study compared two sources of amoxicillin with contrasting physical characteristics and assessed their homogeneity throughout pig feed manufacturing and distribution. Feed was manufactured with two commercial amoxicillin products (hereafter referred to as source A and source B), included at a target concentration of 400 mg per kg of feed. Each amoxicillin source was physically characterized, and amoxicillin concentration was analyzed at key points of the manufacturing and distribution process (after mixing, after pelleting, in the expedition silo, and at farm feeders). Data were assessed using descriptive statistics and analysis of variance. The amoxicillin sources showed marked physical differences (p &lt; 0.001). Source A had greater density (+50%), whereas source B had higher cohesiveness (+18%), angle of repose (+116%), moisture content (+41%), and hygroscopicity (+198%). The amoxicillin source was associated with differences in drug recovery in feed across all collection points (p = 0.019), with source B showing 20% lower recovery in the final product than source A. Drug recovery decreased markedly after transportation and on-farm delivery, with samples collected from the feeders showing 32% lower (p &lt; 0.001) amoxicillin recovery than samples collected from the expedition silo, indicating that post-manufacturing handling is a critical step in maintaining dose accuracy in medicated feeds. These findings further demonstrate that antimicrobial delivery to pigs is influencedby the physical properties of the additive and the conditions imposed during transport and on-farm delivery.",
+   "authors": [
+    "Monica Krauze Siegert",
+    "Jéssica Pereira Silva",
+    "Gabriela Miotto Galli",
+    "Rodrigo Barcellos Hoff",
+    "Carolina Turnes Pasini Deolindo",
+    "Marcos Kipper",
+    "Ines Andretta"
+   ],
+   "journal": "Animals",
+   "url": "https://doi.org/10.3390/ani16243979",
+   "date": "2026-12-14",
+   "first_seen": "2026-12-15",
+   "score": 1.0,
+   "matched": [
+    "pig"
+   ],
+   "abstract_zh": ""
+  },
+  {
    "doi": "10.3390/ani16243981",
    "title": "AnimonVLM: A Unified Vision-Language Model for Multi-Task Animal Monitoring",
    "abstract": "Computer vision is central to modern animal farming, but most models handle one task at a time, limiting their adaptability across diverse monitoring needs on real farms. To address this challenge, we present AnimonVLM, a unified vision-language model that performs multi-task monitoring, including object detection, posture classification, instance segmentation, keypoint detection, counting, and timestamp detection. By pairing task-specific prompts with a unified textual encoding protocol that translates diverse visual annotations into structured token sequences, AnimonVLM enables seamless task switching without architectural modifications. A Spatial Consistency Regularization (SCR) loss enforces geometric validity of decoded coordinates. We evaluated our model using six datasets encompassing diverse pig monitoring scenarios as a case study. Experimental results demonstrate that AnimonVLM is the only evaluated model capable of executing all six tasks within a single unified architecture, achieving state-of-the-art performance on five out of six benchmarks (e.g., 0.881 mAP in object detection, 0.636 mAP in keypoint detection, 0.120 MAE in counting, and 0.013 CER in timestamp extraction) while remaining comparable to dedicated segmentation models such as YOLOv11-seg. To facilitate practical usage and model deployment, a browser-based analysis platform is developed. AnimonVLM simplifies computer vision deployment in farming environments and offers practical flexibility for modern animal farming systems.",
@@ -17662,29 +17751,6 @@
    ],
    "journal": "Animals",
    "url": "https://doi.org/10.3390/ani16243981",
-   "date": "2026-12-14",
-   "first_seen": "2026-12-15",
-   "score": 1.0,
-   "matched": [
-    "pig"
-   ],
-   "abstract_zh": ""
-  },
-  {
-   "doi": "10.3390/ani16243979",
-   "title": "Dispersion of the Active Pharmaceutical Ingredient Across Feeds Manufactured Using Different Sources of Amoxicillin",
-   "abstract": "Ensuring homogeneous distribution of antimicrobials in medicated feeds is critical for therapeutic efficacy. This study compared two sources of amoxicillin with contrasting physical characteristics and assessed their homogeneity throughout pig feed manufacturing and distribution. Feed was manufactured with two commercial amoxicillin products (hereafter referred to as source A and source B), included at a target concentration of 400 mg per kg of feed. Each amoxicillin source was physically characterized, and amoxicillin concentration was analyzed at key points of the manufacturing and distribution process (after mixing, after pelleting, in the expedition silo, and at farm feeders). Data were assessed using descriptive statistics and analysis of variance. The amoxicillin sources showed marked physical differences (p &lt; 0.001). Source A had greater density (+50%), whereas source B had higher cohesiveness (+18%), angle of repose (+116%), moisture content (+41%), and hygroscopicity (+198%). The amoxicillin source was associated with differences in drug recovery in feed across all collection points (p = 0.019), with source B showing 20% lower recovery in the final product than source A. Drug recovery decreased markedly after transportation and on-farm delivery, with samples collected from the feeders showing 32% lower (p &lt; 0.001) amoxicillin recovery than samples collected from the expedition silo, indicating that post-manufacturing handling is a critical step in maintaining dose accuracy in medicated feeds. These findings further demonstrate that antimicrobial delivery to pigs is influencedby the physical properties of the additive and the conditions imposed during transport and on-farm delivery.",
-   "authors": [
-    "Monica Krauze Siegert",
-    "Jéssica Pereira Silva",
-    "Gabriela Miotto Galli",
-    "Rodrigo Barcellos Hoff",
-    "Carolina Turnes Pasini Deolindo",
-    "Marcos Kipper",
-    "Ines Andretta"
-   ],
-   "journal": "Animals",
-   "url": "https://doi.org/10.3390/ani16243979",
    "date": "2026-12-14",
    "first_seen": "2026-12-15",
    "score": 1.0,
@@ -23256,22 +23322,19 @@
    "abstract_zh": ""
   },
   {
-   "doi": "10.3390/ani16243962",
-   "title": "Single-Cell Transcriptomic Profiling of Late Fetal and Early Postnatal Porcine Testes",
-   "abstract": "Testicular cell composition and transcriptional programs change during late fetal and early postnatal development, and the transcriptional organization of porcine Leydig-lineage cells across this transition is an important developmental feature. We analyzed eight single-cell RNA sequencing libraries from porcine testes at embryonic day 90 (E90; n = 4), embryonic day 110 (E110; n = 2), and postnatal day 7 (P7; n = 2). Multi-marker annotation resolved germ, Sertoli, Leydig, stromal, vascular mural, endothelial, lymphatic endothelial, and immune lineages, and distinct germ-lineage and contractile-cell-associated profiles. Two Leydig-lineage clusters, C1 and C17, expressed canonical steroidogenic markers and displayed distinct steroidogenic, metabolic, and regulatory transcriptional profiles. Public datasets confirmed widespread expression of canonical Leydig/steroidogenic markers across independent porcine testis libraries. Germ cell, Sertoli, stromal, and predicted cell communication analyses mapped additional transcriptional heterogeneity across the developing testis. The germline cells transit from a fetal gonocyte state to a postnatal spermatogonial state. Sertoli cells exhibited a continuous maturation trajectory, with early stages expressing genes for foundational functions like blood–testis barrier formation and later stages acquiring markers for tight junction complex formation and metabolic support. Transcriptomic analysis revealed that Leydig cell populations undergo rapid postnatal proliferation and upregulate core steroidogenic genes, indicating them as the primary androgen-producing cells. Cell communication analysis identified stromal cells and peritubular myoid cells as key regulators of LC differentiation and proliferation, mediated through specific ligand–receptor interactions such as PTN-NCL. Furthermore, this study determined the developmental trajectories of somatic cells such as peritubular myoid cells, stromal cells, endothelial cells, and immune cells, uncovering stage-specific gene expression programs associated with their functional maturation. This atlas defines robust Leydig-lineage transcriptional heterogeneity during late fetal and early postnatal development and provides a cellular framework linking steroidogenic and metabolic programs to testicular organization.",
+   "doi": "10.3390/ani16243957",
+   "title": "Reference Intervals for Plasma Trace Element Concentrations in European Shorthair Cats",
+   "abstract": "Despite increasing interest in the clinical relevance of trace elements in feline medicine, reference intervals for circulating concentrations remain scarce. Thirteen trace elements were analysed by inductively coupled plasma mass spectrometry in plasma from 129 clinically healthy European Shorthair cats aged 6 months to 9.7 years. Reference intervals (µg/L) were established for 12 elements: arsenic (As), 0.254–3.85; cobalt (Co), 0.129–0.780; chromium (Cr), 1.61–12.0; copper (Cu), 464–1791; iron (Fe), 436–2331; mercury (Hg), 0.242–2.58; nickel (Ni), 0.875–7.22; manganese (Mn), 1.92–5.28; molybdenum (Mo), 1.85–8.43; lead (Pb), 0.262–3.32; selenium (Se), 351–808; and zinc (Zn), 454–1482. Cadmium (Cd) concentrations were below the limit of quantification in 95.3% of samples, precluding reference interval estimation. No significant associations with age or body weight were detected in the study population. Significant effects of sex were identified for As, Cu, Fe, Ni, and Se, whereas reproductive status was associated with Pb concentrations. Common reference intervals were retained, although partitioning for As and Pb warrants further investigation given small subgroup sizes and uncertain clinical relevance. These intervals provide reference data for clinical assessment of essential trace element status, characterisation of background exposure to potentially toxic elements, and future research. Their applicability to other feline populations, particularly senior cats, requires confirmation.",
    "authors": [
-    "Bowen Jiang",
-    "Boda Chen",
-    "Xingguo Chen",
-    "Mengmeng Zhao",
-    "Pengyun Ji",
-    "Bingyuan Wang",
-    "Shenming Zeng",
-    "Guoshi Liu",
-    "Lu Zhang"
+    "Belén Larrán",
+    "Manuel Fernández-Campoamor",
+    "Marta Miranda",
+    "Marta López-Alonso",
+    "María Luisa Suárez",
+    "Inmaculada Orjales"
    ],
    "journal": "Animals",
-   "url": "https://doi.org/10.3390/ani16243962",
+   "url": "https://doi.org/10.3390/ani16243957",
    "date": "2026-12-11",
    "first_seen": "2026-12-12",
    "score": 0.0,
@@ -23337,19 +23400,22 @@
    "abstract_zh": ""
   },
   {
-   "doi": "10.3390/ani16243957",
-   "title": "Reference Intervals for Plasma Trace Element Concentrations in European Shorthair Cats",
-   "abstract": "Despite increasing interest in the clinical relevance of trace elements in feline medicine, reference intervals for circulating concentrations remain scarce. Thirteen trace elements were analysed by inductively coupled plasma mass spectrometry in plasma from 129 clinically healthy European Shorthair cats aged 6 months to 9.7 years. Reference intervals (µg/L) were established for 12 elements: arsenic (As), 0.254–3.85; cobalt (Co), 0.129–0.780; chromium (Cr), 1.61–12.0; copper (Cu), 464–1791; iron (Fe), 436–2331; mercury (Hg), 0.242–2.58; nickel (Ni), 0.875–7.22; manganese (Mn), 1.92–5.28; molybdenum (Mo), 1.85–8.43; lead (Pb), 0.262–3.32; selenium (Se), 351–808; and zinc (Zn), 454–1482. Cadmium (Cd) concentrations were below the limit of quantification in 95.3% of samples, precluding reference interval estimation. No significant associations with age or body weight were detected in the study population. Significant effects of sex were identified for As, Cu, Fe, Ni, and Se, whereas reproductive status was associated with Pb concentrations. Common reference intervals were retained, although partitioning for As and Pb warrants further investigation given small subgroup sizes and uncertain clinical relevance. These intervals provide reference data for clinical assessment of essential trace element status, characterisation of background exposure to potentially toxic elements, and future research. Their applicability to other feline populations, particularly senior cats, requires confirmation.",
+   "doi": "10.3390/ani16243962",
+   "title": "Single-Cell Transcriptomic Profiling of Late Fetal and Early Postnatal Porcine Testes",
+   "abstract": "Testicular cell composition and transcriptional programs change during late fetal and early postnatal development, and the transcriptional organization of porcine Leydig-lineage cells across this transition is an important developmental feature. We analyzed eight single-cell RNA sequencing libraries from porcine testes at embryonic day 90 (E90; n = 4), embryonic day 110 (E110; n = 2), and postnatal day 7 (P7; n = 2). Multi-marker annotation resolved germ, Sertoli, Leydig, stromal, vascular mural, endothelial, lymphatic endothelial, and immune lineages, and distinct germ-lineage and contractile-cell-associated profiles. Two Leydig-lineage clusters, C1 and C17, expressed canonical steroidogenic markers and displayed distinct steroidogenic, metabolic, and regulatory transcriptional profiles. Public datasets confirmed widespread expression of canonical Leydig/steroidogenic markers across independent porcine testis libraries. Germ cell, Sertoli, stromal, and predicted cell communication analyses mapped additional transcriptional heterogeneity across the developing testis. The germline cells transit from a fetal gonocyte state to a postnatal spermatogonial state. Sertoli cells exhibited a continuous maturation trajectory, with early stages expressing genes for foundational functions like blood–testis barrier formation and later stages acquiring markers for tight junction complex formation and metabolic support. Transcriptomic analysis revealed that Leydig cell populations undergo rapid postnatal proliferation and upregulate core steroidogenic genes, indicating them as the primary androgen-producing cells. Cell communication analysis identified stromal cells and peritubular myoid cells as key regulators of LC differentiation and proliferation, mediated through specific ligand–receptor interactions such as PTN-NCL. Furthermore, this study determined the developmental trajectories of somatic cells such as peritubular myoid cells, stromal cells, endothelial cells, and immune cells, uncovering stage-specific gene expression programs associated with their functional maturation. This atlas defines robust Leydig-lineage transcriptional heterogeneity during late fetal and early postnatal development and provides a cellular framework linking steroidogenic and metabolic programs to testicular organization.",
    "authors": [
-    "Belén Larrán",
-    "Manuel Fernández-Campoamor",
-    "Marta Miranda",
-    "Marta López-Alonso",
-    "María Luisa Suárez",
-    "Inmaculada Orjales"
+    "Bowen Jiang",
+    "Boda Chen",
+    "Xingguo Chen",
+    "Mengmeng Zhao",
+    "Pengyun Ji",
+    "Bingyuan Wang",
+    "Shenming Zeng",
+    "Guoshi Liu",
+    "Lu Zhang"
    ],
    "journal": "Animals",
-   "url": "https://doi.org/10.3390/ani16243957",
+   "url": "https://doi.org/10.3390/ani16243962",
    "date": "2026-12-11",
    "first_seen": "2026-12-12",
    "score": 0.0,
@@ -23363,6 +23429,63 @@
    "authors": [],
    "journal": "British Poultry Science",
    "url": "https://doi.org/10.1080/00071668.2026.2773271",
+   "date": "2026-12-14",
+   "first_seen": "2026-12-15",
+   "score": 0.0,
+   "matched": [],
+   "abstract_zh": ""
+  },
+  {
+   "doi": "10.3390/ani16243985",
+   "title": "Fatty Acid Composition of Intramuscular Fat of Female and Male Nutria (Myocastor coypus), Beaver (Castor fiber) and Raccoon (Procyon lotor) Hunted in Selected Regions of the Czech Republic",
+   "abstract": "Background: Current changes in the distribution of wild animal species offer opportunities to use these animals as food sources. Methods: Fatty acid (FA) proportions in the intramuscular fat (IMF) of the shoulders and rumps of male and female nutria (Myocastor coypus; n = 36), raccoon (Procyon lotor; n = 11) and Eurasian beaver (Castor fiber; only shoulders; n = 14), were determined by gas chromatography after total lipid extraction by hexane/2-propanol mixture. Results: Principal component analysis revealed differences in FA profiles among species. Based on a linear mixed model, species accounted for an average of 61% of the total variation in FA proportions. Female raccoons deposited more monounsaturated FAs than males in IMF irrespective of tissue (35.5% vs. 28.5%; p &lt; 0.05). A higher proportion of polyunsaturated FAs was observed in shoulders than in rumps in nutria irrespective of sex (42.1 vs. 35.1%; p &lt; 0.05). Conclusions: The results confirmed the hypothesis that herbivorous nutria and beavers have a more favorable n-6/n-3 PUFA ratio (2.4 and 3.2, respectively) than omnivorous raccoons (7.2).",
+   "authors": [
+    "Tomáš Komprda",
+    "Veronika Švehlová",
+    "Milena Matejovičová",
+    "Ondřej Mikulka",
+    "Miroslav Jůzl",
+    "Jan Slováček"
+   ],
+   "journal": "Animals",
+   "url": "https://doi.org/10.3390/ani16243985",
+   "date": "2026-12-14",
+   "first_seen": "2026-12-15",
+   "score": 0.0,
+   "matched": [],
+   "abstract_zh": ""
+  },
+  {
+   "doi": "10.3390/ani16243975",
+   "title": "Identifying Asian Bird Species from Photographs and Recordings: Taxonomic Conditioning and Detector-Guided Acoustic Classification",
+   "abstract": "We evaluated photographic, acoustic, and audiovisual identification using archives covering 297 Asian bird species. On the original 11,653 test photographs, a genus-conditioned image adapter reached 95.57% top-1 and 86.29% balanced accuracy, versus 94.51% and 80.50% for a linear head. This split contained cross-split duplicates. After independent retraining on a screened split, the adapter reached 91.62% top-1 and 85.14% balanced accuracy on 3655 images. Matched controls did not establish an advantage for genus conditioning. On 1381 vocalization-positive recordings, learned pooling over all valid cached BirdNET windows yielded 78.76% top-1 and 74.29% balanced accuracy, averaged across three independently trained models. On 58 paired videos from 11 species, we compared supervised classifiers with identical candidate species and training events. Adding audio increased mean accuracy from 93.10% to 98.28% with linear image scores and from 91.95% to 97.13% with adapter scores. These archive results do not establish geographic transfer, performance in continuous soundscapes, or deployment on resource-constrained field devices.",
+   "authors": [
+    "Dayu Xu",
+    "Hao Zhang",
+    "Si Shi"
+   ],
+   "journal": "Animals",
+   "url": "https://doi.org/10.3390/ani16243975",
+   "date": "2026-12-14",
+   "first_seen": "2026-12-15",
+   "score": 0.0,
+   "matched": [],
+   "abstract_zh": ""
+  },
+  {
+   "doi": "10.3390/ani16243989",
+   "title": "Skin Transcriptomic Responses to Cryptocaryon irritans in Female and Male Takifugu flavidus",
+   "abstract": "Skin responses to Cryptocaryon irritans infection were examined in female and male Takifugu flavidus maintained at 25 °C. Fish received 6000 newly emerged theronts per fish. Parasite counts were assessed at 1, 3 and 7 days post-infection (dpi) and skin transcriptomes at 3 dpi. Each transcriptomic group comprised three independent tank pools, with three fish per pool. Mean parasite counts peaked at 3 dpi (female, 608.0 ± 68.2; male, 418.7 ± 83.2 trophozoites per fish). No day-specific sex contrast was significant after Holm correction. Survival in separate single-tank cohorts was 30.0% in infected females and 46.7% in infected males, without a significant fish-level curve difference (log-rank p = 0.267). At a Benjamini–Hochberg false discovery rate below 0.05 and an absolute log2 ratio of group-mean TPM &gt; 1, the female and male infection contrasts contained 4471 and 3750 differentially expressed genes, respectively. They shared 1541 genes, including 1365 with the same direction of change. GO and KEGG enrichment highlighted extracellular, adhesion, immune and protein-targeting functions. Same-sample reverse transcription quantitative PCR showed lower DUSP3, NLR3 and NLRP12 assay signals and higher RAC2, TMC6 and NCF2 signals in both sexes. These within-sex profiles identify candidate skin responses to infection.",
+   "authors": [
+    "Xuefan Cui",
+    "Kai Feng",
+    "Yu Wang",
+    "Zhaoxian Li",
+    "Lili Wang",
+    "Xiaojuan Chen"
+   ],
+   "journal": "Animals",
+   "url": "https://doi.org/10.3390/ani16243989",
    "date": "2026-12-14",
    "first_seen": "2026-12-15",
    "score": 0.0,
@@ -23415,16 +23538,19 @@
    "abstract_zh": ""
   },
   {
-   "doi": "10.3390/ani16243975",
-   "title": "Identifying Asian Bird Species from Photographs and Recordings: Taxonomic Conditioning and Detector-Guided Acoustic Classification",
-   "abstract": "We evaluated photographic, acoustic, and audiovisual identification using archives covering 297 Asian bird species. On the original 11,653 test photographs, a genus-conditioned image adapter reached 95.57% top-1 and 86.29% balanced accuracy, versus 94.51% and 80.50% for a linear head. This split contained cross-split duplicates. After independent retraining on a screened split, the adapter reached 91.62% top-1 and 85.14% balanced accuracy on 3655 images. Matched controls did not establish an advantage for genus conditioning. On 1381 vocalization-positive recordings, learned pooling over all valid cached BirdNET windows yielded 78.76% top-1 and 74.29% balanced accuracy, averaged across three independently trained models. On 58 paired videos from 11 species, we compared supervised classifiers with identical candidate species and training events. Adding audio increased mean accuracy from 93.10% to 98.28% with linear image scores and from 91.95% to 97.13% with adapter scores. These archive results do not establish geographic transfer, performance in continuous soundscapes, or deployment on resource-constrained field devices.",
+   "doi": "10.3390/ani16243974",
+   "title": "Epidemiological and Clinicopathological Characterisation of Classical and Emerging Enteric Viruses in Shelter Cats in Spain: A Multiplex Real-Time PCR Case–Control Study",
+   "abstract": "Emerging enteric viruses complicate the diagnosis of acute gastroenteritis in shelter cats due to frequent co-detections and subclinical shedding. This retrospective case–control study evaluated the detection frequency, semi-quantitative faecal viral load (cycle threshold, Ct), and clinicopathological features of feline panleukopenia virus (FPV), feline enteric coronavirus (FCoV), feline bocavirus 1 (FBoV-1), feline chaphamaparvovirus (FeChPV), and feline astrovirus (FeAstV) in 73 Spanish shelter cats (48 diarrhoeic hospital admissions; 25 healthy shelter controls) using a 5-in-1 multiplex qPCR/RT-qPCR panel. Overall positivity (Ct ≤ 36.0) reached 95.9% (70/73; 100.0% controls, 93.8% cases), with co-detections in 78.6% (55/70) of positive cats. FPV showed the strongest bivariate association with diarrhoea (81.2% vs. 48.0%; OR = 4.69, p = 0.0063, FDR q = 0.0317), whereas FeChPV showed an unadjusted inverse trend (p = 0.0288, q = 0.0720). Multivariable models (~4.2 events/variable) were non-significant and hypothesis-generating only; FeAstV findings (n = 2 controls) were highly preliminary. Among positive swabs (Ct ≤ 36.0), cases shed nominally lower FBoV-1 (p = 0.0186, q = 0.0930) and FPV (p = 0.0481, q = 0.1203) Ct values, neither significant after FDR adjustment. Symptomatic proportions increased across co-detection strata (n = 70, p = 0.0042) without significant interactions. Hospitalised kittens (37 FPV-positive, 2 FPV-negative) descriptively showed severe cytopenias. Positive-only exploratory Ct cut-offs (FPV ≤ 27.02; FBoV-1 ≤ 26.08) carry overfitting bias and must not guide clinical decisions before external validation.",
    "authors": [
-    "Dayu Xu",
-    "Hao Zhang",
-    "Si Shi"
+    "Félix Romero-Vélez",
+    "Carolina Barrios",
+    "Maria Pena",
+    "Zhu Xu",
+    "Deyan Tong",
+    "Rafael Ruiz de Gopegui"
    ],
    "journal": "Animals",
-   "url": "https://doi.org/10.3390/ani16243975",
+   "url": "https://doi.org/10.3390/ani16243974",
    "date": "2026-12-14",
    "first_seen": "2026-12-15",
    "score": 0.0,
@@ -23456,61 +23582,20 @@
    "abstract_zh": ""
   },
   {
-   "doi": "10.3390/ani16243974",
-   "title": "Epidemiological and Clinicopathological Characterisation of Classical and Emerging Enteric Viruses in Shelter Cats in Spain: A Multiplex Real-Time PCR Case–Control Study",
-   "abstract": "Emerging enteric viruses complicate the diagnosis of acute gastroenteritis in shelter cats due to frequent co-detections and subclinical shedding. This retrospective case–control study evaluated the detection frequency, semi-quantitative faecal viral load (cycle threshold, Ct), and clinicopathological features of feline panleukopenia virus (FPV), feline enteric coronavirus (FCoV), feline bocavirus 1 (FBoV-1), feline chaphamaparvovirus (FeChPV), and feline astrovirus (FeAstV) in 73 Spanish shelter cats (48 diarrhoeic hospital admissions; 25 healthy shelter controls) using a 5-in-1 multiplex qPCR/RT-qPCR panel. Overall positivity (Ct ≤ 36.0) reached 95.9% (70/73; 100.0% controls, 93.8% cases), with co-detections in 78.6% (55/70) of positive cats. FPV showed the strongest bivariate association with diarrhoea (81.2% vs. 48.0%; OR = 4.69, p = 0.0063, FDR q = 0.0317), whereas FeChPV showed an unadjusted inverse trend (p = 0.0288, q = 0.0720). Multivariable models (~4.2 events/variable) were non-significant and hypothesis-generating only; FeAstV findings (n = 2 controls) were highly preliminary. Among positive swabs (Ct ≤ 36.0), cases shed nominally lower FBoV-1 (p = 0.0186, q = 0.0930) and FPV (p = 0.0481, q = 0.1203) Ct values, neither significant after FDR adjustment. Symptomatic proportions increased across co-detection strata (n = 70, p = 0.0042) without significant interactions. Hospitalised kittens (37 FPV-positive, 2 FPV-negative) descriptively showed severe cytopenias. Positive-only exploratory Ct cut-offs (FPV ≤ 27.02; FBoV-1 ≤ 26.08) carry overfitting bias and must not guide clinical decisions before external validation.",
+   "doi": "10.3390/ani16244005",
+   "title": "Retrospective Study of 11 Cats Treated with Sacubitril/Valsartan (Entresto) for Advanced Heart Failure",
+   "abstract": "Cardiomyopathies are the most common cardiac disorders in cats and the leading cause of heart failure in this species. Chronic pharmacological treatment is based primarily on loop diuretics: furosemide or torasemide. This article describes the use of sacubitril/valsartan (Entresto), a drug used in human cardiology, in 11 cats with advanced heart failure secondary to various cardiomyopathies. During sacubitril/valsartan therapy, control of heart failure signs and the time free from these signs, quality of life, survival time, adverse effects, and cause of death were monitored. The median initial dose was 5.56 mg/kg q12 h, and the target dose was 11.12 mg/kg q12 h. The median duration of sacubitril/valsartan treatment was 100 days, and the median number of days free from heart failure signs was 71. Clinical improvement was observed in all cats included in the study. Based on owner observations, no overt clinical adverse signs were reported in 10 cats, whereas signs of hypotension were observed in one cat. Systematic biochemical monitoring was not performed, precluding the assessment of renal function during treatment. The findings of this study require confirmation in prospective studies involving a larger cohort of cats, with systematic monitoring of biochemical parameters, blood pressure, and echocardiographic variables.",
    "authors": [
-    "Félix Romero-Vélez",
-    "Carolina Barrios",
-    "Maria Pena",
-    "Zhu Xu",
-    "Deyan Tong",
-    "Rafael Ruiz de Gopegui"
+    "Justyn Gach",
+    "Marcin Michałek",
+    "Piotr Frydrychowski",
+    "Zuzanna Wojtczak",
+    "Agnieszka Noszczyk-Nowak"
    ],
    "journal": "Animals",
-   "url": "https://doi.org/10.3390/ani16243974",
-   "date": "2026-12-14",
-   "first_seen": "2026-12-15",
-   "score": 0.0,
-   "matched": [],
-   "abstract_zh": ""
-  },
-  {
-   "doi": "10.3390/ani16243989",
-   "title": "Skin Transcriptomic Responses to Cryptocaryon irritans in Female and Male Takifugu flavidus",
-   "abstract": "Skin responses to Cryptocaryon irritans infection were examined in female and male Takifugu flavidus maintained at 25 °C. Fish received 6000 newly emerged theronts per fish. Parasite counts were assessed at 1, 3 and 7 days post-infection (dpi) and skin transcriptomes at 3 dpi. Each transcriptomic group comprised three independent tank pools, with three fish per pool. Mean parasite counts peaked at 3 dpi (female, 608.0 ± 68.2; male, 418.7 ± 83.2 trophozoites per fish). No day-specific sex contrast was significant after Holm correction. Survival in separate single-tank cohorts was 30.0% in infected females and 46.7% in infected males, without a significant fish-level curve difference (log-rank p = 0.267). At a Benjamini–Hochberg false discovery rate below 0.05 and an absolute log2 ratio of group-mean TPM &gt; 1, the female and male infection contrasts contained 4471 and 3750 differentially expressed genes, respectively. They shared 1541 genes, including 1365 with the same direction of change. GO and KEGG enrichment highlighted extracellular, adhesion, immune and protein-targeting functions. Same-sample reverse transcription quantitative PCR showed lower DUSP3, NLR3 and NLRP12 assay signals and higher RAC2, TMC6 and NCF2 signals in both sexes. These within-sex profiles identify candidate skin responses to infection.",
-   "authors": [
-    "Xuefan Cui",
-    "Kai Feng",
-    "Yu Wang",
-    "Zhaoxian Li",
-    "Lili Wang",
-    "Xiaojuan Chen"
-   ],
-   "journal": "Animals",
-   "url": "https://doi.org/10.3390/ani16243989",
-   "date": "2026-12-14",
-   "first_seen": "2026-12-15",
-   "score": 0.0,
-   "matched": [],
-   "abstract_zh": ""
-  },
-  {
-   "doi": "10.3390/ani16243985",
-   "title": "Fatty Acid Composition of Intramuscular Fat of Female and Male Nutria (Myocastor coypus), Beaver (Castor fiber) and Raccoon (Procyon lotor) Hunted in Selected Regions of the Czech Republic",
-   "abstract": "Background: Current changes in the distribution of wild animal species offer opportunities to use these animals as food sources. Methods: Fatty acid (FA) proportions in the intramuscular fat (IMF) of the shoulders and rumps of male and female nutria (Myocastor coypus; n = 36), raccoon (Procyon lotor; n = 11) and Eurasian beaver (Castor fiber; only shoulders; n = 14), were determined by gas chromatography after total lipid extraction by hexane/2-propanol mixture. Results: Principal component analysis revealed differences in FA profiles among species. Based on a linear mixed model, species accounted for an average of 61% of the total variation in FA proportions. Female raccoons deposited more monounsaturated FAs than males in IMF irrespective of tissue (35.5% vs. 28.5%; p &lt; 0.05). A higher proportion of polyunsaturated FAs was observed in shoulders than in rumps in nutria irrespective of sex (42.1 vs. 35.1%; p &lt; 0.05). Conclusions: The results confirmed the hypothesis that herbivorous nutria and beavers have a more favorable n-6/n-3 PUFA ratio (2.4 and 3.2, respectively) than omnivorous raccoons (7.2).",
-   "authors": [
-    "Tomáš Komprda",
-    "Veronika Švehlová",
-    "Milena Matejovičová",
-    "Ondřej Mikulka",
-    "Miroslav Jůzl",
-    "Jan Slováček"
-   ],
-   "journal": "Animals",
-   "url": "https://doi.org/10.3390/ani16243985",
-   "date": "2026-12-14",
-   "first_seen": "2026-12-15",
+   "url": "https://doi.org/10.3390/ani16244005",
+   "date": "2026-12-15",
+   "first_seen": "2026-12-16",
    "score": 0.0,
    "matched": [],
    "abstract_zh": ""
@@ -23525,6 +23610,27 @@
    ],
    "journal": "Animals",
    "url": "https://doi.org/10.3390/ani16244002",
+   "date": "2026-12-15",
+   "first_seen": "2026-12-15",
+   "score": 0.0,
+   "matched": [],
+   "abstract_zh": ""
+  },
+  {
+   "doi": "10.3390/ani16243997",
+   "title": "Clinical Response to a Topical Botanical Formulation Alone or Combined with Oclacitinib in Dogs with Atopic Dermatitis: An Exploratory Open-Label Study",
+   "abstract": "Management of canine atopic dermatitis (cAD) frequently combines several therapies, increasing interest in effective topical options. In this exploratory, open-label study, 30 client-owned dogs (n = 10/group) received a topical botanical formulation (G1), oral oclacitinib (G2), or both (G3) for 45 days. Lesions (CADESI-4) and pruritus (pruritus visual analog scale, pVAS) were scored on days 0, 7, 15, 30, and 45. In mixed-effects models, the group-by-time interaction was significant for CADESI-4 (likelihood-ratio chi-square = 48.79, df = 8, p &lt; 0.001) and pVAS (chi-square = 23.57, df = 8, p = 0.0027). On day 15, CADESI-4 scores in G2 were lower than in G1 and G3 (Holm-adjusted p = 0.010 and 0.006, respectively). On day 45, all Holm-adjusted pairwise CADESI-4 and pVAS p-values exceeded 0.05. In a post hoc responder analysis (thresholds defined after data collection), CADESI-4 decreased by ≥50% in 4/10, 3/10, and 10/10 dogs, and pVAS in 6/10, 2/10, and 9/10 dogs in G1, G2, and G3, respectively. Scores also decreased with the topical formulation alone, but without a vehicle-treated control, this change cannot be attributed to the botanical ingredients. Given the small, open-label design, these findings are hypothesis-generating and do not support conclusions on equivalence, superiority, or synergy.",
+   "authors": [
+    "Sara Daniela Risse",
+    "Vanessa Cunningham Gmyterco",
+    "Michel Fleith Otuki",
+    "Fernanda Gabriela Menegon",
+    "Maitiani Festinalli",
+    "Marconi Rodrigues de Farias",
+    "Fernando Bittencourt Luciano"
+   ],
+   "journal": "Animals",
+   "url": "https://doi.org/10.3390/ani16243997",
    "date": "2026-12-15",
    "first_seen": "2026-12-15",
    "score": 0.0,
@@ -23571,22 +23677,25 @@
    "abstract_zh": ""
   },
   {
-   "doi": "10.3390/ani16243997",
-   "title": "Clinical Response to a Topical Botanical Formulation Alone or Combined with Oclacitinib in Dogs with Atopic Dermatitis: An Exploratory Open-Label Study",
-   "abstract": "Management of canine atopic dermatitis (cAD) frequently combines several therapies, increasing interest in effective topical options. In this exploratory, open-label study, 30 client-owned dogs (n = 10/group) received a topical botanical formulation (G1), oral oclacitinib (G2), or both (G3) for 45 days. Lesions (CADESI-4) and pruritus (pruritus visual analog scale, pVAS) were scored on days 0, 7, 15, 30, and 45. In mixed-effects models, the group-by-time interaction was significant for CADESI-4 (likelihood-ratio chi-square = 48.79, df = 8, p &lt; 0.001) and pVAS (chi-square = 23.57, df = 8, p = 0.0027). On day 15, CADESI-4 scores in G2 were lower than in G1 and G3 (Holm-adjusted p = 0.010 and 0.006, respectively). On day 45, all Holm-adjusted pairwise CADESI-4 and pVAS p-values exceeded 0.05. In a post hoc responder analysis (thresholds defined after data collection), CADESI-4 decreased by ≥50% in 4/10, 3/10, and 10/10 dogs, and pVAS in 6/10, 2/10, and 9/10 dogs in G1, G2, and G3, respectively. Scores also decreased with the topical formulation alone, but without a vehicle-treated control, this change cannot be attributed to the botanical ingredients. Given the small, open-label design, these findings are hypothesis-generating and do not support conclusions on equivalence, superiority, or synergy.",
+   "doi": "10.1002/age.70248",
+   "title": "Integrating Online Cytogenetics of Animals Into Online Mendelian Inheritance in Animals (OMIA)",
+   "abstract": "To address the absence of a comprehensive multispecies, animal‐cytogenetics public resource, data from the now‐defunct Online Cytogenetics of Animals (OCOA) were integrated into the Online Mendelian Inheritance in Animals (OMIA) knowledge base. All 379 archived OCOA entries were transformed into a structured relational database through automated extraction, taxonomy mapping, and reference validation. This process enabled the incorporation of OCOA entries, including extensive bibliographic data, into OMIA, while introducing improved, standardized nomenclature and classification of chromosomal phenes across species. The integration substantially expands OMIA's scope as a FAIR‐compliant, globally accessible resource for genetic phenes in vertebrate animals. Challenges included harmonizing nomenclature, resolving species classifications, and categorizing chromosomal abnormalities as phenes. Ongoing efforts focus on filling data gaps and refining data structures, ensuring that OMIA remains a comprehensive, up‐to‐date platform for researchers and veterinarians.",
    "authors": [
-    "Sara Daniela Risse",
-    "Vanessa Cunningham Gmyterco",
-    "Michel Fleith Otuki",
-    "Fernanda Gabriela Menegon",
-    "Maitiani Festinalli",
-    "Marconi Rodrigues de Farias",
-    "Fernando Bittencourt Luciano"
+    "Imke Tammen",
+    "Pu Cao",
+    "Zun Chen",
+    "Soobin Choi",
+    "Senthilkumar Gunasekaran",
+    "Lucy Min",
+    "Yicheng Shan",
+    "Jinyiyang Song",
+    "Timothy R. White",
+    "Frank W. Nicholas"
    ],
-   "journal": "Animals",
-   "url": "https://doi.org/10.3390/ani16243997",
-   "date": "2026-12-15",
-   "first_seen": "2026-12-15",
+   "journal": "Animal Genetics",
+   "url": "https://doi.org/10.1002/age.70248",
+   "date": "2026-12-16",
+   "first_seen": "2026-12-16",
    "score": 0.0,
    "matched": [],
    "abstract_zh": ""
