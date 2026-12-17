@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-16T10:31:36+00:00",
+ "updated": "2026-12-17T02:58:01+00:00",
  "papers": [
   {
    "doi": "10.1186/s12711-026-01108-y",
@@ -3468,6 +3468,38 @@
    "abstract_zh": ""
   },
   {
+   "doi": "10.3390/ani16244010",
+   "title": "Eubiotics in the Diet of Japanese Quails (Coturnix coturnix japonica)",
+   "abstract": "This study evaluated the effects of eubiotic supplementation on growth performance, carcass characteristics, intestinal Escherichia coli counts, egg production, and egg quality of Japanese quails as alternatives to zinc bacitracin. A total of 300 quails were assigned to five treatments: NC (basal diet), ZB (22 g zinc bacitracin/ton), MOS (1.5 kg prebiotic/ton), BLEND (500 g essential oil blend/ton), and BM (300 g essential oil blend + 1 kg prebiotic/ton). During the growing phase (14–42 days), weight gain in birds supplemented with MOS did not differ significantly from that observed in birds receiving zinc bacitracin or the negative control diet. Descriptive microbiological analysis revealed the lowest intestinal E. coli count in birds fed the BLEND diet (2.2 × 108 CFU/mL) and the highest count in those fed the MOS diet (9.9 × 108 CFU/mL). During the laying phase (56–139 days), BM resulted in the highest egg production, while BLEND increased egg weight, yolk height, and yolk diameter compared with the negative control. Egg mass was higher in all supplemented groups than in the negative control. Dietary treatments affected specific egg quality traits, including yolk characteristics, thick albumen diameter, eggshell weight, and eggshell thickness. However, the NC treatment exhibited the lowest feed conversion ratio per dozen eggs, whereas the MOS and BLEND treatments showed significantly poorer feed conversion per egg mass than the NC, ZB, and BM treatments. Overall, the evaluated eubiotics showed potential as alternative feed additives in Japanese quail production, although further research is needed to establish their effectiveness as alternatives to antibiotic growth promoters.",
+   "authors": [
+    "Ledígina Brito Silva",
+    "Daiane Cunha dos Santos",
+    "Glayciane Costa Gois",
+    "Jessyka Natalya Ferreira Barbosa",
+    "Jasline Estefane Coelho de Almeida",
+    "Leonardo Franciolli Gregório da Silva",
+    "Sarah Gomes Pinheiro",
+    "Anderson Miranda de Souza",
+    "Salete Alves de Moraes",
+    "Angélica Liberalino da Silva",
+    "Mateus Matiuzzi da Costa",
+    "Mário Adriano Ávila Queiroz",
+    "Débora Cristine de Oliveira Carvalho Barros"
+   ],
+   "journal": "Animals",
+   "url": "https://doi.org/10.3390/ani16244010",
+   "date": "2026-12-16",
+   "first_seen": "2026-12-17",
+   "score": 17.0,
+   "matched": [
+    "quail",
+    "feed conversion ratio",
+    "egg quality",
+    "carcass"
+   ],
+   "abstract_zh": ""
+  },
+  {
    "doi": "10.1080/00439339.2026.2734924",
    "title": "Gene editing technologies in poultry: advances, applications, and future prospects",
    "abstract": "SUMMARYThe chicken is an important model organism for research and a major global source of animal protein (eggs and meat). Recently developed genome-editing technologies have allowed the production of genetically engineered animals for agriculture and food production. Genome editing in chicken is a promising approach to enhance growth, disease resistance, productivity, and welfare traits. In this review, we explore the recent progress of gene-editing technologies in poultry production, such as CRISPR/Cas9 and base editing. Genome editing in poultry has been applied to improve traits, analyse gene function and boost resistance to disease. While significant progress has been made, there are still bottlenecks in the scaling up and regulatory approval of gene-edited poultry. This review highlights the latest developments in genome editing technologies and discusses ethical, regulatory and biosafety issues, such as animal welfare, food safety and environmental risks.",
@@ -6443,6 +6475,51 @@
    "abstract_zh": ""
   },
   {
+   "doi": "10.3390/ani16244023",
+   "title": "Effects of Heat Stress on the Cecal Microbiota and Distal-Gut Short-Chain Fatty Acid Profiles in Hainan Black Goats During Early Pregnancy",
+   "abstract": "Heat stress can disrupt gastrointestinal metabolism, but its effects on intestinal fermentation and cecal microbiota during early pregnancy remain unclear. Ten female Hainan black goats received control (CON) or heat-stress (HS) treatments (n = 5 per treatment) for 17 d. Short-chain fatty acids (SCFAs) were measured in cecal and colonic contents and feces, and cecal bacteria were profiled by 16S rRNA sequencing. Compared with CON goats, HS goats had lower fecal concentrations of acetate and total SCFAs (TSCFAs), whereas fecal isobutyrate (p = 0.033) and isovalerate (p = 0.020) concentrations were higher. Treatment × Site interactions for isobutyrate and isovalerate remained significant after Benjamini–Hochberg correction (q = 0.042 for both). Alpha diversity was unchanged, whereas Bray–Curtis community configuration differed between treatments (p = 0.015), with lower dispersion under HS (p = 0.008). Exploratory enterotype analysis identified two community configurations; E2 included all HS goats and two CON goats. Exploratory LEfSe analysis showed that unclassified Gaiellales and Sphingomonas were enriched in the HS group, whereas Lachnospiraceae NK4A136 group and unclassified Muribaculaceae were enriched in the CON group. PICRUSt2 predicted relatively higher lipid- and amino acid-related functions in HS goats. Cecal propionate was positively correlated with unclassified Muribaculaceae and negatively correlated with Sphingomonas. These results indicate that heat stress may alter intestinal fermentation in Hainan black goats during early pregnancy. These changes may adversely affect maternal gut health and energy metabolism. Fecal SCFAs could be further evaluated as non-invasive indicators of intestinal responses to heat stress.",
+   "authors": [
+    "Lizhenyang Qin",
+    "Yikui Shang",
+    "Gang Zheng",
+    "Diqi Yang",
+    "Shuai Huang"
+   ],
+   "journal": "Animals",
+   "url": "https://doi.org/10.3390/ani16244023",
+   "date": "2026-12-16",
+   "first_seen": "2026-12-17",
+   "score": 11.0,
+   "matched": [
+    "amino acid",
+    "heat stress"
+   ],
+   "abstract_zh": ""
+  },
+  {
+   "doi": "10.3390/ani16244017",
+   "title": "Resveratrol Attenuates Heat Stress-Associated Physiological and Reproductive Disturbances in Pregnant Mice: Experimental and Computational Insights into Ovarian Ferroptosis-Related Responses",
+   "abstract": "Heat stress disrupts metabolic and redox homeostasis and can compromise ovarian luteal function during pregnancy. Ferroptosis, an iron-dependent form of regulated cell death associated with lipid peroxidation, has emerged as a potential mechanism underlying stress-induced reproductive injury. This study investigated whether resveratrol could alleviate heat stress-associated ferroptosis-related alterations in the ovaries of pregnant mice. Thirty pregnant ICR mice were randomly assigned to control, heat stress (HS), and resveratrol plus heat stress (R+HS) groups. From gestational day 1 to 7, mice in the HS and R+HS groups were exposed to 40.5 ± 0.5 °C for 2 h daily, while R+HS mice received resveratrol (10 mg/kg) by oral gavage before each heat challenge. Heat stress increased rectal temperature, reduced maternal weight gain, altered feed and water intake, and decreased implantation sites. Network pharmacology identified 957 overlapping targets between resveratrol and ferroptosis-related genes, with enrichment in pathways associated with iron homeostasis, lipid metabolism, oxidative stress, and ferroptosis. At the ovarian level, heat stress increased Fe2+ accumulation, impaired antioxidant capacity, upregulated ACSL4 and STEAP3 protein expression and the ferroptosis-associated genes Acsl1, Acsl5, Hpx, Tfrc, Cp, and Atg7, while reducing GPX4 protein and Slc7a11 mRNA expression. Resveratrol supplementation partially improved implantation outcomes, reduced ovarian Fe2+ accumulation, enhanced antioxidant capacity, and attenuated these ferroptosis-associated molecular alterations. Molecular docking and 100-ns molecular dynamics simulations further supported potential interactions of resveratrol with ACSL4, STEAP3, and GPX4. Overall, these findings suggest that resveratrol mitigates heat stress-associated ovarian ferroptosis-related alterations, potentially through coordinated regulation of iron metabolism and antioxidant defense and may represent a promising nutritional strategy for improving reproductive resilience under thermal stress.",
+   "authors": [
+    "Muhammad Tariq",
+    "Abdul Quddus",
+    "Xin Liu",
+    "Shumaila Batool",
+    "Kebede Habtegiorgis Beshah",
+    "Dagan Mao"
+   ],
+   "journal": "Animals",
+   "url": "https://doi.org/10.3390/ani16244017",
+   "date": "2026-12-16",
+   "first_seen": "2026-12-17",
+   "score": 11.0,
+   "matched": [
+    "nutrition",
+    "heat stress"
+   ],
+   "abstract_zh": ""
+  },
+  {
    "doi": "10.1080/00071668.2026.2705335",
    "title": "Dietary vitamin C improves reproductive performance by increasing antioxidant capacity, steroid hormone concentration and expression of genes involved in steroid hormone synthesis in Yangzhou geese",
    "abstract": "1. This study aimed to evaluate the effects of dietary ascorbic acid (vitamin C) supplementation on the reproductive performance, follicular development, antioxidant capacity, serum steroid hormone concentration and expression of genes involved in steroid hormone synthesis in Yangzhou geese.2. A total of 540, 221-day-old geese (450 females and 90 males) were randomly divided into five groups that received different diets. Treatments included vitamin C levels of 0, 100, 200, 300 or 400 mg/kg, respectively.3. Dietary vitamin C supplementation led to a highly significant linear increase in laying rate (p < 0.01), with significant improvements detected at 300 mg/kg and 400 mg/kg (p < 0.01). Thus, within the supplement range of 0–400 mg/kg, graded additions of vitamin C linearly improved reproductive performance with economic benefits. In consideration of commercial breeding practices together with the observed physiological and productive indices, dietary vitamin C supplementation at 300 mg/kg was effective.4. Feeding 300 mg/kg prompted oestradiol and progesterone concentrations in both serum and hierarchical follicular yolks (p < 0.05) and the number of primordial follicles increased significantly (p < 0.01). This level of vitamin C in the feed resulted in elevated activity levels of total antioxidant capacity, superoxide dismutase and catalase in both serum and follicles, along with a reduction in malondialdehyde levels.5. Dietary supplementation with 300 mg/kg vitamin C increased the expressions of StAR, HSD3B1 and CYP11A1 in granulosa layer. Similar expression patterns of CYP17A1, CYP19A1, HSD3B1 and HSD17B1 were detected in the theca layer.",
@@ -9340,6 +9417,34 @@
    "abstract_zh": ""
   },
   {
+   "doi": "10.3390/ani16244015",
+   "title": "Biochemical and Muscle Metabolome Analysis Reveal the Changes in Protein, Lipid Metabolism, and Antioxidant Capacity Leading to the Growth Differences of Mandarin Fish (Siniperca chuatsi) Fed Prey Fish and Compound Feed",
+   "abstract": "The replacement of live prey with compound feed is a core issue in the mandarin fish (Siniperca chuatsi) industry. Although growth and metabolic differences induced by compound feed have been widely reported, muscle metabolic responses to dietary changes remain limited. In this study, domesticated 5-month-old mandarin fish were fed either prey fish (PF group) or compound feed (CF group) for eight weeks under simulated farming conditions. Growth performance, hepatic lipid staining, serum biochemical parameter, oxidative stress parameters, and muscle untargeted metabolomics were measured to compare growth and metabolism between the two groups. The results showed that the PF group had significantly better growth performance than the CF group, with a higher weight gain rate (WGR) and specific growth rate (SGR). Meanwhile, the PF group showed less hepatic lipid deposition and higher hepatic ALT and AST activities. In serum, the PF group showed significantly lower ALT, AST, TG, T-CHO, and LDL levels, and higher HDL, TP, and ALB levels, indicating stronger lipid transport and clearance capacity as well as more active protein anabolism. For oxidative stress parameters, the PF group showed higher MDA, SOD, CAT and T-AOC levels, and higher muscle GSH content than the CF group, suggesting a more active antioxidant system despite higher oxidative stress. Muscle metabolomics further revealed that the PF group had more active amino acid metabolism and protein synthesis, with decreased levels of muscle free amino acids suggesting their more efficient utilization for protein synthesis. Meanwhile, the up-regulated PPAR signaling pathway and citrate cycle (TCA cycle) suggested enhanced fatty acid catabolism and energy metabolism. In addition, the enriched cysteine and methionine metabolism and glycine, serine, and threonine metabolism contributed to the enhanced synthesis and turnover of GSH. Overall, this study found that differences in protein and lipid metabolism and antioxidant capacity were closely associated with the growth differences between mandarin fish fed live prey fish and compound feed under simulated farming conditions.",
+   "authors": [
+    "Xiaomin Miao",
+    "Lin Li",
+    "Lijuan Cai",
+    "Zhe He",
+    "Ping Dai",
+    "Zijie Yang",
+    "Yixi Tao",
+    "Hao Xu",
+    "Xuliang Zhai",
+    "Yang Xue",
+    "Yun Li"
+   ],
+   "journal": "Animals",
+   "url": "https://doi.org/10.3390/ani16244015",
+   "date": "2026-12-16",
+   "first_seen": "2026-12-17",
+   "score": 8.0,
+   "matched": [
+    "amino acid",
+    "omics"
+   ],
+   "abstract_zh": ""
+  },
+  {
    "doi": "10.1080/00071668.2026.2721464",
    "title": "In silico evaluation of selected plant-based compounds as potent dual target inhibitors against highly pathogenic avian influenza H5N1 virus",
    "abstract": "1. Influenza viruses remain a serious global health issue due to their high morbidity and mortality rates. Among them, avian influenza H5N1 virus is highly pathogenic, causing up to 100% mortality in poultry. As the avian influenza H5N1 virus continues to mutate across different regions, understanding multiple viral proteins, particularly the mutated haemagglutinin (HA) and neuraminidase (NA), is crucial for effective control.2. In this study, dual-target inhibitors capable of neutralising both HA and NA were developed, and a comprehensive in silico analysis was performed on different variants collected over the past decade. Structural modelling revealed conserved domains in NA (A0A1I9QM14, China) and HA (A0A0A0V4U2, Bali), which were selected for ligand docking.3. Twenty active compounds, traditionally used as natural feed additives in broiler chicken diets, were screened using protein-ligand docking, ADME profiling, and molecular dynamics (MD) simulations. Quercetin and luteolin emerged as promising dual-target inhibitors, showing high binding affinity, drug-likeness, and favourable toxicity profiles. The binding free energy (ΔG = −8 ± 0.2 kcal/mol) from docking studies confirmed their inhibitory potential against avian influenza H5N1 virus HA and NA.4. The results demonstrated that virtual screening of natural compounds can effectively identify those effective against influenza virus surface proteins. This integrative computational-experimental strategy supported the development of novel plant-derived antiviral agents with potential applications for disease control.",
@@ -10061,6 +10166,33 @@
    "matched": [
     "swine",
     "omics"
+   ],
+   "abstract_zh": ""
+  },
+  {
+   "doi": "10.3390/ani16244018",
+   "title": "miR-1248 Attenuates LPS-Induced Inflammation in MAC-T Bovine Mammary Epithelial Cells Partly by Targeting IKBKB and Modulating NF-κB Signaling",
+   "abstract": "Bovine mastitis compromises udder health and dairy productivity, yet the microRNA-mediated mechanisms governing mammary epithelial inflammation remain incompletely understood. In this study, to validate an in vitro epithelial injury model, MAC-T bovine mammary epithelial cells were exposed to lipopolysaccharide (LPS, 10 μg/mL). LPS exposure impaired cell viability (~77.5%), stimulated proinflammatory cytokine production (~2.3- to 9.8-fold), elevated intracellular reactive oxygen species (ROS, ~3.8-fold) and apoptosis (from ~2.8% to ~9.5%), and downregulated the tight junction proteins ZO-1 and Occludin. Small RNA sequencing and qRT-PCR validation identified bta-miR-1248 (miR-1248) as downregulated by ~65% following LPS challenge. Focusing on inflammatory cytokine and apoptotic responses in LPS-stimulated cells, miR-1248 overexpression suppressed IL-6 (~64%), IL-8 (~54%), and TNF-α (~62%) mRNA abundance, reduced cytokine protein abundance, and attenuated apoptosis (from ~9.4% to ~5.6%), whereas miR-1248 knockdown enhanced inflammatory cytokine transcript levels (~1.35- to 2.04-fold) and IL-6, IL-8, and TNF-α proteins. Dual-luciferase reporter assays under basal (LPS-free) conditions (~40% reduction) confirmed IKBKB as a direct downstream target of miR-1248. In LPS-stimulated cells, transfection with a miR-1248 mimic reduced endogenous IKBKB mRNA (~31%) and protein (~27%) expression, while its inhibitor elevated IKBKB protein abundance (~1.30-fold) without significantly altering IKBKB mRNA. Under basal (LPS-free) conditions, ectopic IKBKB expression augmented proinflammatory cytokine transcripts (~2.4- to 3.3-fold), TNF-α, IL-1β, and IL-8 protein levels, and the phosphorylated p65/total p65 (p-p65/p65) ratio (~1.85-fold), whereas miR-1248 mimic co-transfection in unstimulated cells attenuated IKBKB-driven IL-6 and IL-1β mRNA/protein levels, TNF-α protein, and p-p65/p65 (~29% reduction). Collectively, these in vitro findings suggest that miR-1248 attenuates LPS-induced inflammatory responses in MAC-T cells and, as supported by basal pathway assays, acts in part by targeting IKBKB and modulating NF-κB signaling.",
+   "authors": [
+    "Mingxun Li",
+    "Shimeng Wang",
+    "Hao Zhang",
+    "Lei Zhang",
+    "Jiaxi Li",
+    "Huimin Zhang",
+    "Niel A. Karrow",
+    "Yan Liang",
+    "Yongjiang Mao",
+    "Zhangping Yang"
+   ],
+   "journal": "Animals",
+   "url": "https://doi.org/10.3390/ani16244018",
+   "date": "2026-12-16",
+   "first_seen": "2026-12-17",
+   "score": 7.0,
+   "matched": [
+    "bovine",
+    "microrna"
    ],
    "abstract_zh": ""
   },
@@ -11062,32 +11194,6 @@
    "abstract_zh": ""
   },
   {
-   "doi": "10.3390/ani16243978",
-   "title": "Research Advances in Resveratrol: Biological Functions and Emerging Applications in Animal Production",
-   "abstract": "Resveratrol is a natural non-flavonoid polyphenol widely found in plants (e.g., grapes, Polygonum cuspidatum) and nuts. Due to its unique chemical structure (predominantly the trans-isomer) and diverse biological activities, it has garnered considerable research interest in the life sciences. This article provides an overview of its chemical properties, natural sources, and biological activities, and systematically introduces its practical applications as a stress-mitigating rather than general growth-promoting additive in livestock and poultry production, covering swine, ruminants, poultry, and fish. At the same time, it also discusses pharmacokinetics, bioavailability, toxicity, and related aspects. As well as the regulatory mechanisms by which it enhances growth performance, strengthens immune function, regulates metabolic homeostasis and improves the quality of animal products. Furthermore, this review discusses the application prospects and challenges of resveratrol, aiming to provide a theoretical basis for the use of resveratrol as a functional food and feed additive.",
-   "authors": [
-    "Jia Chen",
-    "Yaqi Xiong",
-    "Jiancheng Fan",
-    "Jun Chen",
-    "Tiande Zou",
-    "Xin Li",
-    "Jinming You",
-    "Xingping Chen"
-   ],
-   "journal": "Animals",
-   "url": "https://doi.org/10.3390/ani16243978",
-   "date": "2026-12-14",
-   "first_seen": "2026-12-15",
-   "score": 6.0,
-   "matched": [
-    "swine",
-    "poultry",
-    "livestock"
-   ],
-   "abstract_zh": ""
-  },
-  {
    "doi": "10.3390/ani16243988",
    "title": "Quantitative Proteomic Analysis Reveals the Alleviating Effects of Dihydromyricetin on Inflammatory Injury in Bovine Mammary Epithelial Cells Induced by Lipopolysaccharide",
    "abstract": "Mastitis is a highly prevalent disease of dairy cows that reduces milk yield and quality. LPS-induced inflammatory injury of BMEC is one of the key pathological events in mastitis. DMY, a natural flavonoid, has anti-inflammatory and antioxidant properties, but its mechanisms in BMEC remain unclear. We established an LPS-induced BMEC inflammation model and examined the protective effects of DMY by data-independent acquisition (DIA) proteomics. LPS increased IL-6 and TNFα and decreased NRF2 and SOD1 expression, whereas 10 μg/mL LPS for 4 h did not reduce cell viability and was used to establish the model. DMY pretreatment alleviated LPS-induced oxidative stress, increasing total antioxidant capacity and decreasing malondialdehyde. Proteomic analysis identified 507 and 519 differentially expressed proteins (DEPs) in the LPS and DMY-treated group compared with LPS-treated group or control group, respectively. A nominal enrichment analysis returned terms related to ribosome biogenesis, cell cycle regulation and negative regulation of ROS biosynthesis, and the PI3K-AKT, MAPK and NOD-like receptor pathways. Candidate hub proteins included RAC1, MAPK3, RIPK1, ATG5, AKT1S1 and KRAS. Compared with LPS-only group, DMY pre-treatment decreased IL-6, IL-1β and TNFα mRNA expression, while it increased IL-10 mRNA expression. These hypothesis-generating findings provide a proteomic basis for further mechanistic and in vivo studies.",
@@ -11110,6 +11216,32 @@
     "bovine",
     "disease",
     "omics"
+   ],
+   "abstract_zh": ""
+  },
+  {
+   "doi": "10.3390/ani16243978",
+   "title": "Research Advances in Resveratrol: Biological Functions and Emerging Applications in Animal Production",
+   "abstract": "Resveratrol is a natural non-flavonoid polyphenol widely found in plants (e.g., grapes, Polygonum cuspidatum) and nuts. Due to its unique chemical structure (predominantly the trans-isomer) and diverse biological activities, it has garnered considerable research interest in the life sciences. This article provides an overview of its chemical properties, natural sources, and biological activities, and systematically introduces its practical applications as a stress-mitigating rather than general growth-promoting additive in livestock and poultry production, covering swine, ruminants, poultry, and fish. At the same time, it also discusses pharmacokinetics, bioavailability, toxicity, and related aspects. As well as the regulatory mechanisms by which it enhances growth performance, strengthens immune function, regulates metabolic homeostasis and improves the quality of animal products. Furthermore, this review discusses the application prospects and challenges of resveratrol, aiming to provide a theoretical basis for the use of resveratrol as a functional food and feed additive.",
+   "authors": [
+    "Jia Chen",
+    "Yaqi Xiong",
+    "Jiancheng Fan",
+    "Jun Chen",
+    "Tiande Zou",
+    "Xin Li",
+    "Jinming You",
+    "Xingping Chen"
+   ],
+   "journal": "Animals",
+   "url": "https://doi.org/10.3390/ani16243978",
+   "date": "2026-12-14",
+   "first_seen": "2026-12-15",
+   "score": 6.0,
+   "matched": [
+    "swine",
+    "poultry",
+    "livestock"
    ],
    "abstract_zh": ""
   },
@@ -11156,6 +11288,60 @@
    "score": 6.0,
    "matched": [
     "fcr"
+   ],
+   "abstract_zh": ""
+  },
+  {
+   "doi": "10.3390/ani16244009",
+   "title": "Efficient and Precise Integration into the Dairy Goat Rosa26 Locus Using an Engineered Cas12a System PcuCas12a MAX",
+   "abstract": "Efficient and precise site-specific integration of long exogenous DNA fragments remains a bottleneck for genomic improvement in livestock. The engineered Cas12a variant PcuCas12a MAX, characterized by T-rich PAM compatibility, 5′-staggered-end cleavage, and high editing specificity, is promising for large-animal genome editing. However, its performance in dairy goat primary cells and animals, and especially its capacity for large-fragment integration, remains unvalidated. In this study, we designed two crRNAs targeting intron 1 of the goat Rosa26 gene. Rosa26-crRNA1 achieved editing efficiencies of 100% in embryos and 88% in primary fibroblasts. Next, using precise integration of a 6-bp aagctt at the Rosa26-crRNA1 site as a model, combined treatment with RS-1 and AZD7648 enhanced homology-mediated end joining (HMEJ)-mediated knock-in (KI) efficiency 1.68-fold, yielding 83.9% precise integration efficiency after puromycin selection. Under optimized conditions, integration efficiencies reached 61.8% for a 26-bp attB sequence and 13.5% for a 10,983-bp mammary gland-specific expression cassette. Furthermore, four transgenic dairy goats carrying the 10,983-bp cassette at the Rosa26-crRNA1 site were generated via somatic cell nuclear transfer (SCNT). Off-target analysis across 45 potential sites for Rosa26-crRNA1 revealed no detectable off-target events, and the cloned goats exhibited comparable blood biochemical profiles and growth traits relative to three wild-type controls. In summary, by combining PcuCas12a MAX with small-molecule-mediated KI enhancement, we established an efficient, precise platform for integrating short to 10-kb fragments at the dairy goat Rosa26 locus and generated viable cloned transgenic goats. This platform can provide a valuable methodological reference for genomic modification and genetic improvement in large animals.",
+   "authors": [
+    "Yue Wang",
+    "Yiping Liu",
+    "Zhaokang Cui",
+    "Chunhua Meng",
+    "Huili Wang",
+    "Ping Liu",
+    "Doudou Guo",
+    "Jianli Zhang",
+    "Jun Zhang",
+    "Liming Wang",
+    "Qiang Ding",
+    "Zhenjiang An",
+    "Yong Qian",
+    "Yinxia Li",
+    "Shaoxian Cao"
+   ],
+   "journal": "Animals",
+   "url": "https://doi.org/10.3390/ani16244009",
+   "date": "2026-12-16",
+   "first_seen": "2026-12-17",
+   "score": 6.0,
+   "matched": [
+    "goat",
+    "livestock"
+   ],
+   "abstract_zh": ""
+  },
+  {
+   "doi": "10.3390/ani16244012",
+   "title": "From Shared Endocrine Signals to Divergent Fates: Local Regulation of Chicken Follicle Selection and Atresia",
+   "abstract": "This review examines why chicken ovarian follicles exposed to a shared endocrine environment follow different developmental paths. We searched PubMed and the Web of Science Core Collection and focused on small yellow follicles (6–8 mm), the main candidates for entry into the preovulatory hierarchy. Follicle-stimulating hormone (FSH) supports granulosa-cell function before selection, whereas luteinizing hormone (LH) responsiveness and progesterone production increase during hierarchical development. Local factors alter granulosa-cell proliferation, survival, steroidogenesis, and gonadotropin responses in cultured cells, but their effects on individual follicles in vivo are largely untested. Apoptosis is associated with follicular atresia in tissue studies. Evidence for autophagy and ferroptosis comes mainly from induced models and cell cultures, leaving their roles in spontaneous atresia uncertain. We therefore present a hypothesis-generating framework linking systemic signals, local regulation, cellular states, and follicular outcomes. The framework distinguishes recruitment or atresia of individual follicles from persistence of the prehierarchical pool through turnover. Studies that track identified follicles over time and test local regulators in vivo are needed to establish timing and causality.",
+   "authors": [
+    "Zihang Ding",
+    "Wenbin Dao",
+    "Limei Zhu",
+    "Yangyang Wang",
+    "Wei Zhu",
+    "Yongwang Miao"
+   ],
+   "journal": "Animals",
+   "url": "https://doi.org/10.3390/ani16244012",
+   "date": "2026-12-16",
+   "first_seen": "2026-12-17",
+   "score": 6.0,
+   "matched": [
+    "chicken"
    ],
    "abstract_zh": ""
   },
@@ -12405,6 +12591,29 @@
    "abstract_zh": ""
   },
   {
+   "doi": "10.3390/ani16243976",
+   "title": "Icariin Confers Short-Term Prophylactic Protection Against Cisplatin-Induced Testicular Injury in Male Mice: Potential Involvement of the CYP11A1-Associated Steroid Hormone Biosynthesis Pathway",
+   "abstract": "Cisplatin, a first-line chemotherapeutic agent widely used in the clinic, induces testicular injury and subsequent impairment of male reproductive function. Icariin, the major bioactive constituent of Epimedii Herba, has diverse pharmacological properties, including anti-inflammatory and antioxidant activities. This study explored the short-term prophylactic protective effects of icariin against cisplatin-triggered testicular injury in male mice and the underlying associated mechanisms. We used network pharmacology to screen bioactive ingredients of Epimedii Herba and their potential targets related to cisplatin-induced reproductive injury. In vivo mouse models and in vitro TM3 Leydig cell models were constructed, followed by validations integrating multi-omics profiling and pharmacological intervention. Our results reveal that icariin attenuates oxidative stress, inflammatory responses, and cellular apoptosis, partially restored serum testosterone levels (testosterone in the high-dose ICA group reached approximately 75% of control levels, compared with 25% in the cisplatin group), and partially restores the expression of genes and proteins related to steroid hormone biosynthesis, including StAR, CYP11A1, CYP17A1, and HSD3B2. Pharmacological suppression of overall steroidogenic output by the non-selective inhibitor aminoglutethimide blunted icariin-conferred protection in cisplatin-challenged TM3 cells, whereas supplementation with the steroid precursor pregnenolone produced partial improvement; these pharmacological data do not establish CYP11A1-specific mechanisms. Collectively, our findings suggest that the steroid hormone biosynthesis pathway with potential involvement of CYP11A1 may contribute to the short-term prophylactic protective action of icariin against cisplatin-induced testicular injury. This work provides experimental evidence, in male mice, for icariin as a candidate short-term prophylactic agent for mitigating cisplatin-related testicular injury and offers preliminary mechanistic hints for further preclinical research. The present data do not allow conclusions on fertility preservation, the safety of co-administration with cisplatin, or interference with the anticancer efficacy of cisplatin.",
+   "authors": [
+    "Wenzhu Zhou",
+    "Xingyao Liu",
+    "Ruipeng Jiang",
+    "Shengzi Jin",
+    "Yun Liu",
+    "Jiantao Zhang"
+   ],
+   "journal": "Animals",
+   "url": "https://doi.org/10.3390/ani16243976",
+   "date": "2026-12-14",
+   "first_seen": "2026-12-15",
+   "score": 5.0,
+   "matched": [
+    "fertility",
+    "omics"
+   ],
+   "abstract_zh": ""
+  },
+  {
    "doi": "10.3390/ani16243982",
    "title": "Genome-Wide Selection Signature Analysis Reveals Genetic Differentiation Between Horned and Polled Xinjiang Huaxi Cattle",
    "abstract": "Horn phenotype has practical implications for cattle management, yet the genomic differences between horned and polled Xinjiang Huaxi cattle remain poorly characterized. Whole-genome resequencing of 111 cattle (55 horned and 56 polled) yielded 12,227,669 high-quality single nucleotide polymorphisms. Population structure was examined using principal component analysis, ADMIXTURE, and neighbor-joining analysis. Selection signatures were then assessed within genetic clusters using FST, nucleotide diversity ratios (π ratios), and Tajima’s D. Integrating the three selection statistics and retaining regions supported by at least two genetic groups yielded 146 consensus candidate regions. These included 61 regions in the polled direction and 85 in the horned direction. Of these, 143 were supported by two genetic groups and the remaining three by all three groups. Annotation identified 135 overlapping genes, including 112 protein-coding genes. No Gene Ontology terms or Kyoto Encyclopedia of Genes and Genomes pathways were significantly enriched after Benjamini–Hochberg correction. These putative historical selection signals do not establish causal effects on horn development. The involvement of the candidate genes requires further genetic and functional investigation.",
@@ -12427,29 +12636,6 @@
    "score": 5.0,
    "matched": [
     "cattle"
-   ],
-   "abstract_zh": ""
-  },
-  {
-   "doi": "10.3390/ani16243976",
-   "title": "Icariin Confers Short-Term Prophylactic Protection Against Cisplatin-Induced Testicular Injury in Male Mice: Potential Involvement of the CYP11A1-Associated Steroid Hormone Biosynthesis Pathway",
-   "abstract": "Cisplatin, a first-line chemotherapeutic agent widely used in the clinic, induces testicular injury and subsequent impairment of male reproductive function. Icariin, the major bioactive constituent of Epimedii Herba, has diverse pharmacological properties, including anti-inflammatory and antioxidant activities. This study explored the short-term prophylactic protective effects of icariin against cisplatin-triggered testicular injury in male mice and the underlying associated mechanisms. We used network pharmacology to screen bioactive ingredients of Epimedii Herba and their potential targets related to cisplatin-induced reproductive injury. In vivo mouse models and in vitro TM3 Leydig cell models were constructed, followed by validations integrating multi-omics profiling and pharmacological intervention. Our results reveal that icariin attenuates oxidative stress, inflammatory responses, and cellular apoptosis, partially restored serum testosterone levels (testosterone in the high-dose ICA group reached approximately 75% of control levels, compared with 25% in the cisplatin group), and partially restores the expression of genes and proteins related to steroid hormone biosynthesis, including StAR, CYP11A1, CYP17A1, and HSD3B2. Pharmacological suppression of overall steroidogenic output by the non-selective inhibitor aminoglutethimide blunted icariin-conferred protection in cisplatin-challenged TM3 cells, whereas supplementation with the steroid precursor pregnenolone produced partial improvement; these pharmacological data do not establish CYP11A1-specific mechanisms. Collectively, our findings suggest that the steroid hormone biosynthesis pathway with potential involvement of CYP11A1 may contribute to the short-term prophylactic protective action of icariin against cisplatin-induced testicular injury. This work provides experimental evidence, in male mice, for icariin as a candidate short-term prophylactic agent for mitigating cisplatin-related testicular injury and offers preliminary mechanistic hints for further preclinical research. The present data do not allow conclusions on fertility preservation, the safety of co-administration with cisplatin, or interference with the anticancer efficacy of cisplatin.",
-   "authors": [
-    "Wenzhu Zhou",
-    "Xingyao Liu",
-    "Ruipeng Jiang",
-    "Shengzi Jin",
-    "Yun Liu",
-    "Jiantao Zhang"
-   ],
-   "journal": "Animals",
-   "url": "https://doi.org/10.3390/ani16243976",
-   "date": "2026-12-14",
-   "first_seen": "2026-12-15",
-   "score": 5.0,
-   "matched": [
-    "fertility",
-    "omics"
    ],
    "abstract_zh": ""
   },
@@ -13722,6 +13908,53 @@
    "abstract_zh": ""
   },
   {
+   "doi": "10.3390/ani16244022",
+   "title": "Sperm Physiological Differences Between Two Altitudinal Populations of the Lizard Sceloporus grammicus Under Contrasting Thermal Environments",
+   "abstract": "Temperature is an important parameter affecting reproduction in ectotherms; lizards modify their behavioral strategies to optimize thermoregulation, including shifting toward higher elevations to achieve optimal thermal conditions. This study compares the thermal biology and sperm physiology of two populations of Sceloporus grammicus inhabiting contrasting thermal environments in the Sierra del Ajusco, Mexico. We evaluated field body temperature (Tb), operative temperature (Te), and laboratory-selected body temperature (Tsel), along with morphometric and sperm parameters (n=10 adult males per population). Although both populations shared a similar Tsel interval (32–36 °C), males at 2250 m maintained active Tb within their preferred interval (33.84 °C), whereas males at 3500 m remained below Tsel (25.55 °C). The 2250 m population exhibited a higher gonadosomatic index (GSI) but a lower epididymal-somatic index (EI) than the 3500 m population, as well as a higher percentage of spermatozoa retaining cytoplasmic droplets (CD) in the corpus and cauda. DNA compaction exceeded 40%, and four intracellular calcium ([Ca2+]i) distribution patterns were identified. These contrasting patterns reflect opposing thermal regimes to a conserved Tsel: whereas operating within the preferred thermal range in the 2250 m environment exposes spermatozoa to heat stress, promoting CD retention as an energy reserve and protective reservoir.",
+   "authors": [
+    "Gabriela Contreras González",
+    "Ahiezer Rodríguez Tobón",
+    "Daniel Uriostegui-Escoto",
+    "Gihovani Ademir Samano Barbosa",
+    "Mirna Crizel Vera-Chávez",
+    "Fausto Roberto Méndez-de-la-Cruz",
+    "Edith Arenas Ríos"
+   ],
+   "journal": "Animals",
+   "url": "https://doi.org/10.3390/ani16244022",
+   "date": "2026-12-16",
+   "first_seen": "2026-12-17",
+   "score": 4.0,
+   "matched": [
+    "reproduction",
+    "heat stress"
+   ],
+   "abstract_zh": ""
+  },
+  {
+   "doi": "10.3390/ani16244013",
+   "title": "Antibiotic Resistance Determinants from Pig Manure",
+   "abstract": "Pig manure is a reservoir of antibiotic residues, antibiotic-resistant bacteria (ARB), antibiotic resistance genes (ARGs) and mobile genetic elements (MGEs). Its contribution to human antimicrobial resistance (AMR) remains uncertain. This narrative review synthesizes 90 publications identified through a PubMed search (2000 to October 2026) together with supplementary literature selection, and it appraises the evidence for four hypotheses against a claim-level framework. The evidence supports a recurrent core of tetracycline, sulfonamide and aminoglycoside resistance genes (H1), whereas whether co-selection by metals and biocides outweighs antibiotic selection remains unresolved. Horizontal gene transfer (HGT) by conjugation, transformation and transduction is mechanistically plausible, but direct evidence of in situ transfer to clinically relevant hosts is limited (H2). Dissemination through soil, water, air and crops is well documented, but evidence attributing human acquisition of resistance or infection specifically to manure is limited (H3). Under suitable treatment conditions, bacterial inactivation is better established than the consistent removal of ARGs and extracellular DNA (H4). Quantitative findings are matrix-, method- and endpoint-specific and do not establish universal treatment efficiencies. ARG abundance alone does not establish health risk. A One Health approach should integrate antimicrobial stewardship, validated manure treatment, safer land application, host- and viability-resolved monitoring, and genomic and epidemiological source attribution.",
+   "authors": [
+    "Dingcheng Ye",
+    "Xiaoning Ding",
+    "Pingting Guo",
+    "Wen Yue",
+    "Furong Miao",
+    "Hua Chen"
+   ],
+   "journal": "Animals",
+   "url": "https://doi.org/10.3390/ani16244013",
+   "date": "2026-12-16",
+   "first_seen": "2026-12-17",
+   "score": 4.0,
+   "matched": [
+    "pig",
+    "antimicrobial resistance"
+   ],
+   "abstract_zh": ""
+  },
+  {
    "doi": "10.1002/age.70217",
    "title": "Breed Composition and Heterozygosity in Brangus and Braford Composite Cattle Breeds",
    "abstract": "Composite cattle breeds are developed to combine favorable traits from parental populations and to exploit heterosis across diverse production environments. However, their genomic structure becomes progressively more complex across generations, and it remains unclear to what extent patterns of local ancestry and heterozygosity are conserved across breeds. The objective of this study was to characterize genomic breed composition in Argentine Brangus and Braford at both global and local levels, and to identify shared genomic segments with extreme values of indicine ancestry and heterozygosity. A total of 783 animals from six breeds were analyzed using SNP data. Global ancestry proportions were estimated using STRUCTURE, whereas local ancestry was inferred through haplotype phasing (Shapeit5) and local ancestry inference using LOTER. Deviations between observed and expected breed composition and heterozygosity were evaluated at the SNP level using chi‐square tests with multiple testing correction. Shared genomic segments were defined as contiguous genomic intervals composed of SNPs showing significant deviations in both breeds. Brangus and Braford showed lower indicine proportions than the expected 37.5%, with reductions of 1.2% and 7.1%, respectively. Local ancestry analysis revealed heterogeneous genomic patterns, with shared segments enriched for indicine ancestry on chromosomes 3, 6, 20, and 28. In contrast, segments with reduced indicine ancestry were more broadly distributed. No SNP exceeded the expected heterozygosity; however, multiple regions showed significant reductions, particularly on chromosome 18. These results demonstrate that Brangus and Braford exhibit complex and heterogeneous genomic architectures, with shared genomic regions showing extreme patterns of ancestry and heterozygosity.",
@@ -14670,6 +14903,72 @@
    "score": 3.0,
    "matched": [
     "bovine"
+   ],
+   "abstract_zh": ""
+  },
+  {
+   "doi": "10.3390/ani16244020",
+   "title": "Melatonin Supplementation Counteracts Night Lighting-Induced Intestinal Microbiome Alterations and Organ Inflammation in Zebra Finches",
+   "abstract": "Artificial light at night disrupts the circadian rhythms of birds residing in urban environments, yet the physiological mechanisms that link circadian disruption to avian health remain elusive. We hypothesized that night lighting would suppress melatonin secretion, alter the intestinal microbiome, and induce organ inflammation in birds, and that melatonin supplementation would counteract these effects. Using Zebra finches (Taeniopygia guttata) as an avian model, we compared three treatments: dark at night (LD), light at night (LAN), and light at night with melatonin supplementation (MT). We measured nocturnal melatonin levels, the intestinal microbiota metagenome, intestinal goblet cells, and inflammatory cytokine levels (IL-1β, IL-6, and TNF-α) in multiple organs. Compared with LD treatment, LAN birds showed significantly reduced melatonin, decreased Ligilactobacillus abundance, and increased opportunistic pathogens in the intestine. Functional metagenomics revealed upregulation of phosphotransferase and lipopolysaccharide biosynthesis pathways and downregulation of pathways such as the bacterial secretion system and quorum sensing in LAN birds. Intestinal villi of LAN birds contained fewer goblet cells and exhibited focal lymphocyte aggregation in the lamina propria. Inflammatory cytokine levels were elevated in the brain, liver, and heart of LAN birds. Notably, melatonin supplementation largely restored these parameters to levels comparable to those in LD birds. Collectively, these findings demonstrate that night lighting suppresses melatonin, thereby adversely affecting the intestinal microbiome and immune homeostasis in multiple organs of birds.",
+   "authors": [
+    "Qing Wang",
+    "Rongmiao Zhang",
+    "Guanghua Song",
+    "Shuping Zhang"
+   ],
+   "journal": "Animals",
+   "url": "https://doi.org/10.3390/ani16244020",
+   "date": "2026-12-16",
+   "first_seen": "2026-12-17",
+   "score": 3.0,
+   "matched": [
+    "omics"
+   ],
+   "abstract_zh": ""
+  },
+  {
+   "doi": "10.3390/ani16244007",
+   "title": "Sex-Stratified Proteomic Profiles Associated with Laboratory-Selected Levamisole Resistance in Haemonchus contortus",
+   "abstract": "Anthelmintic resistance in Haemonchus contortus has been characterised mainly at the gene and transcript levels, whereas proteomic changes accompanying reduced levamisole efficacy remain poorly defined. Using data-independent acquisition proteomics, we compared adult female and male worms from a laboratory-selected line with reduced levamisole efficacy and from the susceptible reference strain Haecon-5. Complete-case limma analysis identified 36 differentially abundant proteins in females and 19 in males (Benjamini–Hochberg-adjusted p &lt; 0.05 and at least 1.5-fold in either direction); the platform’s imputation-based analysis returned 247 and 170 proteins, most detected in one line. Reporter scores for ribosome and ribosome biogenesis were higher in selected females (q = 0.034), whereas scores for oxidative phosphorylation and reactive oxygen species were lower in selected males (q = 0.0068 for each); no KEGG pathway survived correction in over-representation or gene-set enrichment analysis. The nicotinic acetylcholine receptor subunit UNC-29.2 and cytochrome P450 CYP44 were detected in all selected-line females but in no susceptible female, and one ATP-binding cassette transporter showed the corresponding pattern in males. Re-estimating the sex × line interaction with host pairing left no protein significant after correction (smallest adjusted p = 0.152); these data define line-associated, sex-stratified protein signatures rather than established sex-specific mechanisms.",
+   "authors": [
+    "Abudusaimaiti Tuoheti",
+    "Ailixire Maimaiti",
+    "Haoyue Liu",
+    "Xieyidai Aili",
+    "Bayinchahan Gailike",
+    "Waresi Tuersong"
+   ],
+   "journal": "Animals",
+   "url": "https://doi.org/10.3390/ani16244007",
+   "date": "2026-12-16",
+   "first_seen": "2026-12-17",
+   "score": 3.0,
+   "matched": [
+    "omics"
+   ],
+   "abstract_zh": ""
+  },
+  {
+   "doi": "10.3390/ani16244016",
+   "title": "Stage-Resolved circRNA–miRNA–mRNA Networks Reveal a Selective Contraction of the circRNA Layer and a Validated Novel miRNA–ASF1B Axis During Ovine Ovarian Development",
+   "abstract": "Post-transcriptional regulation of ovarian development is markedly stage-dependent, yet how sheep ovarian ceRNA networks change across developmental stages remains poorly characterized. Here, ovaries from Small-tailed Han sheep at newborn, 3, 6, and 12 months were subjected to histological quantification and whole-transcriptome sequencing to construct stage-specific ceRNA networks, followed by dual-luciferase validation. Histology revealed distinct functional landmarks: tertiary follicles first appeared and peaked at 3 months, while mature follicles were first detected at 6 months, and accumulated further by 12 months, corresponding to antral cavity initiation, acquisition of ovulatory capacity, and maintenance of ovulatory activity, respectively. Transcriptomic analysis showed that mRNA changes were largely confined to the newborn-to-3-month interval, whereas circRNA differences exceeded mRNA differences after 3 months, indicating a shift in the regulatory layer with developmental stage. Among the two closed networks assembled, the newborn-to-3-month network comprised 18 miRNAs, 112 circRNAs, and 169 mRNAs, while the 3-to-6-month network amounted to 10 miRNAs, 18 circRNAs, and 100 mRNAs. Contraction occurred predominantly at the circRNA layer, with oar-miR-133 and oar-miR-150 retained as shared miRNA nodes. The 6-to-12-month comparison yielded no closed triplet network due to the limited number of differentially expressed miRNAs and the absence of connecting interactions. Dual-luciferase assays produced divergent results for two candidate axes: oar-miR-106a did not regulate the ZFPM2 3′UTR, whereas novel_363 significantly reduced ASF1B 3′UTR reporter activity, an effect abolished by mutation of the binding site. These findings indicate that ovarian ceRNA networks undergo reorganization via circRNA layer contraction around the onset of antral cavity formation, and candidate axes differ in whether they withstand experimental testing, supporting a tiered interpretation of ceRNA predictions. This work provides a time-resolved framework for post-transcriptional regulation during sheep ovarian development and an experimental basis for further functional study of the novel_363–ASF1B axis.",
+   "authors": [
+    "Ruchao Tian",
+    "Zhiqiao Zhang",
+    "Yingyue Lv",
+    "Yuqian Chen",
+    "Zhidan Wang",
+    "Menglan Liu",
+    "Bo Gu",
+    "Huaizhi Jiang"
+   ],
+   "journal": "Animals",
+   "url": "https://doi.org/10.3390/ani16244016",
+   "date": "2026-12-16",
+   "first_seen": "2026-12-17",
+   "score": 3.0,
+   "matched": [
+    "sheep"
    ],
    "abstract_zh": ""
   },
@@ -16080,6 +16379,29 @@
    "score": 2.0,
    "matched": [
     "chicken"
+   ],
+   "abstract_zh": ""
+  },
+  {
+   "doi": "10.3390/ani16244011",
+   "title": "Evaluating Age-Related Domain Shift in YOLOv12-Based Turkey Behavior Detection Across the First Six Weeks of Growth",
+   "abstract": "As turkeys grow, changes in body size, appearance, and posture can degrade the performance of behavior detection models. Three visual posture categories of turkey behavior (feeding, resting, and standing) were detected in frames extracted from continuous video recorded at a poultry research facility over the first six weeks of growth, and the effect of age-related domain shift on YOLOv12-L detection was evaluated under four temporal data partitioning strategies: One-to-One (within-week baseline), One-to-All (single-week training evaluated across all weeks), All-to-One (multi-week training evaluated per week), and Day-41-to-One (day-41 training evaluated across all ages). Single-week models generally performed better within their training week than on other weeks. Of these, the model trained on week 3 generalized best in this dataset (mean F1-score of 0.67 on the other five weeks). Training on all six weeks improved on single-week training in weeks 1–4 (F1-scores of 0.53 to 0.84 across weeks), and a size-matched control suggested that the larger training set contributed substantially to this advantage. The Day-41-to-One model achieved F1 = 0.01 and mAP50 = 0.03 in week 1, recovering to F1 = 0.80–0.83 and mAP50 = 0.85–0.88 by weeks 5–6. A second size-matched control suggested that this failure reflected growth-related visual domain shift rather than training set size. Resting and standing performed comparably and better than feeding, which was the most challenging behavior, possibly because of fewer training samples and age-related variation in head and neck pose. These findings highlight the importance of adequate training set size and temporally diverse data for frame-level turkey behavior detection over the first six weeks of growth in this flock.",
+   "authors": [
+    "Ruijie Wang",
+    "Henry Medeiros",
+    "Willingthon Pavan",
+    "Dana Choi",
+    "Catia Silva",
+    "John Boney",
+    "Daniel Hofstetter"
+   ],
+   "journal": "Animals",
+   "url": "https://doi.org/10.3390/ani16244011",
+   "date": "2026-12-16",
+   "first_seen": "2026-12-17",
+   "score": 2.0,
+   "matched": [
+    "poultry"
    ],
    "abstract_zh": ""
   },
@@ -23456,6 +23778,50 @@
    "abstract_zh": ""
   },
   {
+   "doi": "10.3390/ani16243974",
+   "title": "Epidemiological and Clinicopathological Characterisation of Classical and Emerging Enteric Viruses in Shelter Cats in Spain: A Multiplex Real-Time PCR Case–Control Study",
+   "abstract": "Emerging enteric viruses complicate the diagnosis of acute gastroenteritis in shelter cats due to frequent co-detections and subclinical shedding. This retrospective case–control study evaluated the detection frequency, semi-quantitative faecal viral load (cycle threshold, Ct), and clinicopathological features of feline panleukopenia virus (FPV), feline enteric coronavirus (FCoV), feline bocavirus 1 (FBoV-1), feline chaphamaparvovirus (FeChPV), and feline astrovirus (FeAstV) in 73 Spanish shelter cats (48 diarrhoeic hospital admissions; 25 healthy shelter controls) using a 5-in-1 multiplex qPCR/RT-qPCR panel. Overall positivity (Ct ≤ 36.0) reached 95.9% (70/73; 100.0% controls, 93.8% cases), with co-detections in 78.6% (55/70) of positive cats. FPV showed the strongest bivariate association with diarrhoea (81.2% vs. 48.0%; OR = 4.69, p = 0.0063, FDR q = 0.0317), whereas FeChPV showed an unadjusted inverse trend (p = 0.0288, q = 0.0720). Multivariable models (~4.2 events/variable) were non-significant and hypothesis-generating only; FeAstV findings (n = 2 controls) were highly preliminary. Among positive swabs (Ct ≤ 36.0), cases shed nominally lower FBoV-1 (p = 0.0186, q = 0.0930) and FPV (p = 0.0481, q = 0.1203) Ct values, neither significant after FDR adjustment. Symptomatic proportions increased across co-detection strata (n = 70, p = 0.0042) without significant interactions. Hospitalised kittens (37 FPV-positive, 2 FPV-negative) descriptively showed severe cytopenias. Positive-only exploratory Ct cut-offs (FPV ≤ 27.02; FBoV-1 ≤ 26.08) carry overfitting bias and must not guide clinical decisions before external validation.",
+   "authors": [
+    "Félix Romero-Vélez",
+    "Carolina Barrios",
+    "Maria Pena",
+    "Zhu Xu",
+    "Deyan Tong",
+    "Rafael Ruiz de Gopegui"
+   ],
+   "journal": "Animals",
+   "url": "https://doi.org/10.3390/ani16243974",
+   "date": "2026-12-14",
+   "first_seen": "2026-12-15",
+   "score": 0.0,
+   "matched": [],
+   "abstract_zh": ""
+  },
+  {
+   "doi": "10.3390/ani16243973",
+   "title": "Pathological Findings and Immunohistochemical Detection of Influenza A Virus H5 Antigen in a Stranded Magellanic Penguin (Spheniscus magellanicus) from Chile, 2024",
+   "abstract": "During surveillance of highly pathogenic avian influenza virus (HPAIV) along the northern coast of Chile, a large number of Magellanic penguins (Spheniscus magellanicus) were stranded. Of these, four individuals were collected for analysis; three were found dead, and one adult was found in agony, struggling to swim and move before succumbing. Severe autolysis following freezing precluded microscopic evaluation of the three penguins found dead, so histopathology and immunohistochemistry were restricted to this single individual. Gross examination of this animal revealed thickened gastric, duodenal, and jejunal walls, and free fluid in the air sacs. Microscopically, lesions included gastroenteritis, lymphoplasmacytic interstitial nephritis, and severe pulmonary hemorrhage with minimal macrophage infiltration. Influenza A subtype H5-specific antigen was detected by immunohistochemistry in the trachea, small intestine, lung, and kidney, although both swab samples and formalin-fixed paraffin-embedded tissues tested negative for influenza A virus by real-time RT-PCR (rRT-PCR), and virus isolation and sequencing could not be performed. These findings therefore correspond to the immunohistochemical detection of influenza A/H5 viral antigen and not to a molecularly confirmed infection with a defined subtype or clade. This discrepancy raises concerns regarding the sensitivity of conventional avian influenza surveillance methods. Considering the declining population trends of South American penguins and the potential association between HPAIV and other sudden mortality events in these species, further research is essential to assess the impact of the virus on penguin populations.",
+   "authors": [
+    "Carlos A. Flores Olivares",
+    "Naomi Ariyama",
+    "Mauricio Seguel",
+    "Takahiro Hiono",
+    "Daiki Kobayashi",
+    "Juan Pablo Ruíz",
+    "Gerardo Cerda Gaete",
+    "Sofía Marambio",
+    "Carlos Sandoval Hurtado",
+    "Víctor Neira"
+   ],
+   "journal": "Animals",
+   "url": "https://doi.org/10.3390/ani16243973",
+   "date": "2026-12-14",
+   "first_seen": "2026-12-15",
+   "score": 0.0,
+   "matched": [],
+   "abstract_zh": ""
+  },
+  {
    "doi": "10.3390/ani16243975",
    "title": "Identifying Asian Bird Species from Photographs and Recordings: Taxonomic Conditioning and Detector-Guided Acoustic Classification",
    "abstract": "We evaluated photographic, acoustic, and audiovisual identification using archives covering 297 Asian bird species. On the original 11,653 test photographs, a genus-conditioned image adapter reached 95.57% top-1 and 86.29% balanced accuracy, versus 94.51% and 80.50% for a linear head. This split contained cross-split duplicates. After independent retraining on a screened split, the adapter reached 91.62% top-1 and 85.14% balanced accuracy on 3655 images. Matched controls did not establish an advantage for genus conditioning. On 1381 vocalization-positive recordings, learned pooling over all valid cached BirdNET windows yielded 78.76% top-1 and 74.29% balanced accuracy, averaged across three independently trained models. On 58 paired videos from 11 species, we compared supervised classifiers with identical candidate species and training events. Adding audio increased mean accuracy from 93.10% to 98.28% with linear image scores and from 91.95% to 97.13% with adapter scores. These archive results do not establish geographic transfer, performance in continuous soundscapes, or deployment on resource-constrained field devices.",
@@ -23538,50 +23904,6 @@
    "abstract_zh": ""
   },
   {
-   "doi": "10.3390/ani16243974",
-   "title": "Epidemiological and Clinicopathological Characterisation of Classical and Emerging Enteric Viruses in Shelter Cats in Spain: A Multiplex Real-Time PCR Case–Control Study",
-   "abstract": "Emerging enteric viruses complicate the diagnosis of acute gastroenteritis in shelter cats due to frequent co-detections and subclinical shedding. This retrospective case–control study evaluated the detection frequency, semi-quantitative faecal viral load (cycle threshold, Ct), and clinicopathological features of feline panleukopenia virus (FPV), feline enteric coronavirus (FCoV), feline bocavirus 1 (FBoV-1), feline chaphamaparvovirus (FeChPV), and feline astrovirus (FeAstV) in 73 Spanish shelter cats (48 diarrhoeic hospital admissions; 25 healthy shelter controls) using a 5-in-1 multiplex qPCR/RT-qPCR panel. Overall positivity (Ct ≤ 36.0) reached 95.9% (70/73; 100.0% controls, 93.8% cases), with co-detections in 78.6% (55/70) of positive cats. FPV showed the strongest bivariate association with diarrhoea (81.2% vs. 48.0%; OR = 4.69, p = 0.0063, FDR q = 0.0317), whereas FeChPV showed an unadjusted inverse trend (p = 0.0288, q = 0.0720). Multivariable models (~4.2 events/variable) were non-significant and hypothesis-generating only; FeAstV findings (n = 2 controls) were highly preliminary. Among positive swabs (Ct ≤ 36.0), cases shed nominally lower FBoV-1 (p = 0.0186, q = 0.0930) and FPV (p = 0.0481, q = 0.1203) Ct values, neither significant after FDR adjustment. Symptomatic proportions increased across co-detection strata (n = 70, p = 0.0042) without significant interactions. Hospitalised kittens (37 FPV-positive, 2 FPV-negative) descriptively showed severe cytopenias. Positive-only exploratory Ct cut-offs (FPV ≤ 27.02; FBoV-1 ≤ 26.08) carry overfitting bias and must not guide clinical decisions before external validation.",
-   "authors": [
-    "Félix Romero-Vélez",
-    "Carolina Barrios",
-    "Maria Pena",
-    "Zhu Xu",
-    "Deyan Tong",
-    "Rafael Ruiz de Gopegui"
-   ],
-   "journal": "Animals",
-   "url": "https://doi.org/10.3390/ani16243974",
-   "date": "2026-12-14",
-   "first_seen": "2026-12-15",
-   "score": 0.0,
-   "matched": [],
-   "abstract_zh": ""
-  },
-  {
-   "doi": "10.3390/ani16243973",
-   "title": "Pathological Findings and Immunohistochemical Detection of Influenza A Virus H5 Antigen in a Stranded Magellanic Penguin (Spheniscus magellanicus) from Chile, 2024",
-   "abstract": "During surveillance of highly pathogenic avian influenza virus (HPAIV) along the northern coast of Chile, a large number of Magellanic penguins (Spheniscus magellanicus) were stranded. Of these, four individuals were collected for analysis; three were found dead, and one adult was found in agony, struggling to swim and move before succumbing. Severe autolysis following freezing precluded microscopic evaluation of the three penguins found dead, so histopathology and immunohistochemistry were restricted to this single individual. Gross examination of this animal revealed thickened gastric, duodenal, and jejunal walls, and free fluid in the air sacs. Microscopically, lesions included gastroenteritis, lymphoplasmacytic interstitial nephritis, and severe pulmonary hemorrhage with minimal macrophage infiltration. Influenza A subtype H5-specific antigen was detected by immunohistochemistry in the trachea, small intestine, lung, and kidney, although both swab samples and formalin-fixed paraffin-embedded tissues tested negative for influenza A virus by real-time RT-PCR (rRT-PCR), and virus isolation and sequencing could not be performed. These findings therefore correspond to the immunohistochemical detection of influenza A/H5 viral antigen and not to a molecularly confirmed infection with a defined subtype or clade. This discrepancy raises concerns regarding the sensitivity of conventional avian influenza surveillance methods. Considering the declining population trends of South American penguins and the potential association between HPAIV and other sudden mortality events in these species, further research is essential to assess the impact of the virus on penguin populations.",
-   "authors": [
-    "Carlos A. Flores Olivares",
-    "Naomi Ariyama",
-    "Mauricio Seguel",
-    "Takahiro Hiono",
-    "Daiki Kobayashi",
-    "Juan Pablo Ruíz",
-    "Gerardo Cerda Gaete",
-    "Sofía Marambio",
-    "Carlos Sandoval Hurtado",
-    "Víctor Neira"
-   ],
-   "journal": "Animals",
-   "url": "https://doi.org/10.3390/ani16243973",
-   "date": "2026-12-14",
-   "first_seen": "2026-12-15",
-   "score": 0.0,
-   "matched": [],
-   "abstract_zh": ""
-  },
-  {
    "doi": "10.3390/ani16244005",
    "title": "Retrospective Study of 11 Cats Treated with Sacubitril/Valsartan (Entresto) for Advanced Heart Failure",
    "abstract": "Cardiomyopathies are the most common cardiac disorders in cats and the leading cause of heart failure in this species. Chronic pharmacological treatment is based primarily on loop diuretics: furosemide or torasemide. This article describes the use of sacubitril/valsartan (Entresto), a drug used in human cardiology, in 11 cats with advanced heart failure secondary to various cardiomyopathies. During sacubitril/valsartan therapy, control of heart failure signs and the time free from these signs, quality of life, survival time, adverse effects, and cause of death were monitored. The median initial dose was 5.56 mg/kg q12 h, and the target dose was 11.12 mg/kg q12 h. The median duration of sacubitril/valsartan treatment was 100 days, and the median number of days free from heart failure signs was 71. Clinical improvement was observed in all cats included in the study. Based on owner observations, no overt clinical adverse signs were reported in 10 cats, whereas signs of hypotension were observed in one cat. Systematic biochemical monitoring was not performed, precluding the assessment of renal function during treatment. The findings of this study require confirmation in prospective studies involving a larger cohort of cats, with systematic monitoring of biochemical parameters, blood pressure, and echocardiographic variables.",
@@ -23610,6 +23932,24 @@
    ],
    "journal": "Animals",
    "url": "https://doi.org/10.3390/ani16244002",
+   "date": "2026-12-15",
+   "first_seen": "2026-12-15",
+   "score": 0.0,
+   "matched": [],
+   "abstract_zh": ""
+  },
+  {
+   "doi": "10.3390/ani16243993",
+   "title": "Correction: Cosenza et al. The Bovidae CSN2 Locus as a Multilayered Evolutionary System: Evidence from Retroposons, Trans-Species Variation and Ancient Recombination. Animals 2026, 16, 2482",
+   "abstract": "There was an error in the original publication [...]",
+   "authors": [
+    "Gianfranco Cosenza",
+    "Andrea Fulgione",
+    "Sara Albarella",
+    "Alfredo Pauciullo"
+   ],
+   "journal": "Animals",
+   "url": "https://doi.org/10.3390/ani16243993",
    "date": "2026-12-15",
    "first_seen": "2026-12-15",
    "score": 0.0,
@@ -23659,24 +23999,6 @@
    "abstract_zh": ""
   },
   {
-   "doi": "10.3390/ani16243993",
-   "title": "Correction: Cosenza et al. The Bovidae CSN2 Locus as a Multilayered Evolutionary System: Evidence from Retroposons, Trans-Species Variation and Ancient Recombination. Animals 2026, 16, 2482",
-   "abstract": "There was an error in the original publication [...]",
-   "authors": [
-    "Gianfranco Cosenza",
-    "Andrea Fulgione",
-    "Sara Albarella",
-    "Alfredo Pauciullo"
-   ],
-   "journal": "Animals",
-   "url": "https://doi.org/10.3390/ani16243993",
-   "date": "2026-12-15",
-   "first_seen": "2026-12-15",
-   "score": 0.0,
-   "matched": [],
-   "abstract_zh": ""
-  },
-  {
    "doi": "10.1002/age.70248",
    "title": "Integrating Online Cytogenetics of Animals Into Online Mendelian Inheritance in Animals (OMIA)",
    "abstract": "To address the absence of a comprehensive multispecies, animal‐cytogenetics public resource, data from the now‐defunct Online Cytogenetics of Animals (OCOA) were integrated into the Online Mendelian Inheritance in Animals (OMIA) knowledge base. All 379 archived OCOA entries were transformed into a structured relational database through automated extraction, taxonomy mapping, and reference validation. This process enabled the incorporation of OCOA entries, including extensive bibliographic data, into OMIA, while introducing improved, standardized nomenclature and classification of chromosomal phenes across species. The integration substantially expands OMIA's scope as a FAIR‐compliant, globally accessible resource for genetic phenes in vertebrate animals. Challenges included harmonizing nomenclature, resolving species classifications, and categorizing chromosomal abnormalities as phenes. Ongoing efforts focus on filling data gaps and refining data structures, ensuring that OMIA remains a comprehensive, up‐to‐date platform for researchers and veterinarians.",
@@ -23696,6 +24018,65 @@
    "url": "https://doi.org/10.1002/age.70248",
    "date": "2026-12-16",
    "first_seen": "2026-12-16",
+   "score": 0.0,
+   "matched": [],
+   "abstract_zh": ""
+  },
+  {
+   "doi": "10.3390/ani16244019",
+   "title": "Effects of Artemisia ordosica Krasch on Fattening Performance, Antioxidant and Immune Function, Nutrient Digestibility, Rumen Fermentation, and Ruminal Microbiota of Cashmere Goats",
+   "abstract": "This study evaluated the effects of replacing 3% of roughage with whole-plant Artemisia ordosica Krasch (ARO) on fattening performance, nutrient digestibility, ruminal fermentation, serum antioxidant and inflammatory responses, and ruminal microbiota in cashmere goats. Twelve 2-year-old Albas cashmere goats (wethers, 38.12 ± 2.45 kg) were randomly assigned to a control (CON) or ARO group (n = 6 per treatment). After a 7-day adaptation period, goats were fed the experimental TMRs for 21 days. Fattening performance, nutrient digestibility, serum antioxidant and inflammatory indices, ruminal fermentation characteristics, and bacterial community composition were determined. Compared with the CON group, the ARO group exhibited higher average daily gain, a lower feed-to-gain ratio, and greater apparent total tract digestibility of NDF, ADF, and phosphorus (p &lt; 0.05). ARO also altered ruminal fermentation characteristics, characterized by decreased NH3-N, propionate, and butyrate concentrations and increased protozoal abundance (p &lt; 0.05). Serum CAT activity and IL-1β, IL-6, and TNF-α concentrations increased (p &lt; 0.05). Wilcoxon rank-sum analysis identified seven bacterial genera with nominal differences in relative abundance between treatments (p &lt; 0.05), while LEfSe analysis revealed enrichment of norank_f__p-251-o5, [Eubacterium]_ventriosum_group, and Anaeroplasma in the ARO group. Overall ruminal bacterial diversity and community structure did not differ significantly between groups. These findings suggest that partial replacement of mixed roughage with whole-plant ARO was associated with short-term changes in growth performance, nutrient digestibility, ruminal fermentation, and inflammatory indicators.",
+   "authors": [
+    "Yuchang Liu",
+    "Yanli Zhao",
+    "Guoqiang Ma",
+    "Sumei Yan",
+    "Xiaoyu Guo",
+    "Yongmei Guo",
+    "Qingyue Zhang",
+    "Yuanqing Xu",
+    "Binlin Shi"
+   ],
+   "journal": "Animals",
+   "url": "https://doi.org/10.3390/ani16244019",
+   "date": "2026-12-16",
+   "first_seen": "2026-12-17",
+   "score": 0.0,
+   "matched": [],
+   "abstract_zh": ""
+  },
+  {
+   "doi": "10.3390/ani16244008",
+   "title": "RETRACTED: Johnson, A.C.; Wynne, C.D.L. Comparison of the Efficacy and Welfare of Different Training Methods in Stopping Chasing Behavior in Dogs. Animals 2024, 14, 2632",
+   "abstract": "The Journal retracts the article “Comparison of the Efficacy and Welfare of Different Training Methods in Stopping Chasing Behavior in Dogs” [...]",
+   "authors": [
+    "Anamarie C. Johnson",
+    "Clive D. L. Wynne"
+   ],
+   "journal": "Animals",
+   "url": "https://doi.org/10.3390/ani16244008",
+   "date": "2026-12-16",
+   "first_seen": "2026-12-17",
+   "score": 0.0,
+   "matched": [],
+   "abstract_zh": ""
+  },
+  {
+   "doi": "10.3390/ani16244014",
+   "title": "Contrasting Richness and Body-Mass Patterns of Mammals and Ground-Using Birds Along a Peri-Urban to Forest Gradient",
+   "abstract": "Mammals and birds may respond differently to urbanization, but direct comparisons are often limited by differences in survey methods. We surveyed ground-dwelling mammals and ground-using birds at 120 camera-trap stations along a gradient from the peri-urban fringe to the forested interior of Fuzhou, southeastern China, and assigned the stations to three relative urbanization classes. Even in the highest class, median impervious cover within 1 km was only 0.54%. From August 2024 to March 2025, 24,049 camera-trap days yielded 15,966 independent detections, of which 13,467 detections of 15 mammal and 29 bird species were retained for analysis after records of people, domestic animals, unidentified rodents and two bamboo rats were excluded. Observed mammal richness was lowest in the high class (6.1 species per station, compared with 7.1 and 7.4 in the low and middle classes), whereas bird richness increased from 3.3 to 4.7 and 5.7 species per station across the three classes. Assemblage composition differed among classes in both groups, although class explained only 3–6% of the variation. Detection-weighted mean body mass declined in birds from a median of 1041 to 717 g, whereas no significant difference was detected in mammals. The bird pattern persisted when species were weighted equally and when silver pheasant, the dominant species, was excluded. These findings suggest that richness and body-mass structure provide complementary information on wildlife assemblages along peri-urban to forest gradients. Comparisons between taxa are descriptive because each group was analyzed separately, and bird records mainly represent ground-dwelling and ground-using species, with canopy and aerial birds underrepresented.",
+   "authors": [
+    "Chengpeng Ji",
+    "Lidi Zheng",
+    "Weiliang Chen",
+    "Tongchao Le",
+    "Fanglin Tan",
+    "Hai-Dong Li"
+   ],
+   "journal": "Animals",
+   "url": "https://doi.org/10.3390/ani16244014",
+   "date": "2026-12-16",
+   "first_seen": "2026-12-17",
    "score": 0.0,
    "matched": [],
    "abstract_zh": ""
