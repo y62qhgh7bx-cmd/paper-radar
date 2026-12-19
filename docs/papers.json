@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-18T02:16:13+00:00",
+ "updated": "2026-12-19T02:09:11+00:00",
  "papers": [
   {
    "doi": "10.1186/s12711-026-01108-y",
@@ -525,6 +525,33 @@
     "omics"
    ],
    "abstract_zh": "基因體技術顯著拓展了研究家馬（Equus caballus）基因結構、多樣性及功能性狀的可能性。本篇文獻綜述對當前馬匹全基因體分析的進展進行了批判性綜合評述，包括EquCab2.0與EquCab3.0參考基因體的建立、單核苷酸多型性（SNP）晶片、全基因體定序（WGS）、長讀長定序以及功能性基因體註解。本文檢視了目前對馬品種之基因多樣性與族群結構、人口學歷史、基因分化、基因滲入及基因體近親交配的理解。特別關注同質接合區（ROHs）與有效族群大小（Ne）的分析，及其對監測基因侵蝕以及在地與瀕危品種保育的重要意義。文中總結了全基因體關聯分析（GWAS）及其他用於研究形態性狀、運動表現與耐力、毛色、繁殖特性、適應性與遺傳性疾病的方法之成果。研究顯示，性狀的基因架構差異顯著：從單一基因座的相對大型效應，到個別變異影響有限的複雜多基因控制。因此，統計學上的關聯需要進行功能性驗證，並與轉錄體學、表觀基因體學及其他多體學數據相整合。該領域的未來在於擴展WGS資源、實施泛基因體方法、納入研究不足的品種、整合現代與古代基因體、改善基因體選拔，以及提高基因體預測的準確性。這種整合的方法可以增進我們對複雜性狀遺傳基礎的理解，提升育種計畫的效能，同時支持馬匹基因多樣性的保育。"
+  },
+  {
+   "doi": "10.3390/ani16244054",
+   "title": "Integrating Genomic, Molecular, and Phenotypic Information in Cattle Breeding, Advances, Evidence, and Questions",
+   "abstract": "Cattle breeding increasingly relies on genomic selection, whole-genome sequencing, pangenomics, functional genomics, multi-omics, precision phenotyping, artificial intelligence (AI), and reproductive biotechnology. Most existing reviews consider these technologies in isolation, so it is unclear how mature they are, what evidence supports their added value and how they could be combined in breeding decisions. In our narrative review, we synthesize recent literature on these technologies and classify the evidence for each according to its stage, from variant discovery and association to validated prediction and realized genetic gain. Genomic selection is the only technology with well-documented realized gains: in intensively recorded dairy populations, it increased selection accuracy at young ages, shortened generation intervals, and accelerated genetic gain, but it also increased the rate of inbreeding, and similar gains cannot be assumed for small, beef, or locally adapted populations. Sequence- and pangenome-based approaches now allow structural variants to be genotyped and imputed at population scale and associated with complex traits, whereas gains in prediction accuracy from whole-genome sequence data and functional annotation have so far been modest and population-specific. Multi-omics and microbiome data mainly provide biological interpretation; their predictive value beyond genotypes and phenotypes is still largely unproven in breeding. Sensor-, image-, and mid-infrared-derived phenotypes can expand recording for health, fertility, behavior, resilience, and methane emissions, but they require calibration, validation across farms and devices, and quantification of prediction error. Gene editing is a powerful tool for functional validation and potentially for the targeted introduction of favourable alleles, although technical, welfare, ethical, and regulatory issues remain. Here we propose an integrative precision breeding framework that distinguishes data inputs, genetic evaluation, breeding decisions, and validation with feedback, and we identify the main unresolved scientific and implementation challenges.",
+   "authors": [
+    "Ferenc Szabó",
+    "István Anton",
+    "Gabriella Holló",
+    "Szabolcs Bene",
+    "László Rózsa",
+    "Attila Zsolnai"
+   ],
+   "journal": "Animals",
+   "url": "https://doi.org/10.3390/ani16244054",
+   "date": "2026-12-18",
+   "first_seen": "2026-12-19",
+   "score": 34.0,
+   "matched": [
+    "cattle",
+    "genomic selection",
+    "breeding",
+    "fertility",
+    "omics",
+    "methane"
+   ],
+   "abstract_zh": ""
   },
   {
    "doi": "10.3390/ani16203266",
@@ -2429,6 +2456,29 @@
    "abstract_zh": ""
   },
   {
+   "doi": "10.1080/00439339.2026.2779169",
+   "title": "Ursolic acid as a functional feed additive: mechanisms of action, pharmacological properties, and impacts on poultry productivity and health",
+   "abstract": "SUMMARYThe global withdrawal of antibiotic growth promoters has intensified the search for safe, efficacious, and sustainable alternatives in poultry nutrition. Ursolic acid (UA), a pentacyclic triterpenoid carboxylic acid widely distributed in medicinal herbs, edible fruits, and aromatic plants, has emerged as a biologically active compound of considerable promise as a multifunctional dietary supplement. This review provides a comprehensive and critical synthesis of the available evidence regarding UA’s chemical and physicochemical properties, bioavailability profile, pharmacological mechanisms, and effects on poultry productivity and health, while identifying key research gaps warranting future investigation. In the small number of controlled broiler trials published to date, dietary UA improved feed efficiency at 200–450 mg/kg and body weight gain at 200 mg/kg, in association with increased expression of ileal nutrient transporter genes and improved intestinal morphology; responses were non-linear, and several benefits observed at 200 mg/kg were absent at 400 mg/kg. At the molecular level, UA activates the KEAP1–NRF2–ARE signaling axis, upregulating superoxide dismutase, catalase and NAD(P)H quinone oxidoreductase-1 and increasing glutathione peroxidase activity, thereby mitigating oxidative damage in serum and intestinal tissues. UA modulates mucosal and systemic immunity by suppressing NF-κB-driven pro-inflammatory cytokine production (IL-6, IL-1β, TNF-α) while elevating secretory IgA, IgG, and complement C3 levels, and rebalancing the Treg/Th17 axis. Two broiler studies indicate that UA can enrich beneficial taxa such as Lactobacillus johnsonii while suppressing Escherichia coli, elevating intestinal propionate and reinforcing barrier integrity through upregulation of tight junction proteins ZO-1 and Claudin-1. UA is therefore a promising multi-target phytogenic candidate for antibiotic-free poultry production; however, the poultry evidence currently rests on few trials from few laboratories, and independent multi-site dose–response trials with standardized, bioavailable UA preparations, together with target-animal safety and residue studies, are required before inclusion levels can be recommended.",
+   "authors": [
+    "Hesham A. Hassanien",
+    "Mohamed Shehab-El-Deen",
+    "Ahmed O. Abbas",
+    "Hamada A. M. Elwan"
+   ],
+   "journal": "World's Poultry Science Journal",
+   "url": "https://doi.org/10.1080/00439339.2026.2779169",
+   "date": "2026-12-17",
+   "first_seen": "2026-12-18",
+   "score": 20.0,
+   "matched": [
+    "broiler",
+    "feed efficiency",
+    "nutrition",
+    "poultry"
+   ],
+   "abstract_zh": ""
+  },
+  {
    "doi": "10.1186/s12711-026-01090-5",
    "title": "Quantifying genetic load through joint modelling of inbreeding depression and inbreeding load for litter size in rabbits",
    "abstract": "Background Genetic load, defined as the burden of deleterious variants carried by a population, has two components: a realized one that is expressed as reduced fitness, and a hidden one that is masked in heterozygotes. The hidden component, arising from recessive (or partially recessive) deleterious alleles and from overdominant loci, constitutes the inbreeding load (IL), which is unmasked under inbreeding and observed as inbreeding depression. Conventional analyses focus on average inbreeding depression and assume homogeneous effects across ancestors. In contrast, the IL framework allows heterogeneous ancestral contributions to be modelled through Mendelian decomposition. For composite reproductive traits, such as number born alive (NBA) in rabbits, inbreeding may act through distinct biological pathways associated with both the dam and the litter. We developed and validated an integrated model that jointly partitions maternal and litter IL underlying NBA in rabbits. Results Data consisted of 33,521 kindling records from a Pannon White rabbit population and a pedigree of 43,858 individuals. Total inbreeding was decomposed into partial ancestral contributions using a tabular Mendelian decomposition, allowing IL effects to be modelled as additive genetic random effects. Bayesian linear mixed models varying in maternal and litter IL effects, inbreeding depression covariates, and genetic correlations genetic correlations between the additive effect and each of the two IL measures, as well as between the two IL measures, were compared by the Deviance Information Criterion; the model with both IL effects but no genetic correlations fitted best. Average inbreeding depression was consistently negative, with litter inbreeding showing a stronger and more precisely estimated effects on NBA than maternal inbreeding. Both maternal and litter IL variances were substantial, indicating marked heterogeneity among ancestors in their contributions to inbreeding depression. Analysis of genetic trends revealed sustained genetic progress for NBA and litter IL, accompanied by opposite temporal trends for maternal IL. Conclusions Joint modelling of maternal and litter IL provides a deeper and biologically coherent understanding of the genetic architecture of litter size in rabbits. This approach reveals hidden tensions between selection for production and biological fitness, highlighting the need for breeding strategies that balance additive genetic progress with the management of hidden genetic load.",
@@ -2675,6 +2725,29 @@
     "salmonella",
     "poultry",
     "heat stress"
+   ],
+   "abstract_zh": ""
+  },
+  {
+   "doi": "10.1080/00439339.2026.2774786",
+   "title": "Biological control of mycotoxicosis in commercial poultry",
+   "abstract": "SUMMARYMycotoxins are secondary metabolites excreted by toxigenic fungi, especially Aspergillus, Fusarium and Penicillium species, which negatively affect the health, productivity and food safety of poultry when they become part of poultry feed ingredients. This review critically discusses the biological strategies used for control of mycotoxicosis in commercial poultry such as broilers, laying hens, breeders, turkeys, ducks and quail. The four main mechanisms are explored: (i) fungistatic activity and preventing mycotoxin contamination in the pre-harvest setting, (ii) bioadsorption of mycotoxins already found in the feed, (iii) microbial degradation and biotransformation, and (iv) enzymatic degradation and detoxification. Experimental results are categorised as in vitro, ex vivo, controlled in vivo, and commercial/field based. There is significant supporting data for the effectiveness of the Bacillus-based agents and the bacterial laccase for aflatoxin B1, and regulatory evaluations and degradation biomarkers for the purified enzymes that target fumonisins and zearalenone. The evidence is also promising for yeast cell wall products when naturally contaminated with multiple mycotoxins. The evidence for deoxynivalenol, ochratoxin A and T-2 toxin is limited, however, and most of the studies on the microbial toxins have been in vitro or non-poultry based. Some of the issues are strain and toxin specificity, stability in feed processing and storage, gastrointestinal activity, dose response relationships, production costs and regulatory approval, and transformation product safety. While biological options have a lot to offer as a complement to standard mycotoxin control, they have yet to be widely adopted until there is consistent, commercial-relevant validation of their efficacy, safety, and consistency.",
+   "authors": [
+    "Maria Jamil",
+    "Aisha Khatoon",
+    "Muhammad Kashif Saleemi"
+   ],
+   "journal": "World's Poultry Science Journal",
+   "url": "https://doi.org/10.1080/00439339.2026.2774786",
+   "date": "2026-12-17",
+   "first_seen": "2026-12-18",
+   "score": 19.0,
+   "matched": [
+    "broiler",
+    "laying hen",
+    "quail",
+    "mycotoxin",
+    "poultry"
    ],
    "abstract_zh": ""
   },
@@ -3522,6 +3595,29 @@
     "quail",
     "feed conversion ratio",
     "egg quality",
+    "carcass"
+   ],
+   "abstract_zh": ""
+  },
+  {
+   "doi": "10.3390/poultry5060088",
+   "title": "Impact of Microencapsulated Allium Oil on Performance Parameters, Functional and Gut Health Biomarkers, and Breast Muscle Hardness in Broiler Chickens: A Pilot Study",
+   "abstract": "The aim of the current pilot investigation was to evaluate the effect of three dose levels of a microencapsulated onion oil administered with feed on zootechnical parameters, jejunal morphology, selected performance and gut health indicators, and the incidence of myopathy in M. pectoralis major. One-day-old Ross 308 broilers (n = 60) were divided into five groups consisting of 2 × 6 animals each: Group 1 (control, received the basal diet); Groups 2, 3 and 4 received the same feed supplemented with 15, 50 and 150 mg/kg microencapsulated allium oil, respectively; Group 5 (a reference control, 100 mg monensin/kg feed). After a 36-day fattening period, tissue samples were collected (from six broilers per group) and underwent histomorphological, histometric, and molecular analysis. Throughout the experimental period, no clinical changes were detected in any group, and subsequent histological examinations of the jejunum showed no significant differences between control and treated animals with 150 mg/kg microencapsulated allium oil. A dose-dependent trend towards increased weight gain was observed in the allium oil-treated groups. Group 4, receiving 150 mg/kg feed of microencapsulated allium oil, had a lower incidence of breast muscle myopathy compared to Group 5. Significantly lower MUC2 mRNA levels in the small intestines and colon were found in the same group in comparison with the controls (Groups 1 and 5), and significant downregulation in LEAP2 mRNA expression in the liver was observed compared to monensin-treated chickens. In conclusion, this pilot study suggests that 150 mg/kg microencapsulated allium oil may improve broiler performance and carcass quality, warranting further large-scale clinical trials.",
+   "authors": [
+    "Gabriela Beleva",
+    "Arash Alizadeh",
+    "Daniel Gadzhakov",
+    "Johanna Fink-Gremmels",
+    "Aneliya Milanova"
+   ],
+   "journal": "Poultry",
+   "url": "https://doi.org/10.3390/poultry5060088",
+   "date": "2026-12-18",
+   "first_seen": "2026-12-19",
+   "score": 17.0,
+   "matched": [
+    "chicken",
+    "broiler",
     "carcass"
    ],
    "abstract_zh": ""
@@ -5144,6 +5240,32 @@
    "abstract_zh": ""
   },
   {
+   "doi": "10.1080/00439339.2026.2779167",
+   "title": "Evidence on tannins and dietary lipid strategies in layer poultry: a systematic review",
+   "abstract": "SUMMARYThis study systematically reviews the current evidence on the interrelationships between dietary tannins and lipid sources in layer poultry nutrition, emphasising their potential complementary roles in improving egg quality and oxidative stability. Dietary lipids are essential for energy supply, absorption of fat-soluble vitamins, and enrichment of eggs with omega-3, omega-6, and omega-9 fatty acids. However, increased lipid unsaturation enhances susceptibility to oxidation, potentially compromising egg quality and shelf life. In this context, tannins have attracted increasing interest because of their antioxidant, antimicrobial, and anti-inflammatory properties, as well as their ability to modulate intestinal microbiota and support sustainable poultry production. A bibliometric systematic review was conducted using the ProKnow-C method, and its reporting was guided by PRISMA principles. The literature search, performed in the Web of Science database, identified 186 records published between 2021 and 2025, of which 15 studies met the eligibility criteria. Owing to the limited number of studies directly investigating tannin–lipid interactions, this review integrates both direct and indirect evidence to provide a mechanistic understanding of their combined effects. Overall, PUFA-rich dietary strategies improved fatty acid deposition in eggs but increased oxidative susceptibility, whereas tannins and other phenolic compounds enhanced antioxidant defences, preserved lipid stability, and helped maintain egg quality. Responses were strongly influenced by tannin type, lipid source, and inclusion level, highlighting the importance of dose-dependent effects. The available evidence suggests that tannins may complement lipid-enrichment strategies; however, direct evidence remains scarce, and further factorial and dose–response studies are needed to establish optimal dietary combinations for sustainable layer poultry production.",
+   "authors": [
+    "Felipe Cardoso Serpa",
+    "Alexander Alexandre de Almeida",
+    "Jean Kaique Valentim",
+    "Maria Fernanda de Castro Burbarelli",
+    "Fabiana Ribeiro Caldara",
+    "Claudia Marie Komiyama",
+    "Vivian Aparecida Rios de Castilho Heiss",
+    "Rodrigo Garófallo Garcia"
+   ],
+   "journal": "World's Poultry Science Journal",
+   "url": "https://doi.org/10.1080/00439339.2026.2779167",
+   "date": "2026-12-17",
+   "first_seen": "2026-12-18",
+   "score": 14.0,
+   "matched": [
+    "nutrition",
+    "egg quality",
+    "poultry"
+   ],
+   "abstract_zh": ""
+  },
+  {
    "doi": "10.3390/ani16203276",
    "title": "First Isolation, Genomic Characterization and Experimental Infection of Bovine Coronavirus from Sheep",
    "abstract": "Bovine coronavirus (BCoV) is an important pathogen of cattle and has also been detected in several non-bovine ruminants. Although BCoV infection has been reported in sheep, virus isolation and genomic characterization from this host have not been described. In this study, two BCoV isolates were successfully recovered from fecal samples of sheep during an outbreak involving enteric and respiratory signs in Qinghai Province, China. Nearly complete genomes of the two isolates were obtained and were 100% identical to each other across the complete coding regions. Comparative genomic analysis showed that the complete coding regions of the sheep-derived isolates shared 100% nucleotide identity with a previously reported yak-derived BCoV strain, Yak/SWUN/NF2/2022 (OR603986). Phylogenetic analyses based on complete coding regions, S gene, and HE gene sequences showed that the sheep-derived isolates clustered with yak-derived BCoV strains previously identified in Qinghai Province, suggesting that closely related BCoV lineages may circulate among different ruminant hosts in the Qinghai–Tibet Plateau. Experimental infection provided evidence that the representative sheep-derived isolate was capable of establishing infection in sheep, as evidenced by viral RNA detection, seroconversion, and virus re-isolation from lung tissue. To our knowledge, this study represents the first successful isolation and genomic characterization of BCoV from sheep and provides new insights into the host range, genetic diversity, and potential distribution of closely related BCoV lineages among high-altitude ruminants.",
@@ -6666,6 +6788,34 @@
    "matched": [
     "nutrition",
     "heat stress"
+   ],
+   "abstract_zh": ""
+  },
+  {
+   "doi": "10.1002/age.70250",
+   "title": "A Comparative Transcriptome and Proteomics Study of Estrus and Pregnancy in Yaks ( Bos grunniens )",
+   "abstract": "Yaks are the main livestock species in high‐altitude regions, characterized by seasonal estrus and low reproductive performance. The molecular mechanisms underlying ovarian function during estrus and pregnancy in yaks remain poorly understood. In this study, we performed full‐length transcriptome sequencing (Oxford Nanopore Technologies) and proteomic (TMT‐based quantitative proteomics) analyses of yak ovarian tissues to systematically identify differentially expressed genes (DEGs) and differentially expressed proteins (DEPs) between estrus and pregnancy, along with their functional annotations. It was found that 2204 genes and 110 proteins were up‐regulated or down‐regulated between the estrus and pregnancy. Functional annotation revealed that these DEGs and DEPs were involved in pathways including PI3K/AKT, cAMP, MAPK, TGF‐β, estrogen, Wnt, Hippo, oocyte meiosis, GnRH, oxidative phosphorylation, metabolic, and glycolysis/gluconeogenesis signaling. In total, 14 genes and 3 proteins involved in these pathways were identified, which are closely associated with the estrus and pregnancy stages of yaks.",
+   "authors": [
+    "Xiaona Ding",
+    "Pinshen Li",
+    "Zhijie Zhao",
+    "Yue Yuan",
+    "Rui Xiao",
+    "Binzhu Zhao",
+    "Hao Chen",
+    "Yahua Yang",
+    "Chongfa Yang",
+    "Shengdong Huo"
+   ],
+   "journal": "Animal Genetics",
+   "url": "https://doi.org/10.1002/age.70250",
+   "date": "2026-12-18",
+   "first_seen": "2026-12-19",
+   "score": 11.0,
+   "matched": [
+    "livestock",
+    "omics",
+    "oocyte"
    ],
    "abstract_zh": ""
   },
@@ -9616,6 +9766,26 @@
    "abstract_zh": ""
   },
   {
+   "doi": "10.1080/00439339.2026.2779164",
+   "title": "Antimicrobial peptides as antibiotic-sparing additives in poultry semen extenders: mechanisms, constraints, and a decision framework",
+   "abstract": "",
+   "authors": [
+    "Supakorn Authaida",
+    "Wuttigrai Boonkum",
+    "Vibuntita Chankitisakul"
+   ],
+   "journal": "World's Poultry Science Journal",
+   "url": "https://doi.org/10.1080/00439339.2026.2779164",
+   "date": "2026-12-18",
+   "first_seen": "2026-12-19",
+   "score": 8.0,
+   "matched": [
+    "semen",
+    "poultry"
+   ],
+   "abstract_zh": ""
+  },
+  {
    "doi": "10.1080/00071668.2026.2721464",
    "title": "In silico evaluation of selected plant-based compounds as potent dual target inhibitors against highly pathogenic avian influenza H5N1 virus",
    "abstract": "1. Influenza viruses remain a serious global health issue due to their high morbidity and mortality rates. Among them, avian influenza H5N1 virus is highly pathogenic, causing up to 100% mortality in poultry. As the avian influenza H5N1 virus continues to mutate across different regions, understanding multiple viral proteins, particularly the mutated haemagglutinin (HA) and neuraminidase (NA), is crucial for effective control.2. In this study, dual-target inhibitors capable of neutralising both HA and NA were developed, and a comprehensive in silico analysis was performed on different variants collected over the past decade. Structural modelling revealed conserved domains in NA (A0A1I9QM14, China) and HA (A0A0A0V4U2, Bali), which were selected for ligand docking.3. Twenty active compounds, traditionally used as natural feed additives in broiler chicken diets, were screened using protein-ligand docking, ADME profiling, and molecular dynamics (MD) simulations. Quercetin and luteolin emerged as promising dual-target inhibitors, showing high binding affinity, drug-likeness, and favourable toxicity profiles. The binding free energy (ΔG = −8 ± 0.2 kcal/mol) from docking studies confirmed their inhibitory potential against avian influenza H5N1 virus HA and NA.4. The results demonstrated that virtual screening of natural compounds can effectively identify those effective against influenza virus surface proteins. This integrative computational-experimental strategy supported the development of novel plant-derived antiviral agents with potential applications for disease control.",
@@ -11517,26 +11687,6 @@
    "abstract_zh": ""
   },
   {
-   "doi": "10.3390/ani16244030",
-   "title": "Suspected Thyroid Dysfunction and Reproductive Performance in Bitches: A Case Report",
-   "abstract": "Thyroid hormones play an important role in reproductive physiology, and thyroid dysfunction has been associated with reduced fertility and adverse pregnancy outcomes in women. However, its significance in canine reproduction remains poorly defined. We describe six client-owned bitches (German Shepherds, Cavalier King Charles Spaniels, a Border Collie and a Rough Collie) referred after two well-timed matings had failed to result in pregnancy. Clinical, haematological, biochemical and reproductive ultrasonographic examinations did not identify an evident cause of reproductive failure in the examined bitches. Total thyroxine (TT4) concentrations were within the laboratory reference interval in five bitches and marginally below the lower limit in one animal and thyroid-stimulating hormone (TSH) was normal in every animal, whereas thyroglobulin autoantibodies (TgAA) were above the reference range in two dogs and in the upper physiological range in the other four. Thyroid supplementation with Thyro Force started about six weeks before the next oestrus, and one month after the initiation of supplementation, TT4 and TSH concentrations increased in all six bitches, with absolute increases ranging from 0.07 to 1.24 µg/dL. TgAA concentrations decreased by 1.0 to 11.5 percentage points. These changes occurred despite most baseline thyroid parameters already being within their respective reference intervals. All six bitches conceived at the subsequent mating, showed normal gestational progress and whelped naturally, giving 34 puppies in litters of four to seven. Although all six bitches conceived and completed pregnancy during the period of supplementation, the uncontrolled design, small sample size, lack of a definitive thyroid diagnosis and absence of formal semen analyses prevent establishing a causal relationship between thyroid-related laboratory findings, supplementation and reproductive outcomes. These observations highlight the importance of cautious interpretation of thyroid parameters within a comprehensive investigation of reproductive failure in bitches and the need for prospective controlled studies.",
-   "authors": [
-    "Kacper Kędziora",
-    "Domosławka Anna"
-   ],
-   "journal": "Animals",
-   "url": "https://doi.org/10.3390/ani16244030",
-   "date": "2026-12-17",
-   "first_seen": "2026-12-18",
-   "score": 6.0,
-   "matched": [
-    "reproduction",
-    "fertility",
-    "semen"
-   ],
-   "abstract_zh": ""
-  },
-  {
    "doi": "10.3390/ani16244021",
    "title": "Moringa oleifera Leaf Meal in Laying Hens: Inclusion Level, Feed Matrix, and the Strength of the Evidence",
    "abstract": "Moringa oleifera leaf meal, supplying protein, minerals, carotenoids, and phenolics, has been tested in laying hens as a partial protein source and phytogenic additive, but trial outcomes disagree, particularly at high inclusion levels. This narrative review examines why trials disagree and how well the mechanisms are supported. PubMed and Scopus (1 December 2026), Web of Science (March 2025), and reference lists were searched. Of 1114 screened records, 22 primary trial reports were analyzed in detail and 24 more were analyzed in summary. Trials were compared by inclusion level, leaf composition, replaced ingredient, enzyme use, hen age, and design; claims were graded. Leaf crude fiber varied three- to four-fold. Most trials reported no laying-rate penalty at about 5% inclusion, whereas laying rate declined in four of seven trials at 10% or more. Reduced apparent digestibility and non-starch polysaccharide effects on intestinal morphology were each reported in one trial, and dietary bulk was not supported. Yolk color improved consistently; shell thickness was higher in most trials; cholesterol was lower in most trials, and plasma malondialdehyde fell at 10–15% in one trial. Feed-cost benefits rested on two small trials. Certainty was mostly low to very low. Standardized reporting, factorial trials, and commercial studies are needed.",
@@ -11552,6 +11702,89 @@
    "score": 6.0,
    "matched": [
     "laying hen"
+   ],
+   "abstract_zh": ""
+  },
+  {
+   "doi": "10.3390/ani16244030",
+   "title": "Suspected Thyroid Dysfunction and Reproductive Performance in Bitches: A Case Report",
+   "abstract": "Thyroid hormones play an important role in reproductive physiology, and thyroid dysfunction has been associated with reduced fertility and adverse pregnancy outcomes in women. However, its significance in canine reproduction remains poorly defined. We describe six client-owned bitches (German Shepherds, Cavalier King Charles Spaniels, a Border Collie and a Rough Collie) referred after two well-timed matings had failed to result in pregnancy. Clinical, haematological, biochemical and reproductive ultrasonographic examinations did not identify an evident cause of reproductive failure in the examined bitches. Total thyroxine (TT4) concentrations were within the laboratory reference interval in five bitches and marginally below the lower limit in one animal and thyroid-stimulating hormone (TSH) was normal in every animal, whereas thyroglobulin autoantibodies (TgAA) were above the reference range in two dogs and in the upper physiological range in the other four. Thyroid supplementation with Thyro Force started about six weeks before the next oestrus, and one month after the initiation of supplementation, TT4 and TSH concentrations increased in all six bitches, with absolute increases ranging from 0.07 to 1.24 µg/dL. TgAA concentrations decreased by 1.0 to 11.5 percentage points. These changes occurred despite most baseline thyroid parameters already being within their respective reference intervals. All six bitches conceived at the subsequent mating, showed normal gestational progress and whelped naturally, giving 34 puppies in litters of four to seven. Although all six bitches conceived and completed pregnancy during the period of supplementation, the uncontrolled design, small sample size, lack of a definitive thyroid diagnosis and absence of formal semen analyses prevent establishing a causal relationship between thyroid-related laboratory findings, supplementation and reproductive outcomes. These observations highlight the importance of cautious interpretation of thyroid parameters within a comprehensive investigation of reproductive failure in bitches and the need for prospective controlled studies.",
+   "authors": [
+    "Kacper Kędziora",
+    "Anna Domosławska"
+   ],
+   "journal": "Animals",
+   "url": "https://doi.org/10.3390/ani16244030",
+   "date": "2026-12-17",
+   "first_seen": "2026-12-18",
+   "score": 6.0,
+   "matched": [
+    "reproduction",
+    "fertility",
+    "semen"
+   ],
+   "abstract_zh": ""
+  },
+  {
+   "doi": "10.1002/age.70251",
+   "title": "Candidate Missense Variants Potentially Associated With High‐Altitude Adaptation in Nepalese Native Goats",
+   "abstract": "High‐altitude adaptation in domestic goats ( Capra hircus ) has been investigated mainly through genome‐wide selection‐signature analyses, whereas specific protein‐altering variants underlying candidate signals remain poorly characterized. We screened 40 genes previously implicated in high‐altitude adaptation using whole‐genome resequencing of four high‐altitude Chyangra and four low‐altitude Terai goats, and prioritized nine missense variants for genotyping in 131 Nepalese native goats distributed across seven breeding‐altitude levels. Several variants showed population‐level correlations between allele frequency and breeding altitude. In an individual‐level linear model including breed and breeding altitude, PLXNA4 p.Val739Ile was the only variant that remained significantly associated with altitude ( p = 0.0011), and this association remained significant after Benjamini–Hochberg correction (adjusted p = 0.0099). ENPEP p.Glu681Gly, ENG p.Pro253Ser and GLDC p.Ala446Val showed biologically plausible functions and altitudinal allele‐frequency patterns, but their associations were not retained after adjustment for breed. Because breed and altitude were strongly correlated in the sampled populations and the functional effects of the substitutions were not experimentally tested, these results do not establish causality or direct evidence of adaptation. Instead, they prioritize PLXNA4 p.Val739Ile and several additional missense variants for replication in independent populations and subsequent functional evaluation.",
+   "authors": [
+    "Fuki Kawaguchi",
+    "Syunsuke Takemori",
+    "Natsumi Murai",
+    "Manoj Kumar Shah",
+    "Hideyuki Mannen",
+    "Shinji Sasazaki"
+   ],
+   "journal": "Animal Genetics",
+   "url": "https://doi.org/10.1002/age.70251",
+   "date": "2026-12-18",
+   "first_seen": "2026-12-19",
+   "score": 6.0,
+   "matched": [
+    "breeding"
+   ],
+   "abstract_zh": ""
+  },
+  {
+   "doi": "10.3390/ani16244063",
+   "title": "Daily Behavioural Rhythms and Day-Night Differences in Rumen Microbiota and Metabolism in Small-Tailed Han Lambs",
+   "abstract": "Circadian rhythms coordinate animal behaviour and metabolism, yet their associations with the rumen ecosystem in lambs remain poorly understood. This study investigated daily rhythms in behaviour and rumen pH, together with day–night differences in the rumen microbiota and metabolome, in six ad libitum-fed, fully weaned small-tailed Han lambs. Eight daily behaviours of six small-tailed Han lambs were monitored continuously for 24 h using an instantaneous scan-sampling method. Rumen pH was measured, and rumen fluid samples were collected at Zeitgeber time (ZT) 0, ZT6, ZT12, ZT18, and ZT24. The daily rhythmicity of the behaviours and rumen pH was assessed using cosinor analysis. Rumen microbiota and metabolites at ZT6 and ZT18 were analysed using 16S rRNA gene sequencing and untargeted LC-MS/MS metabolomics, respectively. Differences between the two time points were evaluated using paired t-tests, PERMANOVA and LEfSe for the microbial data, and OPLS-DA combined with paired t-tests for the metabolomic data. Cosinor analysis revealed significant daily rhythms in six of the eight behaviours examined (p &lt; 0.05), with feeding peaking at ZT4.5 h, rumination at ZT23.2 h, and rumen pH at ZT0.1 h. Analysis of 1348 operational taxonomic units showed no significant differences in α-diversity between the light (ZT6, Day) and dark (ZT18, Night) phases (p &gt; 0.05), although observed richness tended to be lower at Night (p &lt; 0.05). LEfSe analysis identified nine differentially abundant taxa, including eight enriched during the Day and Prevotellaceae_YAB2003_group, which was enriched at Night. Untargeted metabolomics identified 580 differential metabolites (VIP &gt; 1, p &lt; 0.05), of which 163, 62 and 32 were assigned to dietary, microbial and host origins, respectively. Pathway enrichment analysis highlighted lysine degradation (co-metabolism), phenylalanine metabolism (microbiota) and primary bile acid biosynthesis (host) as the most significantly enriched pathways. Mantel analysis further revealed strong associations between Desulfovibrio and several key metabolites. Collectively, these findings demonstrate that daily behavioural rhythms coincide with day–night differences in the rumen microbial community and metabolic profile of weaned lambs. More frequent feeding during the light phase may have increased the supply of fermentable substrates to the rumen, potentially contributing to the differences in bacterial taxa and metabolites between ZT6 and ZT18. These two sampling points cannot establish rhythmicity in either profile or distinguish feeding effects from endogenous circadian regulation. This study provides new insights into the temporal dynamics of the rumen ecosystem and a basis for developing feeding strategies aligned with daily biological rhythms.",
+   "authors": [
+    "Jiguang Wang",
+    "Chengming Meng",
+    "Chuanzhen Wei",
+    "Yan Yang",
+    "Shenjin Lv",
+    "Wangtao Zhan"
+   ],
+   "journal": "Animals",
+   "url": "https://doi.org/10.3390/ani16244063",
+   "date": "2026-12-18",
+   "first_seen": "2026-12-19",
+   "score": 6.0,
+   "matched": [
+    "omics"
+   ],
+   "abstract_zh": ""
+  },
+  {
+   "doi": "10.3390/ani16244052",
+   "title": "Foraging Behavior of Male and Female Brown Boobies (Sula leucogaster etesiaca) on Gorgona Island, Colombian Pacific",
+   "abstract": "Sexual size dimorphism has been proposed as a driver of foraging differences between the sexes in seabirds, but results remain inconsistent across species. We examined the foraging behavior of male and female Brown Boobies (Sula leucogaster etesiaca) on Gorgona Island, Colombian Pacific, with GPS loggers deployed on breeding adults in 2022; six males and seven females made 28 and 26 foraging trips, respectively. Females were larger and heavier than males, and their general foraging area was 69% larger, although this difference was not tested statistically. Generalized linear mixed models with sex and breeding stage did not detect significant differences between the sexes in any trip or area-restricted search parameter after correction for multiple testing, whereas trips of birds attending chicks lasted about half as long as those of incubating birds (ratio 0.48, 95% CI 0.35–0.65). Both sexes foraged mainly over the cooler waters north and west of the island. Thus, during our study, strong reversed size dimorphism was not accompanied by detectable differences in foraging, whereas breeding stage was associated with trip duration. This is the first assessment of the foraging behavior of Brown Boobies in the Colombian Eastern Tropical Pacific and supports conservation planning under changing ocean conditions.",
+   "authors": [
+    "Alejandro Perlaza-Gamboa",
+    "Alan Giraldo",
+    "Felipe A. Estela"
+   ],
+   "journal": "Animals",
+   "url": "https://doi.org/10.3390/ani16244052",
+   "date": "2026-12-18",
+   "first_seen": "2026-12-19",
+   "score": 6.0,
+   "matched": [
+    "breeding"
    ],
    "abstract_zh": ""
   },
@@ -12944,6 +13177,27 @@
    "abstract_zh": ""
   },
   {
+   "doi": "10.3390/ani16244062",
+   "title": "Envelope Remodeling and Membrane Homeostasis: How Salmonella Evades Antimicrobial Peptide Killing",
+   "abstract": "Antimicrobial peptides (AMPs), as natural innate immune molecules, combine broad-spectrum bactericidal activity with a low propensity to induce resistance and are therefore regarded as promising new agents against multidrug-resistant Gram-negative pathogens. Salmonella enterica is an important zoonotic pathogen. AMPs are key effectors that eliminate Salmonella in the intestinal mucosa and in phagolysosomes, yet Salmonella can acquire resistance through remodeling of its cell membrane, which severely limits the translational prospects of these peptides. Membrane-associated resistance pathways differ markedly among pathogenic serotypes, and biofilm formation, host microenvironmental signals and post-translational modifications all shape the resistance phenotype. This review therefore examines the molecular mechanisms by which the Salmonella cell membrane resists AMPs, focusing on lipid A modification, membrane proteins, membrane transport systems, and the two-component regulatory networks, and discusses the fitness cost of resistance and its relationship to virulence. It also summarizes existing strategies for intervening in membrane-mediated resistance, providing a theoretical basis for the development of anti-infective agents that target the Salmonella cell membrane.",
+   "authors": [
+    "Xiaoli Wang",
+    "Min Sun",
+    "Xiao Zhang",
+    "Mingfu Niu",
+    "Chengshui Liao"
+   ],
+   "journal": "Animals",
+   "url": "https://doi.org/10.3390/ani16244062",
+   "date": "2026-12-18",
+   "first_seen": "2026-12-19",
+   "score": 5.0,
+   "matched": [
+    "salmonella"
+   ],
+   "abstract_zh": ""
+  },
+  {
    "doi": "10.1002/age.70207",
    "title": "Genome‐Wide SNP Discovery and Population Genomic Characterisation in Indian Major Carp Labeo catla (Hamilton, 1822) Through Low‐Depth Whole‐Genome Resequencing",
    "abstract": "Single nucleotide polymorphisms (SNPs) are key markers for population and conservation genetics in aquaculture species. Using low‐depth whole‐genome resequencing of 35 Labeo catla individuals from seven populations (three wild riverine, four hatchery), we generated the first genome‐wide SNP catalogue for this Indian major carp. Filtering against the L. catla reference genome (GCA_012976165.1) yielded 2.05 million high‐quality bi‐allelic SNPs (467 291–1 221 268 per population), with 27 000 shared across all populations. Heterozygosity (He = 0.4477–0.4532) and nucleotide diversity ( π = 0.4703–0.4816) were broadly comparable across populations. Pairwise F ST (0.079–0.106) and UPGMA clustering resolved Cauvery as most divergent population, grouping the remaining six into two clusters (PCA: PC1 = 21.4%, PC2 = 16.8%). A differentiation scan identified 270 candidate high‐differentiation SNPs (top 1%; score &gt; 0.222) enriched for missense variants (~2.05‐fold; p = 0.021), implicating cell‐adhesion, extracellular‐matrix and muscle‐development genes in population differentiation. An independent chi‐square test of allele‐frequency heterogeneity, corrected for multiple testing ( q &lt; 0.05), retained 114 of these 270 SNPs, mapping to 30 genes whose GO profile (endosome, granule and endolysosome lumen) differed from the broader 270‐SNP set indicating exploratory, hypothesis generating candidates rather than confirmed selection targets. Genome‐wide annotation of 2 521 013 SNPs classified 108 113 (1.14%) as moderate‐impact missense and 5266 (0.06%) as high‐impact variants. These findings align with prior genotyping‐by‐sequencing data but extend marker density ~200‐fold, providing the first genome‐wide diversity, differentiation and functional profile for L. catla . The dataset (BioProject PRJNA1441081; Figshare doi: https://doi.org/10.6084/m9.figshare.31829770 ) supports SNP array design, GWAS and conservation monitoring of Catla riverine stocks.",
@@ -14214,65 +14468,26 @@
    "abstract_zh": ""
   },
   {
-   "doi": "10.1080/00439339.2026.2779169",
-   "title": "Ursolic acid as a functional feed additive: mechanisms of action, pharmacological properties, and impacts on poultry productivity and health",
-   "abstract": "",
+   "doi": "10.3390/ani16244037",
+   "title": "Non-Contact Estimation of Sow Backfat Thickness Based on Multi-Scale Surface Feature Learning from 3D Point Clouds",
+   "abstract": "Backfat thickness is an important indicator of sow nutritional status and reproductive performance. Traditional manual measurement methods are inefficient and may induce stress in sows. Existing methods are primarily based on 2D images, which cannot adequately represent the 3D morphology of the pig body. In response, a non-contact method for estimating sow backfat thickness based on multiscale surface feature learning from 3D point clouds was proposed. Both small-scale local features, such as spinal concavity and convexity and rump contours, and large-scale features, such as overall dorsal morphology, were considered. Phenotypic data were collected from 240 weaned sows, and a point cloud dataset was constructed. First, a KP-FCNN pig body point cloud segmentation model with deformable kernels was developed to reduce background interference. Then, a RepSurfMSG backfat thickness estimation model was proposed by combining local geometric features extracted using umbrella surfaces with Multi-Scale Grouping (MSG). The results demonstrated that the KP-FCNN segmentation model achieved an accuracy of 98.99%. The RepSurfMSG point cloud-based model achieved a mean absolute percentage error (MAPE) of 13.24% for weaned sows. Therefore, the feasibility of using machine vision for sow backfat thickness estimation was supported, providing a reference for backfat thickness monitoring on large-scale pig farms.",
    "authors": [
-    "Hesham A. Hassanien",
-    "Mohamed Shehab-El-Deen",
-    "Ahmed O. Abbas",
-    "Hamada A. M. Elwan"
+    "Hong Zhou",
+    "Shuaijun Wu",
+    "Qiuju Xie",
+    "Wenfeng Wang",
+    "Bin Li",
+    "Honggui Liu",
+    "Ping Zheng"
    ],
-   "journal": "World's Poultry Science Journal",
-   "url": "https://doi.org/10.1080/00439339.2026.2779169",
+   "journal": "Animals",
+   "url": "https://doi.org/10.3390/ani16244037",
    "date": "2026-12-17",
    "first_seen": "2026-12-18",
    "score": 4.0,
    "matched": [
-    "poultry"
-   ],
-   "abstract_zh": ""
-  },
-  {
-   "doi": "10.1080/00439339.2026.2779167",
-   "title": "Evidence on tannins and dietary lipid strategies in layer poultry: a systematic review",
-   "abstract": "",
-   "authors": [
-    "Felipe Cardoso Serpa",
-    "Alexander Alexandre de Almeida",
-    "Jean Kaique Valentim",
-    "Maria Fernanda de Castro Burbarelli",
-    "Fabiana Ribeiro Caldara",
-    "Claudia Marie Komiyama",
-    "Vivian Aparecida Rios de Castilho Heiss",
-    "Rodrigo Garófallo Garcia"
-   ],
-   "journal": "World's Poultry Science Journal",
-   "url": "https://doi.org/10.1080/00439339.2026.2779167",
-   "date": "2026-12-17",
-   "first_seen": "2026-12-18",
-   "score": 4.0,
-   "matched": [
-    "poultry"
-   ],
-   "abstract_zh": ""
-  },
-  {
-   "doi": "10.1080/00439339.2026.2774786",
-   "title": "Biological control of mycotoxicosis in commercial poultry",
-   "abstract": "",
-   "authors": [
-    "Maria Jamil",
-    "Aisha Khatoon",
-    "Muhammad Kashif Saleemi"
-   ],
-   "journal": "World's Poultry Science Journal",
-   "url": "https://doi.org/10.1080/00439339.2026.2774786",
-   "date": "2026-12-17",
-   "first_seen": "2026-12-18",
-   "score": 4.0,
-   "matched": [
-    "poultry"
+    "pig",
+    "nutrition"
    ],
    "abstract_zh": ""
   },
@@ -14306,30 +14521,6 @@
    "abstract_zh": ""
   },
   {
-   "doi": "10.3390/ani16244037",
-   "title": "Non-Contact Estimation of Sow Backfat Thickness Based on Multi-Scale Surface Feature Learning from 3D Point Clouds",
-   "abstract": "Backfat thickness is an important indicator of sow nutritional status and reproductive performance. Traditional manual measurement methods are inefficient and may induce stress in sows. Existing methods are primarily based on 2D images, which cannot adequately represent the 3D morphology of the pig body. In response, a non-contact method for estimating sow backfat thickness based on multiscale surface feature learning from 3D point clouds was proposed. Both small-scale local features, such as spinal concavity and convexity and rump contours, and large-scale features, such as overall dorsal morphology, were considered. Phenotypic data were collected from 240 weaned sows, and a point cloud dataset was constructed. First, a KP-FCNN pig body point cloud segmentation model with deformable kernels was developed to reduce background interference. Then, a RepSurfMSG backfat thickness estimation model was proposed by combining local geometric features extracted using umbrella surfaces with Multi-Scale Grouping (MSG). The results demonstrated that the KP-FCNN segmentation model achieved an accuracy of 98.99%. The RepSurfMSG point cloud-based model achieved a mean absolute percentage error (MAPE) of 13.24% for weaned sows. Therefore, the feasibility of using machine vision for sow backfat thickness estimation was supported, providing a reference for backfat thickness monitoring on large-scale pig farms.",
-   "authors": [
-    "Hong Zhou",
-    "Shuaijun Wu",
-    "Qiuju Xie",
-    "Wenfeng Wang",
-    "Bin Li",
-    "Honggui Liu",
-    "Ping Zheng"
-   ],
-   "journal": "Animals",
-   "url": "https://doi.org/10.3390/ani16244037",
-   "date": "2026-12-17",
-   "first_seen": "2026-12-18",
-   "score": 4.0,
-   "matched": [
-    "pig",
-    "nutrition"
-   ],
-   "abstract_zh": ""
-  },
-  {
    "doi": "10.3390/ani16244031",
    "title": "Epidermal Steroid Hormones as Indicators of Welfare and Reproduction in Striped Dolphins: Methodological and Biological Validation Using Post-Mortem Samples and Feasibility Assessment of NIR",
    "abstract": "Anthropogenic pressures and climate change can compromise both the welfare and reproductive performance of cetaceans, underscoring the need for reliable physiological indicators applicable to free-ranging populations. In this context, cetacean epidermis represents a promising minimally invasive matrix for endocrine monitoring. This study evaluated cortisol, progesterone, and testosterone concentrations in the epidermis of 50 stranded striped dolphins (Stenella coeruleoalba) using commercial enzyme immunoassays. Cause of death was determined through complete post-mortem examinations, while other variables included sex, sexual maturity, body condition, and season. The influence of these variables on hormone concentrations was assessed, and near-infrared reflectance spectroscopy (NIRS) was evaluated as a predictive tool. NIR spectral data were acquired from three epidermal sample preparations: fresh outer epidermis, fresh inner epidermis, and dried epidermal powder. Epidermal cortisol concentrations were higher in individuals affected by distress-associated causes of death than in those exposed to acute fatal events (mean: 36.23 vs. 9.46 ng/g; p &lt; 0.001), increased with the presumed severity of welfare compromise, and were higher in individuals experiencing medium- and long-term compromise than in those affected by short-term fatal events, supporting their validity as a retrospective indicator of sustained hypothalamic–pituitary–adrenal axis activity and welfare status. Progesterone and testosterone concentrations differed between maturity categories, with higher concentrations in immature individuals. However, progesterone dilution tests fell outside the acceptable range, potentially affecting hormone quantification and the reliability of the corresponding NIRS models. Testosterone concentrations were also higher in fall, a pattern potentially consistent with the reproductive seasonality described in this species when considering delayed hormone incorporation into the epidermis. NIRS models developed from dried epidermal powder generally outperformed those based on fresh epidermis, with progesterone showing the best predictive performance (R2CV = 0.59; RPD = 1.5); however, all models showed limited predictive ability (RPD &lt; 2.0), indicating that NIRS was insufficient to replace conventional immunoassays. In conclusion, these findings support epidermis as a minimally invasive matrix for investigating welfare and reproductive physiology in cetaceans and encourage further development of NIRS as a complementary, non-destructive analytical tool.",
@@ -14352,6 +14543,25 @@
    "score": 4.0,
    "matched": [
     "reproduction"
+   ],
+   "abstract_zh": ""
+  },
+  {
+   "doi": "10.3390/ani16244066",
+   "title": "Quantitative Proteomic Changes in Subcutaneous Adipose Tissue of Yak Calves Between Postnatal Days 1 and 30",
+   "abstract": "Adipose tissue development is essential for energy homeostasis and metabolic adaptation in newborn yaks, but the molecular characteristics governing postnatal subcutaneous adipose tissue remodeling remain poorly understood. In this study, we combined morphological examination and DIA quantitative proteomics to investigate inguinal subcutaneous adipose tissue collected from male yak calves at postnatal days 1 (P1) and 30 (P30), with four calves included in each age group (n = 4). Gross morphological observation showed that inguinal subcutaneous adipose tissue of yak calves was reddish-brown at postnatal day 1 (P1) and light pink at day 30 (P30). H&amp;E staining revealed a transition from multilocular adipocytes to unilocular adipocytes: the proportion of multilocular adipocytes decreased from 72.82% at P1 to 13.77% at P30, while unilocular adipocytes increased from 27.18% to 86.23%, accompanied by an increase in mean adipocyte diameter from 15.58 ± 0.22 μm at P1 to 41.79 ± 1.51 μm at P30. Oil Red O staining showed a significant increase in lipid accumulation, with the positive area rising from 17.47 ± 0.50% at P1 to 75.22 ± 0.81% at P30 (mean ± SEM, unpaired Student’s t-test, p &lt; 0.05). Proteomic analysis screened a total of 256 differentially expressed proteins (DEPs), with 122 upregulated and 134 downregulated proteins in P30 compared with P1 (DEPs, |log2FC| &gt; 1, adjusted p-value (Q-value) &lt; 0.05). Functional enrichment indicated that these DEPs were mainly enriched in terms involving mitochondrial activity, amino acid metabolism, thermogenesis, and extracellular matrix remodeling. GSEA revealed significant enrichment of the thermogenesis, oxidative phosphorylation and ECM–receptor interaction pathways. Several cytochrome c oxidase assembly related proteins (COX11, COX18, COA4, COA7 and COX10) were downregulated, whereas ITGA11 and SV2A were upregulated. Protein–protein interaction (PPI) network analysis further identified MRPS18C, MRPS33, MRPL1, ATP6, ND3 and MTRF1L as highly interconnected hub proteins, among which MRPS33 and MRPL1 were top-ranked by the MCC algorithm, reflecting their high connectivity within the PPI network rather than implying a regulatory role. Immunofluorescence analysis of MRPS33 and MRPL1 was consistent with the proteomic data, supporting the reliability of the quantitative results. Collectively, these findings identify key proteins and pathways involved in the postnatal phenotypic remodeling of subcutaneous adipose tissue in yak calves, offering candidate targets for future functional validation and mechanistic investigation.",
+   "authors": [
+    "Zhenshuo Bai",
+    "Fuju Chen"
+   ],
+   "journal": "Animals",
+   "url": "https://doi.org/10.3390/ani16244066",
+   "date": "2026-12-18",
+   "first_seen": "2026-12-19",
+   "score": 4.0,
+   "matched": [
+    "amino acid",
+    "omics"
    ],
    "abstract_zh": ""
   },
@@ -15367,6 +15577,97 @@
    "url": "https://doi.org/10.3390/ani16244007",
    "date": "2026-12-16",
    "first_seen": "2026-12-17",
+   "score": 3.0,
+   "matched": [
+    "omics"
+   ],
+   "abstract_zh": ""
+  },
+  {
+   "doi": "10.1002/age.70253",
+   "title": "Selection and Optimization of SNP Markers for Parentage Verification in Chengdu Grey and Yunshang Black Goats",
+   "abstract": "Accurate pedigrees are essential for genetic evaluation and selective breeding, but the informativeness of SNPs varies among populations. This study developed and evaluated breed‐specific SNP panels for recorded‐sire verification in Chengdu Grey (CD) and Yunshang Black (YS) goats. Candidate markers from a published 195‐SNP goat parentage panel were screened using genotypes from 134 goats representing seven Chinese breeds. The selected 123 SNPs were genotyped using MassARRAY in 31 CD and 65 YS goats. Breed‐specific quality control retained 72 CD and 83 YS loci. Separate 70‐SNP panels were selected because additional loci provided only marginal gains in cumulative probability of exclusion (CPE). Theoretical CPE was 0.9993 in CD and 0.9997 in YS goats with the other parent unknown, and 0.999998 and 0.999999 with the other parent known, respectively. Confidence thresholds were derived from father‐alone CERVUS simulations of 10 000 offspring per breed. At the 95% strict confidence level, 22 of 25 recorded sire–offspring relationships were supported. All seven unrelated controls were excluded. Supported pairs had zero or one mismatch, whereas unsupported recorded pairs showed 7–12 mismatches. These results support the use of breed‐specific 70‐SNP panels for recorded‐sire verification in the two study herds.",
+   "authors": [
+    "Wenyue Hou",
+    "Zixian Luo",
+    "Yiming Gong",
+    "Meijun Song",
+    "Zihao Zhao",
+    "Li Li",
+    "Hongping Zhang"
+   ],
+   "journal": "Animal Genetics",
+   "url": "https://doi.org/10.1002/age.70253",
+   "date": "2026-12-18",
+   "first_seen": "2026-12-19",
+   "score": 3.0,
+   "matched": [
+    "goat",
+    "breeding"
+   ],
+   "abstract_zh": ""
+  },
+  {
+   "doi": "10.3390/ani16244051",
+   "title": "Forage Biomass, Milk Production, and Subclinical Mastitis Prevalence Under Traditional and Improved Grazing Systems in the Colombian Amazon",
+   "abstract": "The Caquetá department, located in Southern Colombia, has undergone significant land-use transformation, driven by agricultural colonization, armed conflict, and, later, cattle ranching expansion. This uncontrolled agricultural expansion has meant that livestock farming lacks widespread adoption of technologies and monitoring mechanisms. Studies have demonstrated that implementation of environmentally sustainable livestock systems drives efficient resource use, increasing productivity and enhancing livelihoods where adopted. This study conducted a sequential, within-cow comparison of forage biomass and quality, milk yield and composition, and subclinical mastitis prevalence under traditional (TS) and optimized grazing systems (OGSs) on 15 smallholder farms in northern Caquetá, Colombia. The same cows were evaluated first under TS and subsequently under OGS. Optimized systems include rotational grazing, improved pasture, trees and water accessibility, whilst traditional systems include continuous and extensive grazing with limited access to water for animals. Milk yield was significantly higher during the OGS evaluation period than during the TS period (p &lt; 0.05), and 23% higher forage biomass (1398 vs. 1136 kg DM ha−1). Milk protein, milk fat and non-fat solids did not differ significantly; somatic cell counts (SCCs) were lower in OGSs. Sporadic cases of subclinical mastitis were detected in both systems. The sequential comparison showed that OGSs were associated with greater forage availability and milk production, but no detectable difference in subclinical mastitis prevalence. Because system and evaluation period were confounded, the observed differences cannot be attributed exclusively to the grazing system. Longer-term studies with randomized or counterbalanced treatment sequences are needed to confirm these findings.",
+   "authors": [
+    "Alejandro Montoya",
+    "Mauricio-Efren Sotelo",
+    "Juan-Gabriel Ortiz",
+    "Viviana Rivera",
+    "Juan Velasco-Bolaños",
+    "Alejandra Marin",
+    "Jacobo Arango"
+   ],
+   "journal": "Animals",
+   "url": "https://doi.org/10.3390/ani16244051",
+   "date": "2026-12-18",
+   "first_seen": "2026-12-19",
+   "score": 3.0,
+   "matched": [
+    "cattle",
+    "livestock"
+   ],
+   "abstract_zh": ""
+  },
+  {
+   "doi": "10.3390/ani16244049",
+   "title": "Integrated Analysis of Blood Transcriptome and Metabolome in Wuzhishan Pigs and Large White Pigs",
+   "abstract": "Blood is easy to collect and can comprehensively reflect the body’s physiological and metabolic status. To compare blood transcriptome and plasma metabolome differences between Wuzhishan (WZS) pigs and Large White (LW) pigs and elucidate the molecular basis of their germplasm differentiation, we collected blood samples from both breeds for transcriptome sequencing and untargeted plasma metabolomics (LC-MS). We identified 1568 DEGs mainly associated with immune system regulation, lymphocyte-mediated immune responses, cytokine production regulation, Th17 cell differentiation, intestinal immune network for IgA production, NF-κB signaling, and infection-related pathways. LC-MS detected 2370 metabolites, of which 522 DAMS were enriched in unsaturated fatty acid biosynthesis, FcγR-mediated phagocytosis, African trypanosomiasis, galactose metabolism, and central carbon metabolism in cancer. Integrated analysis revealed pathways related to immune/infection and galactose metabolism. These results provide candidate genes and metabolites for elucidating the molecular basis of immune and metabolic differences between the two breeds.",
+   "authors": [
+    "Linlin Chen",
+    "Ruiping Sun",
+    "Zhe Chao",
+    "Yan Zhang",
+    "Yuwei Ren",
+    "Feng Wang"
+   ],
+   "journal": "Animals",
+   "url": "https://doi.org/10.3390/ani16244049",
+   "date": "2026-12-18",
+   "first_seen": "2026-12-19",
+   "score": 3.0,
+   "matched": [
+    "omics"
+   ],
+   "abstract_zh": ""
+  },
+  {
+   "doi": "10.3390/ani16244061",
+   "title": "Dietary Zizania latifolia Polysaccharide Attenuates Zearalenone-Induced Toxicity in Crucian Carp, with Associated Changes in Brain–Liver–Ovary Axis Markers",
+   "abstract": "Plant aquafeeds increase Zearalenone (ZEA) contamination risk, but ZEA-induced neurometabolic reproductive axis toxicity and natural polysaccharides have not been studied. Short-term (4-week) and long-term (8-week) Carassius auratus models were constructed using ZEA (1000 and 2000 μg/kg) with or without Zizania latifolia polysaccharides (ZLP; 0.2% and 0.5%) to assess brain–liver–ovary axis responses via transcriptomics, histopathology and biochemistry. Cross-tissue WGCNA and Spearman analyses showed that chronic ZEA affected inter-organ transcriptional coordination and drove systemic axis decoupling. After 4 weeks, marked estrogenic mimicry was induced, with vitellogenin accumulation and ESR1/ESR2 upregulation at the gene expression level. After 8 weeks, ZEA exposure was associated with metabolic reprogramming, neuroinflammatory responses, brain histopathological changes, and altered expression of tight-junction-associated and cell-death-related genes. ZLP acted bidirectionally, limiting early hyper-estrogenic surges and restoring severely suppressed neuroendocrine and metabolic signaling in high-dose stress. ZLP is a multi-target natural regulator that recoups the neurometabolic–reproductive feedback loop to improve host tolerance to high-dose stress.",
+   "authors": [
+    "Mingda Li",
+    "Jiarui Cui",
+    "Zhanxin Wang",
+    "Yuying Wu",
+    "Yuehong Li"
+   ],
+   "journal": "Animals",
+   "url": "https://doi.org/10.3390/ani16244061",
+   "date": "2026-12-18",
+   "first_seen": "2026-12-19",
    "score": 3.0,
    "matched": [
     "omics"
@@ -16742,6 +17043,26 @@
    "abstract_zh": ""
   },
   {
+   "doi": "10.3390/poultry5060087",
+   "title": "The Preparation of Functional Peptides from Egg White Proteins and Their Potential Applications",
+   "abstract": "Bioactive peptides derived from egg white proteins have attracted researchers due to their diverse functions and potential applications across the food, nutraceutical, and therapeutic industries. Chicken egg white is one of the best-characterized protein sources and can yield a variety of bioactive peptides during enzymatic hydrolysis. These egg white protein-derived peptides exhibit diverse functional properties, including antimicrobial, antioxidant, anticancer, and ACE-inhibitory activities, depending on the specific enzymes and conditions used to hydrolyze the egg white proteins. This review critically examines the production of egg white protein-derived peptides, their structure–activity relationships, gastrointestinal digestion, absorption, and post-absorptive fate, as well as the broad functional applications of egg white proteins. Evidence from in vitro and in vivo studies highlights the powerful antioxidant, antihypertensive, antimicrobial, immunomodulatory, anti-inflammatory, and gut-health-promoting applications of egg white protein derivatives. Furthermore, we evaluate how food matrix interactions, transepithelial transport pathways, and peptide structural resilience influence the bioavailability of egg white proteins in functional formulations. Despite extensive research on egg white protein hydrolysis, significant knowledge gaps remain regarding the in vivo fate, organ-specific functions, and long-term safety profiles of egg white protein-derived peptides, critical factors for establishing regulatory approval and expanding commercial adoption. Ultimately, this review summarizes current protein processing and absorption pathways, identifies key challenges, and outlines future research directions to optimize the bioavailability, functionality, and practical applications of egg white proteins across the food, pharmaceutical, and healthcare sectors.",
+   "authors": [
+    "Maggonage Hasini Udeshika Maggonage",
+    "Edirisingha Dewage Nalaka Sandun Abeyrathne",
+    "Xi Huang",
+    "Dong Uk Ahn"
+   ],
+   "journal": "Poultry",
+   "url": "https://doi.org/10.3390/poultry5060087",
+   "date": "2026-12-15",
+   "first_seen": "2026-12-16",
+   "score": 2.0,
+   "matched": [
+    "chicken"
+   ],
+   "abstract_zh": ""
+  },
+  {
    "doi": "10.3390/ani16243999",
    "title": "Effects of Trans10,cis12 CLA on Lipogenesis and Gene Expression Profiles of Adipose Tissue of Holstein Cows and Cultured Primary Adipocytes",
    "abstract": "Dietary conjugated linoleic acid (CLA) reduces milk fat content and body fat mobilization in lactating dairy cows. However, the candidate genes and molecular mechanisms underlying CLA-mediated regulatory effects are not completely elucidated. Therefore, we analyzed the expression of candidate genes in adipose and muscle tissues of CLA-supplemented lactating dairy cows, as well as effects of trans10,cis12 CLA (t10,c12 CLA) on differentiation, lipid deposition, and adipogenic gene expression in cultured bovine adipocytes. CLA mixture supplementation altered the expression of genes associated with fatty acid oxidation, electron transport chain, glycolysis, transcription factors, and microlipophagy in subcutaneous fat (SCF) of lactating dairy cows (p &lt; 0.05), but not in intermuscular fat or muscle tissue. In differentiating preadipocytes, t10,c12 CLA (5–200 μM) increased the frequency of larger lipid droplets in a dose-dependent manner on day 4. While 5 and 10 μM t10,c12 CLA further supported this trend on day 6 and 8, the higher doses of 50 and 100 μM t10,c12 CLA markedly reduced lipid-droplet size (p &lt; 0.05). At mRNA level, t10,c12 CLA inhibited the expression of adipogenic biomarkers in a time- and dose-dependent manner. In addition, t10,c12 CLA increased the localization of ARL8B at the lipid-droplet surface of adipocytes (p &lt; 0.05). Thus, CLA modulated transcriptional processes in SCF and reduced lipid-droplet accumulation in adipocytes. Whether ARL8B-dependent microlipophagy is a potential pathway involved in the CLA-induced regulation of lipid metabolism in bovine adipocytes and adipose tissues, needs further investigations.",
@@ -16760,26 +17081,6 @@
    "score": 2.0,
    "matched": [
     "bovine"
-   ],
-   "abstract_zh": ""
-  },
-  {
-   "doi": "10.3390/poultry5060087",
-   "title": "The Preparation of Functional Peptides from Egg White Proteins and Their Potential Applications",
-   "abstract": "Bioactive peptides derived from egg white proteins have attracted researchers due to their diverse functions and potential applications across the food, nutraceutical, and therapeutic industries. Chicken egg white is one of the best-characterized protein sources and can yield a variety of bioactive peptides during enzymatic hydrolysis. These egg white protein-derived peptides exhibit diverse functional properties, including antimicrobial, antioxidant, anticancer, and ACE-inhibitory activities, depending on the specific enzymes and conditions used to hydrolyze the egg white proteins. This review critically examines the production of egg white protein-derived peptides, their structure–activity relationships, gastrointestinal digestion, absorption, and post-absorptive fate, as well as the broad functional applications of egg white proteins. Evidence from in vitro and in vivo studies highlights the powerful antioxidant, antihypertensive, antimicrobial, immunomodulatory, anti-inflammatory, and gut-health-promoting applications of egg white protein derivatives. Furthermore, we evaluate how food matrix interactions, transepithelial transport pathways, and peptide structural resilience influence the bioavailability of egg white proteins in functional formulations. Despite extensive research on egg white protein hydrolysis, significant knowledge gaps remain regarding the in vivo fate, organ-specific functions, and long-term safety profiles of egg white protein-derived peptides, critical factors for establishing regulatory approval and expanding commercial adoption. Ultimately, this review summarizes current protein processing and absorption pathways, identifies key challenges, and outlines future research directions to optimize the bioavailability, functionality, and practical applications of egg white proteins across the food, pharmaceutical, and healthcare sectors.",
-   "authors": [
-    "Maggonage Hasini Udeshika Maggonage",
-    "Edirisingha Dewage Nalaka Sandun Abeyrathne",
-    "Xi Huang",
-    "Dong Uk Ahn"
-   ],
-   "journal": "Poultry",
-   "url": "https://doi.org/10.3390/poultry5060087",
-   "date": "2026-12-15",
-   "first_seen": "2026-12-16",
-   "score": 2.0,
-   "matched": [
-    "chicken"
    ],
    "abstract_zh": ""
   },
@@ -16867,6 +17168,72 @@
    "matched": [
     "cattle",
     "sheep"
+   ],
+   "abstract_zh": ""
+  },
+  {
+   "doi": "10.3390/ani16244065",
+   "title": "Field Trial of a Shortened Welfare Assessment Tool (sWAT) for Working Equids in Low- and Middle-Income Countries",
+   "abstract": "Robust, reliable welfare assessment tools are needed to monitor and improve working equid welfare in low- and middle-income countries. This study describes the update and evaluation of a shortened welfare assessment tool (sWAT) developed by World Horse Welfare for application in its international programmes. An initial retrospective review of data recorded by an earlier version of the tool (sWAT-v1) identified indicator-wording, response-format, and platform-level problems. The tool, its digital platform, and assessor training were updated (sWAT-v2) and evaluated through a six-month field trial, video-based inter-assessor reliability exercise, and user-evaluation survey. Over the trial period, 134 assessors completed 3608 eligible assessments across 11 countries, with reductions in some data-entry errors relative to sWAT-v1. Twenty assessors independently scored 16 videos of working equids; agreement was fair for wound-type classification (Krippendorff’s α = 0.33) and behavioural indicators (α = 0.26–0.30), moderate for lameness (α = 0.43), and substantial for body condition scoring (α = 0.66–0.70). A user feedback survey (n = 14) indicated strong endorsement of the revised tool and training. This study illustrates an iterative process, from data review and updates to field trial, reliability testing, and user feedback, for refining welfare assessment tools for working equids.",
+   "authors": [
+    "Freya K. M. Rooke",
+    "Sarah L. Freeman",
+    "Katie L. Burrell",
+    "John H. Burford",
+    "Isabella Wild",
+    "Amanda L. Roshier"
+   ],
+   "journal": "Animals",
+   "url": "https://doi.org/10.3390/ani16244065",
+   "date": "2026-12-18",
+   "first_seen": "2026-12-19",
+   "score": 2.0,
+   "matched": [
+    "semen"
+   ],
+   "abstract_zh": ""
+  },
+  {
+   "doi": "10.3390/ani16244064",
+   "title": "Spatiotemporal Patterns of Wintering Gulls in Hungary: Abundance, Distribution and Species Composition",
+   "abstract": "Gull assemblages exhibit considerable seasonal and geographical variation, but nationwide information on their non-breeding distribution in Central Europe remains limited. We investigated gull abundance, species composition and spatial relationships between feeding and roosting sites across six regions of Hungary between January 2024 and March 2026. Surveys covered 83 roosts, 33 landfills and two other observation sites. Recorded abundance varied substantially among months under variable survey coverage, peaking at 65,248 individuals in November 2024. Black-headed Gulls (Chroicocephalus ridibundus) were most abundant in autumn, whereas Common Gulls (Larus canus) peaked in midwinter. The relative proportions of Caspian Gulls (Larus cachinnans) and Yellow-legged Gulls (Larus michahellis) at landfills differed significantly among regions and survey periods (p &lt; 0.001). In autumn 2025, Caspian Gulls became dominant earlier in eastern and southern Hungary than in western and central regions, predominating nationwide by December. The 17 regularly used landfills were closer to recorded roosts than other surveyed landfills (median: 12.71 versus 14.27 km). However, neither conventional (p = 0.069) nor Firth’s penalised logistic regression (p = 0.101) nor sensitivity analyses provided robust evidence of an association. These findings highlight pronounced spatiotemporal variation in Hungarian gull assemblages and the value of coordinated nationwide monitoring.",
+   "authors": [
+    "Andor Pitó"
+   ],
+   "journal": "Animals",
+   "url": "https://doi.org/10.3390/ani16244064",
+   "date": "2026-12-18",
+   "first_seen": "2026-12-19",
+   "score": 2.0,
+   "matched": [
+    "breeding"
+   ],
+   "abstract_zh": ""
+  },
+  {
+   "doi": "10.3390/ani16244055",
+   "title": "Integrated Transcriptomic and Physiological Insights into the Response of the Liver of Juvenile Largemouth Bass (Micropterus salmoides) to Acute Temperature Stress",
+   "abstract": "Acute temperature fluctuations are becoming more frequent under global climate change, posing substantial physiological challenges to cultured fish, especially temperature-sensitive juvenile fish. Largemouth bass (Micropterus salmoides) is a commercially important aquaculture species, and its juveniles are highly sensitive to temperature changes. However, the molecular response mechanisms of their liver under acute temperature stress remain unclear. Juvenile largemouth bass were exposed to four temperature treatments (i.e., 24 °C, 27 °C, 30 °C, and 33 °C). Liver samples were collected at 0, 24, 48, and 96 h for biochemical assays and at 24 and 96 h for transcriptomic and qRT-PCR analyses to investigate the effects of acute temperature stress. The results showed that heat stress (i.e., 30 °C and 33 °C) increased hepatic AKP, ACP, GSH-Px, and LZM activities and C3 and IgM levels. The activities of key enzymes involved in the tricarboxylic acid cycle, including CS, α-KGDHC, and ICDHc, and hepatic ATP content exhibited temperature- and time-dependent changes. Compared with the 27 °C control, the 33 °C group showed higher ATP content at 24, 48, and 96 h. CS and ICDHc showed progressive increases with prolonged heat exposure, especially at 33 °C. Transcriptomic analysis revealed that the number of differentially expressed genes decreased from 24 to 96 h at 24 and 30 °C but remained comparatively high at 33 °C. Functional enrichment analyses revealed distinct GO and KEGG profiles among the temperature comparisons and exposure durations. RNA-seq and qRT-PCR showed both concordant and divergent expression patterns across genes and treatment groups. These findings demonstrate that acute temperature stress elicits coordinated but temperature-dependent physiological and transcriptional responses in juvenile largemouth bass, with prolonged exposure to 33 °C associated with sustained molecular stress responses. The results of this study will increase our understanding of the underlying mechanisms of the liver transcriptional responses to acute temperature stress in temperature-sensitive juvenile fish.",
+   "authors": [
+    "Shasha Zhao",
+    "Haoran Liu",
+    "Mengping Tian",
+    "Guofu Huang",
+    "Yucui Shi",
+    "Yanan Wu",
+    "Wenbin Ma",
+    "Xiaojuan An",
+    "Tuya Gegen",
+    "Yang Li",
+    "Lei Zhang"
+   ],
+   "journal": "Animals",
+   "url": "https://doi.org/10.3390/ani16244055",
+   "date": "2026-12-18",
+   "first_seen": "2026-12-19",
+   "score": 2.0,
+   "matched": [
+    "heat stress"
    ],
    "abstract_zh": ""
   },
@@ -18593,6 +18960,27 @@
    "score": 1.0,
    "matched": [
     "disease"
+   ],
+   "abstract_zh": ""
+  },
+  {
+   "doi": "10.3390/ani16244060",
+   "title": "Seasonal Variation in Gut Microbiota of Migratory Wild Passerine Bird Siberian Rubythroat (Luscinia calliope)",
+   "abstract": "Migratory birds along the East Asian–Australasian Flyway depend on stopover sites to refuel, and their gut microbiota—a sensitive indicator of host health and habitat exposure—remains poorly studied across seasons in protected species such as the Siberian Rubythroat (Luscinia calliope), a Class II nationally protected migrant. Using 16S rRNA sequencing of faeces collected at spring and autumn stopovers in Jilin City, China, we compared community composition, diversity and PICRUSt2-predicted pathways between the two migration periods. Firmicutes dominated spring (77.40%), whereas Proteobacteria was most abundant in autumn (34.48%); Catellicoccus predominated in spring (63.67%) and Intestinirhabdus in autumn (8.10%). Metabolism was the dominant functional category in both seasons, yet far higher in autumn (80.0% vs. 63.0%), with lipid, amino acid and nucleotide metabolism significantly enriched. Seasonal enrichment of indicator genera, notably Staphylococcus and Comamonas_F, suggests exposure to emerging contaminants such as microplastics and aromatic compounds in the stopover habitat. These findings reveal seasonal restructuring of gut microbial structure and function, advancing understanding of microbiome-mediated adaptation in migratory birds and providing evidence for ecological health assessment and targeted conservation of threatened avian species.",
+   "authors": [
+    "Qianxi Fan",
+    "Fang Sun",
+    "Tong Yang",
+    "Fawen Qian",
+    "Weiping Shang"
+   ],
+   "journal": "Animals",
+   "url": "https://doi.org/10.3390/ani16244060",
+   "date": "2026-12-18",
+   "first_seen": "2026-12-19",
+   "score": 1.0,
+   "matched": [
+    "amino acid"
    ],
    "abstract_zh": ""
   },
@@ -24661,29 +25049,6 @@
    "abstract_zh": ""
   },
   {
-   "doi": "10.3390/ani16244024",
-   "title": "Evaluation of Hypoxia Tolerance and Physiological Responses of the Yunjin Hybrid Grouper (Epinephelus moara ♀ × E. tukula ♂)",
-   "abstract": "To evaluate the hypoxia tolerance and physiological responses of the new Yunjin hybrid grouper germplasm (Epinephelus moara ♀ × E. tukula ♂), this study compared the hybrid and its parents reared under identical conditions. First, the oxygen consumption rates and asphyxiation points of the three fish groups were measured. Histological changes in the liver and gills, as well as changes in liver and serum antioxidant enzyme activities, were then analyzed under hypoxic stress. The results showed that the oxygen consumption rate of the Yunjin hybrid grouper was 0.19 ± 0.03 mg/(g·h), and its asphyxiation point was 0.47 ± 0.01 mg/L, significantly lower than those of the paternal E. tukula (0.49 ± 0.01 mg/L) and maternal E. moara (0.53 ± 0.00 mg/L). Histological analysis under hypoxic conditions revealed less tissue damage in the Yunjin hybrid grouper than in its parents. Its enhanced hypoxia tolerance was associated with increased secondary lamellar width and a hepatic inflammatory response. Under hypoxia, antioxidant enzyme activities (superoxide dismutase, catalase, and glutathione peroxidase) and malondialdehyde levels changed more markedly in the parents, whereas the changes in these indicators in the Yunjin hybrid grouper closely followed the progressive decline in dissolved oxygen. As oxidative stress intensified, antioxidant enzymes were significantly activated, but their activities recovered markedly during reoxygenation. In addition, changes in lactate dehydrogenase activity in the Yunjin hybrid grouper also mirrored the progressive decline in dissolved oxygen, suggesting that energy metabolism and the antioxidant enzyme system jointly contributed to the physiological response to hypoxia. In summary, the hypoxia tolerance of the Yunjin hybrid grouper was greater than that of its parents. These findings provide basic data to support the promotion of hypoxia-tolerant grouper varieties and the investigation of heterosis.",
-   "authors": [
-    "Xinlu Jiao",
-    "Yongsheng Tian",
-    "Yongjun Guo",
-    "Yimeng Wang",
-    "Yahui Zhang",
-    "Kaige Cheng",
-    "Zhentong Li",
-    "Yidan Xu",
-    "Yang Liu"
-   ],
-   "journal": "Animals",
-   "url": "https://doi.org/10.3390/ani16244024",
-   "date": "2026-12-17",
-   "first_seen": "2026-12-18",
-   "score": 0.0,
-   "matched": [],
-   "abstract_zh": ""
-  },
-  {
    "doi": "10.3390/ani16244038",
    "title": "Comparative Evaluation of Storage Conditions for Equine Leucocyte-Poor Platelet-Rich Plasma (P-PRP)—Effects of Anticoagulants and Storage Temperatures on Platelet Count and Cytokine Profile",
    "abstract": "Platelet-rich plasma (PRP) is an autologous blood product, widely used in regenerative medicine. This study aimed to investigate the effects of different storage conditions on leucocyte-poor PRP (P-PRP) in short-term storage. Whole blood from eight horses was sampled. P-PRP was prepared using two anticoagulants—acid citrate dextrose solution-A (ACD-A) and sodium citrate (SC)—and stored at 4 °C and −20 °C for seven days. Platelet counts were analyzed on collection day (day 0) and on days 3, 5, and 7 after storage. Cytokine concentrations of P-PRP on days 0 and 7 (IFN-γ, IL-1β, and IL-10) were analyzed using sandwich ELISA. In P-PRP ACD-A and SC, a significant decrease in platelet counts was shown between days 0 and 3. Significantly higher platelet counts were observed at 4 °C compared to −20 °C on days 3, 5 and 7, and in ACD-A compared to SC at all time points (p &lt; 0.001 for all comparisons). No significant effects of storage conditions were shown on IL-1β and IL-10 concentrations, whereas IFN-γ concentrations in P-PRP SC were lower at −20 °C vs. 4 °C, and lower than in P-PRP ACD-A at days 0 and 7 at −20 °C. However, how the characteristics of P-PRP influence the clinical application needs to be further elucidated.",
@@ -24697,44 +25062,6 @@
    ],
    "journal": "Animals",
    "url": "https://doi.org/10.3390/ani16244038",
-   "date": "2026-12-17",
-   "first_seen": "2026-12-18",
-   "score": 0.0,
-   "matched": [],
-   "abstract_zh": ""
-  },
-  {
-   "doi": "10.3390/ani16244041",
-   "title": "Comparing Urea Alone Versus Urea Combined with Ammonium Chloride as Partial Replacements for Soybean Meal in High-Concentrate Lambs: A 90-Day Evaluation of Performance, Hepatic Status, and Rumen Microbiota",
-   "abstract": "Soybean meal (SBM) is costly, but sole urea feeding in high-concentrate diets can cause metabolic issues. We evaluated whether combining urea with ammonium chloride (AC) prevents the negative effects of long-term sole urea replacement in high-concentrate finishing lambs. Eighteen Dumeng male lambs (23.23 ± 1.34 kg) received three isonitrogenous high-concentrate diets (n = 6): CON, 1.5% urea premix replacing SBM (U1), and 1.15% urea premix + 0.5% AC replacing SBM (U2) for 90 d. During days 60–90, U1 had lower ADG and a greater feed: gain ratio than CON and U2 (p &lt; 0.01). U1 also had lower neutral detergent fiber digestibility, greater urinary nitrogen excretion, and lower nitrogen retention than CON (p &lt; 0.05). On day 90, U1 had greater serum aspartate aminotransferase and lower total protein than CON and U2 (p &lt; 0.05). Ruminal acetate, propionate, and total VFAs were greater, whereas isobutyrate was lower in U1 than CON (p &lt; 0.05). U1 had greater Desulfobacterota and Desulfovibrio but lower Shuttleworthia than CON, whereas U2 had lower Shuttleworthia and Syntrophococcus than CON (p &lt; 0.05). In conclusion, sole urea impaired late-stage growth and N utilization, whereas combined urea-AC attenuated these adverse effects.",
-   "authors": [
-    "Min Jiang",
-    "Shuyang Gao",
-    "Henan Lu",
-    "Wenju Lang",
-    "Yuhao Xia",
-    "Qi Liu",
-    "Hairong Wang"
-   ],
-   "journal": "Animals",
-   "url": "https://doi.org/10.3390/ani16244041",
-   "date": "2026-12-17",
-   "first_seen": "2026-12-18",
-   "score": 0.0,
-   "matched": [],
-   "abstract_zh": ""
-  },
-  {
-   "doi": "10.3390/ani16244028",
-   "title": "Steaming and Soaking Hay Alter Water Intake but Not Dry Matter Intake or Fecal Dry Matter in Horses",
-   "abstract": "Steaming and soaking hay are commonly used to modify forage quality for horses, but their effects on water intake, dry matter (DM) intake, fecal DM, and hay preference are not well characterized. This study evaluated the effects of feeding dry, steamed, or soaked hay using six mature horses in a replicated 3 × 3 Latin square design. Free and total water intake, hay DM intake, and fecal DM were measured daily. Soaking hay reduced water-soluble carbohydrates and potassium concentrations compared with dry hay. Horses fed soaked hay consumed less free water than horses fed dry or steamed hay (p &lt; 0.001), whereas total water intake, including forage-derived water, did not differ among treatments (p = 0.507). Hay treatment did not affect DM intake or fecal DM. Following the feeding trial, the six previously adapted horses and six naïve horses completed a preference test. Adapted horses consumed a greater proportion of soaked hay than naïve horses (p = 0.018). These findings indicate that reduced free water consumption with soaking hay does not necessarily correspond to reduced total water intake and suggests that prior exposure may influence acceptance of soaked hay.",
-   "authors": [
-    "Carlee M. Oberlin",
-    "Kaitlyn Hay",
-    "Morgan B. Pyles"
-   ],
-   "journal": "Animals",
-   "url": "https://doi.org/10.3390/ani16244028",
    "date": "2026-12-17",
    "first_seen": "2026-12-18",
    "score": 0.0,
@@ -24765,6 +25092,222 @@
    "url": "https://doi.org/10.3390/ani16244033",
    "date": "2026-12-17",
    "first_seen": "2026-12-18",
+   "score": 0.0,
+   "matched": [],
+   "abstract_zh": ""
+  },
+  {
+   "doi": "10.3390/ani16244041",
+   "title": "Comparing Urea Alone Versus Urea Combined with Ammonium Chloride as Partial Replacements for Soybean Meal in High-Concentrate Lambs: A 90-Day Evaluation of Performance, Hepatic Status, and Rumen Microbiota",
+   "abstract": "Soybean meal (SBM) is costly, but sole urea feeding in high-concentrate diets can cause metabolic issues. We evaluated whether combining urea with ammonium chloride (AC) prevents the negative effects of long-term sole urea replacement in high-concentrate finishing lambs. Eighteen Dumeng male lambs (23.23 ± 1.34 kg) received three isonitrogenous high-concentrate diets (n = 6): CON, 1.5% urea premix replacing SBM (U1), and 1.15% urea premix + 0.5% AC replacing SBM (U2) for 90 d. During days 60–90, U1 had lower ADG and a greater feed: gain ratio than CON and U2 (p &lt; 0.01). U1 also had lower neutral detergent fiber digestibility, greater urinary nitrogen excretion, and lower nitrogen retention than CON (p &lt; 0.05). On day 90, U1 had greater serum aspartate aminotransferase and lower total protein than CON and U2 (p &lt; 0.05). Ruminal acetate, propionate, and total VFAs were greater, whereas isobutyrate was lower in U1 than CON (p &lt; 0.05). U1 had greater Desulfobacterota and Desulfovibrio but lower Shuttleworthia than CON, whereas U2 had lower Shuttleworthia and Syntrophococcus than CON (p &lt; 0.05). In conclusion, sole urea impaired late-stage growth and N utilization, whereas combined urea-AC attenuated these adverse effects.",
+   "authors": [
+    "Min Jiang",
+    "Shuyang Gao",
+    "Henan Lu",
+    "Wenju Lang",
+    "Yuhao Xia",
+    "Qi Liu",
+    "Hairong Wang"
+   ],
+   "journal": "Animals",
+   "url": "https://doi.org/10.3390/ani16244041",
+   "date": "2026-12-17",
+   "first_seen": "2026-12-18",
+   "score": 0.0,
+   "matched": [],
+   "abstract_zh": ""
+  },
+  {
+   "doi": "10.3390/ani16244024",
+   "title": "Evaluation of Hypoxia Tolerance and Physiological Responses of the Yunjin Hybrid Grouper (Epinephelus moara ♀ × E. tukula ♂)",
+   "abstract": "To evaluate the hypoxia tolerance and physiological responses of the new Yunjin hybrid grouper germplasm (Epinephelus moara ♀ × E. tukula ♂), this study compared the hybrid and its parents reared under identical conditions. First, the oxygen consumption rates and asphyxiation points of the three fish groups were measured. Histological changes in the liver and gills, as well as changes in liver and serum antioxidant enzyme activities, were then analyzed under hypoxic stress. The results showed that the oxygen consumption rate of the Yunjin hybrid grouper was 0.19 ± 0.03 mg/(g·h), and its asphyxiation point was 0.47 ± 0.01 mg/L, significantly lower than those of the paternal E. tukula (0.49 ± 0.01 mg/L) and maternal E. moara (0.53 ± 0.00 mg/L). Histological analysis under hypoxic conditions revealed less tissue damage in the Yunjin hybrid grouper than in its parents. Its enhanced hypoxia tolerance was associated with increased secondary lamellar width and a hepatic inflammatory response. Under hypoxia, antioxidant enzyme activities (superoxide dismutase, catalase, and glutathione peroxidase) and malondialdehyde levels changed more markedly in the parents, whereas the changes in these indicators in the Yunjin hybrid grouper closely followed the progressive decline in dissolved oxygen. As oxidative stress intensified, antioxidant enzymes were significantly activated, but their activities recovered markedly during reoxygenation. In addition, changes in lactate dehydrogenase activity in the Yunjin hybrid grouper also mirrored the progressive decline in dissolved oxygen, suggesting that energy metabolism and the antioxidant enzyme system jointly contributed to the physiological response to hypoxia. In summary, the hypoxia tolerance of the Yunjin hybrid grouper was greater than that of its parents. These findings provide basic data to support the promotion of hypoxia-tolerant grouper varieties and the investigation of heterosis.",
+   "authors": [
+    "Xinlu Jiao",
+    "Yongsheng Tian",
+    "Yongjun Guo",
+    "Yimeng Wang",
+    "Yahui Zhang",
+    "Kaige Cheng",
+    "Zhentong Li",
+    "Yidan Xu",
+    "Yang Liu"
+   ],
+   "journal": "Animals",
+   "url": "https://doi.org/10.3390/ani16244024",
+   "date": "2026-12-17",
+   "first_seen": "2026-12-18",
+   "score": 0.0,
+   "matched": [],
+   "abstract_zh": ""
+  },
+  {
+   "doi": "10.3390/ani16244028",
+   "title": "Steaming and Soaking Hay Alter Water Intake but Not Dry Matter Intake or Fecal Dry Matter in Horses",
+   "abstract": "Steaming and soaking hay are commonly used to modify forage quality for horses, but their effects on water intake, dry matter (DM) intake, fecal DM, and hay preference are not well characterized. This study evaluated the effects of feeding dry, steamed, or soaked hay using six mature horses in a replicated 3 × 3 Latin square design. Free and total water intake, hay DM intake, and fecal DM were measured daily. Soaking hay reduced water-soluble carbohydrates and potassium concentrations compared with dry hay. Horses fed soaked hay consumed less free water than horses fed dry or steamed hay (p &lt; 0.001), whereas total water intake, including forage-derived water, did not differ among treatments (p = 0.507). Hay treatment did not affect DM intake or fecal DM. Following the feeding trial, the six previously adapted horses and six naïve horses completed a preference test. Adapted horses consumed a greater proportion of soaked hay than naïve horses (p = 0.018). These findings indicate that reduced free water consumption with soaking hay does not necessarily correspond to reduced total water intake and suggests that prior exposure may influence acceptance of soaked hay.",
+   "authors": [
+    "Carlee M. Oberlin",
+    "Kaitlyn Hay",
+    "Morgan B. Pyles"
+   ],
+   "journal": "Animals",
+   "url": "https://doi.org/10.3390/ani16244028",
+   "date": "2026-12-17",
+   "first_seen": "2026-12-18",
+   "score": 0.0,
+   "matched": [],
+   "abstract_zh": ""
+  },
+  {
+   "doi": "10.1002/age.70233",
+   "title": "Issue Information",
+   "abstract": "",
+   "authors": [],
+   "journal": "Animal Genetics",
+   "url": "https://doi.org/10.1002/age.70233",
+   "date": "2026-12-18",
+   "first_seen": "2026-12-19",
+   "score": 0.0,
+   "matched": [],
+   "abstract_zh": ""
+  },
+  {
+   "doi": "10.1080/00439339.2026.2779166",
+   "title": "Limestone particle size in layer hen diets: a critical review of calcium utilization, eggshell quality and skeletal integrity",
+   "abstract": "",
+   "authors": [
+    "Mohamed E. Abd El-Hack",
+    "Mohamed M.F. El-Mekkawy"
+   ],
+   "journal": "World's Poultry Science Journal",
+   "url": "https://doi.org/10.1080/00439339.2026.2779166",
+   "date": "2026-12-18",
+   "first_seen": "2026-12-19",
+   "score": 0.0,
+   "matched": [],
+   "abstract_zh": ""
+  },
+  {
+   "doi": "10.3390/ani16244056",
+   "title": "Potential Climatic Suitability of Apodemus agrarius in China Under Historical and Future Climate Scenarios",
+   "abstract": "Apodemus agrarius is a widely distributed rodent of agricultural importance in China, where it damages crops and can carry pathogens associated with zoonotic infections (including infections caused by Hantavirus, Borrelia burgdorferi, and Toxoplasma gondii). Climate-driven shifts in its potential distribution may have important implications for regional ecological stability and public health. Nonetheless, its distributional patterns across distinct climatic periods, as well as the climatic predictors associated with them, have not been thoroughly investigated. Using occurrence records of A. agrarius in China from three periods (1970–1999, 2000–2009, and 2010–2024), we screened 19 bioclimatic variables and fitted parameter-optimized period-specific MaxEnt models to estimate relative climatic suitability. The model fitted with the 1970–1999 records and that period’s parameter settings was projected unchanged onto the climatic layers of all three historical periods (consistently calibrated model, CCM). The 2010–2024 model was used to project future climatic suitability under SSP1-2.6, SSP2-4.5 and SSP5-8.5. Spatially blocked cross-validation yielded AUC values of 0.805 ± 0.087, 0.781 ± 0.171 and 0.725 ± 0.083, respectively; random partitions yielded higher values. The period-specific models placed most suitable areas in southwestern, central-eastern and northeastern China, with core areas in eastern Sichuan, Chongqing, northern Guizhou, Hunan and coastal Zhejiang. Between 1970–1999 and 2010–2024, total climatically suitable area calculated from thresholded mean suitability maps increased by 26.9% in the period-specific models and by 5.2% in the CCM, although replicate-wise changes were more variable, particularly in the CCM; highly suitable area decreased and moderately suitable area increased, indicating a redistribution among suitability classes. Relative to 2010–2024, projected total suitable area increased under SSP2-4.5 at the primary threshold of 0.3 (+3.3% to +14.1%) and decreased under SSP1-2.6 and SSP5-8.5; the projected decreases under SSP1-2.6 and SSP5-8.5 were consistent across thresholds of 0.2–0.4, whereas the SSP2-4.5 increase was threshold-dependent. The largest increase relative to 1970–1999 was 44.74%, under SSP2-4.5 in 2060–2080. The centroid shifted northward in the period-specific historical predictions, whereas the CCM centroid returned to near its starting location. Annual precipitation and temperature-related variables were the leading predictors in the period-specific models; mean temperature of the warmest quarter replaced minimum temperature of the coldest month among the leading predictors in 2010–2024. These results characterize changes in potential climatic suitability and can support targeted monitoring of A. agrarius.",
+   "authors": [
+    "Guangtong Guo",
+    "Kuiyou Chen",
+    "Yuexuan Ding",
+    "Jiahao Chang",
+    "Yutong Chen",
+    "Wenying Chang",
+    "Youyou Zhao",
+    "Xin’gen Yang",
+    "Yue Ren"
+   ],
+   "journal": "Animals",
+   "url": "https://doi.org/10.3390/ani16244056",
+   "date": "2026-12-18",
+   "first_seen": "2026-12-19",
+   "score": 0.0,
+   "matched": [],
+   "abstract_zh": ""
+  },
+  {
+   "doi": "10.3390/ani16244053",
+   "title": "Artificial Intelligence as a Useful Tool in Behavioural Studies",
+   "abstract": "Understanding animal behaviour is fundamental to ethology, ecology, conservation biology, animal welfare, and animal production [...]",
+   "authors": [
+    "Cino Pertoldi",
+    "Sussie Pagh"
+   ],
+   "journal": "Animals",
+   "url": "https://doi.org/10.3390/ani16244053",
+   "date": "2026-12-18",
+   "first_seen": "2026-12-19",
+   "score": 0.0,
+   "matched": [],
+   "abstract_zh": ""
+  },
+  {
+   "doi": "10.3390/ani16244058",
+   "title": "Effects of Replacing Soybean Oil with an Emulsified Composite Lipid Preparation on Growth Performance, Immune and Inflammatory Responses, and Intestinal Function in Weaned Piglets",
+   "abstract": "This study evaluated the effects of replacing soybean oil on an equal weight basis with an emulsified composite lipid preparation on growth performance, serum immune and inflammatory markers, intestinal redox indicators, digestive enzyme activities, and intestinal morphology in weaned piglets. A total of 80 healthy 28-day-old Duroc × Landrace × Yorkshire piglets (initial body weight, 6.68 ± 0.29 kg) were assigned to two dietary treatments, with five replicate pens per treatment and eight piglets per pen. The experiment lasted 28 days. Diets contained either 1.50% soybean oil or 1.50% emulsified composite lipid preparation. Growth performance was not significantly affected (p &gt; 0.05), although Gain:feed (G: F) tended to decrease during days 15–28 (p = 0.06). Piglets fed the composite lipid diet had lower serum interleukin (IL)-1β and IL-6 concentrations and higher IL-10 concentrations on days 14 and 28 (p &lt; 0.05). They also showed changes in selected intestinal antioxidant indicators, including lower jejunal and ileal malondialdehyde concentrations and glutathione peroxidase activities (p &lt; 0.05). Duodenal and jejunal amylase activities and ileal lipase activity were higher (p &lt; 0.05). Jejunal crypt depth was greater (p &lt; 0.05), while the ileal villus-height-to-crypt-depth ratio tended to be higher (p = 0.06). Overall, equal weight replacement of soybean oil with the composite lipid preparation did not affect growth performance but was associated with changes in serum immune markers, intestinal redox indicators, and selected digestive enzyme activities. Because the preparation had a lower lipid density than soybean oil, these results should be interpreted as effects of the overall replacement rather than isolated lipid-source effects.",
+   "authors": [
+    "Shuang Dong",
+    "Yiou Xu",
+    "Yongxi Ma",
+    "Jihua Wang",
+    "Yu Cao"
+   ],
+   "journal": "Animals",
+   "url": "https://doi.org/10.3390/ani16244058",
+   "date": "2026-12-18",
+   "first_seen": "2026-12-19",
+   "score": 0.0,
+   "matched": [],
+   "abstract_zh": ""
+  },
+  {
+   "doi": "10.3390/ani16244050",
+   "title": "The Impact of Feed Taste Variety on the Performance of Commercial Nursery Pigs",
+   "abstract": "The lack of sensory variety in feed may decrease its hedonic value, reducing feed intake and compromising performance and welfare of animals. This study evaluated the effect of weekly feed taste variety on the performance of commercial nursery pigs. Sixteen pens (1243 pigs), balanced across two rooms, were assigned from 33 d of age to a monotony treatment (MON; n = 8; feed with monosodium glutamate, MSG) or a variety treatment (VAR; n = 8; weekly rotation of MSG-supplemented, sucrose-supplemented and non-supplemented feed). Eight non-randomised commercial pens (CON) served as a growth reference. Six focal pigs per pen were weighed weekly, and feed disappearance was recorded per pair of pens sharing feeders. Adjusted for initial body weight, VAR pigs had a higher average daily gain (ADG) than MON pigs over the whole period (414 vs. 325 g/d; difference 89 g/d, 95% confidence interval (CI) 54–124; p &lt; 0.001) and were heavier at the end of the nursery (24.9 vs. 21.1 kg; p &lt; 0.001). Feed disappearance did not differ (p = 0.83), whereas the gain-to-feed ratio was higher in VAR (0.658 vs. 0.515; p = 0.003). VAR pigs also grew faster than CON pigs (p = 0.015), whereas CON and MON pigs did not differ significantly (p = 0.069). Weekly taste rotation was associated with better growth without a measurable difference in feed disappearance; the mechanism remains unresolved.",
+   "authors": [
+    "Sergio A. Guzmán-Pino",
+    "Rocío Palomo",
+    "Carla Vásquez",
+    "Daniela Luna",
+    "Elizabeth Huenul",
+    "Dominic M. Dwyer",
+    "Jaime Figueroa"
+   ],
+   "journal": "Animals",
+   "url": "https://doi.org/10.3390/ani16244050",
+   "date": "2026-12-18",
+   "first_seen": "2026-12-19",
+   "score": 0.0,
+   "matched": [],
+   "abstract_zh": ""
+  },
+  {
+   "doi": "10.3390/ani16244057",
+   "title": "Meta-Transcriptomic Characterization of the RNA Virome of Tropical Maricultured Fish and Their Ectoparasitic Leeches",
+   "abstract": "Meta-transcriptomic surveys of fish RNA viruses have largely focused on temperate and freshwater taxa, leaving tropical maricultured fishes and their ectoparasites comparatively undersampled. We generated 22 meta-transcriptomic libraries from 51 specimens collected in Hainan, southern China, in 2024–2025, comprising 29 fish specimens and 22 blood-feeding leeches collected from fish body surfaces. Forty-six viral contigs were grouped into 28 vOTUs belonging to 13 families. A single known pathogen, red-spotted grouper nervous necrosis virus (RGNNV), dominated transcription and took 88.4% of all viral reads at 100.0% RdRp identity in two hosts. A picorna-like virus was detected in both leeches and groupers, whereas orthomyxo-like and flavi-like lineages were detected only in leeches. Viral community composition differed between leeches and groupers. These findings provide a baseline for viral surveillance in this tropical mariculture system and highlight the potential value of leeches as complementary sampling tools.",
+   "authors": [
+    "Qingqing Zhou",
+    "Yuan Zhuang",
+    "Guohao Wang",
+    "Yongwei Yan",
+    "Xiaomeng Guo",
+    "Wenfeng Li",
+    "Liang Qiu",
+    "Hong Yu",
+    "Hai Huang",
+    "Jie Huang",
+    "Xuan Dong"
+   ],
+   "journal": "Animals",
+   "url": "https://doi.org/10.3390/ani16244057",
+   "date": "2026-12-18",
+   "first_seen": "2026-12-19",
+   "score": 0.0,
+   "matched": [],
+   "abstract_zh": ""
+  },
+  {
+   "doi": "10.3390/ani16244059",
+   "title": "Molecular Identification of Zoonotic Dibothriocephalus Tapeworms in Introduced Salmonids from Chilean Patagonia Using Low-Cost Nanopore Sequencing of the Full cox1 Barcode",
+   "abstract": "Dibothriocephalosis is a fish-borne zoonosis of worldwide distribution. In southern South America two tapeworms infect salmonids: Dibothriocephalus latus and D. dendriticus. Morphological identification of plerocercoids is unreliable, the standard multiplex PCR targets a short cox1 fragment lacking haplotype-level information, and full-length Sanger sequencing requires multiple reactions per specimen. We developed and validated a pipeline recovering near-complete cox1 barcodes on an Oxford Nanopore Flongle, using rapid barcoding and a three-amplicon tiling design spanning 1421 bp, of which 1348 bp derive from the specimen. Twenty-four plerocercoids from rainbow trout (Oncorhynchus mykiss) collected in lakes Colico and Villarrica, Chile, between October and December 2025 were processed in one 24 h run. Of 54,030 reads assigned to specimens, 52,427 (97.0%) passed filtering. Every specimen yielded an assembly, 22 (91.7%) complete; BLAST identified 14 D. latus and 10 D. dendriticus, separated from their nearest congeners by 6.6 and 2.9 percentage points, respectively. The interval separates the two species from each other and, in silico, from D. ditremus, but not from D. ursi. The twelve complete D. latus barcodes were identical. Consumable cost was US$13.08 per specimen, against US$14.50–20.50 for three Sanger reactions. The pipeline offers accessible species-level identification and the sequence length that population-level surveillance requires.",
+   "authors": [
+    "Alejandro Hidalgo",
+    "Giovanni Larama",
+    "Alejandra Andana",
+    "José Villanueva-Rickemberg",
+    "Miranda Astroza",
+    "Patricio de Los Ríos-Escalante",
+    "Tamara Muñoz-Caro",
+    "Flery Fonseca-Salamanca"
+   ],
+   "journal": "Animals",
+   "url": "https://doi.org/10.3390/ani16244059",
+   "date": "2026-12-18",
+   "first_seen": "2026-12-19",
    "score": 0.0,
    "matched": [],
    "abstract_zh": ""
