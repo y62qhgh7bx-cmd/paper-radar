@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-19T02:09:11+00:00",
+ "updated": "2026-12-20T01:39:17+00:00",
  "papers": [
   {
    "doi": "10.1186/s12711-026-01108-y",
@@ -1511,6 +1511,28 @@
     "chicken",
     "broiler",
     "feed conversion ratio",
+    "poultry"
+   ],
+   "abstract_zh": ""
+  },
+  {
+   "doi": "10.1080/00439339.2026.2779164",
+   "title": "Antimicrobial peptides as antibiotic-sparing additives in poultry semen extenders: mechanisms, constraints, and a decision framework",
+   "abstract": "SUMMARYBacterial contamination during poultry semen collection and preservation can compromise sperm function and reproductive performance, while routine antibiotic supplementation in semen extenders raises concerns regarding antimicrobial resistance. Antimicrobial peptides (AMPs) offer a promising antibiotic-sparing approach, but their antibacterial activity alone does not establish reproductive suitability. This critical narrative review synthesises current evidence on bacteriospermia-induced sperm damage, AMP mechanisms, sperm cytotoxicity, bacterial resistance, and the limitations of cross-species extrapolation. Recent studies in rooster semen identify avian β-defensin 1 and cathelicidin-1 as promising candidates for semen preservation. However, their effects are dependent on peptide concentration and storage conditions, with greater bacterial suppression not necessarily translating into improved reproductive outcomes. Compared with other antibiotic-sparing strategies, selected AMPs offer the potential for broad antibacterial activity and direct incorporation into semen extenders, although formulation stability, resistance risks, and manufacturing costs remain important considerations. To bridge the gap between experimental evidence and practical application, we propose a poultry-specific, six-gate decision framework integrating matrix-specific antimicrobial efficacy, sperm compatibility, formulation stability, resistance risk assessment, reproductive validation, and manufacturing feasibility. The proposed decision criteria are illustrative rather than validated acceptance standards. Collectively, the available evidence supports further development of AMPs as components of an integrated bacterial control strategy rather than universal replacements for conventional antibiotics. Independent validation under practical poultry artificial insemination conditions is essential before routine commercial implementation.",
+   "authors": [
+    "Supakorn Authaida",
+    "Wuttigrai Boonkum",
+    "Vibuntita Chankitisakul"
+   ],
+   "journal": "World's Poultry Science Journal",
+   "url": "https://doi.org/10.1080/00439339.2026.2779164",
+   "date": "2026-12-18",
+   "first_seen": "2026-12-19",
+   "score": 24.0,
+   "matched": [
+    "artificial insemination",
+    "semen",
+    "antimicrobial resistance",
     "poultry"
    ],
    "abstract_zh": ""
@@ -9766,26 +9788,6 @@
    "abstract_zh": ""
   },
   {
-   "doi": "10.1080/00439339.2026.2779164",
-   "title": "Antimicrobial peptides as antibiotic-sparing additives in poultry semen extenders: mechanisms, constraints, and a decision framework",
-   "abstract": "",
-   "authors": [
-    "Supakorn Authaida",
-    "Wuttigrai Boonkum",
-    "Vibuntita Chankitisakul"
-   ],
-   "journal": "World's Poultry Science Journal",
-   "url": "https://doi.org/10.1080/00439339.2026.2779164",
-   "date": "2026-12-18",
-   "first_seen": "2026-12-19",
-   "score": 8.0,
-   "matched": [
-    "semen",
-    "poultry"
-   ],
-   "abstract_zh": ""
-  },
-  {
    "doi": "10.1080/00071668.2026.2721464",
    "title": "In silico evaluation of selected plant-based compounds as potent dual target inhibitors against highly pathogenic avian influenza H5N1 virus",
    "abstract": "1. Influenza viruses remain a serious global health issue due to their high morbidity and mortality rates. Among them, avian influenza H5N1 virus is highly pathogenic, causing up to 100% mortality in poultry. As the avian influenza H5N1 virus continues to mutate across different regions, understanding multiple viral proteins, particularly the mutated haemagglutinin (HA) and neuraminidase (NA), is crucial for effective control.2. In this study, dual-target inhibitors capable of neutralising both HA and NA were developed, and a comprehensive in silico analysis was performed on different variants collected over the past decade. Structural modelling revealed conserved domains in NA (A0A1I9QM14, China) and HA (A0A0A0V4U2, Bali), which were selected for ligand docking.3. Twenty active compounds, traditionally used as natural feed additives in broiler chicken diets, were screened using protein-ligand docking, ADME profiling, and molecular dynamics (MD) simulations. Quercetin and luteolin emerged as promising dual-target inhibitors, showing high binding affinity, drug-likeness, and favourable toxicity profiles. The binding free energy (ΔG = −8 ± 0.2 kcal/mol) from docking studies confirmed their inhibitory potential against avian influenza H5N1 virus HA and NA.4. The results demonstrated that virtual screening of natural compounds can effectively identify those effective against influenza virus surface proteins. This integrative computational-experimental strategy supported the development of novel plant-derived antiviral agents with potential applications for disease control.",
@@ -11687,25 +11689,6 @@
    "abstract_zh": ""
   },
   {
-   "doi": "10.3390/ani16244021",
-   "title": "Moringa oleifera Leaf Meal in Laying Hens: Inclusion Level, Feed Matrix, and the Strength of the Evidence",
-   "abstract": "Moringa oleifera leaf meal, supplying protein, minerals, carotenoids, and phenolics, has been tested in laying hens as a partial protein source and phytogenic additive, but trial outcomes disagree, particularly at high inclusion levels. This narrative review examines why trials disagree and how well the mechanisms are supported. PubMed and Scopus (1 December 2026), Web of Science (March 2025), and reference lists were searched. Of 1114 screened records, 22 primary trial reports were analyzed in detail and 24 more were analyzed in summary. Trials were compared by inclusion level, leaf composition, replaced ingredient, enzyme use, hen age, and design; claims were graded. Leaf crude fiber varied three- to four-fold. Most trials reported no laying-rate penalty at about 5% inclusion, whereas laying rate declined in four of seven trials at 10% or more. Reduced apparent digestibility and non-starch polysaccharide effects on intestinal morphology were each reported in one trial, and dietary bulk was not supported. Yolk color improved consistently; shell thickness was higher in most trials; cholesterol was lower in most trials, and plasma malondialdehyde fell at 10–15% in one trial. Feed-cost benefits rested on two small trials. Certainty was mostly low to very low. Standardized reporting, factorial trials, and commercial studies are needed.",
-   "authors": [
-    "Osama K. Abou-Emera",
-    "Mahmoud S. Abousekken",
-    "Mohamed I. El Sabry"
-   ],
-   "journal": "Animals",
-   "url": "https://doi.org/10.3390/ani16244021",
-   "date": "2026-12-17",
-   "first_seen": "2026-12-18",
-   "score": 6.0,
-   "matched": [
-    "laying hen"
-   ],
-   "abstract_zh": ""
-  },
-  {
    "doi": "10.3390/ani16244030",
    "title": "Suspected Thyroid Dysfunction and Reproductive Performance in Bitches: A Case Report",
    "abstract": "Thyroid hormones play an important role in reproductive physiology, and thyroid dysfunction has been associated with reduced fertility and adverse pregnancy outcomes in women. However, its significance in canine reproduction remains poorly defined. We describe six client-owned bitches (German Shepherds, Cavalier King Charles Spaniels, a Border Collie and a Rough Collie) referred after two well-timed matings had failed to result in pregnancy. Clinical, haematological, biochemical and reproductive ultrasonographic examinations did not identify an evident cause of reproductive failure in the examined bitches. Total thyroxine (TT4) concentrations were within the laboratory reference interval in five bitches and marginally below the lower limit in one animal and thyroid-stimulating hormone (TSH) was normal in every animal, whereas thyroglobulin autoantibodies (TgAA) were above the reference range in two dogs and in the upper physiological range in the other four. Thyroid supplementation with Thyro Force started about six weeks before the next oestrus, and one month after the initiation of supplementation, TT4 and TSH concentrations increased in all six bitches, with absolute increases ranging from 0.07 to 1.24 µg/dL. TgAA concentrations decreased by 1.0 to 11.5 percentage points. These changes occurred despite most baseline thyroid parameters already being within their respective reference intervals. All six bitches conceived at the subsequent mating, showed normal gestational progress and whelped naturally, giving 34 puppies in litters of four to seven. Although all six bitches conceived and completed pregnancy during the period of supplementation, the uncontrolled design, small sample size, lack of a definitive thyroid diagnosis and absence of formal semen analyses prevent establishing a causal relationship between thyroid-related laboratory findings, supplementation and reproductive outcomes. These observations highlight the importance of cautious interpretation of thyroid parameters within a comprehensive investigation of reproductive failure in bitches and the need for prospective controlled studies.",
@@ -11722,6 +11705,25 @@
     "reproduction",
     "fertility",
     "semen"
+   ],
+   "abstract_zh": ""
+  },
+  {
+   "doi": "10.3390/ani16244021",
+   "title": "Moringa oleifera Leaf Meal in Laying Hens: Inclusion Level, Feed Matrix, and the Strength of the Evidence",
+   "abstract": "Moringa oleifera leaf meal, supplying protein, minerals, carotenoids, and phenolics, has been tested in laying hens as a partial protein source and phytogenic additive, but trial outcomes disagree, particularly at high inclusion levels. This narrative review examines why trials disagree and how well the mechanisms are supported. PubMed and Scopus (1 December 2026), Web of Science (March 2025), and reference lists were searched. Of 1114 screened records, 22 primary trial reports were analyzed in detail and 24 more were analyzed in summary. Trials were compared by inclusion level, leaf composition, replaced ingredient, enzyme use, hen age, and design; claims were graded. Leaf crude fiber varied three- to four-fold. Most trials reported no laying-rate penalty at about 5% inclusion, whereas laying rate declined in four of seven trials at 10% or more. Reduced apparent digestibility and non-starch polysaccharide effects on intestinal morphology were each reported in one trial, and dietary bulk was not supported. Yolk color improved consistently; shell thickness was higher in most trials; cholesterol was lower in most trials, and plasma malondialdehyde fell at 10–15% in one trial. Feed-cost benefits rested on two small trials. Certainty was mostly low to very low. Standardized reporting, factorial trials, and commercial studies are needed.",
+   "authors": [
+    "Osama K. Abou-Emera",
+    "Mahmoud S. Abousekken",
+    "Mohamed I. El Sabry"
+   ],
+   "journal": "Animals",
+   "url": "https://doi.org/10.3390/ani16244021",
+   "date": "2026-12-17",
+   "first_seen": "2026-12-18",
+   "score": 6.0,
+   "matched": [
+    "laying hen"
    ],
    "abstract_zh": ""
   },
@@ -15608,6 +15610,28 @@
    "abstract_zh": ""
   },
   {
+   "doi": "10.3390/ani16244049",
+   "title": "Integrated Analysis of Blood Transcriptome and Metabolome in Wuzhishan Pigs and Large White Pigs",
+   "abstract": "Blood is easy to collect and can comprehensively reflect the body’s physiological and metabolic status. To compare blood transcriptome and plasma metabolome differences between Wuzhishan (WZS) pigs and Large White (LW) pigs and elucidate the molecular basis of their germplasm differentiation, we collected blood samples from both breeds for transcriptome sequencing and untargeted plasma metabolomics (LC-MS). We identified 1568 DEGs mainly associated with immune system regulation, lymphocyte-mediated immune responses, cytokine production regulation, Th17 cell differentiation, intestinal immune network for IgA production, NF-κB signaling, and infection-related pathways. LC-MS detected 2370 metabolites, of which 522 DAMS were enriched in unsaturated fatty acid biosynthesis, FcγR-mediated phagocytosis, African trypanosomiasis, galactose metabolism, and central carbon metabolism in cancer. Integrated analysis revealed pathways related to immune/infection and galactose metabolism. These results provide candidate genes and metabolites for elucidating the molecular basis of immune and metabolic differences between the two breeds.",
+   "authors": [
+    "Linlin Chen",
+    "Ruiping Sun",
+    "Zhe Chao",
+    "Yan Zhang",
+    "Yuwei Ren",
+    "Feng Wang"
+   ],
+   "journal": "Animals",
+   "url": "https://doi.org/10.3390/ani16244049",
+   "date": "2026-12-18",
+   "first_seen": "2026-12-19",
+   "score": 3.0,
+   "matched": [
+    "omics"
+   ],
+   "abstract_zh": ""
+  },
+  {
    "doi": "10.3390/ani16244051",
    "title": "Forage Biomass, Milk Production, and Subclinical Mastitis Prevalence Under Traditional and Improved Grazing Systems in the Colombian Amazon",
    "abstract": "The Caquetá department, located in Southern Colombia, has undergone significant land-use transformation, driven by agricultural colonization, armed conflict, and, later, cattle ranching expansion. This uncontrolled agricultural expansion has meant that livestock farming lacks widespread adoption of technologies and monitoring mechanisms. Studies have demonstrated that implementation of environmentally sustainable livestock systems drives efficient resource use, increasing productivity and enhancing livelihoods where adopted. This study conducted a sequential, within-cow comparison of forage biomass and quality, milk yield and composition, and subclinical mastitis prevalence under traditional (TS) and optimized grazing systems (OGSs) on 15 smallholder farms in northern Caquetá, Colombia. The same cows were evaluated first under TS and subsequently under OGS. Optimized systems include rotational grazing, improved pasture, trees and water accessibility, whilst traditional systems include continuous and extensive grazing with limited access to water for animals. Milk yield was significantly higher during the OGS evaluation period than during the TS period (p &lt; 0.05), and 23% higher forage biomass (1398 vs. 1136 kg DM ha−1). Milk protein, milk fat and non-fat solids did not differ significantly; somatic cell counts (SCCs) were lower in OGSs. Sporadic cases of subclinical mastitis were detected in both systems. The sequential comparison showed that OGSs were associated with greater forage availability and milk production, but no detectable difference in subclinical mastitis prevalence. Because system and evaluation period were confounded, the observed differences cannot be attributed exclusively to the grazing system. Longer-term studies with randomized or counterbalanced treatment sequences are needed to confirm these findings.",
@@ -15628,28 +15652,6 @@
    "matched": [
     "cattle",
     "livestock"
-   ],
-   "abstract_zh": ""
-  },
-  {
-   "doi": "10.3390/ani16244049",
-   "title": "Integrated Analysis of Blood Transcriptome and Metabolome in Wuzhishan Pigs and Large White Pigs",
-   "abstract": "Blood is easy to collect and can comprehensively reflect the body’s physiological and metabolic status. To compare blood transcriptome and plasma metabolome differences between Wuzhishan (WZS) pigs and Large White (LW) pigs and elucidate the molecular basis of their germplasm differentiation, we collected blood samples from both breeds for transcriptome sequencing and untargeted plasma metabolomics (LC-MS). We identified 1568 DEGs mainly associated with immune system regulation, lymphocyte-mediated immune responses, cytokine production regulation, Th17 cell differentiation, intestinal immune network for IgA production, NF-κB signaling, and infection-related pathways. LC-MS detected 2370 metabolites, of which 522 DAMS were enriched in unsaturated fatty acid biosynthesis, FcγR-mediated phagocytosis, African trypanosomiasis, galactose metabolism, and central carbon metabolism in cancer. Integrated analysis revealed pathways related to immune/infection and galactose metabolism. These results provide candidate genes and metabolites for elucidating the molecular basis of immune and metabolic differences between the two breeds.",
-   "authors": [
-    "Linlin Chen",
-    "Ruiping Sun",
-    "Zhe Chao",
-    "Yan Zhang",
-    "Yuwei Ren",
-    "Feng Wang"
-   ],
-   "journal": "Animals",
-   "url": "https://doi.org/10.3390/ani16244049",
-   "date": "2026-12-18",
-   "first_seen": "2026-12-19",
-   "score": 3.0,
-   "matched": [
-    "omics"
    ],
    "abstract_zh": ""
   },
@@ -17131,6 +17133,26 @@
    "abstract_zh": ""
   },
   {
+   "doi": "10.3390/ani16244040",
+   "title": "Branches of the External Carotid Artery in the Scimitar-Horned Oryx (Oryx dammah): Corrosion Casting, Latex Injection, and Cone-Beam Computed Tomographic Angiography",
+   "abstract": "The branches of the external carotid artery in the scimitar-horned oryx (Oryx dammah) have not previously been described in detail. This study aimed to characterise the origin, course, and branching patterns of the major arteries supplying the head. Four post-mortem specimens were examined bilaterally using three anatomical techniques: latex injection and dissection (n = 1), resin corrosion casting (n = 2), and contrast-enhanced cone-beam computed tomography (CBCT; n = 1, juvenile specimen). The presence of the linguofacial trunk and facial artery resembled the arrangement described in cattle and the roan antelope. However, the origin of the submental artery from the sublingual artery corresponded to the pattern described in sheep and goats. The malar artery arose directly from the maxillary artery, unlike in giraffes and river buffaloes. The middle meningeal artery originated from the rostral auricular artery in three specimens and bilaterally from the maxillary artery in one specimen. In one specimen, the supraorbital artery continued as the dorsal nasal artery on the right side. A cornual vascular ring was identified bilaterally in all specimens. The publication also points out other differences between the species under study and other ruminants. The small sample size and differences in vascular visualisation between the techniques limited the generalisability of the findings. Further studies are required to confirm the observed arterial patterns.",
+   "authors": [
+    "Maciej Zdun",
+    "Aleksander F. Butkiewicz",
+    "Hieronim Frąckowiak"
+   ],
+   "journal": "Animals",
+   "url": "https://doi.org/10.3390/ani16244040",
+   "date": "2026-12-17",
+   "first_seen": "2026-12-18",
+   "score": 2.0,
+   "matched": [
+    "cattle",
+    "sheep"
+   ],
+   "abstract_zh": ""
+  },
+  {
    "doi": "10.3390/ani16244045",
    "title": "CT-Based Assessment of Cervical Vertebral Body Length and Its Association with MRI-Confirmed Syringomyelia in Pomeranian Dogs: A 10-Year Retrospective Study (2015–2025)",
    "abstract": "Previous research has shown an association between low body weight and syringomyelia (SM) in Pomeranian dogs. This study investigated the association between cervical vertebral length and SM after adjustment for body weight, age and sex. This retrospective study of dogs from various European countries, seen between 2015 and 2025, included 236 Pomeranian dogs that underwent MRI and CT. Age, sex and body weight were recorded. The vertebral bodies of C3–C6 were measured between the dorsal margins of the cranial and caudal vertebral endplates. The mean of the available measurements was used to calculate a composite vertebral measurement index. Univariable and multivariable logistic regression and interaction analysis were performed. Of the 236 dogs, 130 were male, and 106 were female (median age: 3.00 years). Higher body weight was associated with lower odds of SM (OR = 0.72, 95% CI: 0.56–0.92, p = 0.011). This association remained significant after adjustment for age and sex, but not when the composite index was included in the model. The composite index remained significantly associated with SM after adjustment for body weight, age and sex (OR = 0.56, 95% CI: 0.40–0.77, p &lt; 0.001). The interaction with sex was not significant (p = 0.317). Smaller cervical vertebral dimensions were associated with higher odds of SM. Their potential relevance for breeding selection warrants further investigation.",
@@ -17152,22 +17174,20 @@
    "abstract_zh": ""
   },
   {
-   "doi": "10.3390/ani16244040",
-   "title": "Branches of the External Carotid Artery in the Scimitar-Horned Oryx (Oryx dammah): Corrosion Casting, Latex Injection, and Cone-Beam Computed Tomographic Angiography",
-   "abstract": "The branches of the external carotid artery in the scimitar-horned oryx (Oryx dammah) have not previously been described in detail. This study aimed to characterise the origin, course, and branching patterns of the major arteries supplying the head. Four post-mortem specimens were examined bilaterally using three anatomical techniques: latex injection and dissection (n = 1), resin corrosion casting (n = 2), and contrast-enhanced cone-beam computed tomography (CBCT; n = 1, juvenile specimen). The presence of the linguofacial trunk and facial artery resembled the arrangement described in cattle and the roan antelope. However, the origin of the submental artery from the sublingual artery corresponded to the pattern described in sheep and goats. The malar artery arose directly from the maxillary artery, unlike in giraffes and river buffaloes. The middle meningeal artery originated from the rostral auricular artery in three specimens and bilaterally from the maxillary artery in one specimen. In one specimen, the supraorbital artery continued as the dorsal nasal artery on the right side. A cornual vascular ring was identified bilaterally in all specimens. The publication also points out other differences between the species under study and other ruminants. The small sample size and differences in vascular visualisation between the techniques limited the generalisability of the findings. Further studies are required to confirm the observed arterial patterns.",
+   "doi": "10.1080/00439339.2026.2779166",
+   "title": "Limestone particle size in layer hen diets: a critical review of calcium utilization, eggshell quality and skeletal integrity",
+   "abstract": "SUMMARYLimestone is the primary source of dietary calcium in commercial laying-hen diets and plays an important role in eggshell quality, skeletal integrity, and production performance. Limestone particle size has received considerable attention because it may influence calcium availability, gastrointestinal retention, and calcium utilisation during eggshell formation. However, the relationship between particle size and limestone solubility is not consistent across sources, as dissolution characteristics also depend on mineralogical structure, chemical composition, purity, and other source-specific properties. This review examines the effects of fine and coarse limestone on calcium utilisation, eggshell quality, skeletal strength, and production performance in laying hens, with particular attention to differences among studies and the influence of hen age. The evidence indicates that increasing limestone particle size can improve eggshell quality and may enhance tibial breaking strength in older hens, although responses vary according to experimental conditions and do not necessarily translate into improvements in egg production. Furthermore, particle size alone is insufficient to predict limestone solubility or calcium availability. Accordingly, limestone particle-size classifications should be interpreted using the specific ranges reported in individual studies, and particle size should be evaluated alongside limestone source characteristics and experimentally determined solubility. Practical considerations, including hen age, dietary calcium concentration, feeding strategy, and feed formulation, are also discussed. Overall, this review provides an evidence-based framework for selecting limestone sources and particle-size distributions to support eggshell quality and skeletal integrity while recognising the limitations of generalising responses across different production systems.",
    "authors": [
-    "Maciej Zdun",
-    "Aleksander F. Butkiewicz",
-    "Hieronim Frąckowiak"
+    "Mohamed E. Abd El-Hack",
+    "Mohamed M.F. El-Mekkawy"
    ],
-   "journal": "Animals",
-   "url": "https://doi.org/10.3390/ani16244040",
-   "date": "2026-12-17",
-   "first_seen": "2026-12-18",
+   "journal": "World's Poultry Science Journal",
+   "url": "https://doi.org/10.1080/00439339.2026.2779166",
+   "date": "2026-12-18",
+   "first_seen": "2026-12-19",
    "score": 2.0,
    "matched": [
-    "cattle",
-    "sheep"
+    "laying hen"
    ],
    "abstract_zh": ""
   },
@@ -24979,6 +24999,21 @@
    "abstract_zh": ""
   },
   {
+   "doi": "10.3390/ani16244047",
+   "title": "Neighborhood Environmental Profiles and On-Leash Walking Behavior in Companion Dogs: A Cross-Sectional Study of the Dog Aging Project",
+   "abstract": "(1) Background: Walking is a major component of routine physical activity for many companion dogs, but neighborhood characteristics that may support dog walking remain incompletely understood. (2) Methods: This cross-sectional study examined associations between six neighborhood environmental profiles defined by sidewalk availability and nearby park/green-space availability and on-leash walking behavior using the Dog Aging Project 2024 Curated Open Access Release. The sample included 50,188 companion dogs from the United States. Outcomes were on-leash walking participation (whether a dog was reported to be walked on leash), walking frequency among participating dogs, and estimated weekly walking duration. Fully adjusted models accounted for dog, owner, household, and residential characteristics. (3) Results: Compared with neighborhoods with neither sidewalks nor nearby park/green space (P1), participation was higher in profiles combining sidewalks with nearby park/green space (P4: OR = 1.90, 95% CI = 1.60–2.25; P6: OR = 1.83, 1.57–2.14). Higher walking-frequency categories were associated with P4 (common OR = 1.87, 1.75–2.00) and P6 (2.18, 2.04–2.33). Estimated weekly duration was 70.11% (60.72–80.06) higher for P4 and 75.36% (66.00–85.24) higher for P6. In contrast, the profile with sidewalks on all streets but no nearby park/green space showed little evidence of a difference of duration (+2.04%, −7.06 to 12.03). (4) These findings suggest that sidewalk availability alone may incompletely characterize neighborhood contexts associated with companion-dog walking and that walking infrastructure and nearby green-space opportunities should be considered together.",
+   "authors": [
+    "Do-Youn Lee"
+   ],
+   "journal": "Animals",
+   "url": "https://doi.org/10.3390/ani16244047",
+   "date": "2026-12-17",
+   "first_seen": "2026-12-18",
+   "score": 0.0,
+   "matched": [],
+   "abstract_zh": ""
+  },
+  {
    "doi": "10.3390/ani16244048",
    "title": "Nucleocapsid Protein-Based Indirect ELISA for the Detection of Porcine Deltacoronavirus Antibodies",
    "abstract": "Porcine deltacoronavirus (PDCoV) is an emerging enteric pathogen causing diarrhea in piglets, and its conserved, immunogenic nucleocapsid (N) protein is a suitable antigen for serological diagnosis. This study developed an indirect ELISA for PDCoV antibodies using soluble recombinant N protein (~37 kDa; 1376 μg/mL) derived from a Chinese-lineage strain and expressed in Escherichia coli. The immunoreactivity of the N protein was confirmed in vitro before use as the coating antigen. Under the optimized conditions (10 ng/well antigen, 1:100 serum, HRP-conjugated secondary antibody at 1:20,000, 3 min TMB incubation), the cut-off value was 0.3637. All tested antisera against PEDV, TGEV, PRCV, CSFV, and PCV2 remained below the assay cut-off, and the coefficients of variation for repeatability and intermediate precision were below 20%. Testing of 526 clinical serum samples from Henan, Gansu, Xinjiang, and Sichuan revealed positivity rates of 46.00%, 3.25%, 10.45%, and 40.86%, respectively, with an overall sample-level apparent positivity of 29.66%. The results showed 98.0% agreement with virus neutralization (49/50; Wilson 95% CI 89.5–99.6%). The ELISA shows acceptable repeatability and intermediate precision under the conditions evaluated and is suitable for PDCoV antibody detection and preliminary field seroepidemiological investigation within the range of pathogens and specimens evaluated.",
@@ -25000,37 +25035,6 @@
    "abstract_zh": ""
   },
   {
-   "doi": "10.3390/ani16244047",
-   "title": "Neighborhood Environmental Profiles and On-Leash Walking Behavior in Companion Dogs: A Cross-Sectional Study of the Dog Aging Project",
-   "abstract": "(1) Background: Walking is a major component of routine physical activity for many companion dogs, but neighborhood characteristics that may support dog walking remain incompletely understood. (2) Methods: This cross-sectional study examined associations between six neighborhood environmental profiles defined by sidewalk availability and nearby park/green-space availability and on-leash walking behavior using the Dog Aging Project 2024 Curated Open Access Release. The sample included 50,188 companion dogs from the United States. Outcomes were on-leash walking participation (whether a dog was reported to be walked on leash), walking frequency among participating dogs, and estimated weekly walking duration. Fully adjusted models accounted for dog, owner, household, and residential characteristics. (3) Results: Compared with neighborhoods with neither sidewalks nor nearby park/green space (P1), participation was higher in profiles combining sidewalks with nearby park/green space (P4: OR = 1.90, 95% CI = 1.60–2.25; P6: OR = 1.83, 1.57–2.14). Higher walking-frequency categories were associated with P4 (common OR = 1.87, 1.75–2.00) and P6 (2.18, 2.04–2.33). Estimated weekly duration was 70.11% (60.72–80.06) higher for P4 and 75.36% (66.00–85.24) higher for P6. In contrast, the profile with sidewalks on all streets but no nearby park/green space showed little evidence of a difference of duration (+2.04%, −7.06 to 12.03). (4) These findings suggest that sidewalk availability alone may incompletely characterize neighborhood contexts associated with companion-dog walking and that walking infrastructure and nearby green-space opportunities should be considered together.",
-   "authors": [
-    "Do-Youn Lee"
-   ],
-   "journal": "Animals",
-   "url": "https://doi.org/10.3390/ani16244047",
-   "date": "2026-12-17",
-   "first_seen": "2026-12-18",
-   "score": 0.0,
-   "matched": [],
-   "abstract_zh": ""
-  },
-  {
-   "doi": "10.3390/ani16244029",
-   "title": "Assessing Spontaneous Visual Preferences in Zebrafish (Danio rerio) Larvae",
-   "abstract": "Spontaneous visual preferences are widespread across animals and are often taken as evidence of innate perceptual biases, but they are difficult to separate from the effects of early experience. Zebrafish larvae show spontaneous preferences for colour, shape, orientation and number of bars at 14 days post-fertilization (dpf), but it is unknown whether these preferences are already present when the visual system has just become functional. We tested a total of 240 wild-type larvae at 5, 6 and 7 dpf. In four experiments, each larva chose freely for 10 min between two stimuli differing in colour (red vs. green), shape (triangle vs. circle), orientation (horizontal vs. vertical bar) or number of bars (two vs. three vertical bars). Results show that larvae spent more time near the triangle at 5 and 6 dpf and near the vertical bar at 7 dpf, following the direction reported at 14 dpf; no preference was detected for colour or for the number of bars. Moreover, age did not significantly modulate these preferences but modulated the total time spent near the two stimuli (i.e., increased from 5 to 6–7 dpf). These findings suggest that preferences for shape and orientation can be detected a few days after hatching and with little visual experience.",
-   "authors": [
-    "Gabriela Gjinaj",
-    "Marco Dadda"
-   ],
-   "journal": "Animals",
-   "url": "https://doi.org/10.3390/ani16244029",
-   "date": "2026-12-17",
-   "first_seen": "2026-12-18",
-   "score": 0.0,
-   "matched": [],
-   "abstract_zh": ""
-  },
-  {
    "doi": "10.3390/ani16244036",
    "title": "Absence of Winter Chilling Impairs Gonadal Development of Farmed Danube Sturgeon (Acipenser gueldenstaedtii) Broodstock: Evidence from Three Rearing Environments in the Eastern Black Sea Region",
    "abstract": "Water temperature controls gametogenesis in sturgeons, but corresponding farm data from Türkiye are scarce. We followed one cohort of farm-raised Danube sturgeon (Acipenser gueldenstaedtii) broodstock (n = 10 per site) over one annual cycle at three sites on the Eastern Black Sea coast: a well with a nearly constant water temperature of 17.5–19.5 °C (site A), a lowland stream (6.5–20 °C; site B), and an upland stream at 350 m a.s.l. (0.7–20 °C; site C). Gonads were examined monthly by ultrasonography. Haematology was measured outside (February) and during (May) the reproductive season, and plasma 17β-estradiol (E2) and testosterone (T) were analysed by gonadal stage. Gonads at site A stayed embedded in adipose tissue and did not advance beyond their initial stage, whereas at sites B and C, fat regressed in several fish, and five fish reached the mature stage. In the reproductive season, T in stage 3 males was lowest at site A and highest at site C. Winter temperature appears to be a primary driver of these differences, although its effect could not be separated from differences in feeding and initial body size between sites. Spawning and gamete quality were not assessed.",
@@ -25042,26 +25046,6 @@
    ],
    "journal": "Animals",
    "url": "https://doi.org/10.3390/ani16244036",
-   "date": "2026-12-17",
-   "first_seen": "2026-12-18",
-   "score": 0.0,
-   "matched": [],
-   "abstract_zh": ""
-  },
-  {
-   "doi": "10.3390/ani16244038",
-   "title": "Comparative Evaluation of Storage Conditions for Equine Leucocyte-Poor Platelet-Rich Plasma (P-PRP)—Effects of Anticoagulants and Storage Temperatures on Platelet Count and Cytokine Profile",
-   "abstract": "Platelet-rich plasma (PRP) is an autologous blood product, widely used in regenerative medicine. This study aimed to investigate the effects of different storage conditions on leucocyte-poor PRP (P-PRP) in short-term storage. Whole blood from eight horses was sampled. P-PRP was prepared using two anticoagulants—acid citrate dextrose solution-A (ACD-A) and sodium citrate (SC)—and stored at 4 °C and −20 °C for seven days. Platelet counts were analyzed on collection day (day 0) and on days 3, 5, and 7 after storage. Cytokine concentrations of P-PRP on days 0 and 7 (IFN-γ, IL-1β, and IL-10) were analyzed using sandwich ELISA. In P-PRP ACD-A and SC, a significant decrease in platelet counts was shown between days 0 and 3. Significantly higher platelet counts were observed at 4 °C compared to −20 °C on days 3, 5 and 7, and in ACD-A compared to SC at all time points (p &lt; 0.001 for all comparisons). No significant effects of storage conditions were shown on IL-1β and IL-10 concentrations, whereas IFN-γ concentrations in P-PRP SC were lower at −20 °C vs. 4 °C, and lower than in P-PRP ACD-A at days 0 and 7 at −20 °C. However, how the characteristics of P-PRP influence the clinical application needs to be further elucidated.",
-   "authors": [
-    "Kua Rongbudsri",
-    "Hannah J. Stage",
-    "Roswitha Merle",
-    "Lars Mundhenk",
-    "Jörg R. Aschenbach",
-    "Heidrun Gehlen"
-   ],
-   "journal": "Animals",
-   "url": "https://doi.org/10.3390/ani16244038",
    "date": "2026-12-17",
    "first_seen": "2026-12-18",
    "score": 0.0,
@@ -25097,27 +25081,6 @@
    "abstract_zh": ""
   },
   {
-   "doi": "10.3390/ani16244041",
-   "title": "Comparing Urea Alone Versus Urea Combined with Ammonium Chloride as Partial Replacements for Soybean Meal in High-Concentrate Lambs: A 90-Day Evaluation of Performance, Hepatic Status, and Rumen Microbiota",
-   "abstract": "Soybean meal (SBM) is costly, but sole urea feeding in high-concentrate diets can cause metabolic issues. We evaluated whether combining urea with ammonium chloride (AC) prevents the negative effects of long-term sole urea replacement in high-concentrate finishing lambs. Eighteen Dumeng male lambs (23.23 ± 1.34 kg) received three isonitrogenous high-concentrate diets (n = 6): CON, 1.5% urea premix replacing SBM (U1), and 1.15% urea premix + 0.5% AC replacing SBM (U2) for 90 d. During days 60–90, U1 had lower ADG and a greater feed: gain ratio than CON and U2 (p &lt; 0.01). U1 also had lower neutral detergent fiber digestibility, greater urinary nitrogen excretion, and lower nitrogen retention than CON (p &lt; 0.05). On day 90, U1 had greater serum aspartate aminotransferase and lower total protein than CON and U2 (p &lt; 0.05). Ruminal acetate, propionate, and total VFAs were greater, whereas isobutyrate was lower in U1 than CON (p &lt; 0.05). U1 had greater Desulfobacterota and Desulfovibrio but lower Shuttleworthia than CON, whereas U2 had lower Shuttleworthia and Syntrophococcus than CON (p &lt; 0.05). In conclusion, sole urea impaired late-stage growth and N utilization, whereas combined urea-AC attenuated these adverse effects.",
-   "authors": [
-    "Min Jiang",
-    "Shuyang Gao",
-    "Henan Lu",
-    "Wenju Lang",
-    "Yuhao Xia",
-    "Qi Liu",
-    "Hairong Wang"
-   ],
-   "journal": "Animals",
-   "url": "https://doi.org/10.3390/ani16244041",
-   "date": "2026-12-17",
-   "first_seen": "2026-12-18",
-   "score": 0.0,
-   "matched": [],
-   "abstract_zh": ""
-  },
-  {
    "doi": "10.3390/ani16244024",
    "title": "Evaluation of Hypoxia Tolerance and Physiological Responses of the Yunjin Hybrid Grouper (Epinephelus moara ♀ × E. tukula ♂)",
    "abstract": "To evaluate the hypoxia tolerance and physiological responses of the new Yunjin hybrid grouper germplasm (Epinephelus moara ♀ × E. tukula ♂), this study compared the hybrid and its parents reared under identical conditions. First, the oxygen consumption rates and asphyxiation points of the three fish groups were measured. Histological changes in the liver and gills, as well as changes in liver and serum antioxidant enzyme activities, were then analyzed under hypoxic stress. The results showed that the oxygen consumption rate of the Yunjin hybrid grouper was 0.19 ± 0.03 mg/(g·h), and its asphyxiation point was 0.47 ± 0.01 mg/L, significantly lower than those of the paternal E. tukula (0.49 ± 0.01 mg/L) and maternal E. moara (0.53 ± 0.00 mg/L). Histological analysis under hypoxic conditions revealed less tissue damage in the Yunjin hybrid grouper than in its parents. Its enhanced hypoxia tolerance was associated with increased secondary lamellar width and a hepatic inflammatory response. Under hypoxia, antioxidant enzyme activities (superoxide dismutase, catalase, and glutathione peroxidase) and malondialdehyde levels changed more markedly in the parents, whereas the changes in these indicators in the Yunjin hybrid grouper closely followed the progressive decline in dissolved oxygen. As oxidative stress intensified, antioxidant enzymes were significantly activated, but their activities recovered markedly during reoxygenation. In addition, changes in lactate dehydrogenase activity in the Yunjin hybrid grouper also mirrored the progressive decline in dissolved oxygen, suggesting that energy metabolism and the antioxidant enzyme system jointly contributed to the physiological response to hypoxia. In summary, the hypoxia tolerance of the Yunjin hybrid grouper was greater than that of its parents. These findings provide basic data to support the promotion of hypoxia-tolerant grouper varieties and the investigation of heterosis.",
@@ -25134,6 +25097,27 @@
    ],
    "journal": "Animals",
    "url": "https://doi.org/10.3390/ani16244024",
+   "date": "2026-12-17",
+   "first_seen": "2026-12-18",
+   "score": 0.0,
+   "matched": [],
+   "abstract_zh": ""
+  },
+  {
+   "doi": "10.3390/ani16244041",
+   "title": "Comparing Urea Alone Versus Urea Combined with Ammonium Chloride as Partial Replacements for Soybean Meal in High-Concentrate Lambs: A 90-Day Evaluation of Performance, Hepatic Status, and Rumen Microbiota",
+   "abstract": "Soybean meal (SBM) is costly, but sole urea feeding in high-concentrate diets can cause metabolic issues. We evaluated whether combining urea with ammonium chloride (AC) prevents the negative effects of long-term sole urea replacement in high-concentrate finishing lambs. Eighteen Dumeng male lambs (23.23 ± 1.34 kg) received three isonitrogenous high-concentrate diets (n = 6): CON, 1.5% urea premix replacing SBM (U1), and 1.15% urea premix + 0.5% AC replacing SBM (U2) for 90 d. During days 60–90, U1 had lower ADG and a greater feed: gain ratio than CON and U2 (p &lt; 0.01). U1 also had lower neutral detergent fiber digestibility, greater urinary nitrogen excretion, and lower nitrogen retention than CON (p &lt; 0.05). On day 90, U1 had greater serum aspartate aminotransferase and lower total protein than CON and U2 (p &lt; 0.05). Ruminal acetate, propionate, and total VFAs were greater, whereas isobutyrate was lower in U1 than CON (p &lt; 0.05). U1 had greater Desulfobacterota and Desulfovibrio but lower Shuttleworthia than CON, whereas U2 had lower Shuttleworthia and Syntrophococcus than CON (p &lt; 0.05). In conclusion, sole urea impaired late-stage growth and N utilization, whereas combined urea-AC attenuated these adverse effects.",
+   "authors": [
+    "Min Jiang",
+    "Shuyang Gao",
+    "Henan Lu",
+    "Wenju Lang",
+    "Yuhao Xia",
+    "Qi Liu",
+    "Hairong Wang"
+   ],
+   "journal": "Animals",
+   "url": "https://doi.org/10.3390/ani16244041",
    "date": "2026-12-17",
    "first_seen": "2026-12-18",
    "score": 0.0,
@@ -25158,6 +25142,42 @@
    "abstract_zh": ""
   },
   {
+   "doi": "10.3390/ani16244029",
+   "title": "Assessing Spontaneous Visual Preferences in Zebrafish (Danio rerio) Larvae",
+   "abstract": "Spontaneous visual preferences are widespread across animals and are often taken as evidence of innate perceptual biases, but they are difficult to separate from the effects of early experience. Zebrafish larvae show spontaneous preferences for colour, shape, orientation and number of bars at 14 days post-fertilization (dpf), but it is unknown whether these preferences are already present when the visual system has just become functional. We tested a total of 240 wild-type larvae at 5, 6 and 7 dpf. In four experiments, each larva chose freely for 10 min between two stimuli differing in colour (red vs. green), shape (triangle vs. circle), orientation (horizontal vs. vertical bar) or number of bars (two vs. three vertical bars). Results show that larvae spent more time near the triangle at 5 and 6 dpf and near the vertical bar at 7 dpf, following the direction reported at 14 dpf; no preference was detected for colour or for the number of bars. Moreover, age did not significantly modulate these preferences but modulated the total time spent near the two stimuli (i.e., increased from 5 to 6–7 dpf). These findings suggest that preferences for shape and orientation can be detected a few days after hatching and with little visual experience.",
+   "authors": [
+    "Gabriela Gjinaj",
+    "Marco Dadda"
+   ],
+   "journal": "Animals",
+   "url": "https://doi.org/10.3390/ani16244029",
+   "date": "2026-12-17",
+   "first_seen": "2026-12-18",
+   "score": 0.0,
+   "matched": [],
+   "abstract_zh": ""
+  },
+  {
+   "doi": "10.3390/ani16244038",
+   "title": "Comparative Evaluation of Storage Conditions for Equine Leucocyte-Poor Platelet-Rich Plasma (P-PRP)—Effects of Anticoagulants and Storage Temperatures on Platelet Count and Cytokine Profile",
+   "abstract": "Platelet-rich plasma (PRP) is an autologous blood product, widely used in regenerative medicine. This study aimed to investigate the effects of different storage conditions on leucocyte-poor PRP (P-PRP) in short-term storage. Whole blood from eight horses was sampled. P-PRP was prepared using two anticoagulants—acid citrate dextrose solution-A (ACD-A) and sodium citrate (SC)—and stored at 4 °C and −20 °C for seven days. Platelet counts were analyzed on collection day (day 0) and on days 3, 5, and 7 after storage. Cytokine concentrations of P-PRP on days 0 and 7 (IFN-γ, IL-1β, and IL-10) were analyzed using sandwich ELISA. In P-PRP ACD-A and SC, a significant decrease in platelet counts was shown between days 0 and 3. Significantly higher platelet counts were observed at 4 °C compared to −20 °C on days 3, 5 and 7, and in ACD-A compared to SC at all time points (p &lt; 0.001 for all comparisons). No significant effects of storage conditions were shown on IL-1β and IL-10 concentrations, whereas IFN-γ concentrations in P-PRP SC were lower at −20 °C vs. 4 °C, and lower than in P-PRP ACD-A at days 0 and 7 at −20 °C. However, how the characteristics of P-PRP influence the clinical application needs to be further elucidated.",
+   "authors": [
+    "Kua Rongbudsri",
+    "Hannah J. Stage",
+    "Roswitha Merle",
+    "Lars Mundhenk",
+    "Jörg R. Aschenbach",
+    "Heidrun Gehlen"
+   ],
+   "journal": "Animals",
+   "url": "https://doi.org/10.3390/ani16244038",
+   "date": "2026-12-17",
+   "first_seen": "2026-12-18",
+   "score": 0.0,
+   "matched": [],
+   "abstract_zh": ""
+  },
+  {
    "doi": "10.1002/age.70233",
    "title": "Issue Information",
    "abstract": "",
@@ -25171,15 +25191,18 @@
    "abstract_zh": ""
   },
   {
-   "doi": "10.1080/00439339.2026.2779166",
-   "title": "Limestone particle size in layer hen diets: a critical review of calcium utilization, eggshell quality and skeletal integrity",
-   "abstract": "",
+   "doi": "10.3390/ani16244058",
+   "title": "Effects of Replacing Soybean Oil with an Emulsified Composite Lipid Preparation on Growth Performance, Immune and Inflammatory Responses, and Intestinal Function in Weaned Piglets",
+   "abstract": "This study evaluated the effects of replacing soybean oil on an equal weight basis with an emulsified composite lipid preparation on growth performance, serum immune and inflammatory markers, intestinal redox indicators, digestive enzyme activities, and intestinal morphology in weaned piglets. A total of 80 healthy 28-day-old Duroc × Landrace × Yorkshire piglets (initial body weight, 6.68 ± 0.29 kg) were assigned to two dietary treatments, with five replicate pens per treatment and eight piglets per pen. The experiment lasted 28 days. Diets contained either 1.50% soybean oil or 1.50% emulsified composite lipid preparation. Growth performance was not significantly affected (p &gt; 0.05), although Gain:feed (G: F) tended to decrease during days 15–28 (p = 0.06). Piglets fed the composite lipid diet had lower serum interleukin (IL)-1β and IL-6 concentrations and higher IL-10 concentrations on days 14 and 28 (p &lt; 0.05). They also showed changes in selected intestinal antioxidant indicators, including lower jejunal and ileal malondialdehyde concentrations and glutathione peroxidase activities (p &lt; 0.05). Duodenal and jejunal amylase activities and ileal lipase activity were higher (p &lt; 0.05). Jejunal crypt depth was greater (p &lt; 0.05), while the ileal villus-height-to-crypt-depth ratio tended to be higher (p = 0.06). Overall, equal weight replacement of soybean oil with the composite lipid preparation did not affect growth performance but was associated with changes in serum immune markers, intestinal redox indicators, and selected digestive enzyme activities. Because the preparation had a lower lipid density than soybean oil, these results should be interpreted as effects of the overall replacement rather than isolated lipid-source effects.",
    "authors": [
-    "Mohamed E. Abd El-Hack",
-    "Mohamed M.F. El-Mekkawy"
+    "Shuang Dong",
+    "Yiou Xu",
+    "Yongxi Ma",
+    "Jihua Wang",
+    "Yu Cao"
    ],
-   "journal": "World's Poultry Science Journal",
-   "url": "https://doi.org/10.1080/00439339.2026.2779166",
+   "journal": "Animals",
+   "url": "https://doi.org/10.3390/ani16244058",
    "date": "2026-12-18",
    "first_seen": "2026-12-19",
    "score": 0.0,
@@ -25210,55 +25233,21 @@
    "abstract_zh": ""
   },
   {
-   "doi": "10.3390/ani16244053",
-   "title": "Artificial Intelligence as a Useful Tool in Behavioural Studies",
-   "abstract": "Understanding animal behaviour is fundamental to ethology, ecology, conservation biology, animal welfare, and animal production [...]",
+   "doi": "10.3390/ani16244059",
+   "title": "Molecular Identification of Zoonotic Dibothriocephalus Tapeworms in Introduced Salmonids from Chilean Patagonia Using Low-Cost Nanopore Sequencing of the Full cox1 Barcode",
+   "abstract": "Dibothriocephalosis is a fish-borne zoonosis of worldwide distribution. In southern South America two tapeworms infect salmonids: Dibothriocephalus latus and D. dendriticus. Morphological identification of plerocercoids is unreliable, the standard multiplex PCR targets a short cox1 fragment lacking haplotype-level information, and full-length Sanger sequencing requires multiple reactions per specimen. We developed and validated a pipeline recovering near-complete cox1 barcodes on an Oxford Nanopore Flongle, using rapid barcoding and a three-amplicon tiling design spanning 1421 bp, of which 1348 bp derive from the specimen. Twenty-four plerocercoids from rainbow trout (Oncorhynchus mykiss) collected in lakes Colico and Villarrica, Chile, between October and December 2025 were processed in one 24 h run. Of 54,030 reads assigned to specimens, 52,427 (97.0%) passed filtering. Every specimen yielded an assembly, 22 (91.7%) complete; BLAST identified 14 D. latus and 10 D. dendriticus, separated from their nearest congeners by 6.6 and 2.9 percentage points, respectively. The interval separates the two species from each other and, in silico, from D. ditremus, but not from D. ursi. The twelve complete D. latus barcodes were identical. Consumable cost was US$13.08 per specimen, against US$14.50–20.50 for three Sanger reactions. The pipeline offers accessible species-level identification and the sequence length that population-level surveillance requires.",
    "authors": [
-    "Cino Pertoldi",
-    "Sussie Pagh"
+    "Alejandro Hidalgo",
+    "Giovanni Larama",
+    "Alejandra Andana",
+    "José Villanueva-Rickemberg",
+    "Miranda Astroza",
+    "Patricio de Los Ríos-Escalante",
+    "Tamara Muñoz-Caro",
+    "Flery Fonseca-Salamanca"
    ],
    "journal": "Animals",
-   "url": "https://doi.org/10.3390/ani16244053",
-   "date": "2026-12-18",
-   "first_seen": "2026-12-19",
-   "score": 0.0,
-   "matched": [],
-   "abstract_zh": ""
-  },
-  {
-   "doi": "10.3390/ani16244058",
-   "title": "Effects of Replacing Soybean Oil with an Emulsified Composite Lipid Preparation on Growth Performance, Immune and Inflammatory Responses, and Intestinal Function in Weaned Piglets",
-   "abstract": "This study evaluated the effects of replacing soybean oil on an equal weight basis with an emulsified composite lipid preparation on growth performance, serum immune and inflammatory markers, intestinal redox indicators, digestive enzyme activities, and intestinal morphology in weaned piglets. A total of 80 healthy 28-day-old Duroc × Landrace × Yorkshire piglets (initial body weight, 6.68 ± 0.29 kg) were assigned to two dietary treatments, with five replicate pens per treatment and eight piglets per pen. The experiment lasted 28 days. Diets contained either 1.50% soybean oil or 1.50% emulsified composite lipid preparation. Growth performance was not significantly affected (p &gt; 0.05), although Gain:feed (G: F) tended to decrease during days 15–28 (p = 0.06). Piglets fed the composite lipid diet had lower serum interleukin (IL)-1β and IL-6 concentrations and higher IL-10 concentrations on days 14 and 28 (p &lt; 0.05). They also showed changes in selected intestinal antioxidant indicators, including lower jejunal and ileal malondialdehyde concentrations and glutathione peroxidase activities (p &lt; 0.05). Duodenal and jejunal amylase activities and ileal lipase activity were higher (p &lt; 0.05). Jejunal crypt depth was greater (p &lt; 0.05), while the ileal villus-height-to-crypt-depth ratio tended to be higher (p = 0.06). Overall, equal weight replacement of soybean oil with the composite lipid preparation did not affect growth performance but was associated with changes in serum immune markers, intestinal redox indicators, and selected digestive enzyme activities. Because the preparation had a lower lipid density than soybean oil, these results should be interpreted as effects of the overall replacement rather than isolated lipid-source effects.",
-   "authors": [
-    "Shuang Dong",
-    "Yiou Xu",
-    "Yongxi Ma",
-    "Jihua Wang",
-    "Yu Cao"
-   ],
-   "journal": "Animals",
-   "url": "https://doi.org/10.3390/ani16244058",
-   "date": "2026-12-18",
-   "first_seen": "2026-12-19",
-   "score": 0.0,
-   "matched": [],
-   "abstract_zh": ""
-  },
-  {
-   "doi": "10.3390/ani16244050",
-   "title": "The Impact of Feed Taste Variety on the Performance of Commercial Nursery Pigs",
-   "abstract": "The lack of sensory variety in feed may decrease its hedonic value, reducing feed intake and compromising performance and welfare of animals. This study evaluated the effect of weekly feed taste variety on the performance of commercial nursery pigs. Sixteen pens (1243 pigs), balanced across two rooms, were assigned from 33 d of age to a monotony treatment (MON; n = 8; feed with monosodium glutamate, MSG) or a variety treatment (VAR; n = 8; weekly rotation of MSG-supplemented, sucrose-supplemented and non-supplemented feed). Eight non-randomised commercial pens (CON) served as a growth reference. Six focal pigs per pen were weighed weekly, and feed disappearance was recorded per pair of pens sharing feeders. Adjusted for initial body weight, VAR pigs had a higher average daily gain (ADG) than MON pigs over the whole period (414 vs. 325 g/d; difference 89 g/d, 95% confidence interval (CI) 54–124; p &lt; 0.001) and were heavier at the end of the nursery (24.9 vs. 21.1 kg; p &lt; 0.001). Feed disappearance did not differ (p = 0.83), whereas the gain-to-feed ratio was higher in VAR (0.658 vs. 0.515; p = 0.003). VAR pigs also grew faster than CON pigs (p = 0.015), whereas CON and MON pigs did not differ significantly (p = 0.069). Weekly taste rotation was associated with better growth without a measurable difference in feed disappearance; the mechanism remains unresolved.",
-   "authors": [
-    "Sergio A. Guzmán-Pino",
-    "Rocío Palomo",
-    "Carla Vásquez",
-    "Daniela Luna",
-    "Elizabeth Huenul",
-    "Dominic M. Dwyer",
-    "Jaime Figueroa"
-   ],
-   "journal": "Animals",
-   "url": "https://doi.org/10.3390/ani16244050",
+   "url": "https://doi.org/10.3390/ani16244059",
    "date": "2026-12-18",
    "first_seen": "2026-12-19",
    "score": 0.0,
@@ -25291,21 +25280,36 @@
    "abstract_zh": ""
   },
   {
-   "doi": "10.3390/ani16244059",
-   "title": "Molecular Identification of Zoonotic Dibothriocephalus Tapeworms in Introduced Salmonids from Chilean Patagonia Using Low-Cost Nanopore Sequencing of the Full cox1 Barcode",
-   "abstract": "Dibothriocephalosis is a fish-borne zoonosis of worldwide distribution. In southern South America two tapeworms infect salmonids: Dibothriocephalus latus and D. dendriticus. Morphological identification of plerocercoids is unreliable, the standard multiplex PCR targets a short cox1 fragment lacking haplotype-level information, and full-length Sanger sequencing requires multiple reactions per specimen. We developed and validated a pipeline recovering near-complete cox1 barcodes on an Oxford Nanopore Flongle, using rapid barcoding and a three-amplicon tiling design spanning 1421 bp, of which 1348 bp derive from the specimen. Twenty-four plerocercoids from rainbow trout (Oncorhynchus mykiss) collected in lakes Colico and Villarrica, Chile, between October and December 2025 were processed in one 24 h run. Of 54,030 reads assigned to specimens, 52,427 (97.0%) passed filtering. Every specimen yielded an assembly, 22 (91.7%) complete; BLAST identified 14 D. latus and 10 D. dendriticus, separated from their nearest congeners by 6.6 and 2.9 percentage points, respectively. The interval separates the two species from each other and, in silico, from D. ditremus, but not from D. ursi. The twelve complete D. latus barcodes were identical. Consumable cost was US$13.08 per specimen, against US$14.50–20.50 for three Sanger reactions. The pipeline offers accessible species-level identification and the sequence length that population-level surveillance requires.",
+   "doi": "10.3390/ani16244053",
+   "title": "Artificial Intelligence as a Useful Tool in Behavioural Studies",
+   "abstract": "Understanding animal behaviour is fundamental to ethology, ecology, conservation biology, animal welfare, and animal production [...]",
    "authors": [
-    "Alejandro Hidalgo",
-    "Giovanni Larama",
-    "Alejandra Andana",
-    "José Villanueva-Rickemberg",
-    "Miranda Astroza",
-    "Patricio de Los Ríos-Escalante",
-    "Tamara Muñoz-Caro",
-    "Flery Fonseca-Salamanca"
+    "Cino Pertoldi",
+    "Sussie Pagh"
    ],
    "journal": "Animals",
-   "url": "https://doi.org/10.3390/ani16244059",
+   "url": "https://doi.org/10.3390/ani16244053",
+   "date": "2026-12-18",
+   "first_seen": "2026-12-19",
+   "score": 0.0,
+   "matched": [],
+   "abstract_zh": ""
+  },
+  {
+   "doi": "10.3390/ani16244050",
+   "title": "The Impact of Feed Taste Variety on the Performance of Commercial Nursery Pigs",
+   "abstract": "The lack of sensory variety in feed may decrease its hedonic value, reducing feed intake and compromising performance and welfare of animals. This study evaluated the effect of weekly feed taste variety on the performance of commercial nursery pigs. Sixteen pens (1243 pigs), balanced across two rooms, were assigned from 33 d of age to a monotony treatment (MON; n = 8; feed with monosodium glutamate, MSG) or a variety treatment (VAR; n = 8; weekly rotation of MSG-supplemented, sucrose-supplemented and non-supplemented feed). Eight non-randomised commercial pens (CON) served as a growth reference. Six focal pigs per pen were weighed weekly, and feed disappearance was recorded per pair of pens sharing feeders. Adjusted for initial body weight, VAR pigs had a higher average daily gain (ADG) than MON pigs over the whole period (414 vs. 325 g/d; difference 89 g/d, 95% confidence interval (CI) 54–124; p &lt; 0.001) and were heavier at the end of the nursery (24.9 vs. 21.1 kg; p &lt; 0.001). Feed disappearance did not differ (p = 0.83), whereas the gain-to-feed ratio was higher in VAR (0.658 vs. 0.515; p = 0.003). VAR pigs also grew faster than CON pigs (p = 0.015), whereas CON and MON pigs did not differ significantly (p = 0.069). Weekly taste rotation was associated with better growth without a measurable difference in feed disappearance; the mechanism remains unresolved.",
+   "authors": [
+    "Sergio A. Guzmán-Pino",
+    "Rocío Palomo",
+    "Carla Vásquez",
+    "Daniela Luna",
+    "Elizabeth Huenul",
+    "Dominic M. Dwyer",
+    "Jaime Figueroa"
+   ],
+   "journal": "Animals",
+   "url": "https://doi.org/10.3390/ani16244050",
    "date": "2026-12-18",
    "first_seen": "2026-12-19",
    "score": 0.0,
