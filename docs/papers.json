@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-20T01:39:17+00:00",
+ "updated": "2026-12-21T02:03:55+00:00",
  "papers": [
   {
    "doi": "10.1186/s12711-026-01108-y",
@@ -5558,6 +5558,31 @@
    "abstract_zh": ""
   },
   {
+   "doi": "10.3390/ani16244032",
+   "title": "Dietary Essential Oils Improve Carcass Yield and Oxidative Stability of Broiler Meat: A Systematic Review and Meta-Analysis",
+   "abstract": "This systematic review and meta-analysis evaluated the effects of dietary essential oils (EOs) on carcass characteristics and meat quality in broiler chickens. Data from 30 studies were analyzed using random-effect models, with effect sizes expressed as natural logarithms of response ratios (lnRR). EOs increased dressing (lnRR = 0.009), breast (lnRR = 0.036), and thigh yields (lnRR = 0.038) and reduced abdominal fat yield (lnRR = −0.125; all p &lt; 0.05). In breast meat, EOs reduced drip loss and increased water-holding capacity and redness (all p &lt; 0.05). Fatty acid responses varied between tissues, with substantial heterogeneity. Breast meat malondialdehyde decreased by approximately 47% on day 0 of storage (p &lt; 0.001). Exploratory subgroup and meta-regression analyses suggested associations with EO category and supplementation level without establishing an optimal dose. Risk-of-bias assessment revealed predominantly unclear-risk judgments. Excluding the study with a high-risk-of-bias judgment affected dressing yield, abdominal fat reduction magnitude, selected fatty acid outcomes, and subgroup findings. Overall, EOs show potential to improve carcass characteristics, water retention, and initial oxidative stability, although methodological uncertainties, substantial heterogeneity, and limited subgroup evidence warrant cautious interpretation.",
+   "authors": [
+    "Chanporn Chaosap",
+    "Panneepa Sivapirunthep",
+    "Katatikarn Sahatsanon",
+    "Anuraga Jayanegara",
+    "Pasin Busayakanit",
+    "Kanokrat Srikijkasemwat"
+   ],
+   "journal": "Animals",
+   "url": "https://doi.org/10.3390/ani16244032",
+   "date": "2026-12-17",
+   "first_seen": "2026-12-18",
+   "score": 13.0,
+   "matched": [
+    "chicken",
+    "broiler",
+    "meat quality",
+    "carcass"
+   ],
+   "abstract_zh": ""
+  },
+  {
    "doi": "10.3390/ani16244025",
    "title": "Effects of Dietary Partial Replacement of Soybean Meal with Cassava Leaf Meal on Breast Muscle Development, Meat Quality and Muscle Transcriptome in Jiaji Ducks",
    "abstract": "Cassava is an important tropical crop; its tubers are the main edible parts, while leaves are often considered agricultural waste. Cassava leaf meal (CLM) is rich in protein and bioactive compounds such as flavonoids, making it a potential protein feed ingredient for animals. This study evaluated dietary supplementation with CLM (0%, 6%, 12%, and 18%) on breast muscle development, meat quality, and breast muscle transcriptomic responses in Jiaji ducks (tropical Muscovy ducks). During the 30-day feeding trial, each group consisted of six replicates with 15 ducks per replicate; subsequently, one duck from each replicate was slaughtered for in-depth analysis. Compared with the control, 6% and 12% CLM increased breast muscle percentage and myofiber size (p &lt; 0.05). The 12% CLM group showed increased taurine (p &lt; 0.05). Transcriptomic analysis indicated that genes within the mitochondrial respiration and muscle structure pathways were upregulated in the 6% and 12% CLM groups, whereas genes within the protein degradation pathways were downregulated. In the 12% CLM group, expression of key mitochondrial respiration genes (COX5B, NDUFB8, and NDUFS5) was significantly increased (p &lt; 0.05), and mitochondrial complexes I and IV activities were numerically higher but did not differ significantly (p &gt; 0.05). Overall, moderate CLM addition (12%) increased breast muscle development and meat taurine content in Jiaji ducks, associated with transcriptional changes in mitochondrial energy metabolism, breast muscle structure, and protein homeostasis.",
@@ -5582,31 +5607,6 @@
     "duck",
     "muscovy",
     "meat quality"
-   ],
-   "abstract_zh": ""
-  },
-  {
-   "doi": "10.3390/ani16244032",
-   "title": "Dietary Essential Oils Improve Carcass Yield and Oxidative Stability of Broiler Meat: A Systematic Review and Meta-Analysis",
-   "abstract": "This systematic review and meta-analysis evaluated the effects of dietary essential oils (EOs) on carcass characteristics and meat quality in broiler chickens. Data from 30 studies were analyzed using random-effect models, with effect sizes expressed as natural logarithms of response ratios (lnRR). EOs increased dressing (lnRR = 0.009), breast (lnRR = 0.036), and thigh yields (lnRR = 0.038) and reduced abdominal fat yield (lnRR = −0.125; all p &lt; 0.05). In breast meat, EOs reduced drip loss and increased water-holding capacity and redness (all p &lt; 0.05). Fatty acid responses varied between tissues, with substantial heterogeneity. Breast meat malondialdehyde decreased by approximately 47% on day 0 of storage (p &lt; 0.001). Exploratory subgroup and meta-regression analyses suggested associations with EO category and supplementation level without establishing an optimal dose. Risk-of-bias assessment revealed predominantly unclear-risk judgments. Excluding the study with a high-risk-of-bias judgment affected dressing yield, abdominal fat reduction magnitude, selected fatty acid outcomes, and subgroup findings. Overall, EOs show potential to improve carcass characteristics, water retention, and initial oxidative stability, although methodological uncertainties, substantial heterogeneity, and limited subgroup evidence warrant cautious interpretation.",
-   "authors": [
-    "Chanporn Chaosap",
-    "Panneepa Sivapirunthep",
-    "Katatikarn Sahatsanon",
-    "Anuraga Jayanegara",
-    "Pasin Busayakanit",
-    "Kanokrat Srikijkasemwat"
-   ],
-   "journal": "Animals",
-   "url": "https://doi.org/10.3390/ani16244032",
-   "date": "2026-12-17",
-   "first_seen": "2026-12-18",
-   "score": 13.0,
-   "matched": [
-    "chicken",
-    "broiler",
-    "meat quality",
-    "carcass"
    ],
    "abstract_zh": ""
   },
@@ -11689,6 +11689,25 @@
    "abstract_zh": ""
   },
   {
+   "doi": "10.3390/ani16244021",
+   "title": "Moringa oleifera Leaf Meal in Laying Hens: Inclusion Level, Feed Matrix, and the Strength of the Evidence",
+   "abstract": "Moringa oleifera leaf meal, supplying protein, minerals, carotenoids, and phenolics, has been tested in laying hens as a partial protein source and phytogenic additive, but trial outcomes disagree, particularly at high inclusion levels. This narrative review examines why trials disagree and how well the mechanisms are supported. PubMed and Scopus (1 December 2026), Web of Science (March 2025), and reference lists were searched. Of 1114 screened records, 22 primary trial reports were analyzed in detail and 24 more were analyzed in summary. Trials were compared by inclusion level, leaf composition, replaced ingredient, enzyme use, hen age, and design; claims were graded. Leaf crude fiber varied three- to four-fold. Most trials reported no laying-rate penalty at about 5% inclusion, whereas laying rate declined in four of seven trials at 10% or more. Reduced apparent digestibility and non-starch polysaccharide effects on intestinal morphology were each reported in one trial, and dietary bulk was not supported. Yolk color improved consistently; shell thickness was higher in most trials; cholesterol was lower in most trials, and plasma malondialdehyde fell at 10–15% in one trial. Feed-cost benefits rested on two small trials. Certainty was mostly low to very low. Standardized reporting, factorial trials, and commercial studies are needed.",
+   "authors": [
+    "Osama K. Abou-Emera",
+    "Mahmoud S. Abousekken",
+    "Mohamed I. El Sabry"
+   ],
+   "journal": "Animals",
+   "url": "https://doi.org/10.3390/ani16244021",
+   "date": "2026-12-17",
+   "first_seen": "2026-12-18",
+   "score": 6.0,
+   "matched": [
+    "laying hen"
+   ],
+   "abstract_zh": ""
+  },
+  {
    "doi": "10.3390/ani16244030",
    "title": "Suspected Thyroid Dysfunction and Reproductive Performance in Bitches: A Case Report",
    "abstract": "Thyroid hormones play an important role in reproductive physiology, and thyroid dysfunction has been associated with reduced fertility and adverse pregnancy outcomes in women. However, its significance in canine reproduction remains poorly defined. We describe six client-owned bitches (German Shepherds, Cavalier King Charles Spaniels, a Border Collie and a Rough Collie) referred after two well-timed matings had failed to result in pregnancy. Clinical, haematological, biochemical and reproductive ultrasonographic examinations did not identify an evident cause of reproductive failure in the examined bitches. Total thyroxine (TT4) concentrations were within the laboratory reference interval in five bitches and marginally below the lower limit in one animal and thyroid-stimulating hormone (TSH) was normal in every animal, whereas thyroglobulin autoantibodies (TgAA) were above the reference range in two dogs and in the upper physiological range in the other four. Thyroid supplementation with Thyro Force started about six weeks before the next oestrus, and one month after the initiation of supplementation, TT4 and TSH concentrations increased in all six bitches, with absolute increases ranging from 0.07 to 1.24 µg/dL. TgAA concentrations decreased by 1.0 to 11.5 percentage points. These changes occurred despite most baseline thyroid parameters already being within their respective reference intervals. All six bitches conceived at the subsequent mating, showed normal gestational progress and whelped naturally, giving 34 puppies in litters of four to seven. Although all six bitches conceived and completed pregnancy during the period of supplementation, the uncontrolled design, small sample size, lack of a definitive thyroid diagnosis and absence of formal semen analyses prevent establishing a causal relationship between thyroid-related laboratory findings, supplementation and reproductive outcomes. These observations highlight the importance of cautious interpretation of thyroid parameters within a comprehensive investigation of reproductive failure in bitches and the need for prospective controlled studies.",
@@ -11705,25 +11724,6 @@
     "reproduction",
     "fertility",
     "semen"
-   ],
-   "abstract_zh": ""
-  },
-  {
-   "doi": "10.3390/ani16244021",
-   "title": "Moringa oleifera Leaf Meal in Laying Hens: Inclusion Level, Feed Matrix, and the Strength of the Evidence",
-   "abstract": "Moringa oleifera leaf meal, supplying protein, minerals, carotenoids, and phenolics, has been tested in laying hens as a partial protein source and phytogenic additive, but trial outcomes disagree, particularly at high inclusion levels. This narrative review examines why trials disagree and how well the mechanisms are supported. PubMed and Scopus (1 December 2026), Web of Science (March 2025), and reference lists were searched. Of 1114 screened records, 22 primary trial reports were analyzed in detail and 24 more were analyzed in summary. Trials were compared by inclusion level, leaf composition, replaced ingredient, enzyme use, hen age, and design; claims were graded. Leaf crude fiber varied three- to four-fold. Most trials reported no laying-rate penalty at about 5% inclusion, whereas laying rate declined in four of seven trials at 10% or more. Reduced apparent digestibility and non-starch polysaccharide effects on intestinal morphology were each reported in one trial, and dietary bulk was not supported. Yolk color improved consistently; shell thickness was higher in most trials; cholesterol was lower in most trials, and plasma malondialdehyde fell at 10–15% in one trial. Feed-cost benefits rested on two small trials. Certainty was mostly low to very low. Standardized reporting, factorial trials, and commercial studies are needed.",
-   "authors": [
-    "Osama K. Abou-Emera",
-    "Mahmoud S. Abousekken",
-    "Mohamed I. El Sabry"
-   ],
-   "journal": "Animals",
-   "url": "https://doi.org/10.3390/ani16244021",
-   "date": "2026-12-17",
-   "first_seen": "2026-12-18",
-   "score": 6.0,
-   "matched": [
-    "laying hen"
    ],
    "abstract_zh": ""
   },
@@ -14494,6 +14494,32 @@
    "abstract_zh": ""
   },
   {
+   "doi": "10.3390/ani16244031",
+   "title": "Epidermal Steroid Hormones as Indicators of Welfare and Reproduction in Striped Dolphins: Methodological and Biological Validation Using Post-Mortem Samples and Feasibility Assessment of NIR",
+   "abstract": "Anthropogenic pressures and climate change can compromise both the welfare and reproductive performance of cetaceans, underscoring the need for reliable physiological indicators applicable to free-ranging populations. In this context, cetacean epidermis represents a promising minimally invasive matrix for endocrine monitoring. This study evaluated cortisol, progesterone, and testosterone concentrations in the epidermis of 50 stranded striped dolphins (Stenella coeruleoalba) using commercial enzyme immunoassays. Cause of death was determined through complete post-mortem examinations, while other variables included sex, sexual maturity, body condition, and season. The influence of these variables on hormone concentrations was assessed, and near-infrared reflectance spectroscopy (NIRS) was evaluated as a predictive tool. NIR spectral data were acquired from three epidermal sample preparations: fresh outer epidermis, fresh inner epidermis, and dried epidermal powder. Epidermal cortisol concentrations were higher in individuals affected by distress-associated causes of death than in those exposed to acute fatal events (mean: 36.23 vs. 9.46 ng/g; p &lt; 0.001), increased with the presumed severity of welfare compromise, and were higher in individuals experiencing medium- and long-term compromise than in those affected by short-term fatal events, supporting their validity as a retrospective indicator of sustained hypothalamic–pituitary–adrenal axis activity and welfare status. Progesterone and testosterone concentrations differed between maturity categories, with higher concentrations in immature individuals. However, progesterone dilution tests fell outside the acceptable range, potentially affecting hormone quantification and the reliability of the corresponding NIRS models. Testosterone concentrations were also higher in fall, a pattern potentially consistent with the reproductive seasonality described in this species when considering delayed hormone incorporation into the epidermis. NIRS models developed from dried epidermal powder generally outperformed those based on fresh epidermis, with progesterone showing the best predictive performance (R2CV = 0.59; RPD = 1.5); however, all models showed limited predictive ability (RPD &lt; 2.0), indicating that NIRS was insufficient to replace conventional immunoassays. In conclusion, these findings support epidermis as a minimally invasive matrix for investigating welfare and reproductive physiology in cetaceans and encourage further development of NIRS as a complementary, non-destructive analytical tool.",
+   "authors": [
+    "Clara Agustí",
+    "Oriol Talló-Parra",
+    "Jose Luis Crespo-Picazo",
+    "Annaïs Carbajal",
+    "Carmen L. Manuelian",
+    "Elena Albanell",
+    "Manel López-Béjar",
+    "Emma Plá-González",
+    "Daniel Garcia-Parraga",
+    "Xavier Manteca"
+   ],
+   "journal": "Animals",
+   "url": "https://doi.org/10.3390/ani16244031",
+   "date": "2026-12-17",
+   "first_seen": "2026-12-18",
+   "score": 4.0,
+   "matched": [
+    "reproduction"
+   ],
+   "abstract_zh": ""
+  },
+  {
    "doi": "10.3390/ani16244043",
    "title": "Laser Microdissection for the Detection of Virulent Systemic Feline Calicivirus in a Cat",
    "abstract": "Feline calicivirus (FCV) is a widespread RNA virus characterized by high genetic variability, which results in diverse clinical presentations in domestic cats, including a highly fatal virulent systemic disease (VSD). Diagnosing VSD remains challenging due to the absence of pathognomonic lesions and the presence of subclinically infected FCV-positive animals. We describe the use of laser microdissection (LMD) on formalin-fixed paraffin-embedded (FFPE) tissues as a complementary diagnostic tool in a case of a stray cat, that had been transferred to a shelter in Lodi Province (Italy) and died with clinical and pathological features consistent with VSD. Following the animal’s death, a comprehensive diagnostic protocol, including necropsy, histopathology, bacteriology and reverse transcription PCR (RT-PCR), detected FCV RNA in several organs. To investigate the vascular distribution of the virus, microvascular samples of the lung, heart, liver and kidney were collected by LMD from FFPE sections and tested by RT-PCR. FCV RNA was detected in microvascular samples of the lung and liver, a finding consistent with viral presence within the vascular compartment and possible hematogenous dissemination of the virus, a characteristic of virulent systemic (VS-FCV) strains. Immunohistochemistry, subsequently performed to confirm the diagnosis, detected FCV antigen in endothelial cells and in alveolar macrophages of the lung, confirming infection. Sequencing of the capsid precursor gene showed low nucleotide identity with other Italian sequences, consistent with the high genetic diversity reported among VS-FCV outbreak strains. This report suggests that LMD may be a useful complementary tool for detecting FCV RNA in selected regions of archived tissues in suspected VS-FCV infection, whereas IHC or in situ hybridization (ISH) remains necessary for the cellular localization of the virus.",
@@ -14519,32 +14545,6 @@
    "matched": [
     "genetic diversity",
     "disease"
-   ],
-   "abstract_zh": ""
-  },
-  {
-   "doi": "10.3390/ani16244031",
-   "title": "Epidermal Steroid Hormones as Indicators of Welfare and Reproduction in Striped Dolphins: Methodological and Biological Validation Using Post-Mortem Samples and Feasibility Assessment of NIR",
-   "abstract": "Anthropogenic pressures and climate change can compromise both the welfare and reproductive performance of cetaceans, underscoring the need for reliable physiological indicators applicable to free-ranging populations. In this context, cetacean epidermis represents a promising minimally invasive matrix for endocrine monitoring. This study evaluated cortisol, progesterone, and testosterone concentrations in the epidermis of 50 stranded striped dolphins (Stenella coeruleoalba) using commercial enzyme immunoassays. Cause of death was determined through complete post-mortem examinations, while other variables included sex, sexual maturity, body condition, and season. The influence of these variables on hormone concentrations was assessed, and near-infrared reflectance spectroscopy (NIRS) was evaluated as a predictive tool. NIR spectral data were acquired from three epidermal sample preparations: fresh outer epidermis, fresh inner epidermis, and dried epidermal powder. Epidermal cortisol concentrations were higher in individuals affected by distress-associated causes of death than in those exposed to acute fatal events (mean: 36.23 vs. 9.46 ng/g; p &lt; 0.001), increased with the presumed severity of welfare compromise, and were higher in individuals experiencing medium- and long-term compromise than in those affected by short-term fatal events, supporting their validity as a retrospective indicator of sustained hypothalamic–pituitary–adrenal axis activity and welfare status. Progesterone and testosterone concentrations differed between maturity categories, with higher concentrations in immature individuals. However, progesterone dilution tests fell outside the acceptable range, potentially affecting hormone quantification and the reliability of the corresponding NIRS models. Testosterone concentrations were also higher in fall, a pattern potentially consistent with the reproductive seasonality described in this species when considering delayed hormone incorporation into the epidermis. NIRS models developed from dried epidermal powder generally outperformed those based on fresh epidermis, with progesterone showing the best predictive performance (R2CV = 0.59; RPD = 1.5); however, all models showed limited predictive ability (RPD &lt; 2.0), indicating that NIRS was insufficient to replace conventional immunoassays. In conclusion, these findings support epidermis as a minimally invasive matrix for investigating welfare and reproductive physiology in cetaceans and encourage further development of NIRS as a complementary, non-destructive analytical tool.",
-   "authors": [
-    "Clara Agustí",
-    "Oriol Talló-Parra",
-    "Jose Luis Crespo-Picazo",
-    "Annaïs Carbajal",
-    "Carmen L. Manuelian",
-    "Elena Albanell",
-    "Manel López-Béjar",
-    "Emma Plá-González",
-    "Daniel Garcia-Parraga",
-    "Xavier Manteca"
-   ],
-   "journal": "Animals",
-   "url": "https://doi.org/10.3390/ani16244031",
-   "date": "2026-12-17",
-   "first_seen": "2026-12-18",
-   "score": 4.0,
-   "matched": [
-    "reproduction"
    ],
    "abstract_zh": ""
   },
@@ -15610,6 +15610,27 @@
    "abstract_zh": ""
   },
   {
+   "doi": "10.3390/ani16244061",
+   "title": "Dietary Zizania latifolia Polysaccharide Attenuates Zearalenone-Induced Toxicity in Crucian Carp, with Associated Changes in Brain–Liver–Ovary Axis Markers",
+   "abstract": "Plant aquafeeds increase Zearalenone (ZEA) contamination risk, but ZEA-induced neurometabolic reproductive axis toxicity and natural polysaccharides have not been studied. Short-term (4-week) and long-term (8-week) Carassius auratus models were constructed using ZEA (1000 and 2000 μg/kg) with or without Zizania latifolia polysaccharides (ZLP; 0.2% and 0.5%) to assess brain–liver–ovary axis responses via transcriptomics, histopathology and biochemistry. Cross-tissue WGCNA and Spearman analyses showed that chronic ZEA affected inter-organ transcriptional coordination and drove systemic axis decoupling. After 4 weeks, marked estrogenic mimicry was induced, with vitellogenin accumulation and ESR1/ESR2 upregulation at the gene expression level. After 8 weeks, ZEA exposure was associated with metabolic reprogramming, neuroinflammatory responses, brain histopathological changes, and altered expression of tight-junction-associated and cell-death-related genes. ZLP acted bidirectionally, limiting early hyper-estrogenic surges and restoring severely suppressed neuroendocrine and metabolic signaling in high-dose stress. ZLP is a multi-target natural regulator that recoups the neurometabolic–reproductive feedback loop to improve host tolerance to high-dose stress.",
+   "authors": [
+    "Mingda Li",
+    "Jiarui Cui",
+    "Zhanxin Wang",
+    "Yuying Wu",
+    "Yuehong Li"
+   ],
+   "journal": "Animals",
+   "url": "https://doi.org/10.3390/ani16244061",
+   "date": "2026-12-18",
+   "first_seen": "2026-12-19",
+   "score": 3.0,
+   "matched": [
+    "omics"
+   ],
+   "abstract_zh": ""
+  },
+  {
    "doi": "10.3390/ani16244049",
    "title": "Integrated Analysis of Blood Transcriptome and Metabolome in Wuzhishan Pigs and Large White Pigs",
    "abstract": "Blood is easy to collect and can comprehensively reflect the body’s physiological and metabolic status. To compare blood transcriptome and plasma metabolome differences between Wuzhishan (WZS) pigs and Large White (LW) pigs and elucidate the molecular basis of their germplasm differentiation, we collected blood samples from both breeds for transcriptome sequencing and untargeted plasma metabolomics (LC-MS). We identified 1568 DEGs mainly associated with immune system regulation, lymphocyte-mediated immune responses, cytokine production regulation, Th17 cell differentiation, intestinal immune network for IgA production, NF-κB signaling, and infection-related pathways. LC-MS detected 2370 metabolites, of which 522 DAMS were enriched in unsaturated fatty acid biosynthesis, FcγR-mediated phagocytosis, African trypanosomiasis, galactose metabolism, and central carbon metabolism in cancer. Integrated analysis revealed pathways related to immune/infection and galactose metabolism. These results provide candidate genes and metabolites for elucidating the molecular basis of immune and metabolic differences between the two breeds.",
@@ -15652,27 +15673,6 @@
    "matched": [
     "cattle",
     "livestock"
-   ],
-   "abstract_zh": ""
-  },
-  {
-   "doi": "10.3390/ani16244061",
-   "title": "Dietary Zizania latifolia Polysaccharide Attenuates Zearalenone-Induced Toxicity in Crucian Carp, with Associated Changes in Brain–Liver–Ovary Axis Markers",
-   "abstract": "Plant aquafeeds increase Zearalenone (ZEA) contamination risk, but ZEA-induced neurometabolic reproductive axis toxicity and natural polysaccharides have not been studied. Short-term (4-week) and long-term (8-week) Carassius auratus models were constructed using ZEA (1000 and 2000 μg/kg) with or without Zizania latifolia polysaccharides (ZLP; 0.2% and 0.5%) to assess brain–liver–ovary axis responses via transcriptomics, histopathology and biochemistry. Cross-tissue WGCNA and Spearman analyses showed that chronic ZEA affected inter-organ transcriptional coordination and drove systemic axis decoupling. After 4 weeks, marked estrogenic mimicry was induced, with vitellogenin accumulation and ESR1/ESR2 upregulation at the gene expression level. After 8 weeks, ZEA exposure was associated with metabolic reprogramming, neuroinflammatory responses, brain histopathological changes, and altered expression of tight-junction-associated and cell-death-related genes. ZLP acted bidirectionally, limiting early hyper-estrogenic surges and restoring severely suppressed neuroendocrine and metabolic signaling in high-dose stress. ZLP is a multi-target natural regulator that recoups the neurometabolic–reproductive feedback loop to improve host tolerance to high-dose stress.",
-   "authors": [
-    "Mingda Li",
-    "Jiarui Cui",
-    "Zhanxin Wang",
-    "Yuying Wu",
-    "Yuehong Li"
-   ],
-   "journal": "Animals",
-   "url": "https://doi.org/10.3390/ani16244061",
-   "date": "2026-12-18",
-   "first_seen": "2026-12-19",
-   "score": 3.0,
-   "matched": [
-    "omics"
    ],
    "abstract_zh": ""
   },
@@ -17133,26 +17133,6 @@
    "abstract_zh": ""
   },
   {
-   "doi": "10.3390/ani16244040",
-   "title": "Branches of the External Carotid Artery in the Scimitar-Horned Oryx (Oryx dammah): Corrosion Casting, Latex Injection, and Cone-Beam Computed Tomographic Angiography",
-   "abstract": "The branches of the external carotid artery in the scimitar-horned oryx (Oryx dammah) have not previously been described in detail. This study aimed to characterise the origin, course, and branching patterns of the major arteries supplying the head. Four post-mortem specimens were examined bilaterally using three anatomical techniques: latex injection and dissection (n = 1), resin corrosion casting (n = 2), and contrast-enhanced cone-beam computed tomography (CBCT; n = 1, juvenile specimen). The presence of the linguofacial trunk and facial artery resembled the arrangement described in cattle and the roan antelope. However, the origin of the submental artery from the sublingual artery corresponded to the pattern described in sheep and goats. The malar artery arose directly from the maxillary artery, unlike in giraffes and river buffaloes. The middle meningeal artery originated from the rostral auricular artery in three specimens and bilaterally from the maxillary artery in one specimen. In one specimen, the supraorbital artery continued as the dorsal nasal artery on the right side. A cornual vascular ring was identified bilaterally in all specimens. The publication also points out other differences between the species under study and other ruminants. The small sample size and differences in vascular visualisation between the techniques limited the generalisability of the findings. Further studies are required to confirm the observed arterial patterns.",
-   "authors": [
-    "Maciej Zdun",
-    "Aleksander F. Butkiewicz",
-    "Hieronim Frąckowiak"
-   ],
-   "journal": "Animals",
-   "url": "https://doi.org/10.3390/ani16244040",
-   "date": "2026-12-17",
-   "first_seen": "2026-12-18",
-   "score": 2.0,
-   "matched": [
-    "cattle",
-    "sheep"
-   ],
-   "abstract_zh": ""
-  },
-  {
    "doi": "10.3390/ani16244045",
    "title": "CT-Based Assessment of Cervical Vertebral Body Length and Its Association with MRI-Confirmed Syringomyelia in Pomeranian Dogs: A 10-Year Retrospective Study (2015–2025)",
    "abstract": "Previous research has shown an association between low body weight and syringomyelia (SM) in Pomeranian dogs. This study investigated the association between cervical vertebral length and SM after adjustment for body weight, age and sex. This retrospective study of dogs from various European countries, seen between 2015 and 2025, included 236 Pomeranian dogs that underwent MRI and CT. Age, sex and body weight were recorded. The vertebral bodies of C3–C6 were measured between the dorsal margins of the cranial and caudal vertebral endplates. The mean of the available measurements was used to calculate a composite vertebral measurement index. Univariable and multivariable logistic regression and interaction analysis were performed. Of the 236 dogs, 130 were male, and 106 were female (median age: 3.00 years). Higher body weight was associated with lower odds of SM (OR = 0.72, 95% CI: 0.56–0.92, p = 0.011). This association remained significant after adjustment for age and sex, but not when the composite index was included in the model. The composite index remained significantly associated with SM after adjustment for body weight, age and sex (OR = 0.56, 95% CI: 0.40–0.77, p &lt; 0.001). The interaction with sex was not significant (p = 0.317). Smaller cervical vertebral dimensions were associated with higher odds of SM. Their potential relevance for breeding selection warrants further investigation.",
@@ -17170,6 +17150,26 @@
    "score": 2.0,
    "matched": [
     "breeding"
+   ],
+   "abstract_zh": ""
+  },
+  {
+   "doi": "10.3390/ani16244040",
+   "title": "Branches of the External Carotid Artery in the Scimitar-Horned Oryx (Oryx dammah): Corrosion Casting, Latex Injection, and Cone-Beam Computed Tomographic Angiography",
+   "abstract": "The branches of the external carotid artery in the scimitar-horned oryx (Oryx dammah) have not previously been described in detail. This study aimed to characterise the origin, course, and branching patterns of the major arteries supplying the head. Four post-mortem specimens were examined bilaterally using three anatomical techniques: latex injection and dissection (n = 1), resin corrosion casting (n = 2), and contrast-enhanced cone-beam computed tomography (CBCT; n = 1, juvenile specimen). The presence of the linguofacial trunk and facial artery resembled the arrangement described in cattle and the roan antelope. However, the origin of the submental artery from the sublingual artery corresponded to the pattern described in sheep and goats. The malar artery arose directly from the maxillary artery, unlike in giraffes and river buffaloes. The middle meningeal artery originated from the rostral auricular artery in three specimens and bilaterally from the maxillary artery in one specimen. In one specimen, the supraorbital artery continued as the dorsal nasal artery on the right side. A cornual vascular ring was identified bilaterally in all specimens. The publication also points out other differences between the species under study and other ruminants. The small sample size and differences in vascular visualisation between the techniques limited the generalisability of the findings. Further studies are required to confirm the observed arterial patterns.",
+   "authors": [
+    "Maciej Zdun",
+    "Aleksander F. Butkiewicz",
+    "Hieronim Frąckowiak"
+   ],
+   "journal": "Animals",
+   "url": "https://doi.org/10.3390/ani16244040",
+   "date": "2026-12-17",
+   "first_seen": "2026-12-18",
+   "score": 2.0,
+   "matched": [
+    "cattle",
+    "sheep"
    ],
    "abstract_zh": ""
   },
@@ -25053,27 +25053,15 @@
    "abstract_zh": ""
   },
   {
-   "doi": "10.3390/ani16244033",
-   "title": "Effects of Anethole In Vitro Supplementation on Cultured Rat Testicular Tissue and on Epididymal Sperm",
-   "abstract": "This study evaluated the effects of anethole supplementation on testicular tissue preservation and sperm function in adult Wistar rats. In the first experiment, testicular fragments were cultured for 1 or 7 days in α-MEM+ supplemented with hydrogen peroxide, ascorbic acid, or anethole (30 or 300 µg/mL), alone or combined with hydrogen peroxide. Seminiferous tubule diameter, antioxidant enzyme activities, total thiol content, and free radical scavenging capacity were assessed. In the second experiment, epididymal spermatozoa were incubated for 1 h under the same treatments and subsequently used for in vitro fertilization. All cultured groups showed smaller seminiferous tubule diameters than fresh tissue. Anethole at 30 µg/mL (day 1) and 300 µg/mL (day 7) without H2O2 groups have greater tubule diameter than the H2O2 alone (p &lt; 0.05). Cleavage rates were higher in the AN30 and AN300H groups than in the H2O2 group (p &lt; 0.05) but did not differ from the other. These exploratory findings suggest that anethole may influence specific aspects of testicular tissue and epididymal sperm in vitro, supporting further investigation.",
+   "doi": "10.3390/ani16244029",
+   "title": "Assessing Spontaneous Visual Preferences in Zebrafish (Danio rerio) Larvae",
+   "abstract": "Spontaneous visual preferences are widespread across animals and are often taken as evidence of innate perceptual biases, but they are difficult to separate from the effects of early experience. Zebrafish larvae show spontaneous preferences for colour, shape, orientation and number of bars at 14 days post-fertilization (dpf), but it is unknown whether these preferences are already present when the visual system has just become functional. We tested a total of 240 wild-type larvae at 5, 6 and 7 dpf. In four experiments, each larva chose freely for 10 min between two stimuli differing in colour (red vs. green), shape (triangle vs. circle), orientation (horizontal vs. vertical bar) or number of bars (two vs. three vertical bars). Results show that larvae spent more time near the triangle at 5 and 6 dpf and near the vertical bar at 7 dpf, following the direction reported at 14 dpf; no preference was detected for colour or for the number of bars. Moreover, age did not significantly modulate these preferences but modulated the total time spent near the two stimuli (i.e., increased from 5 to 6–7 dpf). These findings suggest that preferences for shape and orientation can be detected a few days after hatching and with little visual experience.",
    "authors": [
-    "Mariana Moraes Frota",
-    "Solano Dantas Martins",
-    "Ana Normélia Pereira de Morais",
-    "Jonathan Elias Rodrigues Martins",
-    "Alesandro Silva Ferreira",
-    "Fernanda Lima Alves",
-    "Anderson Weiny Barbalho Silva",
-    "Selene Maia de Morais",
-    "Leonardo Peres De Souza",
-    "Daniela Ribeiro Alves",
-    "José Henrique Leal-Cardoso",
-    "Yeda Fumie Watanabe",
-    "Vânia Marilande Ceccatto",
-    "Valdevane Rocha Araújo"
+    "Gabriela Gjinaj",
+    "Marco Dadda"
    ],
    "journal": "Animals",
-   "url": "https://doi.org/10.3390/ani16244033",
+   "url": "https://doi.org/10.3390/ani16244029",
    "date": "2026-12-17",
    "first_seen": "2026-12-18",
    "score": 0.0,
@@ -25104,27 +25092,6 @@
    "abstract_zh": ""
   },
   {
-   "doi": "10.3390/ani16244041",
-   "title": "Comparing Urea Alone Versus Urea Combined with Ammonium Chloride as Partial Replacements for Soybean Meal in High-Concentrate Lambs: A 90-Day Evaluation of Performance, Hepatic Status, and Rumen Microbiota",
-   "abstract": "Soybean meal (SBM) is costly, but sole urea feeding in high-concentrate diets can cause metabolic issues. We evaluated whether combining urea with ammonium chloride (AC) prevents the negative effects of long-term sole urea replacement in high-concentrate finishing lambs. Eighteen Dumeng male lambs (23.23 ± 1.34 kg) received three isonitrogenous high-concentrate diets (n = 6): CON, 1.5% urea premix replacing SBM (U1), and 1.15% urea premix + 0.5% AC replacing SBM (U2) for 90 d. During days 60–90, U1 had lower ADG and a greater feed: gain ratio than CON and U2 (p &lt; 0.01). U1 also had lower neutral detergent fiber digestibility, greater urinary nitrogen excretion, and lower nitrogen retention than CON (p &lt; 0.05). On day 90, U1 had greater serum aspartate aminotransferase and lower total protein than CON and U2 (p &lt; 0.05). Ruminal acetate, propionate, and total VFAs were greater, whereas isobutyrate was lower in U1 than CON (p &lt; 0.05). U1 had greater Desulfobacterota and Desulfovibrio but lower Shuttleworthia than CON, whereas U2 had lower Shuttleworthia and Syntrophococcus than CON (p &lt; 0.05). In conclusion, sole urea impaired late-stage growth and N utilization, whereas combined urea-AC attenuated these adverse effects.",
-   "authors": [
-    "Min Jiang",
-    "Shuyang Gao",
-    "Henan Lu",
-    "Wenju Lang",
-    "Yuhao Xia",
-    "Qi Liu",
-    "Hairong Wang"
-   ],
-   "journal": "Animals",
-   "url": "https://doi.org/10.3390/ani16244041",
-   "date": "2026-12-17",
-   "first_seen": "2026-12-18",
-   "score": 0.0,
-   "matched": [],
-   "abstract_zh": ""
-  },
-  {
    "doi": "10.3390/ani16244028",
    "title": "Steaming and Soaking Hay Alter Water Intake but Not Dry Matter Intake or Fecal Dry Matter in Horses",
    "abstract": "Steaming and soaking hay are commonly used to modify forage quality for horses, but their effects on water intake, dry matter (DM) intake, fecal DM, and hay preference are not well characterized. This study evaluated the effects of feeding dry, steamed, or soaked hay using six mature horses in a replicated 3 × 3 Latin square design. Free and total water intake, hay DM intake, and fecal DM were measured daily. Soaking hay reduced water-soluble carbohydrates and potassium concentrations compared with dry hay. Horses fed soaked hay consumed less free water than horses fed dry or steamed hay (p &lt; 0.001), whereas total water intake, including forage-derived water, did not differ among treatments (p = 0.507). Hay treatment did not affect DM intake or fecal DM. Following the feeding trial, the six previously adapted horses and six naïve horses completed a preference test. Adapted horses consumed a greater proportion of soaked hay than naïve horses (p = 0.018). These findings indicate that reduced free water consumption with soaking hay does not necessarily correspond to reduced total water intake and suggests that prior exposure may influence acceptance of soaked hay.",
@@ -25135,22 +25102,6 @@
    ],
    "journal": "Animals",
    "url": "https://doi.org/10.3390/ani16244028",
-   "date": "2026-12-17",
-   "first_seen": "2026-12-18",
-   "score": 0.0,
-   "matched": [],
-   "abstract_zh": ""
-  },
-  {
-   "doi": "10.3390/ani16244029",
-   "title": "Assessing Spontaneous Visual Preferences in Zebrafish (Danio rerio) Larvae",
-   "abstract": "Spontaneous visual preferences are widespread across animals and are often taken as evidence of innate perceptual biases, but they are difficult to separate from the effects of early experience. Zebrafish larvae show spontaneous preferences for colour, shape, orientation and number of bars at 14 days post-fertilization (dpf), but it is unknown whether these preferences are already present when the visual system has just become functional. We tested a total of 240 wild-type larvae at 5, 6 and 7 dpf. In four experiments, each larva chose freely for 10 min between two stimuli differing in colour (red vs. green), shape (triangle vs. circle), orientation (horizontal vs. vertical bar) or number of bars (two vs. three vertical bars). Results show that larvae spent more time near the triangle at 5 and 6 dpf and near the vertical bar at 7 dpf, following the direction reported at 14 dpf; no preference was detected for colour or for the number of bars. Moreover, age did not significantly modulate these preferences but modulated the total time spent near the two stimuli (i.e., increased from 5 to 6–7 dpf). These findings suggest that preferences for shape and orientation can be detected a few days after hatching and with little visual experience.",
-   "authors": [
-    "Gabriela Gjinaj",
-    "Marco Dadda"
-   ],
-   "journal": "Animals",
-   "url": "https://doi.org/10.3390/ani16244029",
    "date": "2026-12-17",
    "first_seen": "2026-12-18",
    "score": 0.0,
@@ -25178,12 +25129,77 @@
    "abstract_zh": ""
   },
   {
+   "doi": "10.3390/ani16244033",
+   "title": "Effects of Anethole In Vitro Supplementation on Cultured Rat Testicular Tissue and on Epididymal Sperm",
+   "abstract": "This study evaluated the effects of anethole supplementation on testicular tissue preservation and sperm function in adult Wistar rats. In the first experiment, testicular fragments were cultured for 1 or 7 days in α-MEM+ supplemented with hydrogen peroxide, ascorbic acid, or anethole (30 or 300 µg/mL), alone or combined with hydrogen peroxide. Seminiferous tubule diameter, antioxidant enzyme activities, total thiol content, and free radical scavenging capacity were assessed. In the second experiment, epididymal spermatozoa were incubated for 1 h under the same treatments and subsequently used for in vitro fertilization. All cultured groups showed smaller seminiferous tubule diameters than fresh tissue. Anethole at 30 µg/mL (day 1) and 300 µg/mL (day 7) without H2O2 groups have greater tubule diameter than the H2O2 alone (p &lt; 0.05). Cleavage rates were higher in the AN30 and AN300H groups than in the H2O2 group (p &lt; 0.05) but did not differ from the other. These exploratory findings suggest that anethole may influence specific aspects of testicular tissue and epididymal sperm in vitro, supporting further investigation.",
+   "authors": [
+    "Mariana Moraes Frota",
+    "Solano Dantas Martins",
+    "Ana Normélia Pereira de Morais",
+    "Jonathan Elias Rodrigues Martins",
+    "Alesandro Silva Ferreira",
+    "Fernanda Lima Alves",
+    "Anderson Weiny Barbalho Silva",
+    "Selene Maia de Morais",
+    "Leonardo Peres De Souza",
+    "Daniela Ribeiro Alves",
+    "José Henrique Leal-Cardoso",
+    "Yeda Fumie Watanabe",
+    "Vânia Marilande Ceccatto",
+    "Valdevane Rocha Araújo"
+   ],
+   "journal": "Animals",
+   "url": "https://doi.org/10.3390/ani16244033",
+   "date": "2026-12-17",
+   "first_seen": "2026-12-18",
+   "score": 0.0,
+   "matched": [],
+   "abstract_zh": ""
+  },
+  {
+   "doi": "10.3390/ani16244041",
+   "title": "Comparing Urea Alone Versus Urea Combined with Ammonium Chloride as Partial Replacements for Soybean Meal in High-Concentrate Lambs: A 90-Day Evaluation of Performance, Hepatic Status, and Rumen Microbiota",
+   "abstract": "Soybean meal (SBM) is costly, but sole urea feeding in high-concentrate diets can cause metabolic issues. We evaluated whether combining urea with ammonium chloride (AC) prevents the negative effects of long-term sole urea replacement in high-concentrate finishing lambs. Eighteen Dumeng male lambs (23.23 ± 1.34 kg) received three isonitrogenous high-concentrate diets (n = 6): CON, 1.5% urea premix replacing SBM (U1), and 1.15% urea premix + 0.5% AC replacing SBM (U2) for 90 d. During days 60–90, U1 had lower ADG and a greater feed: gain ratio than CON and U2 (p &lt; 0.01). U1 also had lower neutral detergent fiber digestibility, greater urinary nitrogen excretion, and lower nitrogen retention than CON (p &lt; 0.05). On day 90, U1 had greater serum aspartate aminotransferase and lower total protein than CON and U2 (p &lt; 0.05). Ruminal acetate, propionate, and total VFAs were greater, whereas isobutyrate was lower in U1 than CON (p &lt; 0.05). U1 had greater Desulfobacterota and Desulfovibrio but lower Shuttleworthia than CON, whereas U2 had lower Shuttleworthia and Syntrophococcus than CON (p &lt; 0.05). In conclusion, sole urea impaired late-stage growth and N utilization, whereas combined urea-AC attenuated these adverse effects.",
+   "authors": [
+    "Min Jiang",
+    "Shuyang Gao",
+    "Henan Lu",
+    "Wenju Lang",
+    "Yuhao Xia",
+    "Qi Liu",
+    "Hairong Wang"
+   ],
+   "journal": "Animals",
+   "url": "https://doi.org/10.3390/ani16244041",
+   "date": "2026-12-17",
+   "first_seen": "2026-12-18",
+   "score": 0.0,
+   "matched": [],
+   "abstract_zh": ""
+  },
+  {
    "doi": "10.1002/age.70233",
    "title": "Issue Information",
    "abstract": "",
    "authors": [],
    "journal": "Animal Genetics",
    "url": "https://doi.org/10.1002/age.70233",
+   "date": "2026-12-18",
+   "first_seen": "2026-12-19",
+   "score": 0.0,
+   "matched": [],
+   "abstract_zh": ""
+  },
+  {
+   "doi": "10.3390/ani16244053",
+   "title": "Artificial Intelligence as a Useful Tool in Behavioural Studies",
+   "abstract": "Understanding animal behaviour is fundamental to ethology, ecology, conservation biology, animal welfare, and animal production [...]",
+   "authors": [
+    "Cino Pertoldi",
+    "Sussie Pagh"
+   ],
+   "journal": "Animals",
+   "url": "https://doi.org/10.3390/ani16244053",
    "date": "2026-12-18",
    "first_seen": "2026-12-19",
    "score": 0.0,
@@ -25203,6 +25219,49 @@
    ],
    "journal": "Animals",
    "url": "https://doi.org/10.3390/ani16244058",
+   "date": "2026-12-18",
+   "first_seen": "2026-12-19",
+   "score": 0.0,
+   "matched": [],
+   "abstract_zh": ""
+  },
+  {
+   "doi": "10.3390/ani16244059",
+   "title": "Molecular Identification of Zoonotic Dibothriocephalus Tapeworms in Introduced Salmonids from Chilean Patagonia Using Low-Cost Nanopore Sequencing of the Full cox1 Barcode",
+   "abstract": "Dibothriocephalosis is a fish-borne zoonosis of worldwide distribution. In southern South America two tapeworms infect salmonids: Dibothriocephalus latus and D. dendriticus. Morphological identification of plerocercoids is unreliable, the standard multiplex PCR targets a short cox1 fragment lacking haplotype-level information, and full-length Sanger sequencing requires multiple reactions per specimen. We developed and validated a pipeline recovering near-complete cox1 barcodes on an Oxford Nanopore Flongle, using rapid barcoding and a three-amplicon tiling design spanning 1421 bp, of which 1348 bp derive from the specimen. Twenty-four plerocercoids from rainbow trout (Oncorhynchus mykiss) collected in lakes Colico and Villarrica, Chile, between October and December 2025 were processed in one 24 h run. Of 54,030 reads assigned to specimens, 52,427 (97.0%) passed filtering. Every specimen yielded an assembly, 22 (91.7%) complete; BLAST identified 14 D. latus and 10 D. dendriticus, separated from their nearest congeners by 6.6 and 2.9 percentage points, respectively. The interval separates the two species from each other and, in silico, from D. ditremus, but not from D. ursi. The twelve complete D. latus barcodes were identical. Consumable cost was US$13.08 per specimen, against US$14.50–20.50 for three Sanger reactions. The pipeline offers accessible species-level identification and the sequence length that population-level surveillance requires.",
+   "authors": [
+    "Alejandro Hidalgo",
+    "Giovanni Larama",
+    "Alejandra Andana",
+    "José Villanueva-Rickemberg",
+    "Miranda Astroza",
+    "Patricio de Los Ríos-Escalante",
+    "Tamara Muñoz-Caro",
+    "Flery Fonseca-Salamanca"
+   ],
+   "journal": "Animals",
+   "url": "https://doi.org/10.3390/ani16244059",
+   "date": "2026-12-18",
+   "first_seen": "2026-12-19",
+   "score": 0.0,
+   "matched": [],
+   "abstract_zh": ""
+  },
+  {
+   "doi": "10.3390/ani16244050",
+   "title": "The Impact of Feed Taste Variety on the Performance of Commercial Nursery Pigs",
+   "abstract": "The lack of sensory variety in feed may decrease its hedonic value, reducing feed intake and compromising performance and welfare of animals. This study evaluated the effect of weekly feed taste variety on the performance of commercial nursery pigs. Sixteen pens (1243 pigs), balanced across two rooms, were assigned from 33 d of age to a monotony treatment (MON; n = 8; feed with monosodium glutamate, MSG) or a variety treatment (VAR; n = 8; weekly rotation of MSG-supplemented, sucrose-supplemented and non-supplemented feed). Eight non-randomised commercial pens (CON) served as a growth reference. Six focal pigs per pen were weighed weekly, and feed disappearance was recorded per pair of pens sharing feeders. Adjusted for initial body weight, VAR pigs had a higher average daily gain (ADG) than MON pigs over the whole period (414 vs. 325 g/d; difference 89 g/d, 95% confidence interval (CI) 54–124; p &lt; 0.001) and were heavier at the end of the nursery (24.9 vs. 21.1 kg; p &lt; 0.001). Feed disappearance did not differ (p = 0.83), whereas the gain-to-feed ratio was higher in VAR (0.658 vs. 0.515; p = 0.003). VAR pigs also grew faster than CON pigs (p = 0.015), whereas CON and MON pigs did not differ significantly (p = 0.069). Weekly taste rotation was associated with better growth without a measurable difference in feed disappearance; the mechanism remains unresolved.",
+   "authors": [
+    "Sergio A. Guzmán-Pino",
+    "Rocío Palomo",
+    "Carla Vásquez",
+    "Daniela Luna",
+    "Elizabeth Huenul",
+    "Dominic M. Dwyer",
+    "Jaime Figueroa"
+   ],
+   "journal": "Animals",
+   "url": "https://doi.org/10.3390/ani16244050",
    "date": "2026-12-18",
    "first_seen": "2026-12-19",
    "score": 0.0,
@@ -25233,28 +25292,6 @@
    "abstract_zh": ""
   },
   {
-   "doi": "10.3390/ani16244059",
-   "title": "Molecular Identification of Zoonotic Dibothriocephalus Tapeworms in Introduced Salmonids from Chilean Patagonia Using Low-Cost Nanopore Sequencing of the Full cox1 Barcode",
-   "abstract": "Dibothriocephalosis is a fish-borne zoonosis of worldwide distribution. In southern South America two tapeworms infect salmonids: Dibothriocephalus latus and D. dendriticus. Morphological identification of plerocercoids is unreliable, the standard multiplex PCR targets a short cox1 fragment lacking haplotype-level information, and full-length Sanger sequencing requires multiple reactions per specimen. We developed and validated a pipeline recovering near-complete cox1 barcodes on an Oxford Nanopore Flongle, using rapid barcoding and a three-amplicon tiling design spanning 1421 bp, of which 1348 bp derive from the specimen. Twenty-four plerocercoids from rainbow trout (Oncorhynchus mykiss) collected in lakes Colico and Villarrica, Chile, between October and December 2025 were processed in one 24 h run. Of 54,030 reads assigned to specimens, 52,427 (97.0%) passed filtering. Every specimen yielded an assembly, 22 (91.7%) complete; BLAST identified 14 D. latus and 10 D. dendriticus, separated from their nearest congeners by 6.6 and 2.9 percentage points, respectively. The interval separates the two species from each other and, in silico, from D. ditremus, but not from D. ursi. The twelve complete D. latus barcodes were identical. Consumable cost was US$13.08 per specimen, against US$14.50–20.50 for three Sanger reactions. The pipeline offers accessible species-level identification and the sequence length that population-level surveillance requires.",
-   "authors": [
-    "Alejandro Hidalgo",
-    "Giovanni Larama",
-    "Alejandra Andana",
-    "José Villanueva-Rickemberg",
-    "Miranda Astroza",
-    "Patricio de Los Ríos-Escalante",
-    "Tamara Muñoz-Caro",
-    "Flery Fonseca-Salamanca"
-   ],
-   "journal": "Animals",
-   "url": "https://doi.org/10.3390/ani16244059",
-   "date": "2026-12-18",
-   "first_seen": "2026-12-19",
-   "score": 0.0,
-   "matched": [],
-   "abstract_zh": ""
-  },
-  {
    "doi": "10.3390/ani16244057",
    "title": "Meta-Transcriptomic Characterization of the RNA Virome of Tropical Maricultured Fish and Their Ectoparasitic Leeches",
    "abstract": "Meta-transcriptomic surveys of fish RNA viruses have largely focused on temperate and freshwater taxa, leaving tropical maricultured fishes and their ectoparasites comparatively undersampled. We generated 22 meta-transcriptomic libraries from 51 specimens collected in Hainan, southern China, in 2024–2025, comprising 29 fish specimens and 22 blood-feeding leeches collected from fish body surfaces. Forty-six viral contigs were grouped into 28 vOTUs belonging to 13 families. A single known pathogen, red-spotted grouper nervous necrosis virus (RGNNV), dominated transcription and took 88.4% of all viral reads at 100.0% RdRp identity in two hosts. A picorna-like virus was detected in both leeches and groupers, whereas orthomyxo-like and flavi-like lineages were detected only in leeches. Viral community composition differed between leeches and groupers. These findings provide a baseline for viral surveillance in this tropical mariculture system and highlight the potential value of leeches as complementary sampling tools.",
@@ -25273,43 +25310,6 @@
    ],
    "journal": "Animals",
    "url": "https://doi.org/10.3390/ani16244057",
-   "date": "2026-12-18",
-   "first_seen": "2026-12-19",
-   "score": 0.0,
-   "matched": [],
-   "abstract_zh": ""
-  },
-  {
-   "doi": "10.3390/ani16244053",
-   "title": "Artificial Intelligence as a Useful Tool in Behavioural Studies",
-   "abstract": "Understanding animal behaviour is fundamental to ethology, ecology, conservation biology, animal welfare, and animal production [...]",
-   "authors": [
-    "Cino Pertoldi",
-    "Sussie Pagh"
-   ],
-   "journal": "Animals",
-   "url": "https://doi.org/10.3390/ani16244053",
-   "date": "2026-12-18",
-   "first_seen": "2026-12-19",
-   "score": 0.0,
-   "matched": [],
-   "abstract_zh": ""
-  },
-  {
-   "doi": "10.3390/ani16244050",
-   "title": "The Impact of Feed Taste Variety on the Performance of Commercial Nursery Pigs",
-   "abstract": "The lack of sensory variety in feed may decrease its hedonic value, reducing feed intake and compromising performance and welfare of animals. This study evaluated the effect of weekly feed taste variety on the performance of commercial nursery pigs. Sixteen pens (1243 pigs), balanced across two rooms, were assigned from 33 d of age to a monotony treatment (MON; n = 8; feed with monosodium glutamate, MSG) or a variety treatment (VAR; n = 8; weekly rotation of MSG-supplemented, sucrose-supplemented and non-supplemented feed). Eight non-randomised commercial pens (CON) served as a growth reference. Six focal pigs per pen were weighed weekly, and feed disappearance was recorded per pair of pens sharing feeders. Adjusted for initial body weight, VAR pigs had a higher average daily gain (ADG) than MON pigs over the whole period (414 vs. 325 g/d; difference 89 g/d, 95% confidence interval (CI) 54–124; p &lt; 0.001) and were heavier at the end of the nursery (24.9 vs. 21.1 kg; p &lt; 0.001). Feed disappearance did not differ (p = 0.83), whereas the gain-to-feed ratio was higher in VAR (0.658 vs. 0.515; p = 0.003). VAR pigs also grew faster than CON pigs (p = 0.015), whereas CON and MON pigs did not differ significantly (p = 0.069). Weekly taste rotation was associated with better growth without a measurable difference in feed disappearance; the mechanism remains unresolved.",
-   "authors": [
-    "Sergio A. Guzmán-Pino",
-    "Rocío Palomo",
-    "Carla Vásquez",
-    "Daniela Luna",
-    "Elizabeth Huenul",
-    "Dominic M. Dwyer",
-    "Jaime Figueroa"
-   ],
-   "journal": "Animals",
-   "url": "https://doi.org/10.3390/ani16244050",
    "date": "2026-12-18",
    "first_seen": "2026-12-19",
    "score": 0.0,
