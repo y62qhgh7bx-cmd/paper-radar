@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-22T04:23:24+00:00",
+ "updated": "2026-12-23T03:19:32+00:00",
  "papers": [
   {
    "doi": "10.1186/s12711-026-01108-y",
@@ -184,6 +184,34 @@
     "omics"
    ],
    "abstract_zh": "本研究評估在肉雞飼糧中提高支鏈揮發性脂肪酸（亦稱異酸，ISO）的添加水準，對其生長性能、屠體性狀、腸道健康及胸肌代謝體學特征的影響。總共 700 隻一日齡雄性 Cobb 500 肉雞採完全逢機設計，隨機分配至 5 種以玉米－大豆粕為基礎的飼糧中，每種飼糧設 10 個重複欄（每欄 14 隻雞）：正對照組（PC）飼糧依營養需求配製，並分別添加 0.0、0.10、0.20、0.40 或 0.60% 的 ISO（以異丁酸和 2-甲基丁酸的混合物形式提供）。數據分析採用具正交多項式對比的一般線性模式、用於微生物群落貝塔多樣性的 PERMANOVA，以及結合 FDR 校正的變異數分析（ANOVA）以進行代謝體學分析。在整個飼養階段監測生長性能。於第 42 天評估屠體性狀、胸肉品質、腸道通透性、盲腸短鏈脂肪酸（SCFAs）、盲腸與迴腸微生物相，並對胸大肌（Pectoralis major）進行液相層析高解析度質譜（LC-HRMS）代謝體學分析。飼糧添加 ISO 顯著改善了前 21 天（早期生命階段）的平均每日增重（$p < 0.0001$）與飼料增重比（$p < 0.0001$），最佳添加水準為 0.40%。儘管整體屠體率與胸肉率未受影響，但 ISO 補充顯著且呈二次方關係地降低了腹脂沉積（$p < 0.0001$），最佳添加範圍介於 0.10% 至 0.40% 之間。ISO 未損害腸道通透性，亦未改變微生物阿爾法多樣性，但顯著重構了盲腸微生物相（貝塔多樣性；Bray–Curtis $p = 0.0213$），並呈線性增加盲腸內容物中異丁酸的累積（$p = 0.0443$）。胸肌代謝體學顯示劑量依賴性的非線性反應；0.40% 的添加水準使半乳糖脂的相對豐度最大化，而最高劑量（0.60% ISO）則上調了神經鞘磷脂、溶血磷脂及醯基肉鹼。總結而言，適當的飼糧 ISO 添加劑量（0.4%）可作為提升早期飼料效率及減少腹部脂肪蓄積的有效營養策略。超過此最佳水準的劑量（如 0.60%）則無法帶來額外的生產效益，並可能引發細胞壓力。"
+  },
+  {
+   "doi": "10.3390/ani0004741164",
+   "title": "Whole-Genome Resequencing Reveals a Shared Candidate Region on SSC8 for Feed Conversion Ratio and Residual Feed Intake in Large White Pigs",
+   "abstract": "Feed conversion ratio (FCR) and residual feed intake (RFI) reflect different aspects of feed efficiency in pigs. Here, we conducted genome-wide association studies (GWASs) of both traits in 360 Large White pigs using low-coverage whole-genome resequencing followed by genotype imputation. A total of 47 SNP–trait associations met the suggestive threshold (p &lt; 5.48 × 10−6), including 32 for FCR and 15 for RFI, involving 42 distinct SNPs. Five SNPs on SSC8 met this threshold for both traits, four of which were located within introns of SLC7A11. Two SNPs, rs1111031671 on SSC8 and rs326399906 on SSC13, reached genome-wide significance for FCR (p &lt; 2.74 × 10−7). Within the linkage disequilibrium block spanning 88.810–88.815 Mb on SSC8, pigs carrying the H1/H3 diplotype (n = 32) had lower mean FCR and RFI than those carrying H1/H1 (n = 269), with mean differences of −0.215 kg/kg and −0.149 kg/day, respectively (both Holm-adjusted p &lt; 0.001). Of the 924 candidate genes compiled from 52 publications, PCDH18 and PRKCQ were also identified through positional annotation of the GWAS signals. These findings identify a candidate region on SSC8 shared by both traits and provide a basis for further investigation.",
+   "authors": [
+    "Wangjiao Li",
+    "Ken Deng",
+    "Dongwei Chen",
+    "Xuanxuan Zhang",
+    "Fan Yang",
+    "Yifan Li",
+    "Tao Xiang",
+    "Hongbo Chen"
+   ],
+   "journal": "Animals",
+   "url": "https://doi.org/10.3390/ani0004741164",
+   "date": "2026-12-22",
+   "first_seen": "2026-12-23",
+   "score": 45.0,
+   "matched": [
+    "feed efficiency",
+    "residual feed intake",
+    "feed conversion ratio",
+    "fcr",
+    "gwas"
+   ],
+   "abstract_zh": ""
   },
   {
    "doi": "10.1186/s12711-026-01095-0",
@@ -3272,6 +3300,31 @@
    "abstract_zh": ""
   },
   {
+   "doi": "10.3390/ani0004747690",
+   "title": "Age-Related Dynamics of the Gut Microbiota in Broiler Chickens",
+   "abstract": "The gut microbiota plays a critical role in the health and immune function of broiler chickens and undergoes substantial changes during development. This study investigated age-related changes in the gut microbiota of broilers at three growth stages (days 7, 21, and 35) across six commercial flocks (F1–F6). A total of 360 fecal samples were collected and analyzed using next-generation sequencing of the V3–V4 region of the 16S rRNA gene. Microbial diversity and taxonomic composition were assessed, with particular emphasis on age-related patterns. Firmicutes (52.87–63.01%) remained the predominant phylum throughout development. The mean relative abundance of Proteobacteria decreased from 19.66% on day 7 to 4.51% on day 35, whereas Bacteroidota increased from 16.63% to 28.44%. At the genus level, Bacteroides, Butyricicoccus, Subdoligranulum, and Blautia increased more than twofold. Similarly, the relative abundances of Bacteroides vulgatus (4.61–10.56%), Butyricicoccus pullicaecorum (3.04–10.72%), Subdoligranulum variabile (2.55–8.23%), Blautia wexlerae (1.50–8.13%), and Anaerostipes hadrus (3.29–4.52%) increased with age. In contrast, potentially opportunistic bacteria, including Escherichia coli (14.82–2.41%), Enterococcus faecium (13.44–3.82%), and Klebsiella pneumoniae (4.03–0.75%), declined markedly. Overall, these findings demonstrate substantial age-related restructuring of the broiler gut microbiota, characterized by increased abundance of potentially beneficial taxa and decreased abundance of potentially opportunistic bacteria, suggesting a more stable and functionally mature microbial community at the finisher stage. This study contributes to the knowledge of gut microbiota development in commercial broiler chickens.",
+   "authors": [
+    "Seyyide Sarıçam İnce",
+    "Akın Ünal",
+    "Özgür Öztürk",
+    "Betül Küçük",
+    "Murat Pat",
+    "Melissa Akal",
+    "İsmayil Safa Gürcan",
+    "Mehmet Akan"
+   ],
+   "journal": "Animals",
+   "url": "https://doi.org/10.3390/ani0004747690",
+   "date": "2026-12-22",
+   "first_seen": "2026-12-23",
+   "score": 18.0,
+   "matched": [
+    "chicken",
+    "broiler"
+   ],
+   "abstract_zh": ""
+  },
+  {
    "doi": "10.1002/age.70211",
    "title": "Implementation of Metafounders in the Genomic Prediction for the Polled Trait in Brahman Cattle Using a Multi‐Breed Population",
    "abstract": "The absence of horns (polled trait) in cattle is associated with better animal welfare by reducing the need for dehorning. In Brahman cattle, population size and the scarcity of phenotypic records challenge the accuracy of genomic predictions for this trait. This study aimed to evaluate the genetic architecture of this trait in Brahman cattle using single‐breed and multi‐breed genomic prediction models, including metafounders, and to assess the influence of phenotypic classifications on heritability, prediction accuracy, bias, and dispersion. Phenotypic and genotypic data from 14 333 Nelore and Brahman animals were analyzed using threshold and linear models implemented in the BLUPF90+ software suite. Single‐breed models ( n = 12) were considered phenotypes (polled, scab, scur, horned), while multi‐breed models ( n = 10) incorporated metafounders and breed effects. Variance components were estimated via threshold models with Gibbs sampling, and predictive ability was assessed using the LR method with datasets. Single‐breed models showed heritability estimates ( h 2 ) ranging from 0.56 to 0.72, but with predictive ability reflecting the Brahman population size. Multi‐breed models improved predictive performance. Results were obtained with Model 20, which included alternative phenotypes, metafounders, and breed effects, yielding accuracy (0.79), reduced bias (0.36), and dispersion close to 1. These findings demonstrate that the polled trait in Brahman cattle exhibits additive genetic variability amenable to selection. The use of multi‐breed analyses and metafounders enhances predictive accuracy, providing a strategy for populations and traits, and enables the inclusion of traits as genomic selection criterion to increase allele frequency in Brahman cattle and improve animal welfare.",
@@ -5660,6 +5713,31 @@
     "goat",
     "semen",
     "omics"
+   ],
+   "abstract_zh": ""
+  },
+  {
+   "doi": "10.3390/ani0004762288",
+   "title": "Puerarin and Hepatic Lipid Homeostasis in Late-Phase Laying Hens: Emerging Evidence from the Gut–Liver Axis and Bile Acid Metabolism",
+   "abstract": "Late-phase laying hens sustain high rates of hepatic lipid synthesis for yolk formation and are susceptible to excessive lipid accumulation when synthesis exceeds oxidation and export. This narrative review synthesises evidence from PubMed, AGRIS and targeted literature searches on puerarin (PUE) and hepatic lipid homeostasis, distinguishing direct evidence in laying hens from supportive findings in other models. Studies in aged laying hens indicate that PUE supplementation improves the serum lipid profile, reduces hepatic lipid accumulation and alleviates liver injury. These effects are accompanied by changes in gut microbiota composition, intestinal barrier-related traits, caecal butyrate concentrations, bile acid synthesis-related gene expression and serum bile acid profiles. Molecular findings in breeder hens suggest effects on processes related to fatty acid oxidation and yolk precursor synthesis, while other poultry models support antioxidant and anti-inflammatory effects. Microbiota–bile acid crosstalk may link PUE-associated intestinal responses to hepatic lipid metabolism, but mechanistic evidence remains largely associative and causality remains unverified in laying hens. Independent replication and functional validation are needed to clarify the roles of gut microbiota, butyrate and bile acid signalling. Evidence regarding PUE bioavailability, optimal supplementation dose and long-term safety in laying hens remains limited, restricting its evidence-based application in laying hen nutrition.",
+   "authors": [
+    "Lu Jia",
+    "Jiaqi Wang",
+    "Zhiqiang Li",
+    "Bo Li",
+    "Yuncong Zhang",
+    "Liyin Du",
+    "Qinghua Deng"
+   ],
+   "journal": "Animals",
+   "url": "https://doi.org/10.3390/ani0004762288",
+   "date": "2026-12-22",
+   "first_seen": "2026-12-23",
+   "score": 13.0,
+   "matched": [
+    "laying hen",
+    "nutrition",
+    "poultry"
    ],
    "abstract_zh": ""
   },
@@ -8182,6 +8260,51 @@
    "abstract_zh": ""
   },
   {
+   "doi": "10.3390/ani16244084",
+   "title": "Transcriptomic and Chromatin Accessibility Remodeling During Chicken Gonadal Sex Reversal",
+   "abstract": "Estrogen signaling can redirect gonadal differentiation in chicken embryos, but hormonally treated sex reversal is often incomplete. We established a model of gonadal feminization in genetically male (ZZ) chicken embryos by treating embryos with 17α- ethynylestradiol (EE2). We examined transcriptional and chromatin-accessibility remodeling in embryonic day 10 (E10) gonads from male controls (MC), EE2-treated morphologically feminized ZZ gonads (MR), and female controls (FC) using RNA sequencing (RNA-seq) and assay for transposase-accessible chromatin using sequencing (ATAC-seq). Pearson correlation analyses showed high within-group similarity among biological replicates in both RNA-seq and ATAC-seq datasets. Among 2680 sex-biased differentially expressed genes (DEGs), 1453 showed a high-response pattern, 137 an intermediate-response pattern, and 423 a low-response pattern. Likewise, 30,068 differentially accessible regions (DARs) were classified into high-, intermediate-, or low-response groups. Comparison with fadrozole-treated masculinization of ZW gonads identified 460 candidate genes altered in both sex-reversal models. Integration with an early gonadal single-nucleus RNA-seq dataset highlighted KIF26B and PAK1 as shared-response candidates, whereas LOX, RSPO1, and DMRT1 showed asymmetric responses. These response patterns are threshold-dependent and potentially affected by unequal RNA-seq sample sizes. Thus, EE2-treated feminization involves extensive but incomplete remodeling of transcriptional and chromatin regulatory programs. The shared and asymmetric responses observed across the two hormonal sex-reversal models further show that genetic sex and estrogen signaling jointly influence gonadal differentiation. These findings improve our understanding of the molecular basis of avian sex differentiation and may inform future approaches to sex control in poultry.",
+   "authors": [
+    "Xiaoli Guo",
+    "Jia Sun",
+    "Qingqing Zhang",
+    "Peng Chen",
+    "Jie Ma",
+    "Jian Ji",
+    "Hao Qu",
+    "Dingming Shu",
+    "Jianbo Li",
+    "Chenglong Luo"
+   ],
+   "journal": "Animals",
+   "url": "https://doi.org/10.3390/ani16244084",
+   "date": "2026-12-21",
+   "first_seen": "2026-12-22",
+   "score": 10.0,
+   "matched": [
+    "chicken",
+    "poultry"
+   ],
+   "abstract_zh": ""
+  },
+  {
+   "doi": "10.3390/ani16244072",
+   "title": "What Is Driving the Smallest Subantarctic Breeding Area of New Zealand Sea Lions (Phocarctos hookeri) into a Faster Decline?",
+   "abstract": "The pup production for the main breeding population of New Zealand (NZ) sea lions (Phocarctos hookeri) at the Auckland Islands (50°42′ S 166°06′ E) has declined by 53% in the last two decades. However, the smallest breeding area at the Auckland Islands, Figure of Eight Island, has decreased by over 62% (from 144 pups in 1995 to 55 pups in 2026). There is very little information about this breeding area, as it is only visited once a year for one day. There is foraging data from four breeding females from this island. However, it is difficult to draw inferences on foraging and diet, and a possible reason for the decline, from such a small sample size. This paper investigates δ13C and δ15N stable isotope ratios from pup whiskers (n = 128) from the three breeding areas at the Auckland Islands: Figure of Eight, Enderby, and Dundas Islands. Kernel Utilisation Density (KUD) analysis was used to investigate the isotopic niches for each of the breeding areas. NZ sea lion pup whiskers from Figure of Eight Island were isotopically distinct from those at Enderby and Dundas Islands. Figure of Eight Island has the largest KUD at 75 and 95% C.I. The dietary differences seen between the three breeding areas may indicate reasons for the greater population decline of Figure of Eight Island compared to the other Auckland Island breeding areas. The 59 pup whiskers analysed from Figure of Eight Island (n = 30 in 2011 and n = 29 in 2012) equate to investigating the diet of 39% of all breeding females each year, representing a much greater proportion of the population than the four individuals that had been satellite-tracked. This research demonstrates the application of stable isotope analysis (SIA) in investigating small-scale variation in the foraging of apex marine predators and shows how SIA can provide information on diet and foraging behaviour that would otherwise be impossible to gain in such a remote location.",
+   "authors": [
+    "B. Louise Chilvers",
+    "Diana Galbraith"
+   ],
+   "journal": "Animals",
+   "url": "https://doi.org/10.3390/ani16244072",
+   "date": "2026-12-21",
+   "first_seen": "2026-12-22",
+   "score": 10.0,
+   "matched": [
+    "breeding"
+   ],
+   "abstract_zh": ""
+  },
+  {
    "doi": "10.3390/ani16244089",
    "title": "Genome-Wide Analysis of Putative Selection Signatures in Dorper and Tibetan Sheep: Implications for Growth and High-Altitude Adaptation",
    "abstract": "Understanding the genetic basis of growth and environmental adaptation can inform sheep breeding. We compared whole-genome resequencing data from 30 Dorper and 30 plateau-type Tibetan sheep to investigate population structure, genetic diversity, and putative signatures of selection. Population differentiation (FST), nucleotide diversity (π), and cross-population composite likelihood ratio (XP-CLR) analyses were combined with functional annotation and enrichment analyses. The breeds showed distinct population structure, with higher nucleotide diversity in Tibetan sheep. Candidate regions identified in Dorper-oriented scans included SOCS2, HMGA2, MSTN, and LCORL, genes previously implicated in growth and development. Functional enrichment analysis highlighted growth hormone and PI3K/Akt signaling pathways. Tibetan-oriented scans identified candidate regions containing HIF1A, EGLN1, HBB, and FGF7, which have previously been implicated in hypoxia responses, oxygen transport, or environmental adaptation. Notably, GLIS1 was identified by both π-based and XP-CLR analyses in Tibetan sheep. These findings provide a set of candidate genomic regions for further investigation of growth and high-altitude adaptation. As genotype–phenotype associations were not evaluated in this study, the phenotypic effects of these candidates remain to be established through independent association analyses and functional validation.",
@@ -8210,51 +8333,6 @@
     "sheep",
     "genetic diversity",
     "breeding"
-   ],
-   "abstract_zh": ""
-  },
-  {
-   "doi": "10.3390/ani16244072",
-   "title": "What Is Driving the Smallest Subantarctic Breeding Area of New Zealand Sea Lions (Phocarctos hookeri) into a Faster Decline?",
-   "abstract": "The pup production for the main breeding population of New Zealand (NZ) sea lions (Phocarctos hookeri) at the Auckland Islands (50°42′ S 166°06′ E) has declined by 53% in the last two decades. However, the smallest breeding area at the Auckland Islands, Figure of Eight Island, has decreased by over 62% (from 144 pups in 1995 to 55 pups in 2026). There is very little information about this breeding area, as it is only visited once a year for one day. There is foraging data from four breeding females from this island. However, it is difficult to draw inferences on foraging and diet, and a possible reason for the decline, from such a small sample size. This paper investigates δ13C and δ15N stable isotope ratios from pup whiskers (n = 128) from the three breeding areas at the Auckland Islands: Figure of Eight, Enderby, and Dundas Islands. Kernel Utilisation Density (KUD) analysis was used to investigate the isotopic niches for each of the breeding areas. NZ sea lion pup whiskers from Figure of Eight Island were isotopically distinct from those at Enderby and Dundas Islands. Figure of Eight Island has the largest KUD at 75 and 95% C.I. The dietary differences seen between the three breeding areas may indicate reasons for the greater population decline of Figure of Eight Island compared to the other Auckland Island breeding areas. The 59 pup whiskers analysed from Figure of Eight Island (n = 30 in 2011 and n = 29 in 2012) equate to investigating the diet of 39% of all breeding females each year, representing a much greater proportion of the population than the four individuals that had been satellite-tracked. This research demonstrates the application of stable isotope analysis (SIA) in investigating small-scale variation in the foraging of apex marine predators and shows how SIA can provide information on diet and foraging behaviour that would otherwise be impossible to gain in such a remote location.",
-   "authors": [
-    "B. Louise Chilvers",
-    "Diana Galbraith"
-   ],
-   "journal": "Animals",
-   "url": "https://doi.org/10.3390/ani16244072",
-   "date": "2026-12-21",
-   "first_seen": "2026-12-22",
-   "score": 10.0,
-   "matched": [
-    "breeding"
-   ],
-   "abstract_zh": ""
-  },
-  {
-   "doi": "10.3390/ani16244084",
-   "title": "Transcriptomic and Chromatin Accessibility Remodeling During Chicken Gonadal Sex Reversal",
-   "abstract": "Estrogen signaling can redirect gonadal differentiation in chicken embryos, but hormonally treated sex reversal is often incomplete. We established a model of gonadal feminization in genetically male (ZZ) chicken embryos by treating embryos with 17α- ethynylestradiol (EE2). We examined transcriptional and chromatin-accessibility remodeling in embryonic day 10 (E10) gonads from male controls (MC), EE2-treated morphologically feminized ZZ gonads (MR), and female controls (FC) using RNA sequencing (RNA-seq) and assay for transposase-accessible chromatin using sequencing (ATAC-seq). Pearson correlation analyses showed high within-group similarity among biological replicates in both RNA-seq and ATAC-seq datasets. Among 2680 sex-biased differentially expressed genes (DEGs), 1453 showed a high-response pattern, 137 an intermediate-response pattern, and 423 a low-response pattern. Likewise, 30,068 differentially accessible regions (DARs) were classified into high-, intermediate-, or low-response groups. Comparison with fadrozole-treated masculinization of ZW gonads identified 460 candidate genes altered in both sex-reversal models. Integration with an early gonadal single-nucleus RNA-seq dataset highlighted KIF26B and PAK1 as shared-response candidates, whereas LOX, RSPO1, and DMRT1 showed asymmetric responses. These response patterns are threshold-dependent and potentially affected by unequal RNA-seq sample sizes. Thus, EE2-treated feminization involves extensive but incomplete remodeling of transcriptional and chromatin regulatory programs. The shared and asymmetric responses observed across the two hormonal sex-reversal models further show that genetic sex and estrogen signaling jointly influence gonadal differentiation. These findings improve our understanding of the molecular basis of avian sex differentiation and may inform future approaches to sex control in poultry.",
-   "authors": [
-    "Xiaoli Guo",
-    "Jia Sun",
-    "Qingqing Zhang",
-    "Peng Chen",
-    "Jie Ma",
-    "Jian Ji",
-    "Hao Qu",
-    "Dingming Shu",
-    "Jianbo Li",
-    "Chenglong Luo"
-   ],
-   "journal": "Animals",
-   "url": "https://doi.org/10.3390/ani16244084",
-   "date": "2026-12-21",
-   "first_seen": "2026-12-22",
-   "score": 10.0,
-   "matched": [
-    "chicken",
-    "poultry"
    ],
    "abstract_zh": ""
   },
@@ -13594,6 +13672,31 @@
    "abstract_zh": ""
   },
   {
+   "doi": "10.3390/ani16244070",
+   "title": "Comparative Cranial Morphology of Pramenka and Ile de France Sheep",
+   "abstract": "The aim of this study was to compare cranial size and shape in 12-month-old Pramenka and Ile de France sheep and to determine whether breed-associated differences in shape persisted after adjustment for skull size and sex. Skulls from 28 Pramenka and 30 Ile de France sheep were collected at a slaughterhouse in Belgrade, Serbia, and scanned in three dimensions. Cranial centroid size and shape were quantified using anatomical landmarks, and breed differences were assessed using regression models. After adjustment for sex, mean centroid size was estimated to be 12.13% greater in Pramenka than in Ile de France sheep. Breed explained 18.39% of total shape variation in the unadjusted model. After adjustment for centroid size and sex, 3.77% of total variation was uniquely attributable to breed (permutation p = 0.0001). Compared with the adjusted Ile de France mean, the adjusted Pramenka mean was characterized by a shallower cranial profile, a greater distance between the facial tubers, and a smaller distance between the caudal orbital margins. The largest displacement was observed at the frontonasal junction. These measurements can be used by breed associations as an age-specific reference for documenting cranial diversity. The adaptive significance of the observed differences in frontal and maxillary proportions could be assessed by testing whether these traits are associated with chewing efficiency on different types of forage.",
+   "authors": [
+    "Barış Can Güzel",
+    "Ana Pešić",
+    "Burak Ünal",
+    "Sokol Duro",
+    "Ebuderda Günay",
+    "Miloš Vučićević",
+    "Nedjeljko Karabasil",
+    "Nazan Gezer İnce",
+    "Ozan Gündemir"
+   ],
+   "journal": "Animals",
+   "url": "https://doi.org/10.3390/ani16244070",
+   "date": "2026-12-21",
+   "first_seen": "2026-12-22",
+   "score": 5.0,
+   "matched": [
+    "sheep"
+   ],
+   "abstract_zh": ""
+  },
+  {
    "doi": "10.3390/ani16244088",
    "title": "Plasma Metabolomic and Physiological Profiles of Commercial Iberian Pigs Under Different Pre-Slaughter Conditions: An Observational Study",
    "abstract": "Pre-slaughter handling can affect pig welfare and product quality. In this observational study, physiological indicators and untargeted plasma metabolomics were used to describe commercial Iberian pigs in four factor-specific subsets: glucose supplementation of drinking water during pre-slaughter fasting (bellota pigs; one pen per condition; n = 20 per group), transport distance (10, 15, 30 and 60 km; bellota pigs, two farms and 20 pigs per distance; n = 80), slaughter order (start vs. end of the daily slaughter sequence, two bellota batches from one farm; n = 20 per group) and sampling month (April, June, July, November and December; one cebo de campo batch per month; n = 20 per month). Plasma and muscle indicators (and hair glucocorticoids in the seasonal subset) were determined, and plasma metabolites were profiled on C18 and HILIC columns by µHPLC-HRAM-MS/MS. PLS-DA discriminated the sampled groups within each subset (Q2 = 0.886–0.995); for transport distance, discrimination was largely maintained when whole farms were held out (Q2 = 0.73). Differences between the sampled groups mainly involved fatty acids, acylcarnitines and carbohydrate-related metabolites for glucose supplementation and transport distance and amino acid, nucleotide and tryptophan-derived metabolites for slaughter order and sampling month. In bellota pigs, plasma creatine kinase activity was higher in the 30 and 60 km groups than in the 10 and 15 km groups, and the overall difference persisted when farm means were analysed (p = 0.003).",
@@ -13625,27 +13728,21 @@
    "abstract_zh": ""
   },
   {
-   "doi": "10.3390/ani16244070",
-   "title": "Comparative Cranial Morphology of Pramenka and Ile de France Sheep",
-   "abstract": "The aim of this study was to compare cranial size and shape in 12-month-old Pramenka and Ile de France sheep and to determine whether breed-associated differences in shape persisted after adjustment for skull size and sex. Skulls from 28 Pramenka and 30 Ile de France sheep were collected at a slaughterhouse in Belgrade, Serbia, and scanned in three dimensions. Cranial centroid size and shape were quantified using anatomical landmarks, and breed differences were assessed using regression models. After adjustment for sex, mean centroid size was estimated to be 12.13% greater in Pramenka than in Ile de France sheep. Breed explained 18.39% of total shape variation in the unadjusted model. After adjustment for centroid size and sex, 3.77% of total variation was uniquely attributable to breed (permutation p = 0.0001). Compared with the adjusted Ile de France mean, the adjusted Pramenka mean was characterized by a shallower cranial profile, a greater distance between the facial tubers, and a smaller distance between the caudal orbital margins. The largest displacement was observed at the frontonasal junction. These measurements can be used by breed associations as an age-specific reference for documenting cranial diversity. The adaptive significance of the observed differences in frontal and maxillary proportions could be assessed by testing whether these traits are associated with chewing efficiency on different types of forage.",
+   "doi": "10.3390/ani0004734078",
+   "title": "Development of a Disease Priority Score to Identify Life Stage-Specific Candidate Conditions for Health Screening in Companion Dogs in South Korea",
+   "abstract": "We developed a Disease Priority Score to identify candidate conditions for health screening at four life stages in companion dogs in South Korea. In this cross-sectional study, frequency was the number of unique dogs diagnosed with each of 44 conditions among 43,319 diagnosed dogs at 27 veterinary clinics (2020–2022). Thirty-nine of 44 invited veterinarians (88.6%), mostly from university or referral hospitals, rated disease importance, early diagnosability, and effectiveness of treatment and management. Three scoring methods combined these ratings with a frequency decile. Patellar luxation, dental disease, otitis externa, pancreatitis, anemia, and systemic hypertension ranked among the top 15 at every life stage under all three methods; the rank of systemic hypertension depended on one clinic. Heartworm disease ranked first in young adults, and heart valve insufficiency or heart failure in seniors. Of 60 condition–life stage selections, 50 (83.3%) were common to all methods; when respondents and clinics were resampled, 7 to 13 of 15 listed conditions were retained in at least 95% of replicates. Inter-rater agreement on early diagnosability was low, and several listed conditions are usually diagnosed after clinical signs appear. These findings identify conditions of clinic-attending dogs for further evaluation; they are not recommendations for screening asymptomatic dogs.",
    "authors": [
-    "Barış Can Güzel",
-    "Ana Pešić",
-    "Burak Ünal",
-    "Sokol Duro",
-    "Ebuderda Günay",
-    "Miloš Vučićević",
-    "Nedjeljko Karabasil",
-    "Nazan Gezer İnce",
-    "Ozan Gündemir"
+    "Seung-Hwan Yi",
+    "Yoon Jung Do",
+    "Kyung-Duk Min"
    ],
    "journal": "Animals",
-   "url": "https://doi.org/10.3390/ani16244070",
-   "date": "2026-12-21",
-   "first_seen": "2026-12-22",
+   "url": "https://doi.org/10.3390/ani0004734078",
+   "date": "2026-12-22",
+   "first_seen": "2026-12-23",
    "score": 5.0,
    "matched": [
-    "sheep"
+    "disease"
    ],
    "abstract_zh": ""
   },
@@ -15018,29 +15115,6 @@
    "abstract_zh": ""
   },
   {
-   "doi": "10.3390/ani16244100",
-   "title": "Changes in Echocardiographic Parameters and Blood Pressure After Initiation of Low-Dose Sacubitril/Valsartan in Dogs with Myxomatous Mitral Valve Disease: A Retrospective Study",
-   "abstract": "Myxomatous mitral valve disease (MMVD) is the most common cardiac disease in dogs. Its management requires reducing volume overload while limiting activation of the renin–angiotensin–aldosterone system. Sacubitril/valsartan (SV) combines neprilysin inhibition with angiotensin II receptor blockade and may offer a novel treatment option for dogs with MMVD. However, the optimal dosage of SV remains undetermined. This retrospective study described echocardiographic and blood pressure changes after initiation of low-dose SV (2 mg/kg orally twice daily) in 17 dogs with MMVD with persistent or worsening echocardiographic findings suggestive of volume overload despite conventional treatment. Measurements obtained before SV initiation (D0) and at the first re-examination at least 28 days later (D28) were compared. Overall, transmitral peak early diastolic velocity (E-wave velocity), the primary outcome, decreased from 149.40 (130.90–170.60) cm/s to 128.80 (108.60–158.10) cm/s (median difference, −19.3 cm/s; 95% confidence interval, −30.1 to −6.7; p = 0.0032), without significant changes in systolic blood pressure or other echocardiographic variables. Stage-stratified findings were exploratory and did not establish stage-dependent responses. Because of the uncontrolled design, small sample size and heterogeneous concurrent treatment, these changes cannot be attributed to SV alone. These preliminary findings support prospective controlled studies of low-dose SV.",
-   "authors": [
-    "Ririko Kawase",
-    "Akari Hatanaka",
-    "Ryou Tanaka",
-    "Lina Hamabe",
-    "Zeki Yilmaz",
-    "Takashi Tanaka",
-    "Kazumi Shimada"
-   ],
-   "journal": "Animals",
-   "url": "https://doi.org/10.3390/ani16244100",
-   "date": "2026-12-21",
-   "first_seen": "2026-12-22",
-   "score": 4.0,
-   "matched": [
-    "disease"
-   ],
-   "abstract_zh": ""
-  },
-  {
    "doi": "10.3390/ani16244096",
    "title": "An Initial Assessment of Copy Number Variation in Tiantai Cattle Based on 2b-RAD Read Depth",
    "abstract": "Copy number variation (CNV) has not been described in Tiantai cattle, an indigenous southern Chinese indicine breed. We made an initial assessment of candidate CNVs from the read depth of 2b-RAD tags in 13 cattle from three farms. One animal was excluded before normalisation because of low library complexity and three after it because of excess noise or calls, leaving nine animals. Depth of 395,230 tags was corrected for GC content and for a library batch effect confounded with farm; calls were confirmed against uncorrected and tag-level data and transferred from Btau_5.0.1 to ARS-UCD1.2. The nine animals carried 22 candidate CNVs (13 gains, 9 losses) in 20 CNV regions (CNVRs; 7.62 Mb), of which 17 were robust to alternative normalisations. Fifteen CNVRs overlapped 93 protein-coding genes, mostly of tandem families: predicted MRP4/ABCC4-like genes in one complex locus on BTA12, immune genes (GIMAP, ULBP, TRIM) and olfactory receptors. Fifteen of 18 comparable CNVRs overlapped a CNV of the same type in a 39-breed catalogue (6.8–9.8 expected; p ≤ 0.007). No CNV was validated experimentally; these large candidate CNVs require confirmation by independent assays in more animals.",
@@ -15066,6 +15140,29 @@
    "abstract_zh": ""
   },
   {
+   "doi": "10.3390/ani16244100",
+   "title": "Changes in Echocardiographic Parameters and Blood Pressure After Initiation of Low-Dose Sacubitril/Valsartan in Dogs with Myxomatous Mitral Valve Disease: A Retrospective Study",
+   "abstract": "Myxomatous mitral valve disease (MMVD) is the most common cardiac disease in dogs. Its management requires reducing volume overload while limiting activation of the renin–angiotensin–aldosterone system. Sacubitril/valsartan (SV) combines neprilysin inhibition with angiotensin II receptor blockade and may offer a novel treatment option for dogs with MMVD. However, the optimal dosage of SV remains undetermined. This retrospective study described echocardiographic and blood pressure changes after initiation of low-dose SV (2 mg/kg orally twice daily) in 17 dogs with MMVD with persistent or worsening echocardiographic findings suggestive of volume overload despite conventional treatment. Measurements obtained before SV initiation (D0) and at the first re-examination at least 28 days later (D28) were compared. Overall, transmitral peak early diastolic velocity (E-wave velocity), the primary outcome, decreased from 149.40 (130.90–170.60) cm/s to 128.80 (108.60–158.10) cm/s (median difference, −19.3 cm/s; 95% confidence interval, −30.1 to −6.7; p = 0.0032), without significant changes in systolic blood pressure or other echocardiographic variables. Stage-stratified findings were exploratory and did not establish stage-dependent responses. Because of the uncontrolled design, small sample size and heterogeneous concurrent treatment, these changes cannot be attributed to SV alone. These preliminary findings support prospective controlled studies of low-dose SV.",
+   "authors": [
+    "Ririko Kawase",
+    "Akari Hatanaka",
+    "Ryou Tanaka",
+    "Lina Hamabe",
+    "Zeki Yilmaz",
+    "Takashi Tanaka",
+    "Kazumi Shimada"
+   ],
+   "journal": "Animals",
+   "url": "https://doi.org/10.3390/ani16244100",
+   "date": "2026-12-21",
+   "first_seen": "2026-12-22",
+   "score": 4.0,
+   "matched": [
+    "disease"
+   ],
+   "abstract_zh": ""
+  },
+  {
    "doi": "10.3390/ani16244081",
    "title": "Curcumin Improves the Frozen–Thawed Blue Fox Sperm Quality",
    "abstract": "Reactive oxygen species (ROS) are produced during semen cryopreservation, triggering oxidative stress and lipid peroxidation that disrupt sperm structures and impair sperm motility. Curcumin, a natural polyphenol, exhibits potent antioxidant properties. This study investigated the effects of curcumin at varying concentrations on the quality and antioxidant capacity of frozen–thawed blue fox sperm. Curcumin was supplemented to semen extenders at 10, 50, 100, and 200 μM. Following thawing, sperm viability, motility, plasma membrane integrity, acrosome integrity and DNA integrity were assessed. Among all tested concentrations, the 50 μM curcumin group exhibited the best performance for the above sperm quality parameters. Accordingly, subsequent mechanistic assays were carried out only between the control and 50 μM groups. Antioxidant indicators including Catalase (CAT), Glutathione peroxidase (GSH-Px), Total antioxidant capacity (T-AOC), Adenosine triphosphate (ATP), Malondialdehyde (MDA) and ROS were further detected to characterize sperm redox status. The results showed that 50 μM curcumin markedly enhanced the activities of CAT, GSH-Px and T-AOC, increased ATP content, and reduced MDA and ROS levels. Collectively, curcumin at 50 μM can protect blue fox sperm against cryodamage by strengthening the endogenous antioxidant system, thereby improving the quality of frozen–thawed sperm.",
@@ -15086,6 +15183,33 @@
    "score": 4.0,
    "matched": [
     "semen"
+   ],
+   "abstract_zh": ""
+  },
+  {
+   "doi": "10.3390/ani0004651084",
+   "title": "Dietary Evaluation of a Paecilomyces hepiali Fermentation Product in Largemouth Bass: Growth and Intestinal Microbiome–Metabolome Responses",
+   "abstract": "This study evaluated an extracellular product from Paecilomyces hepiali fermentation (PHEPs-XH) as a functional feed additive for largemouth bass (Micropterus salmoides). Fish received a control diet, diets containing 3‰, 5‰, 7‰, or 9‰ PHEPs-XH, or a diet containing 5‰ Astragalus polysaccharide for 8 weeks. PHEPs-XH contained 43.11% total carbohydrates (glucose equivalents), with polysaccharides, sucrose, fructose, glucose, and mannitol as predominant carbohydrate and polyol constituents, and exhibited in vitro antioxidant and antibacterial activities. Compared with controls, 5‰ PHEPs-XH increased specific growth rate (3.34 vs. 3.10% day−1) and weight gain rate (549 vs. 467%) (p &lt; 0.05). The feed conversion ratio decreased (2.11 vs. 2.58), while intestinal villus length increased (654.73 vs. 339.10 μm) (p &lt; 0.05). Intestinal microbial composition varied among dietary groups, and nucleotide metabolism was the only metabolomic pathway significant after false discovery rate correction. Paired analysis revealed coordinated microbiome–metabolome variation across PHEPs-XH treatments and controls (Procrustes r = 0.521, p = 0.0315). An FDR-supported inverse association between Roseomonas_A_507058 and putatively annotated deoxyguanosine further linked microbial variation to the nucleotide-related response. Under the present experimental conditions, supplementation at 5‰ produced the most favorable response, supporting PHEPs-XH as a potential functional feed additive for largemouth bass.",
+   "authors": [
+    "Anli Hu",
+    "Bin Chen",
+    "Huifang Luo",
+    "Kaiyi Zhou",
+    "Zimei Zhou",
+    "Tianyi Lv",
+    "Xuan Zhang",
+    "Bin Wen",
+    "Yongyi Wang",
+    "Baotong Zheng",
+    "Zengfu Song"
+   ],
+   "journal": "Animals",
+   "url": "https://doi.org/10.3390/ani0004651084",
+   "date": "2026-12-22",
+   "first_seen": "2026-12-23",
+   "score": 4.0,
+   "matched": [
+    "feed conversion ratio"
    ],
    "abstract_zh": ""
   },
@@ -16199,27 +16323,6 @@
    "abstract_zh": ""
   },
   {
-   "doi": "10.3390/ani16244078",
-   "title": "Associations Between Genomic Evaluations and Preweaning Health Phenotypes in a Cohort of UK Holstein Dairy Calves",
-   "abstract": "Genomic evaluations of health traits offer a potential tool to improve disease resistance in dairy calves, but are commonly derived from producer-recorded data that may not reflect standardized health phenotypes. This observational cohort study investigated associations between genomic calf health evaluations and respiratory and enteric disease phenotypes in preweaned dairy calves. Female Holstein calves from a single UK herd were enrolled at 1–7 d of age and examined weekly until weaning (49–56 d) using the California respiratory score, thoracic ultrasonography and fecal scoring. Commercial and national genomic evaluations for calf respiratory disease, scours, livability and survival were obtained. Associations were assessed using cumulative link mixed models adjusted for age, season of birth and serum immunoglobulin G concentration with false discovery rate (FDR) correction. Data from 84 calves (640 examinations) were analyzed. Each 5-unit (1 SD) increase in the standardized transmitting ability for calf respiratory disease was associated with 34% lower odds of a more severe thoracic ultrasonography score, and higher calf livability values were associated with reduced lesion severity. No genomic evaluation was associated with clinical respiratory or fecal scores after FDR correction. These findings suggest that genomic evaluations for calf respiratory health capture variation in lung pathology, but validation in multi-herd populations is required.",
-   "authors": [
-    "George Lindley",
-    "Matthew Barden",
-    "Nicola Blackie",
-    "Richard E. Booth",
-    "D. Claire Wathes"
-   ],
-   "journal": "Animals",
-   "url": "https://doi.org/10.3390/ani16244078",
-   "date": "2026-12-21",
-   "first_seen": "2026-12-22",
-   "score": 3.0,
-   "matched": [
-    "disease"
-   ],
-   "abstract_zh": ""
-  },
-  {
    "doi": "10.3390/ani16244068",
    "title": "Single-Nucleus Transcriptomic Atlas of Immature Non-Lactating and Mature Lactating Donkey Mammary Glands with Exploratory Cross-Species Integration",
    "abstract": "The cellular organization of the donkey mammary gland has not been characterized. We performed single-nucleus RNA sequencing on mammary biopsies from one 6-month-old immature non-lactating and one 26-month-old lactating Guanzhong jenny, with one 10x Genomics library per animal. After quality control, 17,039 nuclei (9840 and 7199, respectively) were retained and assigned to ten epithelial, stromal, vascular and immune populations. The within-sample marker analysis identified basal myoepithelial, hormone-sensing and secretory luminal programs, and the lactating luminal secretory population expressed B4GALT1, SLC2A1, UGP2, CSN3 and LTF. The RNA fluorescence in situ hybridization (RNA-FISH) images showed the regional distribution of paired MYLK/PLCB1, PRLR/ACSS3, and ELF5/CADPS2 probe signals in the sampled lactating gland. Basal myoepithelial, luminal hormone-sensing and luminal secretory populations were recognizable across species. The stromal, vascular and immune comparisons were limited to the datasets that sampled those compartments. The mouse datasets comprised EpCAM+-sorted epithelial cells. In the non-lactating and mature mammary comparisons, 91 and 449 unique genes, respectively, met the marker criteria in all six datasets, potentially in different populations. The mature group included adult human breast tissue with active lactation undocumented. Pseudotime ordering described a continuum among the six epithelial states, and ligand–receptor inference predicted the COLLAGEN and SPP1-associated networks. With one animal per physiological context, differences between the two glands cannot be attributed to lactation. The atlas provides a cellular reference and candidate genes for targeted studies of equid mammary biology.",
@@ -16243,6 +16346,27 @@
    "score": 3.0,
    "matched": [
     "omics"
+   ],
+   "abstract_zh": ""
+  },
+  {
+   "doi": "10.3390/ani16244078",
+   "title": "Associations Between Genomic Evaluations and Preweaning Health Phenotypes in a Cohort of UK Holstein Dairy Calves",
+   "abstract": "Genomic evaluations of health traits offer a potential tool to improve disease resistance in dairy calves, but are commonly derived from producer-recorded data that may not reflect standardized health phenotypes. This observational cohort study investigated associations between genomic calf health evaluations and respiratory and enteric disease phenotypes in preweaned dairy calves. Female Holstein calves from a single UK herd were enrolled at 1–7 d of age and examined weekly until weaning (49–56 d) using the California respiratory score, thoracic ultrasonography and fecal scoring. Commercial and national genomic evaluations for calf respiratory disease, scours, livability and survival were obtained. Associations were assessed using cumulative link mixed models adjusted for age, season of birth and serum immunoglobulin G concentration with false discovery rate (FDR) correction. Data from 84 calves (640 examinations) were analyzed. Each 5-unit (1 SD) increase in the standardized transmitting ability for calf respiratory disease was associated with 34% lower odds of a more severe thoracic ultrasonography score, and higher calf livability values were associated with reduced lesion severity. No genomic evaluation was associated with clinical respiratory or fecal scores after FDR correction. These findings suggest that genomic evaluations for calf respiratory health capture variation in lung pathology, but validation in multi-herd populations is required.",
+   "authors": [
+    "George Lindley",
+    "Matthew Barden",
+    "Nicola Blackie",
+    "Richard E. Booth",
+    "D. Claire Wathes"
+   ],
+   "journal": "Animals",
+   "url": "https://doi.org/10.3390/ani16244078",
+   "date": "2026-12-21",
+   "first_seen": "2026-12-22",
+   "score": 3.0,
+   "matched": [
+    "disease"
    ],
    "abstract_zh": ""
   },
@@ -17853,6 +17977,36 @@
    "abstract_zh": ""
   },
   {
+   "doi": "10.3390/ani16244080",
+   "title": "Preparation and Protective Effect of Quercetin Nanoliposomes Against Pseudorabies Virus-Induced Brain Inflammatory Injury in Mice: Potential Involvement of the NF-κB Signaling Pathway",
+   "abstract": "Pseudorabies virus (PRV) has a broad host range and can infect animals such as pigs and cattle, posing a serious threat to livestock production. Quercetin possesses anti-inflammatory and antiviral activities; however, its low bioavailability and unclear mechanism limit its application. This study optimized quercetin nanoliposomes (Quercetin-Lip) by single-factor experiments and Box–Behnken response surface methodology, characterized the formulation, and evaluated its protective effect in PRV-infected mice. Network pharmacology and molecular docking predicted targets, and qPCR and Western blotting examined NF-κB pathway proteins. The optimal thin-film dispersion formulation was spherical with uniform size, an encapsulation efficiency of 89.05%, a particle size of 102.4 nm, and a PDI of 0.095. Quercetin-Lip (50 mg/kg) showed efficacy comparable to free quercetin (100 mg/kg), alleviating PRV-induced brain histopathological damage, neurological symptoms, and mortality, and reducing TNF-α, IL-1β, and IL-6 levels. Network pharmacology and docking predicted NF-κB involvement, with good binding affinity to IκBα and p65; Quercetin-Lip significantly inhibited IκBα and p65 phosphorylation in brain tissue. These findings suggest Quercetin-Lip protects mice against PRV-induced brain inflammatory injury, which may be associated with the inhibition of NF-κB signaling, supporting the development of quercetin-based anti-PRV drugs. However, pharmacokinetic parameters were not measured in this study, and whether liposomal encapsulation improves the bioavailability of quercetin requires further verification. Given the differences in immune and metabolic physiology between pigs and mice, these results cannot be directly extrapolated to pigs and require species-specific validation in pigs.",
+   "authors": [
+    "Jinwu Zhang",
+    "Huangming Liang",
+    "Xinyun Hou",
+    "Siyu Liu",
+    "Changxu Wu",
+    "Xiaoyu Ma",
+    "Yingyu Pan",
+    "Mingxian Shi",
+    "Tingjun Hu",
+    "Jiakang He",
+    "Yingyi Wei",
+    "Zhengmin Liang",
+    "Meiling Yu"
+   ],
+   "journal": "Animals",
+   "url": "https://doi.org/10.3390/ani16244080",
+   "date": "2026-12-21",
+   "first_seen": "2026-12-22",
+   "score": 2.0,
+   "matched": [
+    "cattle",
+    "livestock"
+   ],
+   "abstract_zh": ""
+  },
+  {
    "doi": "10.3390/ani16244076",
    "title": "Transcriptome Analyses of Growth-Selected African Catfish Line",
    "abstract": "African catfish (Clarias gariepinus) is an important aquaculture species, but the genetic factors that control its growth are still not fully understood. In this study, gene expression differences between a growth-selected African catfish (Clarias gariepinus) line, produced through four generations of mass selection for body weight, and a control line were investigated in brain, liver, and muscle tissues. The selected line showed a 32.5% increase in final body weight relative to the control line, with a 24.5% difference between the final body weights, after six weeks. A total of 4343 differentially expressed genes were identified across the three tissues between the two lines, as well as comparing small and large individuals within both the selected and control lines. Enriched pathways included mTOR, insulin signaling, and oxidative phosphorylation, while Wnt and TGF-β signaling were particularly enriched in the selected line. Fast-growing fish showed elevated expression of gh1, igf1, and igf2, as well as ghr and several Igf-binding proteins, while expression of negative growth regulators, including myostatin and somatostatin, was reduced, particularly in liver and muscle. Digital PCR analysis confirmed the significant upregulation of gh1 in the selected line, consistent with the transcriptomic results. Although acvr2 expression was higher in large-sized than in small-sized control fish in the dPCR analysis, this difference was not statistically significant, in contrast to the significant difference detected by transcriptomic analysis. Overall, growth selection reshaped key endocrine and cellular growth pathways, identifying candidate genes and pathways with potential applications in marker-assisted selective breeding and sustainable African catfish production.",
@@ -17881,32 +18035,21 @@
    "abstract_zh": ""
   },
   {
-   "doi": "10.3390/ani16244080",
-   "title": "Preparation and Protective Effect of Quercetin Nanoliposomes Against Pseudorabies Virus-Induced Brain Inflammatory Injury in Mice: Potential Involvement of the NF-κB Signaling Pathway",
-   "abstract": "Pseudorabies virus (PRV) has a broad host range and can infect animals such as pigs and cattle, posing a serious threat to livestock production. Quercetin possesses anti-inflammatory and antiviral activities; however, its low bioavailability and unclear mechanism limit its application. This study optimized quercetin nanoliposomes (Quercetin-Lip) by single-factor experiments and Box–Behnken response surface methodology, characterized the formulation, and evaluated its protective effect in PRV-infected mice. Network pharmacology and molecular docking predicted targets, and qPCR and Western blotting examined NF-κB pathway proteins. The optimal thin-film dispersion formulation was spherical with uniform size, an encapsulation efficiency of 89.05%, a particle size of 102.4 nm, and a PDI of 0.095. Quercetin-Lip (50 mg/kg) showed efficacy comparable to free quercetin (100 mg/kg), alleviating PRV-induced brain histopathological damage, neurological symptoms, and mortality, and reducing TNF-α, IL-1β, and IL-6 levels. Network pharmacology and docking predicted NF-κB involvement, with good binding affinity to IκBα and p65; Quercetin-Lip significantly inhibited IκBα and p65 phosphorylation in brain tissue. These findings suggest Quercetin-Lip protects mice against PRV-induced brain inflammatory injury, which may be associated with the inhibition of NF-κB signaling, supporting the development of quercetin-based anti-PRV drugs. However, pharmacokinetic parameters were not measured in this study, and whether liposomal encapsulation improves the bioavailability of quercetin requires further verification. Given the differences in immune and metabolic physiology between pigs and mice, these results cannot be directly extrapolated to pigs and require species-specific validation in pigs.",
+   "doi": "10.3390/ani0004724383",
+   "title": "Brucella canis in Internationally Rehomed Dogs: Delayed Detection, One Health Exposure Pathways, and Proportionate Control",
+   "abstract": "International dog rehoming may introduce Brucella canis into destinations where the infection is rarely suspected. Apparently healthy dogs, intermittent shedding and diagnostic uncertainty can delay recognition and widen human and canine exposure networks. This structured narrative review examines the international rehoming pathway, from source assessment and pre-movement testing to transport, foster placement, veterinary diagnosis and contact tracing. Clinical, epidemiological, diagnostic, occupational and policy evidence was synthesised to identify recurrent detection gaps and opportunities for proportionate control. Documented vulnerabilities include incomplete origin and reproductive histories, poorly timed testing, unrecognised pregnancy or abortion, rapid mixing with other dogs and inadequate laboratory notification. Much of the available evidence derives from breeding kennels, commercial imports, interstate dog trade and other analogous movement settings rather than representative cohorts of internationally rehomed dogs. Human evidence establishes zoonotic potential more clearly than absolute infection risk. We propose a conceptual pathway-based framework that separately considers infection likelihood, opportunities for shedding or onward exposure, and exposure consequences without assigning universal risk categories. Potential safeguards include improved documentation, appropriate assay selection and timing, selective movement deferral, temporary precautions, laboratory biosafety, traceability, and humane case management. Several proposed measures rely on indirect evidence or precautionary reasoning, and their effectiveness in international rehoming populations remains insufficiently evaluated. The framework is intended to support structured assessment, communication of residual uncertainty, and locally adapted One Health coordination, and requires prospective validation.",
    "authors": [
-    "Jinwu Zhang",
-    "Huangming Liang",
-    "Xinyun Hou",
-    "Siyu Liu",
-    "Changxu Wu",
-    "Xiaoyu Ma",
-    "Yingyu Pan",
-    "Mingxian Shi",
-    "Tingjun Hu",
-    "Jiakang He",
-    "Yingyi Wei",
-    "Zhengmin Liang",
-    "Meiling Yu"
+    "Yifu Wang",
+    "Zhengchang Wu",
+    "Jian Jin"
    ],
    "journal": "Animals",
-   "url": "https://doi.org/10.3390/ani16244080",
-   "date": "2026-12-21",
-   "first_seen": "2026-12-22",
+   "url": "https://doi.org/10.3390/ani0004724383",
+   "date": "2026-12-22",
+   "first_seen": "2026-12-23",
    "score": 2.0,
    "matched": [
-    "cattle",
-    "livestock"
+    "breeding"
    ],
    "abstract_zh": ""
   },
@@ -19695,6 +19838,29 @@
    "url": "https://doi.org/10.3390/ani16244074",
    "date": "2026-12-21",
    "first_seen": "2026-12-22",
+   "score": 1.0,
+   "matched": [
+    "disease"
+   ],
+   "abstract_zh": ""
+  },
+  {
+   "doi": "10.3390/ani0004733847",
+   "title": "Assessing Wild Turkey Health in Minnesota",
+   "abstract": "Monitoring for pathogens in wild turkeys can help wildlife managers characterize epidemiologic patterns and identify pathogens of potential concern to wild and domestic turkeys. Following the detection of lymphoproliferative disease virus (LPDV) in three wild turkeys in Minnesota in 2024, we conducted a pilot health assessment to test for six pathogens in hunter-harvested, apparently healthy male wild turkeys from central Minnesota. During the 2025 spring hunting season, hunters submitted 320 turkey heads and 319 tarsi for diagnostic testing. Samples were tested for LPDV, reticuloendotheliosis virus (REV), highly pathogenic avian influenza virus (HPAIV), avian metapneumovirus, Mycoplasma gallisepticum, and Mycoplasma synoviae. LPDV and REV were detected in 61.7% and 36.7% of tested birds, respectively, while M. synoviae was detected in 13 birds (4%). There were no detections of HPAIV, avian metapneumovirus, or M. gallisepticum. Our findings suggest that some of these pathogens cause subclinical infections in wild turkeys and may go undetected without targeted surveillance. Additionally, our study demonstrates the utility of hunter-assisted surveillance and provides baseline information on pathogen prevalences in Minnesota’s wild turkeys.",
+   "authors": [
+    "Elizabeth Baker",
+    "Michelle Carstensen",
+    "Erik C. Hildebrand",
+    "Patrick Hagen",
+    "Arno Wünschmann",
+    "Nicole M. Nemeth",
+    "Stacy Pollock"
+   ],
+   "journal": "Animals",
+   "url": "https://doi.org/10.3390/ani0004733847",
+   "date": "2026-12-22",
+   "first_seen": "2026-12-23",
    "score": 1.0,
    "matched": [
     "disease"
@@ -26014,28 +26180,6 @@
    "abstract_zh": ""
   },
   {
-   "doi": "10.3390/ani16244102",
-   "title": "Correction: Dai et al. Effect of Benzoic Acid on Nutrient Digestibility and Rectal Microbiota of Weaned Holstein Dairy Calves. Animals 2025, 15, 2080",
-   "abstract": "In the original publication [...]",
-   "authors": [
-    "Haonan Dai",
-    "Dewei Du",
-    "Qi Huang",
-    "Jia Guo",
-    "Shujing Li",
-    "Wenli Yu",
-    "Zengyuan Zhao",
-    "Peng Sun"
-   ],
-   "journal": "Animals",
-   "url": "https://doi.org/10.3390/ani16244102",
-   "date": "2026-12-21",
-   "first_seen": "2026-12-22",
-   "score": 0.0,
-   "matched": [],
-   "abstract_zh": ""
-  },
-  {
    "doi": "10.3390/ani16244103",
    "title": "Molecular Insights into Donor Age-Associated Impairment of Developmental Competence in Porcine Somatic Cell Nuclear Transfer Embryos",
    "abstract": "Donor-cell age affects porcine somatic cell nuclear transfer (SCNT), but age comparisons are often confounded by genetic background and experimental conditions. We compared ear fibroblasts collected from the same three Duroc boars as juveniles (mean age, 25 days; PF) and young adults (mean age, 358 days; AF), together with their SCNT embryos and transfer outcomes. Donor cells underwent RNA sequencing and whole-genome bisulfite sequencing; embryo transcriptomes were profiled at the four-cell, eight-cell, and blastocyst stages. Relative to PF cells, AF cells showed reduced proliferation, S-phase fraction, glycolytic capacity, and H3K9/H4K12 acetylation, but increased senescence-associated β-galactosidase positivity. AF-derived embryos had lower blastocyst formation. Farrowing occurred in 75.00% of PF recipients and 59.09% of AF recipients, with no significant difference; overall cloning yields were 2.20% and 1.46%, respectively. Of 321 differentially expressed donor-cell genes, 249 were downregulated, with enrichment in Wnt, Hippo, and extracellular matrix pathways. AF cells showed global hypomethylation and localized regulatory-region hypermethylation (15,165 differentially methylated regions); integrated analyses associated WISP1 downregulation with hypermethylation. Some age-associated expression differences were shared by donor cells and their derived embryos, consistent with incomplete transcriptional resetting. WISP1 overexpression increased EdU incorporation and the proportion of viable adult donor fibroblasts. Compared with the empty-vector control, the use of 5 μg of WISP1 plasmid increased SCNT blastocyst formation in vitro. These paired observations identify donor age-associated cellular and molecular features, with population-level generalization limited by the three-donor sample.",
@@ -26057,6 +26201,28 @@
    ],
    "journal": "Animals",
    "url": "https://doi.org/10.3390/ani16244103",
+   "date": "2026-12-21",
+   "first_seen": "2026-12-22",
+   "score": 0.0,
+   "matched": [],
+   "abstract_zh": ""
+  },
+  {
+   "doi": "10.3390/ani16244102",
+   "title": "Correction: Dai et al. Effect of Benzoic Acid on Nutrient Digestibility and Rectal Microbiota of Weaned Holstein Dairy Calves. Animals 2025, 15, 2080",
+   "abstract": "In the original publication [...]",
+   "authors": [
+    "Haonan Dai",
+    "Dewei Du",
+    "Qi Huang",
+    "Jia Guo",
+    "Shujing Li",
+    "Wenli Yu",
+    "Zengyuan Zhao",
+    "Peng Sun"
+   ],
+   "journal": "Animals",
+   "url": "https://doi.org/10.3390/ani16244102",
    "date": "2026-12-21",
    "first_seen": "2026-12-22",
    "score": 0.0,
@@ -26126,6 +26292,48 @@
    "abstract_zh": ""
   },
   {
+   "doi": "10.3390/ani16244085",
+   "title": "Integrating Ship-Based Visual Observations, eDNA Metabarcoding, and Passive Acoustic Surveys to Establish a Preliminary Marine Mammal Inventory in the Cosmonaut Sea, East Antarctica",
+   "abstract": "Climate change is reshaping the Southern Ocean ecosystem. The Cosmonaut Sea, a relatively stable region of East Antarctica, offers a critical reference for detecting future changes. Marine mammals are key indicators of ecosystem status; ship-based visual observations alone are insufficient to provide a comprehensive inventory in this remote region due to harsh conditions and logistical constraints. Recent advances in environmental DNA (eDNA) metabarcoding and passive acoustic surveys (PAS) offer new tools for biodiversity assessment. Based on the 38th Chinese National Antarctic Research Expedition (CHINARE-38), we integrated visual observations, eDNA metabarcoding, and PAS to survey marine mammals in the Cosmonaut Sea. Visual surveys recorded six cetaceans and five pinnipeds; eDNA detected four cetaceans and two pinnipeds; acoustics identified vocalizations from three cetacean species. Together, the three methods detected 13 out of the 16 historically recorded species (seven cetaceans and six pinnipeds). Notably, 8 of these 13 species (61.5%) were detected by only one method, demonstrating that no single approach alone is sufficient for a comprehensive inventory. This represents the first integration of these three techniques within a single regional marine mammal survey in the Southern Ocean. Our results demonstrate the feasibility and strong complementarity of combining visual, eDNA and PAS approaches under polar conditions, with a methodological decision matrix provided to guide future survey designs. This study establishes a preliminary multi-method inventory for marine mammal diversity and distribution in the Cosmonaut Sea, offering a useful reference for tracking climate-driven impacts on Antarctic marine megafauna.",
+   "authors": [
+    "Yuzhuo Liao",
+    "Xiang Zhang",
+    "Xing Miao",
+    "Rui Wang",
+    "Yuan Li",
+    "Puqing Song",
+    "Shigang Liu",
+    "Ran Zhang",
+    "Dong Li",
+    "Hai Li",
+    "Longshan Lin"
+   ],
+   "journal": "Animals",
+   "url": "https://doi.org/10.3390/ani16244085",
+   "date": "2026-12-21",
+   "first_seen": "2026-12-22",
+   "score": 0.0,
+   "matched": [],
+   "abstract_zh": ""
+  },
+  {
+   "doi": "10.3390/ani16244079",
+   "title": "Six Decades of Sarcocystis Research in Kazakhstan: Historical Contributions, Experimental Evidence, and Taxonomic Challenges",
+   "abstract": "Research on Sarcocystis in Kazakhstan, particularly at the Institute of Zoology of the Academy of Sciences of the Kazakh SSR in Alma-Ata (now Almaty), has generated substantial historical evidence on parasite diversity, morphology, host associations, and life cycles. This review summarizes six decades of research, with particular emphasis on historical contributions published in Russian and therefore relatively inaccessible to the international scientific community. Investigations covered domestic and wild mammals, birds, and reptiles and employed light microscopy, histology, electron microscopy, cytochemical methods, and experimental transmission studies. The reviewed literature documents 55 proposed new Sarcocystis species names, although the nomenclatural availability, taxonomic status, and biological identity of several taxa remain uncertain, partly because of the methodological limitations of early investigations. The tables herein summarize reported host species, sarcocyst morphology, geographical localities, and results of experimental transmission studies. This review provides a historical reference for reassessing previously proposed species names and evaluating the occurrence and significance of sarcocystosis in domestic and wild animals in Kazakhstan, while facilitating further comparative research by the international scientific community.",
+   "authors": [
+    "Christian Bauer",
+    "Omarkhan B. Berkinbay",
+    "Maratbek Z. Suleimenov"
+   ],
+   "journal": "Animals",
+   "url": "https://doi.org/10.3390/ani16244079",
+   "date": "2026-12-21",
+   "first_seen": "2026-12-22",
+   "score": 0.0,
+   "matched": [],
+   "abstract_zh": ""
+  },
+  {
    "doi": "10.3390/ani16244071",
    "title": "Ultrasound-Guided Motor-Sparing Block of the Distal Pelvic Limb in Dogs: A Cadaveric Study and Preliminary Clinical Results",
    "abstract": "Proximal pelvic limb nerve blocks may impair motor function and delay postoperative ambulation in dogs. This study describes an ultrasound-guided distal tibial and fibular nerve block and reports anatomical and preliminary clinical findings. Nerve anatomy was examined by gross dissection or cryosectioning in four pelvic limbs from two canine cadavers. Ultrasound-guided injections of methylene blue (0.1 mL kg−1 at each of two sites) were then performed in six limbs from three additional cadavers, followed by assessment of injectate distribution. Clinical records of six dogs receiving the technique within multimodal analgesic protocols for distal pelvic limb procedures were retrospectively reviewed. Circumferential staining of the tibial and deep fibular nerves was observed in all six injected limbs. The superficial fibular nerve was circumferentially stained in five limbs, whereas incomplete circumferential staining was observed in one limb. No cardiovascular responses meeting the predefined intraoperative nociception threshold were recorded. The median postoperative pain score was 1/20 (range, 0–3) using the 20-point short-form Glasgow Composite Measure Pain Scale. All six dogs ambulated unassisted and bore weight on the operated limb at their first postoperative assessment, at a median of 52.5 min (range, 30–80) after procedure completion. No block-related complications were documented. These preliminary findings support further prospective studies to better characterise the analgesic efficacy, motor-sparing properties and safety of the technique.",
@@ -26168,24 +26376,17 @@
    "abstract_zh": ""
   },
   {
-   "doi": "10.3390/ani16244085",
-   "title": "Integrating Ship-Based Visual Observations, eDNA Metabarcoding, and Passive Acoustic Surveys to Establish a Preliminary Marine Mammal Inventory in the Cosmonaut Sea, East Antarctica",
-   "abstract": "Climate change is reshaping the Southern Ocean ecosystem. The Cosmonaut Sea, a relatively stable region of East Antarctica, offers a critical reference for detecting future changes. Marine mammals are key indicators of ecosystem status; ship-based visual observations alone are insufficient to provide a comprehensive inventory in this remote region due to harsh conditions and logistical constraints. Recent advances in environmental DNA (eDNA) metabarcoding and passive acoustic surveys (PAS) offer new tools for biodiversity assessment. Based on the 38th Chinese National Antarctic Research Expedition (CHINARE-38), we integrated visual observations, eDNA metabarcoding, and PAS to survey marine mammals in the Cosmonaut Sea. Visual surveys recorded six cetaceans and five pinnipeds; eDNA detected four cetaceans and two pinnipeds; acoustics identified vocalizations from three cetacean species. Together, the three methods detected 13 out of the 16 historically recorded species (seven cetaceans and six pinnipeds). Notably, 8 of these 13 species (61.5%) were detected by only one method, demonstrating that no single approach alone is sufficient for a comprehensive inventory. This represents the first integration of these three techniques within a single regional marine mammal survey in the Southern Ocean. Our results demonstrate the feasibility and strong complementarity of combining visual, eDNA and PAS approaches under polar conditions, with a methodological decision matrix provided to guide future survey designs. This study establishes a preliminary multi-method inventory for marine mammal diversity and distribution in the Cosmonaut Sea, offering a useful reference for tracking climate-driven impacts on Antarctic marine megafauna.",
+   "doi": "10.3390/ani16244090",
+   "title": "Effects of Substrate and Stocking Density on Growth, Metabolism, Fatty Acid Profile, and Burrowing Behavior of the Grooved Carpet Clam (Ruditapes decussatus) in Aquaculture",
+   "abstract": "Substrate availability and stocking density are key husbandry factors that may influence the production performance and physiological condition of cultured bivalves. This study evaluated their effects on growth, survival, burrowing behavior, metabolic parameters, and fatty acid (FA) composition in the grooved carpet clam (Ruditapes decussatus) after 12 months of culture. Clams were reared with or without substrate at three stocking densities (1000, 2000, and 3000 individuals m2). Growth performance was generally higher in clams cultured with substrate, whereas increasing stocking density reduced several growth parameters, particularly under substrate-based conditions. Survival remained high (~97%) and did not differ significantly among experimental groups. Substrate availability also strongly influenced burrowing behavior, with clams cultured with substrate reaching deeper compared with clams cultured without substrate. The metabolic responses were more diverse, with differences in cholesterol, triglycerides, and lactate concentrations associated primarily with substrate availability and, in the case of cholesterol, its interaction with stocking density. In contrast, glucose and glycogen concentrations did not differ significantly among experimental groups. Neither the overall FA profile nor total lipid content showed significant responses to the experimental factors. Taken together, these findings demonstrate that substrate availability and stocking density affect different aspects of R. decussatus performance to varying degrees, highlighting the importance of integrating production, metabolic, and behavioral indicators and considering culture habitat and stocking density jointly when designing production strategies for this species.",
    "authors": [
-    "Yuzhuo Liao",
-    "Xiang Zhang",
-    "Xing Miao",
-    "Rui Wang",
-    "Yuan Li",
-    "Puqing Song",
-    "Shigang Liu",
-    "Ran Zhang",
-    "Dong Li",
-    "Hai Li",
-    "Longshan Lin"
+    "Miguel Torres-Rodríguez",
+    "Ismael Hachero-Cruzado",
+    "José Ignacio Navas-Triano",
+    "Marcelino Herrera-Rodríguez"
    ],
    "journal": "Animals",
-   "url": "https://doi.org/10.3390/ani16244085",
+   "url": "https://doi.org/10.3390/ani16244090",
    "date": "2026-12-21",
    "first_seen": "2026-12-22",
    "score": 0.0,
@@ -26215,36 +26416,98 @@
    "abstract_zh": ""
   },
   {
-   "doi": "10.3390/ani16244079",
-   "title": "Six Decades of Sarcocystis Research in Kazakhstan: Historical Contributions, Experimental Evidence, and Taxonomic Challenges",
-   "abstract": "Research on Sarcocystis in Kazakhstan, particularly at the Institute of Zoology of the Academy of Sciences of the Kazakh SSR in Alma-Ata (now Almaty), has generated substantial historical evidence on parasite diversity, morphology, host associations, and life cycles. This review summarizes six decades of research, with particular emphasis on historical contributions published in Russian and therefore relatively inaccessible to the international scientific community. Investigations covered domestic and wild mammals, birds, and reptiles and employed light microscopy, histology, electron microscopy, cytochemical methods, and experimental transmission studies. The reviewed literature documents 55 proposed new Sarcocystis species names, although the nomenclatural availability, taxonomic status, and biological identity of several taxa remain uncertain, partly because of the methodological limitations of early investigations. The tables herein summarize reported host species, sarcocyst morphology, geographical localities, and results of experimental transmission studies. This review provides a historical reference for reassessing previously proposed species names and evaluating the occurrence and significance of sarcocystosis in domestic and wild animals in Kazakhstan, while facilitating further comparative research by the international scientific community.",
+   "doi": "10.3390/ani0004677022",
+   "title": "Feline Leukemia Virus and Feline Immunodeficiency Virus in Domestic and Free-Roaming Cats: A Systematic Review of North American Prevalence, Risk Factors, and Diagnostic and Vaccine Considerations, 1987–2024",
+   "abstract": "Feline Leukemia Virus (FeLV) and Feline Immunodeficiency Virus (FIV) are important retroviruses of domestic and free-roaming cats worldwide. We carried out a systematic review and meta-analysis of prevalence, risk factors, and diagnostic issues in North America from 1987 to 2024, following PRISMA and searching PubMed/MEDLINE. Studies from the United States and Canada provided data on 285,080 cats tested for FIV and 183,296 tested for FeLV. Pooled prevalence was 4.02% (95% CI 3.60–4.49%) for FIV (antibody-based) and 3.57% (95% CI 3.13–4.07%) for FeLV (mostly antigen-based), with substantial heterogeneity. Diagnostic method did not explain this heterogeneity (ELISA-only studies: 3.98% for FIV, 3.36% for FeLV; subgroup differences p = 0.84 and p = 0.17). In individual studies, older age (mainly for FIV), male sex, intact male status, outdoor access, poor health, and feral status were linked to higher prevalence, whereas shelter status was not consistently linked; these associations were summarized narratively, not pooled. Trends over time could not be assessed reliably because some periods had very few studies, while prevalence varied by region and population. Diagnostic limitations, especially the detection of regressive FeLV infection, may affect estimates. These findings support integrated surveillance, better testing strategies, vaccination, and targeted management of cat populations.",
    "authors": [
-    "Christian Bauer",
-    "Omarkhan B. Berkinbay",
-    "Maratbek Z. Suleimenov"
+    "Tyler Michalka",
+    "Csaba Varga",
+    "Maged Gomaa Hemida"
    ],
    "journal": "Animals",
-   "url": "https://doi.org/10.3390/ani16244079",
-   "date": "2026-12-21",
-   "first_seen": "2026-12-22",
+   "url": "https://doi.org/10.3390/ani0004677022",
+   "date": "2026-12-22",
+   "first_seen": "2026-12-23",
    "score": 0.0,
    "matched": [],
    "abstract_zh": ""
   },
   {
-   "doi": "10.3390/ani16244090",
-   "title": "Effects of Substrate and Stocking Density on Growth, Metabolism, Fatty Acid Profile, and Burrowing Behavior of the Grooved Carpet Clam (Ruditapes decussatus) in Aquaculture",
-   "abstract": "Substrate availability and stocking density are key husbandry factors that may influence the production performance and physiological condition of cultured bivalves. This study evaluated their effects on growth, survival, burrowing behavior, metabolic parameters, and fatty acid (FA) composition in the grooved carpet clam (Ruditapes decussatus) after 12 months of culture. Clams were reared with or without substrate at three stocking densities (1000, 2000, and 3000 individuals m2). Growth performance was generally higher in clams cultured with substrate, whereas increasing stocking density reduced several growth parameters, particularly under substrate-based conditions. Survival remained high (~97%) and did not differ significantly among experimental groups. Substrate availability also strongly influenced burrowing behavior, with clams cultured with substrate reaching deeper compared with clams cultured without substrate. The metabolic responses were more diverse, with differences in cholesterol, triglycerides, and lactate concentrations associated primarily with substrate availability and, in the case of cholesterol, its interaction with stocking density. In contrast, glucose and glycogen concentrations did not differ significantly among experimental groups. Neither the overall FA profile nor total lipid content showed significant responses to the experimental factors. Taken together, these findings demonstrate that substrate availability and stocking density affect different aspects of R. decussatus performance to varying degrees, highlighting the importance of integrating production, metabolic, and behavioral indicators and considering culture habitat and stocking density jointly when designing production strategies for this species.",
+   "doi": "10.3390/ani0004726937",
+   "title": "Urinalysis-Based Screening for Proteinuria in Dogs and Cats: Evaluation of the Dipstick-to-Specific Gravity Ratio and Multivariable Prediction Models",
+   "abstract": "Positive urinary dipstick protein (UDP) results do not always correspond to increased urine protein-to-creatinine ratios (UPCR), creating uncertainty regarding further quantitative testing. This retrospective study evaluated whether the dipstick-to-specific gravity ratio (DUR) and multivariable prediction models based on routine urinalysis could improve proteinuria assessment in 1109 dogs and 316 cats. For detecting UPCR ≥ 0.5 in dogs and ≥0.4 in cats, DUR increased the area under the receiver operating characteristic curve (AUC) from 0.733 to 0.872 and from 0.711 to 0.879, respectively. At the selected DUR cutoffs (3.725 in dogs and 7.595 in cats), sensitivity and specificity were 77.6% and 83.3% in dogs and 64.1% and 95.7% in cats, respectively. Compared with UDP alone, DUR reduced false-positive classifications by 58.1% and 90.9%, respectively. The multivariable models achieved optimism-corrected AUCs of 0.887 in dogs and 0.913 in cats, further reducing the false-positive rate in dogs (from 16.7% to 7.3%) and improving sensitivity in cats (from 64.1% to 90.8%) compared with DUR. DUR and the multivariable models could help prioritize quantitative UPCR testing using routine urinalysis data at no additional testing cost. However, negative results do not definitively exclude proteinuria. External validation is warranted before widespread clinical implementation.",
    "authors": [
-    "Miguel Torres-Rodríguez",
-    "Ismael Hachero-Cruzado",
-    "José Ignacio Navas-Triano",
-    "Marcelino Herrera-Rodríguez"
+    "Yan Li",
+    "Siyu Chen",
+    "Kangting Huang",
+    "Anrui Wang",
+    "Wanting Shi",
+    "Haixia Zhang",
+    "Gebin Li",
+    "Zhaofei Xia",
+    "Xiangyu Lin"
    ],
    "journal": "Animals",
-   "url": "https://doi.org/10.3390/ani16244090",
-   "date": "2026-12-21",
-   "first_seen": "2026-12-22",
+   "url": "https://doi.org/10.3390/ani0004726937",
+   "date": "2026-12-22",
+   "first_seen": "2026-12-23",
+   "score": 0.0,
+   "matched": [],
+   "abstract_zh": ""
+  },
+  {
+   "doi": "10.3390/ani0004684855",
+   "title": "Underwater Treadmill Exercise in Dogs: A Narrative Review of Biomechanical Responses, Exercise Conditions, and Functional Outcomes",
+   "abstract": "Underwater treadmill exercise is used in canine rehabilitation, but relationships between exercise conditions, immediate responses, and functional recovery remain uncertain. This narrative review synthesized evidence on biomechanical responses, muscle activation, physiological demands, and functional outcomes in dogs. The literature was selected for relevance to predefined topics, with equine and human studies providing supplementary context. Canine studies showed that water depth altered stride characteristics and joint motion, although responses differed across joints and clinical populations. Muscle activation depended on the muscle assessed, water depth, walking speed, and measurement method. Greater immersion did not uniformly increase muscular demand. Physiological studies indicated that reduced weight bearing could coexist with increased cardiovascular and metabolic responses. Clinical studies reported improvements in selected orthopedic and neurological outcomes, but findings were inconsistent. One randomized neurological trial found no statistically significant difference in locomotor recovery between intensive rehabilitation incorporating underwater treadmill exercise and basic rehabilitation, whereas observational studies reported favorable recovery associations. Small samples, heterogeneous protocols, concurrent treatments, and potential confounding variables limited attribution of benefits to underwater treadmill exercise. Current evidence supports individualized exercise selection and repeated functional assessment but does not establish an optimal prescription or an independent effect on durable recovery. Controlled canine studies should evaluate treatment dose, everyday mobility, and adverse events.",
+   "authors": [
+    "Do-Youn Lee"
+   ],
+   "journal": "Animals",
+   "url": "https://doi.org/10.3390/ani0004684855",
+   "date": "2026-12-22",
+   "first_seen": "2026-12-23",
+   "score": 0.0,
+   "matched": [],
+   "abstract_zh": ""
+  },
+  {
+   "doi": "10.3390/ani0004759923",
+   "title": "Niche Overlap and Environmental Responses Shape the Co-Occurrence Patterns of Two Sympatric Pheasants",
+   "abstract": "Understanding how sympatric species coexist is important for biodiversity conservation, yet the spatiotemporal niche differentiation of sympatric pheasants with similar habitat requirements and its relationship with coexistence remain poorly understood. We investigated Cabot’s tragopan (Tragopan caboti) and silver pheasant (Lophura nycthemera) in the Jiangxi section of Wuyishan National Park, China. Using camera-trap data, we integrated MaxEnt modelling, niche overlap analysis, diel activity analysis, and occupancy modelling to examine the niche relationships and potential coexistence mechanisms of the two species across habitat, temporal, and spatial dimensions. The two species showed substantial overlap in potential suitable habitats, with an overlapping area of 50.72 km2 and high niche overlap (Schoener’s D = 0.630; Hellinger’s I = 0.858). However, their responses to environmental variables differed. The occupancy probability of Cabot’s tragopan increased with elevation and was associated with distance to settlements, distance to roads, and vegetation type, whereas that of silver pheasant was associated with distance to settlements, precipitation, and vegetation type. Silver pheasant had a higher occupancy probability than Cabot’s tragopan, and the two species exhibited a significant positive spatial association. Overall, despite substantial overlap in habitat and temporal niches, the two species responded differently to local environmental conditions, suggesting that spatial environmental heterogeneity may be important for understanding their co-occurrence patterns. Conservation efforts should therefore maintain the extent of suitable habitat while accounting for species-specific responses to elevation, vegetation, and anthropogenic disturbance, and identify and protect key habitats characterized by environmental conditions suitable for both species.",
+   "authors": [
+    "Yan Pang",
+    "Jin Li",
+    "Yuhan Wang",
+    "Miao Yu",
+    "Diqiang Li"
+   ],
+   "journal": "Animals",
+   "url": "https://doi.org/10.3390/ani0004759923",
+   "date": "2026-12-22",
+   "first_seen": "2026-12-23",
+   "score": 0.0,
+   "matched": [],
+   "abstract_zh": ""
+  },
+  {
+   "doi": "10.3390/ani0004766323",
+   "title": "Modulation of the Angiogenic Mechanism by Dirofilaria immitis Recombinant Excretory/Secretory Proteins: A Quantitative Proteomic Approach in an In Vitro Human Endothelial Cell Model",
+   "abstract": "Angiogenesis is primarily driven by the VEGF-A/VEGFR-2 signaling pathway and the angiopoietin system (ANGPT/TIE2). Dirofilaria immitis, a blood-borne nematode causing cardiopulmonary dirofilariasis, interacts with canine vascular endothelium via its excretory/secretory antigen complex (DiES) to evade immune responses and enable long-term survival. This study evaluates the proteomic response of human umbilical vein endothelial cells (HUVECs) exposed to specific D. immitis recombinant proteins (rDiACT, rDiGAL, rDiFBAL, rDiGAPDH), both individually and in co-stimulation with VEGF-A. Proteomic profiling of cell lysates and supernatants was performed using liquid chromatography-tandem mass spectrometry (LC-MS/MS) with data-independent acquisition (DIA), followed by differential expression and functional enrichment analyses (Spectronaut, PCA, GO/STRING-DB). Co-stimulation with VEGF-A induced significantly higher proteomic dysregulation than individual proteins, specifically enriching angiogenic biological pathways. Supernatants exhibited increased levels of pro-angiogenic factors (ANGPT2 and ESM1), whereas intracellular KDR (VEGFR-2) levels decreased in cell lysates, which may reflect receptor internalization and turnover. In conclusion, D. immitis excretory/secretory proteins modulate the vascular endothelium in vitro, showing a cooperative effect with human VEGF-A. These changes suggest a potential modulation of the ANGPT/TIE2 system that could promote a pro-angiogenic environment favorable to parasite survival, providing a molecular basis for future validation in host-specific models.",
+   "authors": [
+    "Manuel Collado-Cuadrado",
+    "Iván Rodríguez-Escolar",
+    "Alberto Gil-Abad",
+    "Ana Montero-Calle",
+    "Sara Vázquez-Ávila",
+    "Rodrigo Barderas",
+    "Javier Sotillo",
+    "Miguel Pericacho",
+    "Rodrigo Morchón"
+   ],
+   "journal": "Animals",
+   "url": "https://doi.org/10.3390/ani0004766323",
+   "date": "2026-12-22",
+   "first_seen": "2026-12-23",
    "score": 0.0,
    "matched": [],
    "abstract_zh": ""
