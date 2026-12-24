@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-23T03:19:32+00:00",
+ "updated": "2026-12-24T03:40:27+00:00",
  "papers": [
   {
    "doi": "10.1186/s12711-026-01108-y",
@@ -6355,6 +6355,27 @@
    "abstract_zh": ""
   },
   {
+   "doi": "10.3390/poultry0004743001",
+   "title": "Clinicopathological Characterization of Myotendinopathy of Unknown Etiology in Broiler Breeder Males: First Report from South America",
+   "abstract": "Myotendinopathy of unknown etiology (MUE) is an emerging musculoskeletal disorder affecting broiler breeder males, whose etiology and pathogenesis remain unknown. This study documents the occurrence of MUE in Chile, representing, to our knowledge, the first report of this condition in South America. Twelve clinically affected Ross 308 AP broiler breeder males, 15 weeks of age, originating from a single commercial flock, were examined. Affected birds exhibited progressive lameness, reluctance to walk, abnormal gait, and a characteristic penguin-like posture. Diagnostic investigations included necropsy, bacteriological and molecular analyses in all 12 birds, and histopathological examination in a subset of four birds. Gross examination revealed bilateral hemorrhage and hematoma formation involving the iliotibialis muscles and their myotendinous junctions, with partial muscle rupture. Histopathological findings included myofiber degeneration and necrosis, hemorrhage, edema, macrophage-rich inflammation, and granulation tissue formation, consistent with a chronic-active pathological process. Myofibers with centrally located nuclei, suggestive of regeneration, were also observed in one of the four histopathologically examined birds. Bacteriological examination yielded limited growth of Staphylococcus spp., Streptococcus spp., and Escherichia coli, without establishing a specific bacterial etiology. Molecular analyses of four pools of three birds per tissue type yielded negative results for avian orthoreovirus, Marek’s disease virus, infectious bursal disease virus, chicken anemia virus, avian leukosis virus, and Mycoplasma synoviae. These findings expand the clinicopathological characterization of MUE and provide a basis for further investigation of its etiology and pathogenesis.",
+   "authors": [
+    "Leandro Cádiz",
+    "Valeria Pozo",
+    "Mauricio Arias"
+   ],
+   "journal": "Poultry",
+   "url": "https://doi.org/10.3390/poultry0004743001",
+   "date": "2026-12-23",
+   "first_seen": "2026-12-24",
+   "score": 12.0,
+   "matched": [
+    "chicken",
+    "broiler",
+    "disease"
+   ],
+   "abstract_zh": ""
+  },
+  {
    "doi": "10.1002/age.70203",
    "title": "Mitogenome Insights Into the Domestication and Phylogeography of Zebu Cattle: A Focus on Pakistani Breeds and Asian Lineages",
    "abstract": "Zebu cattle ( Bos indicus ) represent a critical livestock resource in the arid and semi‐arid regions, known for their disease resistance, heat tolerance and physiological hardiness. Despite their agricultural importance, the precise matrilineal evolutionary history, genetic diversity and demographic trajectory remain incompletely resolved within the broader context of South Asian cattle domestication. This study explores the phylogeographic patterns and maternal lineage diversity of zebu cattle through complete mitochondrial genomes (mtDNA), the D‐loop, and hypervariable regions from 50 individuals of 10 indigenous Pakistani breeds. These breeds were classified into three regions: North Pakistan, Central Pakistan/Punjab (Indus Valley region) and South Pakistan (the site of Mohenjo‐Daro). Our data include 183 newly generated sequences and are supplemented with comparative datasets from 19 countries. Analysis reveals South Pakistan, especially the Mehrgarh area, as a key potential domestication epicentre, exhibiting highest nucleotide diversity ( π = 0.01480) across Asian zebu populations, accompanied by ancient maternal lineages estimated to date back approximately 2.17 million years. Highest haplotype diversity was observed in Punjab (0.901 ± 0.014) followed by Southern Pakistan (0.893 ± 0.026). Phylogenetic and demographic analyses (mismatch distribution, Fu's Fs) further support an early dispersal scenario (I1 haplogroup) originating in Mehrgarh and radiating through the Indus Valley into broader Asian lineages. These findings enhance our understanding of the domestication origins of Bos indicus , its implications for breed conservation and sustainable livestock management.",
@@ -8260,33 +8281,6 @@
    "abstract_zh": ""
   },
   {
-   "doi": "10.3390/ani16244084",
-   "title": "Transcriptomic and Chromatin Accessibility Remodeling During Chicken Gonadal Sex Reversal",
-   "abstract": "Estrogen signaling can redirect gonadal differentiation in chicken embryos, but hormonally treated sex reversal is often incomplete. We established a model of gonadal feminization in genetically male (ZZ) chicken embryos by treating embryos with 17α- ethynylestradiol (EE2). We examined transcriptional and chromatin-accessibility remodeling in embryonic day 10 (E10) gonads from male controls (MC), EE2-treated morphologically feminized ZZ gonads (MR), and female controls (FC) using RNA sequencing (RNA-seq) and assay for transposase-accessible chromatin using sequencing (ATAC-seq). Pearson correlation analyses showed high within-group similarity among biological replicates in both RNA-seq and ATAC-seq datasets. Among 2680 sex-biased differentially expressed genes (DEGs), 1453 showed a high-response pattern, 137 an intermediate-response pattern, and 423 a low-response pattern. Likewise, 30,068 differentially accessible regions (DARs) were classified into high-, intermediate-, or low-response groups. Comparison with fadrozole-treated masculinization of ZW gonads identified 460 candidate genes altered in both sex-reversal models. Integration with an early gonadal single-nucleus RNA-seq dataset highlighted KIF26B and PAK1 as shared-response candidates, whereas LOX, RSPO1, and DMRT1 showed asymmetric responses. These response patterns are threshold-dependent and potentially affected by unequal RNA-seq sample sizes. Thus, EE2-treated feminization involves extensive but incomplete remodeling of transcriptional and chromatin regulatory programs. The shared and asymmetric responses observed across the two hormonal sex-reversal models further show that genetic sex and estrogen signaling jointly influence gonadal differentiation. These findings improve our understanding of the molecular basis of avian sex differentiation and may inform future approaches to sex control in poultry.",
-   "authors": [
-    "Xiaoli Guo",
-    "Jia Sun",
-    "Qingqing Zhang",
-    "Peng Chen",
-    "Jie Ma",
-    "Jian Ji",
-    "Hao Qu",
-    "Dingming Shu",
-    "Jianbo Li",
-    "Chenglong Luo"
-   ],
-   "journal": "Animals",
-   "url": "https://doi.org/10.3390/ani16244084",
-   "date": "2026-12-21",
-   "first_seen": "2026-12-22",
-   "score": 10.0,
-   "matched": [
-    "chicken",
-    "poultry"
-   ],
-   "abstract_zh": ""
-  },
-  {
    "doi": "10.3390/ani16244072",
    "title": "What Is Driving the Smallest Subantarctic Breeding Area of New Zealand Sea Lions (Phocarctos hookeri) into a Faster Decline?",
    "abstract": "The pup production for the main breeding population of New Zealand (NZ) sea lions (Phocarctos hookeri) at the Auckland Islands (50°42′ S 166°06′ E) has declined by 53% in the last two decades. However, the smallest breeding area at the Auckland Islands, Figure of Eight Island, has decreased by over 62% (from 144 pups in 1995 to 55 pups in 2026). There is very little information about this breeding area, as it is only visited once a year for one day. There is foraging data from four breeding females from this island. However, it is difficult to draw inferences on foraging and diet, and a possible reason for the decline, from such a small sample size. This paper investigates δ13C and δ15N stable isotope ratios from pup whiskers (n = 128) from the three breeding areas at the Auckland Islands: Figure of Eight, Enderby, and Dundas Islands. Kernel Utilisation Density (KUD) analysis was used to investigate the isotopic niches for each of the breeding areas. NZ sea lion pup whiskers from Figure of Eight Island were isotopically distinct from those at Enderby and Dundas Islands. Figure of Eight Island has the largest KUD at 75 and 95% C.I. The dietary differences seen between the three breeding areas may indicate reasons for the greater population decline of Figure of Eight Island compared to the other Auckland Island breeding areas. The 59 pup whiskers analysed from Figure of Eight Island (n = 30 in 2011 and n = 29 in 2012) equate to investigating the diet of 39% of all breeding females each year, representing a much greater proportion of the population than the four individuals that had been satellite-tracked. This research demonstrates the application of stable isotope analysis (SIA) in investigating small-scale variation in the foraging of apex marine predators and shows how SIA can provide information on diet and foraging behaviour that would otherwise be impossible to gain in such a remote location.",
@@ -8333,6 +8327,33 @@
     "sheep",
     "genetic diversity",
     "breeding"
+   ],
+   "abstract_zh": ""
+  },
+  {
+   "doi": "10.3390/ani16244084",
+   "title": "Transcriptomic and Chromatin Accessibility Remodeling During Chicken Gonadal Sex Reversal",
+   "abstract": "Estrogen signaling can redirect gonadal differentiation in chicken embryos, but hormonally treated sex reversal is often incomplete. We established a model of gonadal feminization in genetically male (ZZ) chicken embryos by treating embryos with 17α- ethynylestradiol (EE2). We examined transcriptional and chromatin-accessibility remodeling in embryonic day 10 (E10) gonads from male controls (MC), EE2-treated morphologically feminized ZZ gonads (MR), and female controls (FC) using RNA sequencing (RNA-seq) and assay for transposase-accessible chromatin using sequencing (ATAC-seq). Pearson correlation analyses showed high within-group similarity among biological replicates in both RNA-seq and ATAC-seq datasets. Among 2680 sex-biased differentially expressed genes (DEGs), 1453 showed a high-response pattern, 137 an intermediate-response pattern, and 423 a low-response pattern. Likewise, 30,068 differentially accessible regions (DARs) were classified into high-, intermediate-, or low-response groups. Comparison with fadrozole-treated masculinization of ZW gonads identified 460 candidate genes altered in both sex-reversal models. Integration with an early gonadal single-nucleus RNA-seq dataset highlighted KIF26B and PAK1 as shared-response candidates, whereas LOX, RSPO1, and DMRT1 showed asymmetric responses. These response patterns are threshold-dependent and potentially affected by unequal RNA-seq sample sizes. Thus, EE2-treated feminization involves extensive but incomplete remodeling of transcriptional and chromatin regulatory programs. The shared and asymmetric responses observed across the two hormonal sex-reversal models further show that genetic sex and estrogen signaling jointly influence gonadal differentiation. These findings improve our understanding of the molecular basis of avian sex differentiation and may inform future approaches to sex control in poultry.",
+   "authors": [
+    "Xiaoli Guo",
+    "Jia Sun",
+    "Qingqing Zhang",
+    "Peng Chen",
+    "Jie Ma",
+    "Jian Ji",
+    "Hao Qu",
+    "Dingming Shu",
+    "Jianbo Li",
+    "Chenglong Luo"
+   ],
+   "journal": "Animals",
+   "url": "https://doi.org/10.3390/ani16244084",
+   "date": "2026-12-21",
+   "first_seen": "2026-12-22",
+   "score": 10.0,
+   "matched": [
+    "chicken",
+    "poultry"
    ],
    "abstract_zh": ""
   },
@@ -10100,27 +10121,26 @@
    "abstract_zh": ""
   },
   {
-   "doi": "10.3390/ani16244086",
-   "title": "Body-Length-Normalized Nearest-Neighbor Distance for Camera-Based Assessment of Broiler Spatial Responses to Thermal Exposure",
-   "abstract": "Computer vision offers opportunities for non-invasive monitoring of broiler behavioral responses to thermal conditions. This hypothesis-generating study evaluated body-length-normalized nearest-neighbor distance (NND(BL)) as a candidate spatial indicator while investigating camera-related measurement biases. We distributed 90 broilers across three experimental batches, each with randomly allocated cold, thermoneutral, and heat treatments, with 10 birds per compartment. An instance segmentation model extracted spatial measurements from 16,517 video frames recorded between 8 and 40 days of age. Statistical inference used compartment-level exact randomization tests. Cold compartments exhibited the smallest normalized distances in all three batches, whereas heat compartments exhibited the largest distances in two. Relative to thermoneutral conditions, normalized spacing was approximately 5% lower under cold and 6% higher under heat, although neither difference was statistically significant. Correcting for excluded frames with merged birds changed these differences by less than 0.01 body lengths, but partial alignment of treatment with compartment and camera leaves the effect sizes uncertain. Exploratory analysis showed greater drinker-zone occupancy under heat (38%) than under thermoneutral (26%) and cold conditions (19%). Uncorrected camera distortion and calibration errors biased centimeter-based measurements. Further validation with greater replication and independent thermal welfare indicators is needed before implementation in commercial monitoring systems.",
+   "doi": "10.3390/ani16244067",
+   "title": "Beyond the Cage: Accelerometry Reveals Disease-Induced Activity Decline with Preserved Light Transition Activity Peaks in Group-Housed Rabbits",
+   "abstract": "This proof-of-concept study developed an accelerometry-based continuous activity monitoring system to characterize activity in group-housed rabbits and evaluate effects of osteoarthritis (OA) and anti-nerve growth factor (anti-NGF) on locomotor behavior. Sixty-five female New Zealand White rabbits, with forty-seven animals analyzed, were housed in an enriched 56 m2 floor pen and monitored using triaxial accelerometers. OA was surgically induced by anterior cruciate ligament transection and partial medial meniscectomy. Animals received anti-NGF treatment (0.3, 1, or 3 mg/kg) or vehicle at weeks 1, 5, and 14 post-surgery. Activity data during undisturbed hours were analyzed across five experimental stages over 16 weeks using linear mixed-effects modeling. To our knowledge, this represents the first continuous activity monitoring study in a large cohort of group-housed rabbits. Maximum activity proved more sensitive than mean activity in detecting OA-induced functional impairment, declining markedly post-surgery, while activity increases around the scheduled light transitions were preserved throughout, indicating that disease-induced functional impairment did not disrupt the underlying temporal organization of behavior. Anti-NGF treatment, while previously shown to improve symptomatic endpoints, did not significantly affect accelerometry-derived activity levels. This approach could provide an objective, digital biomarker enhancing welfare assessment and enabling evidence-based humane endpoint decisions in preclinical studies and therapeutic development.",
    "authors": [
-    "Victor Ubiracy Borba",
-    "Allan Lincoln Rodrigues Siriani",
-    "Igor Cristian Hübner",
-    "Luís Gustavo Gene de Almeida",
-    "Carlos Nobuaki Hokumura Filho",
-    "Mário Mollo Neto",
-    "Irenilza de Alencar Nääs",
-    "Daniella Jorge de Moura",
-    "Juliana de Souza Granja Barros"
+    "Stephanie Herzog",
+    "Kamila Karimjee",
+    "Richard Feichtinger",
+    "Julia Steitz",
+    "René H. Tolba",
+    "Kerstin Kleinschmidt-Doerr",
+    "Yu-Mei Chang"
    ],
    "journal": "Animals",
-   "url": "https://doi.org/10.3390/ani16244086",
+   "url": "https://doi.org/10.3390/ani16244067",
    "date": "2026-12-21",
    "first_seen": "2026-12-22",
    "score": 8.0,
    "matched": [
-    "broiler"
+    "rabbit",
+    "disease"
    ],
    "abstract_zh": ""
   },
@@ -10149,26 +10169,27 @@
    "abstract_zh": ""
   },
   {
-   "doi": "10.3390/ani16244067",
-   "title": "Beyond the Cage: Accelerometry Reveals Disease-Induced Activity Decline with Preserved Light Transition Activity Peaks in Group-Housed Rabbits",
-   "abstract": "This proof-of-concept study developed an accelerometry-based continuous activity monitoring system to characterize activity in group-housed rabbits and evaluate effects of osteoarthritis (OA) and anti-nerve growth factor (anti-NGF) on locomotor behavior. Sixty-five female New Zealand White rabbits, with forty-seven animals analyzed, were housed in an enriched 56 m2 floor pen and monitored using triaxial accelerometers. OA was surgically induced by anterior cruciate ligament transection and partial medial meniscectomy. Animals received anti-NGF treatment (0.3, 1, or 3 mg/kg) or vehicle at weeks 1, 5, and 14 post-surgery. Activity data during undisturbed hours were analyzed across five experimental stages over 16 weeks using linear mixed-effects modeling. To our knowledge, this represents the first continuous activity monitoring study in a large cohort of group-housed rabbits. Maximum activity proved more sensitive than mean activity in detecting OA-induced functional impairment, declining markedly post-surgery, while activity increases around the scheduled light transitions were preserved throughout, indicating that disease-induced functional impairment did not disrupt the underlying temporal organization of behavior. Anti-NGF treatment, while previously shown to improve symptomatic endpoints, did not significantly affect accelerometry-derived activity levels. This approach could provide an objective, digital biomarker enhancing welfare assessment and enabling evidence-based humane endpoint decisions in preclinical studies and therapeutic development.",
+   "doi": "10.3390/ani16244086",
+   "title": "Body-Length-Normalized Nearest-Neighbor Distance for Camera-Based Assessment of Broiler Spatial Responses to Thermal Exposure",
+   "abstract": "Computer vision offers opportunities for non-invasive monitoring of broiler behavioral responses to thermal conditions. This hypothesis-generating study evaluated body-length-normalized nearest-neighbor distance (NND(BL)) as a candidate spatial indicator while investigating camera-related measurement biases. We distributed 90 broilers across three experimental batches, each with randomly allocated cold, thermoneutral, and heat treatments, with 10 birds per compartment. An instance segmentation model extracted spatial measurements from 16,517 video frames recorded between 8 and 40 days of age. Statistical inference used compartment-level exact randomization tests. Cold compartments exhibited the smallest normalized distances in all three batches, whereas heat compartments exhibited the largest distances in two. Relative to thermoneutral conditions, normalized spacing was approximately 5% lower under cold and 6% higher under heat, although neither difference was statistically significant. Correcting for excluded frames with merged birds changed these differences by less than 0.01 body lengths, but partial alignment of treatment with compartment and camera leaves the effect sizes uncertain. Exploratory analysis showed greater drinker-zone occupancy under heat (38%) than under thermoneutral (26%) and cold conditions (19%). Uncorrected camera distortion and calibration errors biased centimeter-based measurements. Further validation with greater replication and independent thermal welfare indicators is needed before implementation in commercial monitoring systems.",
    "authors": [
-    "Stephanie Herzog",
-    "Kamila Karimjee",
-    "Richard Feichtinger",
-    "Julia Steitz",
-    "René H. Tolba",
-    "Kerstin Kleinschmidt-Doerr",
-    "Yu-Mei Chang"
+    "Victor Ubiracy Borba",
+    "Allan Lincoln Rodrigues Siriani",
+    "Igor Cristian Hübner",
+    "Luís Gustavo Gene de Almeida",
+    "Carlos Nobuaki Hokumura Filho",
+    "Mário Mollo Neto",
+    "Irenilza de Alencar Nääs",
+    "Daniella Jorge de Moura",
+    "Juliana de Souza Granja Barros"
    ],
    "journal": "Animals",
-   "url": "https://doi.org/10.3390/ani16244067",
+   "url": "https://doi.org/10.3390/ani16244086",
    "date": "2026-12-21",
    "first_seen": "2026-12-22",
    "score": 8.0,
    "matched": [
-    "rabbit",
-    "disease"
+    "broiler"
    ],
    "abstract_zh": ""
   },
@@ -15115,6 +15136,29 @@
    "abstract_zh": ""
   },
   {
+   "doi": "10.3390/ani16244100",
+   "title": "Changes in Echocardiographic Parameters and Blood Pressure After Initiation of Low-Dose Sacubitril/Valsartan in Dogs with Myxomatous Mitral Valve Disease: A Retrospective Study",
+   "abstract": "Myxomatous mitral valve disease (MMVD) is the most common cardiac disease in dogs. Its management requires reducing volume overload while limiting activation of the renin–angiotensin–aldosterone system. Sacubitril/valsartan (SV) combines neprilysin inhibition with angiotensin II receptor blockade and may offer a novel treatment option for dogs with MMVD. However, the optimal dosage of SV remains undetermined. This retrospective study described echocardiographic and blood pressure changes after initiation of low-dose SV (2 mg/kg orally twice daily) in 17 dogs with MMVD with persistent or worsening echocardiographic findings suggestive of volume overload despite conventional treatment. Measurements obtained before SV initiation (D0) and at the first re-examination at least 28 days later (D28) were compared. Overall, transmitral peak early diastolic velocity (E-wave velocity), the primary outcome, decreased from 149.40 (130.90–170.60) cm/s to 128.80 (108.60–158.10) cm/s (median difference, −19.3 cm/s; 95% confidence interval, −30.1 to −6.7; p = 0.0032), without significant changes in systolic blood pressure or other echocardiographic variables. Stage-stratified findings were exploratory and did not establish stage-dependent responses. Because of the uncontrolled design, small sample size and heterogeneous concurrent treatment, these changes cannot be attributed to SV alone. These preliminary findings support prospective controlled studies of low-dose SV.",
+   "authors": [
+    "Ririko Kawase",
+    "Akari Hatanaka",
+    "Ryou Tanaka",
+    "Lina Hamabe",
+    "Zeki Yilmaz",
+    "Takashi Tanaka",
+    "Kazumi Shimada"
+   ],
+   "journal": "Animals",
+   "url": "https://doi.org/10.3390/ani16244100",
+   "date": "2026-12-21",
+   "first_seen": "2026-12-22",
+   "score": 4.0,
+   "matched": [
+    "disease"
+   ],
+   "abstract_zh": ""
+  },
+  {
    "doi": "10.3390/ani16244096",
    "title": "An Initial Assessment of Copy Number Variation in Tiantai Cattle Based on 2b-RAD Read Depth",
    "abstract": "Copy number variation (CNV) has not been described in Tiantai cattle, an indigenous southern Chinese indicine breed. We made an initial assessment of candidate CNVs from the read depth of 2b-RAD tags in 13 cattle from three farms. One animal was excluded before normalisation because of low library complexity and three after it because of excess noise or calls, leaving nine animals. Depth of 395,230 tags was corrected for GC content and for a library batch effect confounded with farm; calls were confirmed against uncorrected and tag-level data and transferred from Btau_5.0.1 to ARS-UCD1.2. The nine animals carried 22 candidate CNVs (13 gains, 9 losses) in 20 CNV regions (CNVRs; 7.62 Mb), of which 17 were robust to alternative normalisations. Fifteen CNVRs overlapped 93 protein-coding genes, mostly of tandem families: predicted MRP4/ABCC4-like genes in one complex locus on BTA12, immune genes (GIMAP, ULBP, TRIM) and olfactory receptors. Fifteen of 18 comparable CNVRs overlapped a CNV of the same type in a 39-breed catalogue (6.8–9.8 expected; p ≤ 0.007). No CNV was validated experimentally; these large candidate CNVs require confirmation by independent assays in more animals.",
@@ -15136,29 +15180,6 @@
    "score": 4.0,
    "matched": [
     "cattle"
-   ],
-   "abstract_zh": ""
-  },
-  {
-   "doi": "10.3390/ani16244100",
-   "title": "Changes in Echocardiographic Parameters and Blood Pressure After Initiation of Low-Dose Sacubitril/Valsartan in Dogs with Myxomatous Mitral Valve Disease: A Retrospective Study",
-   "abstract": "Myxomatous mitral valve disease (MMVD) is the most common cardiac disease in dogs. Its management requires reducing volume overload while limiting activation of the renin–angiotensin–aldosterone system. Sacubitril/valsartan (SV) combines neprilysin inhibition with angiotensin II receptor blockade and may offer a novel treatment option for dogs with MMVD. However, the optimal dosage of SV remains undetermined. This retrospective study described echocardiographic and blood pressure changes after initiation of low-dose SV (2 mg/kg orally twice daily) in 17 dogs with MMVD with persistent or worsening echocardiographic findings suggestive of volume overload despite conventional treatment. Measurements obtained before SV initiation (D0) and at the first re-examination at least 28 days later (D28) were compared. Overall, transmitral peak early diastolic velocity (E-wave velocity), the primary outcome, decreased from 149.40 (130.90–170.60) cm/s to 128.80 (108.60–158.10) cm/s (median difference, −19.3 cm/s; 95% confidence interval, −30.1 to −6.7; p = 0.0032), without significant changes in systolic blood pressure or other echocardiographic variables. Stage-stratified findings were exploratory and did not establish stage-dependent responses. Because of the uncontrolled design, small sample size and heterogeneous concurrent treatment, these changes cannot be attributed to SV alone. These preliminary findings support prospective controlled studies of low-dose SV.",
-   "authors": [
-    "Ririko Kawase",
-    "Akari Hatanaka",
-    "Ryou Tanaka",
-    "Lina Hamabe",
-    "Zeki Yilmaz",
-    "Takashi Tanaka",
-    "Kazumi Shimada"
-   ],
-   "journal": "Animals",
-   "url": "https://doi.org/10.3390/ani16244100",
-   "date": "2026-12-21",
-   "first_seen": "2026-12-22",
-   "score": 4.0,
-   "matched": [
-    "disease"
    ],
    "abstract_zh": ""
   },
@@ -17977,6 +17998,34 @@
    "abstract_zh": ""
   },
   {
+   "doi": "10.3390/ani16244076",
+   "title": "Transcriptome Analyses of Growth-Selected African Catfish Line",
+   "abstract": "African catfish (Clarias gariepinus) is an important aquaculture species, but the genetic factors that control its growth are still not fully understood. In this study, gene expression differences between a growth-selected African catfish (Clarias gariepinus) line, produced through four generations of mass selection for body weight, and a control line were investigated in brain, liver, and muscle tissues. The selected line showed a 32.5% increase in final body weight relative to the control line, with a 24.5% difference between the final body weights, after six weeks. A total of 4343 differentially expressed genes were identified across the three tissues between the two lines, as well as comparing small and large individuals within both the selected and control lines. Enriched pathways included mTOR, insulin signaling, and oxidative phosphorylation, while Wnt and TGF-β signaling were particularly enriched in the selected line. Fast-growing fish showed elevated expression of gh1, igf1, and igf2, as well as ghr and several Igf-binding proteins, while expression of negative growth regulators, including myostatin and somatostatin, was reduced, particularly in liver and muscle. Digital PCR analysis confirmed the significant upregulation of gh1 in the selected line, consistent with the transcriptomic results. Although acvr2 expression was higher in large-sized than in small-sized control fish in the dPCR analysis, this difference was not statistically significant, in contrast to the significant difference detected by transcriptomic analysis. Overall, growth selection reshaped key endocrine and cellular growth pathways, identifying candidate genes and pathways with potential applications in marker-assisted selective breeding and sustainable African catfish production.",
+   "authors": [
+    "Dániel Péter",
+    "Réka Enikő Balogh",
+    "Szilvia Keszte",
+    "Nevena Kitanovic",
+    "Zoran Marinovic",
+    "Regina Benda",
+    "Katalin Bogár",
+    "Safiara Nusrat Nova",
+    "Ákos Horváth",
+    "Jelena Lujić",
+    "Béla Urbányi",
+    "Balázs Kovács"
+   ],
+   "journal": "Animals",
+   "url": "https://doi.org/10.3390/ani16244076",
+   "date": "2026-12-21",
+   "first_seen": "2026-12-22",
+   "score": 2.0,
+   "matched": [
+    "breeding"
+   ],
+   "abstract_zh": ""
+  },
+  {
    "doi": "10.3390/ani16244080",
    "title": "Preparation and Protective Effect of Quercetin Nanoliposomes Against Pseudorabies Virus-Induced Brain Inflammatory Injury in Mice: Potential Involvement of the NF-κB Signaling Pathway",
    "abstract": "Pseudorabies virus (PRV) has a broad host range and can infect animals such as pigs and cattle, posing a serious threat to livestock production. Quercetin possesses anti-inflammatory and antiviral activities; however, its low bioavailability and unclear mechanism limit its application. This study optimized quercetin nanoliposomes (Quercetin-Lip) by single-factor experiments and Box–Behnken response surface methodology, characterized the formulation, and evaluated its protective effect in PRV-infected mice. Network pharmacology and molecular docking predicted targets, and qPCR and Western blotting examined NF-κB pathway proteins. The optimal thin-film dispersion formulation was spherical with uniform size, an encapsulation efficiency of 89.05%, a particle size of 102.4 nm, and a PDI of 0.095. Quercetin-Lip (50 mg/kg) showed efficacy comparable to free quercetin (100 mg/kg), alleviating PRV-induced brain histopathological damage, neurological symptoms, and mortality, and reducing TNF-α, IL-1β, and IL-6 levels. Network pharmacology and docking predicted NF-κB involvement, with good binding affinity to IκBα and p65; Quercetin-Lip significantly inhibited IκBα and p65 phosphorylation in brain tissue. These findings suggest Quercetin-Lip protects mice against PRV-induced brain inflammatory injury, which may be associated with the inhibition of NF-κB signaling, supporting the development of quercetin-based anti-PRV drugs. However, pharmacokinetic parameters were not measured in this study, and whether liposomal encapsulation improves the bioavailability of quercetin requires further verification. Given the differences in immune and metabolic physiology between pigs and mice, these results cannot be directly extrapolated to pigs and require species-specific validation in pigs.",
@@ -18003,34 +18052,6 @@
    "matched": [
     "cattle",
     "livestock"
-   ],
-   "abstract_zh": ""
-  },
-  {
-   "doi": "10.3390/ani16244076",
-   "title": "Transcriptome Analyses of Growth-Selected African Catfish Line",
-   "abstract": "African catfish (Clarias gariepinus) is an important aquaculture species, but the genetic factors that control its growth are still not fully understood. In this study, gene expression differences between a growth-selected African catfish (Clarias gariepinus) line, produced through four generations of mass selection for body weight, and a control line were investigated in brain, liver, and muscle tissues. The selected line showed a 32.5% increase in final body weight relative to the control line, with a 24.5% difference between the final body weights, after six weeks. A total of 4343 differentially expressed genes were identified across the three tissues between the two lines, as well as comparing small and large individuals within both the selected and control lines. Enriched pathways included mTOR, insulin signaling, and oxidative phosphorylation, while Wnt and TGF-β signaling were particularly enriched in the selected line. Fast-growing fish showed elevated expression of gh1, igf1, and igf2, as well as ghr and several Igf-binding proteins, while expression of negative growth regulators, including myostatin and somatostatin, was reduced, particularly in liver and muscle. Digital PCR analysis confirmed the significant upregulation of gh1 in the selected line, consistent with the transcriptomic results. Although acvr2 expression was higher in large-sized than in small-sized control fish in the dPCR analysis, this difference was not statistically significant, in contrast to the significant difference detected by transcriptomic analysis. Overall, growth selection reshaped key endocrine and cellular growth pathways, identifying candidate genes and pathways with potential applications in marker-assisted selective breeding and sustainable African catfish production.",
-   "authors": [
-    "Dániel Péter",
-    "Réka Enikő Balogh",
-    "Szilvia Keszte",
-    "Nevena Kitanovic",
-    "Zoran Marinovic",
-    "Regina Benda",
-    "Katalin Bogár",
-    "Safiara Nusrat Nova",
-    "Ákos Horváth",
-    "Jelena Lujić",
-    "Béla Urbányi",
-    "Balázs Kovács"
-   ],
-   "journal": "Animals",
-   "url": "https://doi.org/10.3390/ani16244076",
-   "date": "2026-12-21",
-   "first_seen": "2026-12-22",
-   "score": 2.0,
-   "matched": [
-    "breeding"
    ],
    "abstract_zh": ""
   },
@@ -26180,6 +26201,28 @@
    "abstract_zh": ""
   },
   {
+   "doi": "10.3390/ani16244102",
+   "title": "Correction: Dai et al. Effect of Benzoic Acid on Nutrient Digestibility and Rectal Microbiota of Weaned Holstein Dairy Calves. Animals 2025, 15, 2080",
+   "abstract": "In the original publication [...]",
+   "authors": [
+    "Haonan Dai",
+    "Dewei Du",
+    "Qi Huang",
+    "Jia Guo",
+    "Shujing Li",
+    "Wenli Yu",
+    "Zengyuan Zhao",
+    "Peng Sun"
+   ],
+   "journal": "Animals",
+   "url": "https://doi.org/10.3390/ani16244102",
+   "date": "2026-12-21",
+   "first_seen": "2026-12-22",
+   "score": 0.0,
+   "matched": [],
+   "abstract_zh": ""
+  },
+  {
    "doi": "10.3390/ani16244103",
    "title": "Molecular Insights into Donor Age-Associated Impairment of Developmental Competence in Porcine Somatic Cell Nuclear Transfer Embryos",
    "abstract": "Donor-cell age affects porcine somatic cell nuclear transfer (SCNT), but age comparisons are often confounded by genetic background and experimental conditions. We compared ear fibroblasts collected from the same three Duroc boars as juveniles (mean age, 25 days; PF) and young adults (mean age, 358 days; AF), together with their SCNT embryos and transfer outcomes. Donor cells underwent RNA sequencing and whole-genome bisulfite sequencing; embryo transcriptomes were profiled at the four-cell, eight-cell, and blastocyst stages. Relative to PF cells, AF cells showed reduced proliferation, S-phase fraction, glycolytic capacity, and H3K9/H4K12 acetylation, but increased senescence-associated β-galactosidase positivity. AF-derived embryos had lower blastocyst formation. Farrowing occurred in 75.00% of PF recipients and 59.09% of AF recipients, with no significant difference; overall cloning yields were 2.20% and 1.46%, respectively. Of 321 differentially expressed donor-cell genes, 249 were downregulated, with enrichment in Wnt, Hippo, and extracellular matrix pathways. AF cells showed global hypomethylation and localized regulatory-region hypermethylation (15,165 differentially methylated regions); integrated analyses associated WISP1 downregulation with hypermethylation. Some age-associated expression differences were shared by donor cells and their derived embryos, consistent with incomplete transcriptional resetting. WISP1 overexpression increased EdU incorporation and the proportion of viable adult donor fibroblasts. Compared with the empty-vector control, the use of 5 μg of WISP1 plasmid increased SCNT blastocyst formation in vitro. These paired observations identify donor age-associated cellular and molecular features, with population-level generalization limited by the three-donor sample.",
@@ -26201,28 +26244,6 @@
    ],
    "journal": "Animals",
    "url": "https://doi.org/10.3390/ani16244103",
-   "date": "2026-12-21",
-   "first_seen": "2026-12-22",
-   "score": 0.0,
-   "matched": [],
-   "abstract_zh": ""
-  },
-  {
-   "doi": "10.3390/ani16244102",
-   "title": "Correction: Dai et al. Effect of Benzoic Acid on Nutrient Digestibility and Rectal Microbiota of Weaned Holstein Dairy Calves. Animals 2025, 15, 2080",
-   "abstract": "In the original publication [...]",
-   "authors": [
-    "Haonan Dai",
-    "Dewei Du",
-    "Qi Huang",
-    "Jia Guo",
-    "Shujing Li",
-    "Wenli Yu",
-    "Zengyuan Zhao",
-    "Peng Sun"
-   ],
-   "journal": "Animals",
-   "url": "https://doi.org/10.3390/ani16244102",
    "date": "2026-12-21",
    "first_seen": "2026-12-22",
    "score": 0.0,
@@ -26317,6 +26338,24 @@
    "abstract_zh": ""
   },
   {
+   "doi": "10.3390/ani16244090",
+   "title": "Effects of Substrate and Stocking Density on Growth, Metabolism, Fatty Acid Profile, and Burrowing Behavior of the Grooved Carpet Clam (Ruditapes decussatus) in Aquaculture",
+   "abstract": "Substrate availability and stocking density are key husbandry factors that may influence the production performance and physiological condition of cultured bivalves. This study evaluated their effects on growth, survival, burrowing behavior, metabolic parameters, and fatty acid (FA) composition in the grooved carpet clam (Ruditapes decussatus) after 12 months of culture. Clams were reared with or without substrate at three stocking densities (1000, 2000, and 3000 individuals m2). Growth performance was generally higher in clams cultured with substrate, whereas increasing stocking density reduced several growth parameters, particularly under substrate-based conditions. Survival remained high (~97%) and did not differ significantly among experimental groups. Substrate availability also strongly influenced burrowing behavior, with clams cultured with substrate reaching deeper compared with clams cultured without substrate. The metabolic responses were more diverse, with differences in cholesterol, triglycerides, and lactate concentrations associated primarily with substrate availability and, in the case of cholesterol, its interaction with stocking density. In contrast, glucose and glycogen concentrations did not differ significantly among experimental groups. Neither the overall FA profile nor total lipid content showed significant responses to the experimental factors. Taken together, these findings demonstrate that substrate availability and stocking density affect different aspects of R. decussatus performance to varying degrees, highlighting the importance of integrating production, metabolic, and behavioral indicators and considering culture habitat and stocking density jointly when designing production strategies for this species.",
+   "authors": [
+    "Miguel Torres-Rodríguez",
+    "Ismael Hachero-Cruzado",
+    "José Ignacio Navas-Triano",
+    "Marcelino Herrera-Rodríguez"
+   ],
+   "journal": "Animals",
+   "url": "https://doi.org/10.3390/ani16244090",
+   "date": "2026-12-21",
+   "first_seen": "2026-12-22",
+   "score": 0.0,
+   "matched": [],
+   "abstract_zh": ""
+  },
+  {
    "doi": "10.3390/ani16244079",
    "title": "Six Decades of Sarcocystis Research in Kazakhstan: Historical Contributions, Experimental Evidence, and Taxonomic Challenges",
    "abstract": "Research on Sarcocystis in Kazakhstan, particularly at the Institute of Zoology of the Academy of Sciences of the Kazakh SSR in Alma-Ata (now Almaty), has generated substantial historical evidence on parasite diversity, morphology, host associations, and life cycles. This review summarizes six decades of research, with particular emphasis on historical contributions published in Russian and therefore relatively inaccessible to the international scientific community. Investigations covered domestic and wild mammals, birds, and reptiles and employed light microscopy, histology, electron microscopy, cytochemical methods, and experimental transmission studies. The reviewed literature documents 55 proposed new Sarcocystis species names, although the nomenclatural availability, taxonomic status, and biological identity of several taxa remain uncertain, partly because of the methodological limitations of early investigations. The tables herein summarize reported host species, sarcocyst morphology, geographical localities, and results of experimental transmission studies. This review provides a historical reference for reassessing previously proposed species names and evaluating the occurrence and significance of sarcocystosis in domestic and wild animals in Kazakhstan, while facilitating further comparative research by the international scientific community.",
@@ -26369,24 +26408,6 @@
    ],
    "journal": "Animals",
    "url": "https://doi.org/10.3390/ani16244087",
-   "date": "2026-12-21",
-   "first_seen": "2026-12-22",
-   "score": 0.0,
-   "matched": [],
-   "abstract_zh": ""
-  },
-  {
-   "doi": "10.3390/ani16244090",
-   "title": "Effects of Substrate and Stocking Density on Growth, Metabolism, Fatty Acid Profile, and Burrowing Behavior of the Grooved Carpet Clam (Ruditapes decussatus) in Aquaculture",
-   "abstract": "Substrate availability and stocking density are key husbandry factors that may influence the production performance and physiological condition of cultured bivalves. This study evaluated their effects on growth, survival, burrowing behavior, metabolic parameters, and fatty acid (FA) composition in the grooved carpet clam (Ruditapes decussatus) after 12 months of culture. Clams were reared with or without substrate at three stocking densities (1000, 2000, and 3000 individuals m2). Growth performance was generally higher in clams cultured with substrate, whereas increasing stocking density reduced several growth parameters, particularly under substrate-based conditions. Survival remained high (~97%) and did not differ significantly among experimental groups. Substrate availability also strongly influenced burrowing behavior, with clams cultured with substrate reaching deeper compared with clams cultured without substrate. The metabolic responses were more diverse, with differences in cholesterol, triglycerides, and lactate concentrations associated primarily with substrate availability and, in the case of cholesterol, its interaction with stocking density. In contrast, glucose and glycogen concentrations did not differ significantly among experimental groups. Neither the overall FA profile nor total lipid content showed significant responses to the experimental factors. Taken together, these findings demonstrate that substrate availability and stocking density affect different aspects of R. decussatus performance to varying degrees, highlighting the importance of integrating production, metabolic, and behavioral indicators and considering culture habitat and stocking density jointly when designing production strategies for this species.",
-   "authors": [
-    "Miguel Torres-Rodríguez",
-    "Ismael Hachero-Cruzado",
-    "José Ignacio Navas-Triano",
-    "Marcelino Herrera-Rodríguez"
-   ],
-   "journal": "Animals",
-   "url": "https://doi.org/10.3390/ani16244090",
    "date": "2026-12-21",
    "first_seen": "2026-12-22",
    "score": 0.0,
@@ -26456,21 +26477,6 @@
    "abstract_zh": ""
   },
   {
-   "doi": "10.3390/ani0004684855",
-   "title": "Underwater Treadmill Exercise in Dogs: A Narrative Review of Biomechanical Responses, Exercise Conditions, and Functional Outcomes",
-   "abstract": "Underwater treadmill exercise is used in canine rehabilitation, but relationships between exercise conditions, immediate responses, and functional recovery remain uncertain. This narrative review synthesized evidence on biomechanical responses, muscle activation, physiological demands, and functional outcomes in dogs. The literature was selected for relevance to predefined topics, with equine and human studies providing supplementary context. Canine studies showed that water depth altered stride characteristics and joint motion, although responses differed across joints and clinical populations. Muscle activation depended on the muscle assessed, water depth, walking speed, and measurement method. Greater immersion did not uniformly increase muscular demand. Physiological studies indicated that reduced weight bearing could coexist with increased cardiovascular and metabolic responses. Clinical studies reported improvements in selected orthopedic and neurological outcomes, but findings were inconsistent. One randomized neurological trial found no statistically significant difference in locomotor recovery between intensive rehabilitation incorporating underwater treadmill exercise and basic rehabilitation, whereas observational studies reported favorable recovery associations. Small samples, heterogeneous protocols, concurrent treatments, and potential confounding variables limited attribution of benefits to underwater treadmill exercise. Current evidence supports individualized exercise selection and repeated functional assessment but does not establish an optimal prescription or an independent effect on durable recovery. Controlled canine studies should evaluate treatment dose, everyday mobility, and adverse events.",
-   "authors": [
-    "Do-Youn Lee"
-   ],
-   "journal": "Animals",
-   "url": "https://doi.org/10.3390/ani0004684855",
-   "date": "2026-12-22",
-   "first_seen": "2026-12-23",
-   "score": 0.0,
-   "matched": [],
-   "abstract_zh": ""
-  },
-  {
    "doi": "10.3390/ani0004759923",
    "title": "Niche Overlap and Environmental Responses Shape the Co-Occurrence Patterns of Two Sympatric Pheasants",
    "abstract": "Understanding how sympatric species coexist is important for biodiversity conservation, yet the spatiotemporal niche differentiation of sympatric pheasants with similar habitat requirements and its relationship with coexistence remain poorly understood. We investigated Cabot’s tragopan (Tragopan caboti) and silver pheasant (Lophura nycthemera) in the Jiangxi section of Wuyishan National Park, China. Using camera-trap data, we integrated MaxEnt modelling, niche overlap analysis, diel activity analysis, and occupancy modelling to examine the niche relationships and potential coexistence mechanisms of the two species across habitat, temporal, and spatial dimensions. The two species showed substantial overlap in potential suitable habitats, with an overlapping area of 50.72 km2 and high niche overlap (Schoener’s D = 0.630; Hellinger’s I = 0.858). However, their responses to environmental variables differed. The occupancy probability of Cabot’s tragopan increased with elevation and was associated with distance to settlements, distance to roads, and vegetation type, whereas that of silver pheasant was associated with distance to settlements, precipitation, and vegetation type. Silver pheasant had a higher occupancy probability than Cabot’s tragopan, and the two species exhibited a significant positive spatial association. Overall, despite substantial overlap in habitat and temporal niches, the two species responded differently to local environmental conditions, suggesting that spatial environmental heterogeneity may be important for understanding their co-occurrence patterns. Conservation efforts should therefore maintain the extent of suitable habitat while accounting for species-specific responses to elevation, vegetation, and anthropogenic disturbance, and identify and protect key habitats characterized by environmental conditions suitable for both species.",
@@ -26483,6 +26489,21 @@
    ],
    "journal": "Animals",
    "url": "https://doi.org/10.3390/ani0004759923",
+   "date": "2026-12-22",
+   "first_seen": "2026-12-23",
+   "score": 0.0,
+   "matched": [],
+   "abstract_zh": ""
+  },
+  {
+   "doi": "10.3390/ani0004684855",
+   "title": "Underwater Treadmill Exercise in Dogs: A Narrative Review of Biomechanical Responses, Exercise Conditions, and Functional Outcomes",
+   "abstract": "Underwater treadmill exercise is used in canine rehabilitation, but relationships between exercise conditions, immediate responses, and functional recovery remain uncertain. This narrative review synthesized evidence on biomechanical responses, muscle activation, physiological demands, and functional outcomes in dogs. The literature was selected for relevance to predefined topics, with equine and human studies providing supplementary context. Canine studies showed that water depth altered stride characteristics and joint motion, although responses differed across joints and clinical populations. Muscle activation depended on the muscle assessed, water depth, walking speed, and measurement method. Greater immersion did not uniformly increase muscular demand. Physiological studies indicated that reduced weight bearing could coexist with increased cardiovascular and metabolic responses. Clinical studies reported improvements in selected orthopedic and neurological outcomes, but findings were inconsistent. One randomized neurological trial found no statistically significant difference in locomotor recovery between intensive rehabilitation incorporating underwater treadmill exercise and basic rehabilitation, whereas observational studies reported favorable recovery associations. Small samples, heterogeneous protocols, concurrent treatments, and potential confounding variables limited attribution of benefits to underwater treadmill exercise. Current evidence supports individualized exercise selection and repeated functional assessment but does not establish an optimal prescription or an independent effect on durable recovery. Controlled canine studies should evaluate treatment dose, everyday mobility, and adverse events.",
+   "authors": [
+    "Do-Youn Lee"
+   ],
+   "journal": "Animals",
+   "url": "https://doi.org/10.3390/ani0004684855",
    "date": "2026-12-22",
    "first_seen": "2026-12-23",
    "score": 0.0,
@@ -26508,6 +26529,46 @@
    "url": "https://doi.org/10.3390/ani0004766323",
    "date": "2026-12-22",
    "first_seen": "2026-12-23",
+   "score": 0.0,
+   "matched": [],
+   "abstract_zh": ""
+  },
+  {
+   "doi": "10.3390/ani0004765029",
+   "title": "Decoding Hatchery Success: An Explainable Artificial Intelligence Approach to Hatchery Performance and Chick Quality",
+   "abstract": "Hatchability and chick quality are central to the economic sustainability of commercial hatcheries, yet the relative importance of the factors associated with them is difficult to quantify in multivariable production systems. This retrospective study predicted the 18th-day non-viable egg rate, quality chick rate, and cull chick rate (all expressed as percentages of set eggs) from parent flock age, egg storage duration, and preincubation heating period using production records (2023–2025) of a commercial hatchery comprising 694 incubation batches (72.6 million set eggs) from 14 Ross 308 breeder farms. Regression models were developed with MATLAB and interpreted with Shapley Additive Explanations (SHAP). Exponential Gaussian process regression had the lowest cross-validated error; averaged over 50 random 85/15 splits, its R2 was 0.76 for the 18th-day non-viable egg rate, 0.80 for the quality chick rate, and 0.33 for the cull chick rate, similar to quadratic regression and a generalized additive model, whereas linear and flock-age-only models reached about 0.58 for the first two outcomes. Accuracy was lower for unseen farms and for the cull chick rate. Parent flock age was the most influential predictor in all three models, accounting for about 86% (18th-day non-viable eggs), 55% (cull chicks), and 87% (quality chicks) of the total mean absolute SHAP value, with a clearly non-linear association in which outcomes deteriorated mainly after about 55 weeks; storage duration and preincubation heating contributed little within the observed ranges. Explainable machine learning can thus identify the most influential predictors within the evaluated production conditions and may support flock-age-specific decision-making in the investigated commercial hatchery.",
+   "authors": [
+    "Enver Çavuşoğlu",
+    "Şeyma Atıcı",
+    "Burak Kar",
+    "Enes Yiğit"
+   ],
+   "journal": "Animals",
+   "url": "https://doi.org/10.3390/ani0004765029",
+   "date": "2026-12-23",
+   "first_seen": "2026-12-24",
+   "score": 0.0,
+   "matched": [],
+   "abstract_zh": ""
+  },
+  {
+   "doi": "10.3390/ani0004775908",
+   "title": "Source–Sink Population Dynamics of Varroa destructor in Managed Honey Bee Colonies: Evidence from a Multi-Year Longitudinal Field Study (2022–2026)",
+   "abstract": "Within uniformly managed honey bee (Apis mellifera L.) apiaries, a small minority of colonies consistently exhibits extreme Varroa destructor loads—“punte” in Italian beekeeping practice. We tested whether these colonies function as transient epidemiological sinks within a source–sink metapopulation driven primarily by phoretic drift and occasional robbing. Mean daily natural mite fall (NMF) was monitored across three biennial spring campaigns (2022, n = 18; 2024, n = 21; 2026, n = 21; N = 60 colony-years) in a stationary apiary in Southern Italy and validated in 2026 against adult-bee alcohol washing (n = 21). Inequality was quantified via Gini coefficients and Lorenz curves, putative sinks were identified via Tukey’s interquartile range (IQR) upper fence, and spatio-temporal shifts were evaluated using non-parametric tests. NMF distributions showed log-normal scaling and pronounced Gini inequality (0.542–0.847); 4.8–14.3% of colonies exceeded the IQR fence, concentrating 27.7–88.5% of total apiary mite fall. Background mite pressure rose significantly in 2026 (p = 0.0005), alongside steep intra-campaign escalation (p ≤ 0.0002 in 2022 and 2026). Crucially, sink identity turned over completely across campaigns, with near-zero rank persistence between consecutive cycles (Spearman ρ = −0.102 and −0.034). Although 2026 NMF correlated strongly with alcohol-wash infestation (r = 0.7575, p &lt; 0.0001), each method flagged a distinct extreme outlier. Persistent mite inequality in managed apiaries is governed by transient source–sink redistribution rather than fixed spatial or genetic determinism, underscoring the necessity of whole-yard surveillance over 10% sub-sampling to intercept collector sinks before colony collapse triggers secondary spillover.",
+   "authors": [
+    "Roberto Bava",
+    "Stefano Ruga",
+    "Fabio Galati",
+    "Rosa Maria Bulotta",
+    "Clementina Sansone",
+    "Giovanna Liguori",
+    "Vincenzo Musella",
+    "Ernesto Palma"
+   ],
+   "journal": "Animals",
+   "url": "https://doi.org/10.3390/ani0004775908",
+   "date": "2026-12-23",
+   "first_seen": "2026-12-24",
    "score": 0.0,
    "matched": [],
    "abstract_zh": ""
