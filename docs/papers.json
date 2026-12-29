@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-28T03:31:07+00:00",
+ "updated": "2026-12-29T05:40:56+00:00",
  "papers": [
   {
    "doi": "10.1186/s12711-026-01108-y",
@@ -7169,6 +7169,30 @@
    "abstract_zh": ""
   },
   {
+   "doi": "10.1002/age.70256",
+   "title": "Integrating Genetic Association and Functional Genomic Evidence Reveals the Genetic Architecture of Litter Traits in Pigs",
+   "abstract": "Litter performance is an important component of sow productivity, but its genetic basis and regulatory mechanisms remain incompletely understood, and functionally characterized loci available for commercial genomic breeding are limited. We collected 38 734 phenotypic observations for eight litter‐related traits in 1720 Large Yorkshire sows. Heritability and repeatability estimates were low, ranging from 0.024 to 0.089 and from 0.036 to 0.115, respectively. Correlations among deregressed estimated breeding values (dEBVs) were significantly positive among total number born (TNB), number born alive (NBA), number of healthy piglets (NHP), and litter birth weight (LBW). NBA and NHP were significantly negatively correlated with number of stillborn piglets (NS) and number born dead (NBD). Genome‐wide association analyses identified 65 candidate genomic regions associated with litter traits. Integration of Pig Genotype‐Tissue Expression and Functional Annotation of Animal Genomes resources prioritized PNPLA8 as a strong candidate gene for LBW. These findings provide insights into the genetic basis and potential regulatory mechanisms of sow litter traits and identify candidate genes and markers for further evaluation in genomic breeding.",
+   "authors": [
+    "Liang Zhang",
+    "Zhibo Ma",
+    "Yun Zhang",
+    "Fuqin Zeng",
+    "Bo Zuo",
+    "Zaiyan Xu"
+   ],
+   "journal": "Animal Genetics",
+   "url": "https://doi.org/10.1002/age.70256",
+   "date": "2026-12-29",
+   "first_seen": "2026-12-29",
+   "score": 11.0,
+   "matched": [
+    "pig",
+    "heritability",
+    "breeding"
+   ],
+   "abstract_zh": ""
+  },
+  {
    "doi": "10.1080/00071668.2026.2705335",
    "title": "Dietary vitamin C improves reproductive performance by increasing antioxidant capacity, steroid hormone concentration and expression of genes involved in steroid hormone synthesis in Yangzhou geese",
    "abstract": "1. This study aimed to evaluate the effects of dietary ascorbic acid (vitamin C) supplementation on the reproductive performance, follicular development, antioxidant capacity, serum steroid hormone concentration and expression of genes involved in steroid hormone synthesis in Yangzhou geese.2. A total of 540, 221-day-old geese (450 females and 90 males) were randomly divided into five groups that received different diets. Treatments included vitamin C levels of 0, 100, 200, 300 or 400 mg/kg, respectively.3. Dietary vitamin C supplementation led to a highly significant linear increase in laying rate (p < 0.01), with significant improvements detected at 300 mg/kg and 400 mg/kg (p < 0.01). Thus, within the supplement range of 0–400 mg/kg, graded additions of vitamin C linearly improved reproductive performance with economic benefits. In consideration of commercial breeding practices together with the observed physiological and productive indices, dietary vitamin C supplementation at 300 mg/kg was effective.4. Feeding 300 mg/kg prompted oestradiol and progesterone concentrations in both serum and hierarchical follicular yolks (p < 0.05) and the number of primordial follicles increased significantly (p < 0.01). This level of vitamin C in the feed resulted in elevated activity levels of total antioxidant capacity, superoxide dismutase and catalase in both serum and follicles, along with a reduction in malondialdehyde levels.5. Dietary supplementation with 300 mg/kg vitamin C increased the expressions of StAR, HSD3B1 and CYP11A1 in granulosa layer. Similar expression patterns of CYP17A1, CYP19A1, HSD3B1 and HSD17B1 were detected in the theca layer.",
@@ -12534,26 +12558,6 @@
    "abstract_zh": ""
   },
   {
-   "doi": "10.3390/ani0004642185",
-   "title": "African Swine Fever Vaccines: Platform Progress, Recent Field Use, and Research Priorities",
-   "abstract": "African swine fever (ASF) remains among the most consequential diseases of pigs, and a safe, effective, internationally recognized vaccine is essential for long-term control. Vietnam granted the first commercial authorization in 2022 and the Philippines followed in 2026, but no deployed vaccine has been registered outside these two countries, and none has yet completed evaluation under the standards that the World Organisation for Animal Health (WOAH) adopted in 2025. Protective immunity is driven substantially by CD8+ T cells, and neutralizing antibodies contribute but are not independently sufficient for reliable protection, a property that separates the vaccine platforms: inactivated vaccines fail to prevent disease, non-replicating platforms lack reliable protection, and only live attenuated vaccines consistently protect against clinical disease, with reversion and recombination risks arising from the same replication. Field records document a rapid rise in genotype I/II recombinants in temporal co-occurrence with Vietnam’s 2022 vaccine authorization, against which commercial candidates show limited efficacy. We argue that the absence of an internationally accepted vaccine reflects the convergence of four levels: undefined correlates of protection and protective antigens, the inseparability of safety and efficacy in live vaccines, erosion of genotype-specific protection by recombination, and constraints in production systems, DIVA (differentiation of infected from vaccinated animals) compatibility, and shared evaluation standards. Priorities are establishing correlates of protection, standardized evaluation, qualified production platforms, broad-spectrum design, and evolutionary monitoring.",
-   "authors": [
-    "Xinyi Ma",
-    "Qi Wang",
-    "Ruicheng Yang"
-   ],
-   "journal": "Animals",
-   "url": "https://doi.org/10.3390/ani0004642185",
-   "date": "2026-12-24",
-   "first_seen": "2026-12-25",
-   "score": 6.0,
-   "matched": [
-    "swine",
-    "disease"
-   ],
-   "abstract_zh": ""
-  },
-  {
    "doi": "10.3390/ani0004740610",
    "title": "Effects of Moderate Histidine Supplementation in Low-Protein Diets on Growth Performance, Muscle Development and Meat Quality of Growing–Finishing Pigs",
    "abstract": "With advances in the ideal-protein concept and amino acid balance techniques, low-protein diets are increasingly applied in swine production. As an essential amino acid, histidine plays key physiological regulatory roles during rapid growth in pigs. This experiment aimed to evaluate the effects of graded histidine supplementation in low-protein, histidine-deficient diets on growth performance and meat quality of growing–finishing pigs. In total, 240 healthy Landrace × Large White cross-bred pigs (80 days old; initial BW = 28.40 ± 7.9 kg) were randomly allocated to four treatments: normal-protein control group (Ctr), low-protein histidine-deficient diet group (LPLH), LPLH + 0.08% histidine group (LPMH), and LPLH + 0.16% histidine group (LPHH). Each treatment had six replicates of ten pigs. The 91-d feeding trial was divided into three phases (d 1–32, 33–56, 57–91). Body weight and feed intake per pen were recorded; blood and meat-quality samples were collected at slaughter. Low-protein diets did not alter overall average daily gain (ADG), average daily feed intake (ADFI) or feed-to-gain ratio (p &gt; 0.05). In phase 1, ADG was lower in the LPLH and LPMH groups than in the Ctr group (p &lt; 0.05); in phase 2, ADG declined as the supplemental histidine level increased, and the LPHH group had the lowest ADG (p &lt; 0.05). Histidine supplementation therefore did not increase ADG relative to the histidine-deficient diet. All low-protein treatments increased the post-mortem 45-min L* value (lightness) of the longissimus dorsi muscle (p &lt; 0.05). Muscle pH and drip loss were unaffected, whereas cooking loss tended to differ among treatments (p = 0.063), with the lowest values in the LPHH group. Lean meat percentage was lower in the LPHH group than in the Ctr and LPMH groups (p &lt; 0.05). Serum alanine aminotransferase (ALT) activity tended to be higher in the LPHH group than in the LPMH group (p = 0.070). Compared with the Ctr and LPLH groups, the LPMH group up-regulated the mRNA expression of the anti-inflammatory cytokine IL-10; TGF-β mRNA expression was higher in both the LPMH and LPHH groups than in the Ctr and LPLH groups (p &lt; 0.05). Relative to the LPLH group, the LPMH group also up-regulated the expression of the muscle-development-related genes MEF2A, MEF2D and PAX3 and showed greater myofiber cross-sectional area and diameter than the other three groups (p &lt; 0.05). In conclusion, histidine supplementation of a low-protein, histidine-deficient diet did not improve growth performance, but a moderate level (SID His/Lys = 34) increased myofiber size, enhanced anti-inflammatory gene expression and maintained lean meat percentage, whereas an excess (SID His/Lys = 40) was accompanied by higher ALT activity, up-regulated pro-inflammatory gene expression and reduced lean meat percentage.",
@@ -12574,6 +12578,26 @@
     "swine",
     "amino acid",
     "meat quality"
+   ],
+   "abstract_zh": ""
+  },
+  {
+   "doi": "10.3390/ani0004642185",
+   "title": "African Swine Fever Vaccines: Platform Progress, Recent Field Use, and Research Priorities",
+   "abstract": "African swine fever (ASF) remains among the most consequential diseases of pigs, and a safe, effective, internationally recognized vaccine is essential for long-term control. Vietnam granted the first commercial authorization in 2022 and the Philippines followed in 2026, but no deployed vaccine has been registered outside these two countries, and none has yet completed evaluation under the standards that the World Organisation for Animal Health (WOAH) adopted in 2025. Protective immunity is driven substantially by CD8+ T cells, and neutralizing antibodies contribute but are not independently sufficient for reliable protection, a property that separates the vaccine platforms: inactivated vaccines fail to prevent disease, non-replicating platforms lack reliable protection, and only live attenuated vaccines consistently protect against clinical disease, with reversion and recombination risks arising from the same replication. Field records document a rapid rise in genotype I/II recombinants in temporal co-occurrence with Vietnam’s 2022 vaccine authorization, against which commercial candidates show limited efficacy. We argue that the absence of an internationally accepted vaccine reflects the convergence of four levels: undefined correlates of protection and protective antigens, the inseparability of safety and efficacy in live vaccines, erosion of genotype-specific protection by recombination, and constraints in production systems, DIVA (differentiation of infected from vaccinated animals) compatibility, and shared evaluation standards. Priorities are establishing correlates of protection, standardized evaluation, qualified production platforms, broad-spectrum design, and evolutionary monitoring.",
+   "authors": [
+    "Xinyi Ma",
+    "Qi Wang",
+    "Ruicheng Yang"
+   ],
+   "journal": "Animals",
+   "url": "https://doi.org/10.3390/ani0004642185",
+   "date": "2026-12-24",
+   "first_seen": "2026-12-25",
+   "score": 6.0,
+   "matched": [
+    "swine",
+    "disease"
    ],
    "abstract_zh": ""
   },
@@ -16853,27 +16877,6 @@
    "abstract_zh": ""
   },
   {
-   "doi": "10.3390/ani0004593414",
-   "title": "Management Practices and Experiences of Stockpeople at Danish Farms Working with Minimally Confined Lactating Sows",
-   "abstract": "European pig production is expected to shift towards housing systems where sows are kept loose during lactation, requiring a different skill set of stockpeople. The current multi-method qualitative case study aimed to identify and observe pig husbandry practices implemented by stockpeople working in existing minimal confinement lactation herds in Denmark. Seventeen interviews were conducted from a purposive sample of eight case study herds encompassing 30% of the Danish sow herd produced with minimal confinement lactation housing. Thematic analysis identified six themes and seventeen subthemes, capturing the variety of practices and experiences of stockpeople transitioning to working with loose lactating sows. The first three themes, ‘Sow husbandry practices’, ‘Piglet husbandry practices’, and ‘Management of the environment for pigs’, comprised widely accepted practices within the pig industry, whereas the themes of ‘Human–animal relationship’, ‘Stockperson competence’, and ‘The transition to working with loose lactating sows’ identified additional conditions that enable stockpeople to work successfully with sows without permanent confinement during their lactation period. Insight into the experiences of stockpeople learning to work with loose lactating sows contributes to the limited knowledge of the practicalities of the management of these systems, with the information gained intended to support future stockpeople in their workplace transition.",
-   "authors": [
-    "Ashley Jane Norval",
-    "Perry den Brok",
-    "Vivi Aarestrup Moustsen",
-    "Trine Lund Pedersen",
-    "Renate Wesselink"
-   ],
-   "journal": "Animals",
-   "url": "https://doi.org/10.3390/ani0004593414",
-   "date": "2026-12-24",
-   "first_seen": "2026-12-25",
-   "score": 3.0,
-   "matched": [
-    "pig"
-   ],
-   "abstract_zh": ""
-  },
-  {
    "doi": "10.3390/ani0004755010",
    "title": "Intestinal Microbiota and Metabolic Signatures Associated with Egg Production in Aged Hens",
    "abstract": "Gut microbial and metabolic features accompanying divergent egg production in aged hens remain poorly defined. This exploratory study aimed to characterize intestinal microbial and metabolic signatures associated with contrasting egg production in 80-week-old White Leghorn hens. Five high-egg-production (HEP) and five low-egg-production (LEP) 80-week-old hens from one flock were compared using serum measurements, intestinal 16S rRNA gene sequencing, and untargeted metabolomics; histological observations were obtained from two hens per group. HEP hens had higher estradiol and luteinizing hormone concentrations after correction for multiple serum comparisons, less extensive hepatic lipid staining, and lower intestinal alpha diversity. Ligilactobacillus had greater observed relative abundance in HEP hens, although genus-level comparisons did not survive false-discovery-rate correction. Of 660 features meeting nominal metabolomic screening criteria, 162 also met q &lt; 0.05. Choline-related signals were higher in HEP hens. Across ten matched hens, Ligilactobacillus correlated positively with 1-oleoyl-sn-glycero-3-phosphocholine (ρ = 0.782, q = 0.0498) and negatively with 13-hydroperoxyoctadecadienoic acid (13-HPODE; ρ = −0.794, q = 0.0484). Enterococcus_E correlated positively with 13-HPODE (ρ = 0.891, q = 0.0449). These exploratory associations identify candidates for independent validation; phenotype selection and pooled correlations preclude causal interpretation.",
@@ -16899,6 +16902,27 @@
    "score": 3.0,
    "matched": [
     "omics"
+   ],
+   "abstract_zh": ""
+  },
+  {
+   "doi": "10.3390/ani0004593414",
+   "title": "Management Practices and Experiences of Stockpeople at Danish Farms Working with Minimally Confined Lactating Sows",
+   "abstract": "European pig production is expected to shift towards housing systems where sows are kept loose during lactation, requiring a different skill set of stockpeople. The current multi-method qualitative case study aimed to identify and observe pig husbandry practices implemented by stockpeople working in existing minimal confinement lactation herds in Denmark. Seventeen interviews were conducted from a purposive sample of eight case study herds encompassing 30% of the Danish sow herd produced with minimal confinement lactation housing. Thematic analysis identified six themes and seventeen subthemes, capturing the variety of practices and experiences of stockpeople transitioning to working with loose lactating sows. The first three themes, ‘Sow husbandry practices’, ‘Piglet husbandry practices’, and ‘Management of the environment for pigs’, comprised widely accepted practices within the pig industry, whereas the themes of ‘Human–animal relationship’, ‘Stockperson competence’, and ‘The transition to working with loose lactating sows’ identified additional conditions that enable stockpeople to work successfully with sows without permanent confinement during their lactation period. Insight into the experiences of stockpeople learning to work with loose lactating sows contributes to the limited knowledge of the practicalities of the management of these systems, with the information gained intended to support future stockpeople in their workplace transition.",
+   "authors": [
+    "Ashley Jane Norval",
+    "Perry den Brok",
+    "Vivi Aarestrup Moustsen",
+    "Trine Lund Pedersen",
+    "Renate Wesselink"
+   ],
+   "journal": "Animals",
+   "url": "https://doi.org/10.3390/ani0004593414",
+   "date": "2026-12-24",
+   "first_seen": "2026-12-25",
+   "score": 3.0,
+   "matched": [
+    "pig"
    ],
    "abstract_zh": ""
   },
@@ -20470,6 +20494,30 @@
    "abstract_zh": ""
   },
   {
+   "doi": "10.3390/ani0004764592",
+   "title": "Effects of Soybean Isoflavones on Early Ovarian Development in Juvenile Kelp Grouper (Epinephelus moara)",
+   "abstract": "To investigate the effects of soybean isoflavones on early ovarian development in juvenile kelp grouper (Epinephelus moara) and the underlying molecular mechanisms, three groups of fish were fed basal diets supplemented with 0, 50, and 500 mg/kg soybean isoflavones for three months. No significant differences in body weight or body length were observed among the groups (p &gt; 0.05). Histological analysis revealed that the mean PGO diameter in the 500 mg/kg group was 36.50 ± 3.20 µm (n = 30 fish per group; p &lt; 0.05 vs. ISC), indicating enhanced early ovarian development. Whole-ovary 17β-estradiol (E2) content also increased in a dose-dependent manner. Transcriptome analysis identified thousands of differentially expressed genes enriched in PI3K-Akt signaling, Ca2+ signaling, and oocyte meiotic/cell-cycle regulation; notably, camk2a was upregulated, and calm1a, wee2, and fbxo43 also responded to treatment. In conclusion, dietary supplementation with 500 mg/kg soybean isoflavones promotes early ovarian development in juveniles; the accompanying expression changes in Ca2+/calmodulin–CaMKII pathway genes and cell-cycle-related genes are correlational, and the underlying mechanism remains a hypothesis to be tested. These findings provide a theoretical basis for understanding early oogenesis in juvenile kelp grouper.",
+   "authors": [
+    "Qi Luo",
+    "Yingyi Guan",
+    "Yaorong Wang",
+    "Siyi Liu",
+    "Lei Zheng",
+    "Leyun Zheng",
+    "Yong Zhang",
+    "Danqi Lu"
+   ],
+   "journal": "Animals",
+   "url": "https://doi.org/10.3390/ani0004764592",
+   "date": "2026-12-24",
+   "first_seen": "2026-12-25",
+   "score": 1.0,
+   "matched": [
+    "oocyte"
+   ],
+   "abstract_zh": ""
+  },
+  {
    "doi": "10.3390/ani0004726995",
    "title": "Milk Yield and Composition in Lactating Holstein Cows Following Succinic Acid Supplementation",
    "abstract": "Succinic acid is converted to propionate in the rumen, but its effects on milk production in dairy cows have not been examined in vivo. This study examined milk yield, milk composition, and blood biochemical parameters following dietary succinic acid supplementation in lactating Holstein cows and explored its predicted molecular targets using network analysis. Ninety cows were allocated to a control group or a group receiving succinic acid at a rate of 50 g/cow/day for 21 days (n = 45 per group). As each group comprised a single pen, feeding trial data were analyzed descriptively. On day 21, mean milk yield was numerically higher in the succinic acid-supplemented group than in the control group (33.7 vs. 32.5 kg/cow/day). The supplemented group also showed numerically higher crude protein percentage, protein and lactose yields, somatic cell score, and milk urea nitrogen, but lower fat, lactose, and total solids percentages; energy-corrected milk; and fat yield. Most blood biochemical parameters showed relatively small numerical differences between groups, with blood urea nitrogen being slightly higher in the supplemented group. In an exploratory network analysis of 108 predicted bovine targets, 2-oxoglutarate-dependent dioxygenase activity was the most significantly enriched term, although these predictions could not be linked to the observed responses. Further studies are needed to confirm these findings and clarify the underlying mechanisms.",
@@ -20493,30 +20541,6 @@
    "score": 1.0,
    "matched": [
     "bovine"
-   ],
-   "abstract_zh": ""
-  },
-  {
-   "doi": "10.3390/ani0004764592",
-   "title": "Effects of Soybean Isoflavones on Early Ovarian Development in Juvenile Kelp Grouper (Epinephelus moara)",
-   "abstract": "To investigate the effects of soybean isoflavones on early ovarian development in juvenile kelp grouper (Epinephelus moara) and the underlying molecular mechanisms, three groups of fish were fed basal diets supplemented with 0, 50, and 500 mg/kg soybean isoflavones for three months. No significant differences in body weight or body length were observed among the groups (p &gt; 0.05). Histological analysis revealed that the mean PGO diameter in the 500 mg/kg group was 36.50 ± 3.20 µm (n = 30 fish per group; p &lt; 0.05 vs. ISC), indicating enhanced early ovarian development. Whole-ovary 17β-estradiol (E2) content also increased in a dose-dependent manner. Transcriptome analysis identified thousands of differentially expressed genes enriched in PI3K-Akt signaling, Ca2+ signaling, and oocyte meiotic/cell-cycle regulation; notably, camk2a was upregulated, and calm1a, wee2, and fbxo43 also responded to treatment. In conclusion, dietary supplementation with 500 mg/kg soybean isoflavones promotes early ovarian development in juveniles; the accompanying expression changes in Ca2+/calmodulin–CaMKII pathway genes and cell-cycle-related genes are correlational, and the underlying mechanism remains a hypothesis to be tested. These findings provide a theoretical basis for understanding early oogenesis in juvenile kelp grouper.",
-   "authors": [
-    "Qi Luo",
-    "Yingyi Guan",
-    "Yaorong Wang",
-    "Siyi Liu",
-    "Lei Zheng",
-    "Leyun Zheng",
-    "Yong Zhang",
-    "Danqi Lu"
-   ],
-   "journal": "Animals",
-   "url": "https://doi.org/10.3390/ani0004764592",
-   "date": "2026-12-24",
-   "first_seen": "2026-12-25",
-   "score": 1.0,
-   "matched": [
-    "oocyte"
    ],
    "abstract_zh": ""
   },
@@ -27110,8 +27134,8 @@
   },
   {
    "doi": "10.3390/ani0004726937",
-   "title": "Urinalysis-Based Screening for Proteinuria in Dogs and Cats: Evaluation of the Dipstick-to-Specific Gravity Ratio and Multivariable Prediction Models",
-   "abstract": "Positive urinary dipstick protein (UDP) results do not always correspond to increased urine protein-to-creatinine ratios (UPCR), creating uncertainty regarding further quantitative testing. This retrospective study evaluated whether the dipstick-to-specific gravity ratio (DUR) and multivariable prediction models based on routine urinalysis could improve proteinuria assessment in 1109 dogs and 316 cats. For detecting UPCR ≥ 0.5 in dogs and ≥0.4 in cats, DUR increased the area under the receiver operating characteristic curve (AUC) from 0.733 to 0.872 and from 0.711 to 0.879, respectively. At the selected DUR cutoffs (3.725 in dogs and 7.595 in cats), sensitivity and specificity were 77.6% and 83.3% in dogs and 64.1% and 95.7% in cats, respectively. Compared with UDP alone, DUR reduced false-positive classifications by 58.1% and 90.9%, respectively. The multivariable models achieved optimism-corrected AUCs of 0.887 in dogs and 0.913 in cats, further reducing the false-positive rate in dogs (from 16.7% to 7.3%) and improving sensitivity in cats (from 64.1% to 90.8%) compared with DUR. DUR and the multivariable models could help prioritize quantitative UPCR testing using routine urinalysis data at no additional testing cost. However, negative results do not definitively exclude proteinuria. External validation is warranted before widespread clinical implementation.",
+   "title": "Urinalysis-Based Screening for Proteinuria in Dogs and Cats: Evaluation of the Dipstick Protein-to-Urine Specific Gravity Ratio and Multivariable Prediction Models",
+   "abstract": "Positive urinary dipstick protein (UDP) results do not always correspond to increased urine protein-to-creatinine ratios (UPCR), creating uncertainty regarding further quantitative testing. This retrospective study evaluated whether the dipstick protein-to-urine specific gravity ratio (DUR) and multivariable prediction models based on routine urinalysis could improve proteinuria assessment in 1109 dogs and 316 cats. For detecting UPCR ≥ 0.5 in dogs and ≥0.4 in cats, DUR increased the area under the receiver operating characteristic curve (AUC) from 0.733 to 0.872 and from 0.711 to 0.879, respectively. At the selected DUR cutoffs (3.725 in dogs and 7.595 in cats), sensitivity and specificity were 77.6% and 83.3% in dogs and 64.1% and 95.7% in cats, respectively. Compared with UDP alone, DUR reduced false-positive classifications by 58.1% and 90.9%, respectively. The multivariable models achieved optimism-corrected AUCs of 0.887 in dogs and 0.913 in cats, further reducing the false-positive rate in dogs (from 16.7% to 7.3%) and improving sensitivity in cats (from 64.1% to 90.8%) compared with DUR. DUR and the multivariable models could help prioritize quantitative UPCR testing using routine urinalysis data at no additional testing cost. However, negative results do not definitively exclude proteinuria. External validation is warranted before widespread clinical implementation.",
    "authors": [
     "Yan Li",
     "Siyu Chen",
@@ -27189,6 +27213,24 @@
    "abstract_zh": ""
   },
   {
+   "doi": "10.3390/ani0004765029",
+   "title": "Decoding Hatchery Success: An Explainable Artificial Intelligence Approach to Hatchery Performance and Chick Quality",
+   "abstract": "Hatchability and chick quality are central to the economic sustainability of commercial hatcheries, yet the relative importance of the factors associated with them is difficult to quantify in multivariable production systems. This retrospective study predicted the 18th-day non-viable egg rate, quality chick rate, and cull chick rate (all expressed as percentages of set eggs) from parent flock age, egg storage duration, and preincubation heating period using production records (2023–2025) of a commercial hatchery comprising 694 incubation batches (72.6 million set eggs) from 14 Ross 308 breeder farms. Regression models were developed with MATLAB and interpreted with Shapley Additive Explanations (SHAP). Exponential Gaussian process regression had the lowest cross-validated error; averaged over 50 random 85/15 splits, its R2 was 0.76 for the 18th-day non-viable egg rate, 0.80 for the quality chick rate, and 0.33 for the cull chick rate, similar to quadratic regression and a generalized additive model, whereas linear and flock-age-only models reached about 0.58 for the first two outcomes. Accuracy was lower for unseen farms and for the cull chick rate. Parent flock age was the most influential predictor in all three models, accounting for about 86% (18th-day non-viable eggs), 55% (cull chicks), and 87% (quality chicks) of the total mean absolute SHAP value, with a clearly non-linear association in which outcomes deteriorated mainly after about 55 weeks; storage duration and preincubation heating contributed little within the observed ranges. Explainable machine learning can thus identify the most influential predictors within the evaluated production conditions and may support flock-age-specific decision-making in the investigated commercial hatchery.",
+   "authors": [
+    "Enver Çavuşoğlu",
+    "Şeyma Atıcı",
+    "Burak Kar",
+    "Enes Yiğit"
+   ],
+   "journal": "Animals",
+   "url": "https://doi.org/10.3390/ani0004765029",
+   "date": "2026-12-23",
+   "first_seen": "2026-12-24",
+   "score": 0.0,
+   "matched": [],
+   "abstract_zh": ""
+  },
+  {
    "doi": "10.3390/ani0004775908",
    "title": "Source–Sink Population Dynamics of Varroa destructor in Managed Honey Bee Colonies: Evidence from a Multi-Year Longitudinal Field Study (2022–2026)",
    "abstract": "Within uniformly managed honey bee (Apis mellifera L.) apiaries, a small minority of colonies consistently exhibits extreme Varroa destructor loads—“punte” in Italian beekeeping practice. We tested whether these colonies function as transient epidemiological sinks within a source–sink metapopulation driven primarily by phoretic drift and occasional robbing. Mean daily natural mite fall (NMF) was monitored across three biennial spring campaigns (2022, n = 18; 2024, n = 21; 2026, n = 21; N = 60 colony-years) in a stationary apiary in Southern Italy and validated in 2026 against adult-bee alcohol washing (n = 21). Inequality was quantified via Gini coefficients and Lorenz curves, putative sinks were identified via Tukey’s interquartile range (IQR) upper fence, and spatio-temporal shifts were evaluated using non-parametric tests. NMF distributions showed log-normal scaling and pronounced Gini inequality (0.542–0.847); 4.8–14.3% of colonies exceeded the IQR fence, concentrating 27.7–88.5% of total apiary mite fall. Background mite pressure rose significantly in 2026 (p = 0.0005), alongside steep intra-campaign escalation (p ≤ 0.0002 in 2022 and 2026). Crucially, sink identity turned over completely across campaigns, with near-zero rank persistence between consecutive cycles (Spearman ρ = −0.102 and −0.034). Although 2026 NMF correlated strongly with alcohol-wash infestation (r = 0.7575, p &lt; 0.0001), each method flagged a distinct extreme outlier. Persistent mite inequality in managed apiaries is governed by transient source–sink redistribution rather than fixed spatial or genetic determinism, underscoring the necessity of whole-yard surveillance over 10% sub-sampling to intercept collector sinks before colony collapse triggers secondary spillover.",
@@ -27204,24 +27246,6 @@
    ],
    "journal": "Animals",
    "url": "https://doi.org/10.3390/ani0004775908",
-   "date": "2026-12-23",
-   "first_seen": "2026-12-24",
-   "score": 0.0,
-   "matched": [],
-   "abstract_zh": ""
-  },
-  {
-   "doi": "10.3390/ani0004765029",
-   "title": "Decoding Hatchery Success: An Explainable Artificial Intelligence Approach to Hatchery Performance and Chick Quality",
-   "abstract": "Hatchability and chick quality are central to the economic sustainability of commercial hatcheries, yet the relative importance of the factors associated with them is difficult to quantify in multivariable production systems. This retrospective study predicted the 18th-day non-viable egg rate, quality chick rate, and cull chick rate (all expressed as percentages of set eggs) from parent flock age, egg storage duration, and preincubation heating period using production records (2023–2025) of a commercial hatchery comprising 694 incubation batches (72.6 million set eggs) from 14 Ross 308 breeder farms. Regression models were developed with MATLAB and interpreted with Shapley Additive Explanations (SHAP). Exponential Gaussian process regression had the lowest cross-validated error; averaged over 50 random 85/15 splits, its R2 was 0.76 for the 18th-day non-viable egg rate, 0.80 for the quality chick rate, and 0.33 for the cull chick rate, similar to quadratic regression and a generalized additive model, whereas linear and flock-age-only models reached about 0.58 for the first two outcomes. Accuracy was lower for unseen farms and for the cull chick rate. Parent flock age was the most influential predictor in all three models, accounting for about 86% (18th-day non-viable eggs), 55% (cull chicks), and 87% (quality chicks) of the total mean absolute SHAP value, with a clearly non-linear association in which outcomes deteriorated mainly after about 55 weeks; storage duration and preincubation heating contributed little within the observed ranges. Explainable machine learning can thus identify the most influential predictors within the evaluated production conditions and may support flock-age-specific decision-making in the investigated commercial hatchery.",
-   "authors": [
-    "Enver Çavuşoğlu",
-    "Şeyma Atıcı",
-    "Burak Kar",
-    "Enes Yiğit"
-   ],
-   "journal": "Animals",
-   "url": "https://doi.org/10.3390/ani0004765029",
    "date": "2026-12-23",
    "first_seen": "2026-12-24",
    "score": 0.0,
@@ -27393,6 +27417,28 @@
    "abstract_zh": ""
   },
   {
+   "doi": "10.3390/ani0004745409",
+   "title": "External Morphology of the Mediterranean Killifish Aphanius fasciatus: Focus on the Morphological and Histological Characterization of the Lateral Line System",
+   "abstract": "Background: The Mediterranean killifish Aphanius fasciatus (Valenciennes, 1821) is a small cyprinodontiform teleost increasingly recognized as a valuable bioindicator. However, its anatomical organization remains poorly characterized. Methods: Specimens were examined using stereomicroscopy and histological techniques to identify distinctive anatomical features and characterize the topographical arrangement and structural organization of the line system (LLS). Results: External examination revealed sex-related morphological differences in pigmentation and body morphology, including differences in the relative positioning of the pelvic fins, anus, and anal fin, and described the anatomical localization and structural organization of the LLS. Stereomicroscopic and histological observations provided, to the best of our knowledge, the first detailed histological characterization of the lateral line system (LLS) in A. fasciatus, complementing previous descriptions of its cephalic organization and providing the first morphological and histological description of trunk neuromasts. A well-developed sensory system comprising canal, superficial, and groove-associated neuromasts was identified. The cephalic LLS was particularly prominent, with identifiable supraorbital, infraorbital, preopercular, and mandibular components. Histological examination revealed the characteristic cellular organization of neuromasts, comprising cells morphologically consistent with mechanosensory hair cells, supporting cells, mantle cells, and basal cells. Conclusions: The identified mechanosensory structures showed morphological similarities to those described in other teleost models, suggesting a degree of conservation in the general organization of the LLS among teleosts. The identification of distinct cephalic and trunk neuromast arrangements, together with additional descriptive observations on sex-related morphological differences in the pelvic region, expands the anatomical knowledge of this species. These findings provide a morphological basis for further investigations aimed at exploring the potential suitability of A. fasciatus as a complementary experimental model in environmental and biomedical research.",
+   "authors": [
+    "Maria Cristina Guerrera",
+    "Marialuisa Aragona",
+    "Kamel Mhalhel",
+    "Eva Terzibasi Tozzini",
+    "Francesca Gaia Bitetto",
+    "Mirko Mutalipassi",
+    "Rosaria Laurà",
+    "Antonino Germanà"
+   ],
+   "journal": "Animals",
+   "url": "https://doi.org/10.3390/ani0004745409",
+   "date": "2026-12-24",
+   "first_seen": "2026-12-25",
+   "score": 0.0,
+   "matched": [],
+   "abstract_zh": ""
+  },
+  {
    "doi": "10.3390/ani0004675760",
    "title": "Candidate Pain-Associated Behaviors and Uterine Dynamics During Spontaneous Farrowing in Sows",
    "abstract": "This study characterized predefined pain-associated behaviors before and during spontaneous farrowing and described uterine activity in sows. Thirty-six Yorkshire–Landrace crossbred sows (parities 1–6) were video-recorded, and uterine activity was monitored by tocodynamometry in 10. Behavioral events were classified using a predefined ethogram and organized into four functional groups: active lateral pain-associated behaviors, ventral pain-associated behaviors, transitional postures, and physiological lateral recumbency. Associations with stage and bout duration were assessed using contingency analyses and logistic regression; uterine monitoring data were analyzed using principal component analysis. Of 1920 events included in the grouped analysis, 1408 (73.33%) were classified during farrowing, and 69.38% of these belonged to the active lateral group. A total of 99.9% (1285/1286) of Group 1 events lasted 1–60 s, whereas 63.8% (176/276) of physiological lateral recumbency events lasted &gt;300 s. Behavioral group was strongly associated with duration (Cramér’s V = 0.66) and weakly associated with stage (V = 0.17). An interaction was observed, with Groups 1 and 4 rising (Lateral pain/Lateral recumbence) while Groups 2 and 3 falling (Ventral pain/transition). Stage was not significantly associated with pain-related classification after adjustment for duration (p = 0.0819). The first three principal components summarized approximately 66% of the variance among uterine monitoring variables. Litter size was not significantly associated with intrapartum mortality in the piglet-level mixed model (OR 1.15, 95% CI 0.80–1.65, p = 0.45). These findings support a descriptive framework for distinguishing brief pain-associated movements from resting and transitional postures, although independent validation of their relationship to pain remains necessary.",
@@ -27418,28 +27464,6 @@
    "abstract_zh": ""
   },
   {
-   "doi": "10.3390/ani0004745409",
-   "title": "External Morphology of the Mediterranean Killifish Aphanius fasciatus: Focus on the Morphological and Histological Characterization of the Lateral Line System",
-   "abstract": "Background: The Mediterranean killifish Aphanius fasciatus (Valenciennes, 1821) is a small cyprinodontiform teleost increasingly recognized as a valuable bioindicator. However, its anatomical organization remains poorly characterized. Methods: Specimens were examined using stereomicroscopy and histological techniques to identify distinctive anatomical features and characterize the topographical arrangement and structural organization of the line system (LLS). Results: External examination revealed sex-related morphological differences in pigmentation and body morphology, including differences in the relative positioning of the pelvic fins, anus, and anal fin, and described the anatomical localization and structural organization of the LLS. Stereomicroscopic and histological observations provided, to the best of our knowledge, the first detailed histological characterization of the lateral line system (LLS) in A. fasciatus, complementing previous descriptions of its cephalic organization and providing the first morphological and histological description of trunk neuromasts. A well-developed sensory system comprising canal, superficial, and groove-associated neuromasts was identified. The cephalic LLS was particularly prominent, with identifiable supraorbital, infraorbital, preopercular, and mandibular components. Histological examination revealed the characteristic cellular organization of neuromasts, comprising cells morphologically consistent with mechanosensory hair cells, supporting cells, mantle cells, and basal cells. Conclusions: The identified mechanosensory structures showed morphological similarities to those described in other teleost models, suggesting a degree of conservation in the general organization of the LLS among teleosts. The identification of distinct cephalic and trunk neuromast arrangements, together with additional descriptive observations on sex-related morphological differences in the pelvic region, expands the anatomical knowledge of this species. These findings provide a morphological basis for further investigations aimed at exploring the potential suitability of A. fasciatus as a complementary experimental model in environmental and biomedical research.",
-   "authors": [
-    "Maria Cristina Guerrera",
-    "Marialuisa Aragona",
-    "Kamel Mhalhel",
-    "Eva Terzibasi Tozzini",
-    "Francesca Gaia Bitetto",
-    "Mirko Mutalipassi",
-    "Rosaria Laurà",
-    "Antonino Germanà"
-   ],
-   "journal": "Animals",
-   "url": "https://doi.org/10.3390/ani0004745409",
-   "date": "2026-12-24",
-   "first_seen": "2026-12-25",
-   "score": 0.0,
-   "matched": [],
-   "abstract_zh": ""
-  },
-  {
    "doi": "10.3390/ani0004730038",
    "title": "Difructose Anhydride III Supplementation in Lactating Sows Reduces Suckling Piglet Mortality and Enhances Body Weight Uniformity of Weaning Piglets—A Pilot Study",
    "abstract": "Difructose anhydride (DFA) III is a plant-derived, non-digestible prebiotic oligosaccharide that enhances intestinal absorption of minerals by transiently modulating epithelial tight junctions. In addition, DFA III promotes the growth of beneficial gut microbiota, improves intestinal health, and may enhance immune function. This pilot study evaluated the effects of DFA III supplementation in sows on farrowing performance, preweaning piglet survival, and passive immunoglobulin transfer to piglets under tropical production conditions. Thirty pregnant sows were randomly assigned to either a control group (n = 15) or a DFA III-treated group (n = 15). Treated sows received 12 g/day of DFA III from 7 days before farrowing until 21 days postpartum, whereas control sows were fed the basal diet alone. Colostrum samples collected within 1 h after the birth of the first piglet and milk samples collected on days 3, 7, 14, and 21 of lactation were analyzed for total immunoglobulin G (IgG) concentration using an enzyme-linked immunosorbent assay (ELISA) and for PRRSV- and PEDV-specific IgG and IgA titers using an immunoperoxidase monolayer assay (IPMA). For piglets, birth data, including birth order, total number born, birth status (liveborn, stillborn, or mummified), and birth weight, were recorded, and body weight at 1 day of age was used to estimate colostrum intake. Mortality on days 1–3 was recorded. In addition, body weight at weaning was also measured to estimate milk yield. Compared with the control group, DFA III supplementation increased PRRSV-specific IgA titers by 1.73-fold and PEDV-specific IgG titers by 1.89-fold in sow colostrum (p &lt; 0.001). However, total IgG concentrations did not differ between groups (p = 0.351). Piglet mortality during the first 3 days after birth was numerically lower in the DFA III group. In addition, body weight variation at weaning was reduced in the treatment group (CV: 11.3% vs. 15.3%, p = 0.026). As numerical tendencies, greater milk yield (+1.68 kg/day, p = 0.092) was observed in sows receiving DFA III. In conclusion, this is the first study to evaluate the effects of DFA III supplementation on the reproductive performance of lactating sows. DFA III supplementation appeared to enhance pathogen-specific antibody by increased PRRSV- and PEDV- responses in maternal secretions, as reflected specific IgG and IgA titers, thereby potentially promoting the passive transfer of maternal antibodies to piglets, which may have contributed to reduced preweaning piglet mortality and improved litter weight uniformity at weaning.",
@@ -27457,32 +27481,6 @@
    "url": "https://doi.org/10.3390/ani0004730038",
    "date": "2026-12-24",
    "first_seen": "2026-12-25",
-   "score": 0.0,
-   "matched": [],
-   "abstract_zh": ""
-  },
-  {
-   "doi": "10.3390/ani0004737773",
-   "title": "Functional Characterization of the U6-1 Promoter from Elephant Shark (Callorhinchus milii)",
-   "abstract": "Efficient short hairpin RNA (shRNA) expression is a practical constraint on vector-mediated RNA interference in fish. Here, we identified a U6 promoter from elephant shark (Callorhinchus milii), named EU6-1. This U6 promoter contains OCT, SPH, proximal sequence, and TATA elements. In HEK293T cells, EU6-1-mediated reporter knockdown efficiencies ranged from 60% to 76% for five targets: mstn, ntl, and tnfa from orange-spotted grouper (Epinephelus coioides) and mstn and ntl from zebrafish (Danio rerio). Compared with the grouper U6-1 promoter, EU6-1 showed numerically higher knockdown efficiency in the matched reporter assays. Deletion and mutation analyses supported contributions of both OCT and SPH elements. No detectable cytotoxicity was observed under the tested conditions. EU6-1 reduced endogenous tnfa mRNA levels by 98.6% in grouper spleen cells and mstn mRNA levels by 58.7% in adult zebrafish muscle, indicating that EU6-1 performance should be evaluated in a context-dependent manner. These findings support EU6-1 function in the tested models and its use as a candidate molecular tool for gene-function studies in the tested fish cell and animal experimental models.",
-   "authors": [
-    "Jiaqi Lin",
-    "Fengying Yan",
-    "Yuzhi Zhu",
-    "Leyao Lin",
-    "Qinzi Wang",
-    "Xincheng Zhou",
-    "Zede Zhi",
-    "Xiaoman Huang",
-    "Danqi Lu",
-    "Shuisheng Li",
-    "Yong Zhang",
-    "Jin Zhang"
-   ],
-   "journal": "Animals",
-   "url": "https://doi.org/10.3390/ani0004737773",
-   "date": "2026-12-25",
-   "first_seen": "2026-12-26",
    "score": 0.0,
    "matched": [],
    "abstract_zh": ""
@@ -27519,6 +27517,32 @@
    ],
    "journal": "Animals",
    "url": "https://doi.org/10.3390/ani0004745563",
+   "date": "2026-12-25",
+   "first_seen": "2026-12-26",
+   "score": 0.0,
+   "matched": [],
+   "abstract_zh": ""
+  },
+  {
+   "doi": "10.3390/ani0004737773",
+   "title": "Functional Characterization of the U6-1 Promoter from Elephant Shark (Callorhinchus milii)",
+   "abstract": "Efficient short hairpin RNA (shRNA) expression is a practical constraint on vector-mediated RNA interference in fish. Here, we identified a U6 promoter from elephant shark (Callorhinchus milii), named EU6-1. This U6 promoter contains OCT, SPH, proximal sequence, and TATA elements. In HEK293T cells, EU6-1-mediated reporter knockdown efficiencies ranged from 60% to 76% for five targets: mstn, ntl, and tnfa from orange-spotted grouper (Epinephelus coioides) and mstn and ntl from zebrafish (Danio rerio). Compared with the grouper U6-1 promoter, EU6-1 showed numerically higher knockdown efficiency in the matched reporter assays. Deletion and mutation analyses supported contributions of both OCT and SPH elements. No detectable cytotoxicity was observed under the tested conditions. EU6-1 reduced endogenous tnfa mRNA levels by 98.6% in grouper spleen cells and mstn mRNA levels by 58.7% in adult zebrafish muscle, indicating that EU6-1 performance should be evaluated in a context-dependent manner. These findings support EU6-1 function in the tested models and its use as a candidate molecular tool for gene-function studies in the tested fish cell and animal experimental models.",
+   "authors": [
+    "Jiaqi Lin",
+    "Fengying Yan",
+    "Yuzhi Zhu",
+    "Leyao Lin",
+    "Qinzi Wang",
+    "Xincheng Zhou",
+    "Zede Zhi",
+    "Xiaoman Huang",
+    "Danqi Lu",
+    "Shuisheng Li",
+    "Yong Zhang",
+    "Jin Zhang"
+   ],
+   "journal": "Animals",
+   "url": "https://doi.org/10.3390/ani0004737773",
    "date": "2026-12-25",
    "first_seen": "2026-12-26",
    "score": 0.0,
