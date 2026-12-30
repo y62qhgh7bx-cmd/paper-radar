@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-29T05:40:56+00:00",
+ "updated": "2026-12-30T04:03:37+00:00",
  "papers": [
   {
    "doi": "10.1186/s12711-026-01108-y",
@@ -7193,6 +7193,32 @@
    "abstract_zh": ""
   },
   {
+   "doi": "10.3390/ani0004712294",
+   "title": "Effects of Cassava Meal on Meat Quality and Intestinal Microbiota of Wenchang Chickens",
+   "abstract": "As human demand for poultry meat rises, competition for food between humans and livestock intensifies, making the development of corn substitutes for feed important. Cassava meal, with high energy and digestibility, has gained attention. In this study, 600 80-day-old Wenchang hens were randomly allocated to five groups fed diets containing cassava meal at 0%, 5%, 10%, 20%, or 25% of the complete diet (CM0–CM25; these levels refer to inclusion in the complete diet, not to the proportion of corn replaced), with six replicates of 20 birds per group, for 40 days. Breast muscle pH at 24 h was significantly higher in the 10%, 20%, and 25% groups than in the CM0 group, and thigh muscle fiber density was greater in the 20% and 25% groups; shear force and muscle fiber diameter were reduced in several CM groups, and cooking loss was lower in the 10% and 25% groups. The 20% and 25% groups showed significantly lower 45 min thigh muscle pH. The 10% group significantly increased jejunal villus height and the villus-height-to-crypt-depth ratio. No significant differences were observed in tight junction protein or inflammation-related gene expression among groups. The cecal concentrations of acetic, propionic, isobutyric, butyric, isovaleric, valeric, and caproic (hexanoic) acids, as well as total volatile fatty acids, did not differ significantly among the five groups (p &gt; 0.05). Cassava meal inclusion did not significantly alter cecal microbial diversity or community structure. In conclusion, under the present experimental conditions, 10% cassava meal showed the most favorable numerical profile for meat tenderness and intestinal health among the tested inclusion levels; because this ranking was descriptive and not based on a prespecified composite criterion, it requires confirmation in further studies. These results support further evaluation of cassava meal as a partial replacement for corn in Wenchang chicken diets.",
+   "authors": [
+    "Yuchen Zeng",
+    "Xiaofang Zhang",
+    "Limin Wei",
+    "Qiqi Guo",
+    "Jingli Yuan",
+    "Jie Liu",
+    "Quanwei Liu"
+   ],
+   "journal": "Animals",
+   "url": "https://doi.org/10.3390/ani0004712294",
+   "date": "2026-12-29",
+   "first_seen": "2026-12-30",
+   "score": 11.0,
+   "matched": [
+    "chicken",
+    "meat quality",
+    "poultry",
+    "livestock"
+   ],
+   "abstract_zh": ""
+  },
+  {
    "doi": "10.1080/00071668.2026.2705335",
    "title": "Dietary vitamin C improves reproductive performance by increasing antioxidant capacity, steroid hormone concentration and expression of genes involved in steroid hormone synthesis in Yangzhou geese",
    "abstract": "1. This study aimed to evaluate the effects of dietary ascorbic acid (vitamin C) supplementation on the reproductive performance, follicular development, antioxidant capacity, serum steroid hormone concentration and expression of genes involved in steroid hormone synthesis in Yangzhou geese.2. A total of 540, 221-day-old geese (450 females and 90 males) were randomly divided into five groups that received different diets. Treatments included vitamin C levels of 0, 100, 200, 300 or 400 mg/kg, respectively.3. Dietary vitamin C supplementation led to a highly significant linear increase in laying rate (p < 0.01), with significant improvements detected at 300 mg/kg and 400 mg/kg (p < 0.01). Thus, within the supplement range of 0–400 mg/kg, graded additions of vitamin C linearly improved reproductive performance with economic benefits. In consideration of commercial breeding practices together with the observed physiological and productive indices, dietary vitamin C supplementation at 300 mg/kg was effective.4. Feeding 300 mg/kg prompted oestradiol and progesterone concentrations in both serum and hierarchical follicular yolks (p < 0.05) and the number of primordial follicles increased significantly (p < 0.01). This level of vitamin C in the feed resulted in elevated activity levels of total antioxidant capacity, superoxide dismutase and catalase in both serum and follicles, along with a reduction in malondialdehyde levels.5. Dietary supplementation with 300 mg/kg vitamin C increased the expressions of StAR, HSD3B1 and CYP11A1 in granulosa layer. Similar expression patterns of CYP17A1, CYP19A1, HSD3B1 and HSD17B1 were detected in the theca layer.",
@@ -12627,6 +12653,31 @@
    "abstract_zh": ""
   },
   {
+   "doi": "10.3390/ani0004726505",
+   "title": "Effects of Dietary Ferulic Acid on Meat Quality and Skeletal Muscle Antioxidant Status in Lambs Fed a High-Concentrate Diet: Insights from Transcriptomic Analysis",
+   "abstract": "This study investigated the effects of supplementing a high-concentrate diet with ferulic acid (FA) on carcass traits, meat quality, muscle antioxidant status, nutrient composition, and transcriptomic responses in lambs. Seventy-two lambs were randomly assigned to four dietary treatments receiving a basal diet without FA supplementation (control, CON) or supplemented with 100 (FA100), 200 (FA200), or 400 (FA400) mg/kg FA for 60 d. Dietary FA supplementation did not significantly affect final body weight or carcass traits (p &gt; 0.05). In fresh meat, all FA-supplemented groups had lower drip loss and higher a* values than the CON group (p &lt; 0.05). The water loss rate was lower in the FA400 group than in the CON and FA100 groups (p = 0.039), whereas shear force was lower in the FA100 and FA400 groups than in the CON group (p &lt; 0.05). Intramuscular fat content increased in all FA groups (p = 0.003), with the highest value at 200 mg/kg. During refrigerated storage, redness (a*) values were higher in all FA groups on day 5 and in the FA200 and FA400 groups on day 7 (p &lt; 0.05). Muscle antioxidant responses were selective, with higher superoxide dismutase (SOD) activity in the FA100 and FA400 groups and higher glutathione (GSH) content in the FA100 and FA200 groups (p &lt; 0.05). Transcriptomic analysis of longissimus dorsi muscle (LDM) from the CON and FA100 groups identified 1060 differentially expressed genes, with enrichment of the FoxO signaling pathway and higher SOD2 transcript abundance in the FA100 group. Overall, dietary FA supplementation elicited supplementation-level-specific changes in selected meat quality traits, muscle composition, and antioxidant defense indices without a significant reduction in malondialdehyde (MDA) content. The exploratory transcriptomic findings identified the FoxO signaling pathway and SOD2 as candidates for further functional investigation.",
+   "authors": [
+    "Tao Guo",
+    "Yuchao Hu",
+    "Ruixue Nie",
+    "Xingwei Jiang",
+    "Ruiguang Gong",
+    "Wenwen Wang",
+    "Jingwei Qi",
+    "Yuan Wang"
+   ],
+   "journal": "Animals",
+   "url": "https://doi.org/10.3390/ani0004726505",
+   "date": "2026-12-29",
+   "first_seen": "2026-12-30",
+   "score": 6.0,
+   "matched": [
+    "meat quality",
+    "carcass"
+   ],
+   "abstract_zh": ""
+  },
+  {
    "doi": "10.1186/s40104-026-01494-9",
    "title": "Magnolol enhances yak oocyte maturation and blastocyst quality by improving lipid metabolism and redox homeostasis through a PPARγ-dependent mechanism",
    "abstract": "Background Reproductive efficiency in yaks is limited by the poor developmental competence of their oocytes during in vitro maturation (IVM). Magnolol (MAG), a natural polyphenolic compound with potent antioxidant activity, has been reported to regulate cellular metabolism and oxidative stress; however, its role in oocyte maturation and early embryonic development remains unclear. Therefore, this study investigated the effects and molecular mechanisms of MAG on yak oocyte maturation and developmental competence. Methods Yak cumulus–oocyte complexes were cultured in IVM medium supplemented with different concentrations of MAG (0, 0.5, 1, 5, and 10 μmol/L). Oocyte maturation, cumulus expansion, oxidative stress indicators, mitochondrial function, apoptosis, and lipid metabolism were evaluated using fluorescence staining, qPCR, and immunofluorescence analysis. Network pharmacology and molecular docking were used to predict potential targets of MAG, and the peroxisome proliferator-activated receptor gamma (PPARγ) antagonist GW9662 was applied to verify the regulatory mechanism occurring during IVM and subsequent embryo development. Results Based on the concentration-screening results, 1 μmol/L MAG was selected for subsequent mechanistic and embryo-development analyses. MAG supplementation significantly improved oocyte maturation and cumulus expansion, enhanced glutathione levels and mitochondrial membrane potential, and reduced reactive oxygen species accumulation and apoptosis. MAG also promoted lipid droplet accumulation and upregulated the expression of lipid metabolism–related genes, including PPARG , CD36 , FABP3 , and FABP4 . Network pharmacology identified PPARγ as a key target of MAG. Pharmacological inhibition of PPARγ with GW9662 markedly reversed MAG-induced improvements in lipid metabolism, antioxidant capacity, and oocyte developmental competence. Furthermore, MAG increased blastocyst formation rate, total cell number, and CDX2 expression while reducing the blastocyst apoptosis. Conclusion MAG improves yak oocyte quality and embryonic developmental competence by promoting lipid homeostasis, maintaining redox balance, and enhancing mitochondrial function. The beneficial effects of MAG are closely associated with the involvement of PPARγ signaling in the regulation of lipid homeostasis. These findings provide a potential strategy for improving the efficiency of yak assisted reproductive technologies.",
@@ -16944,6 +16995,29 @@
    "matched": [
     "bovine",
     "methane"
+   ],
+   "abstract_zh": ""
+  },
+  {
+   "doi": "10.3390/ani0004764927",
+   "title": "Clinical Utility of Serum Lactate Dehydrogenase, the Lactate Dehydrogenase-to-Albumin Ratio, and the Albumin-to-Globulin Ratio in Feline Chronic Gingivostomatitis: A Pilot Study",
+   "abstract": "This pilot study investigated systemic inflammatory and metabolic biomarkers, including lactate dehydrogenase (LDH), the albumin-to-globulin ratio (AGR), and the LDH-to-albumin ratio (LAR), in cats with feline chronic gingivostomatitis (FCGS). Twenty-two client-owned cats (five healthy controls and 17 with FCGS) were evaluated. Hematological and biochemical indices were compared between groups, and associations with disease severity were assessed using Spearman’s correlation analysis, with Benjamini–Hochberg (BH) adjustment for multiple testing. After BH adjustment, only neutrophil count and the neutrophil-to-lymphocyte ratio (NLR) differed significantly between cats with FCGS and controls, and they had the highest areas under the curve (0.929 and 0.918). In contrast, globulin (ρ = 0.839), total protein (ρ = 0.842), AGR (ρ = −0.801), LDH (ρ = 0.692), and LAR (ρ = 0.679) correlated with disease severity, and these correlations remained significant after adjustment and within cats with FCGS. LAR did not provide information beyond LDH. These findings suggest that FCGS is associated with systemic inflammatory and protein alterations: neutrophil count and NLR best distinguished cats with FCGS from healthy cats, whereas AGR, primarily driven by increased globulin, and LDH were associated with FCGS disease severity. Further longitudinal studies are warranted to validate their clinical utility and prognostic value.",
+   "authors": [
+    "Jong Hyun Sung",
+    "Seung Jun Yoon",
+    "Junhyung Kim",
+    "Kihoon Kim",
+    "Sun Choi",
+    "Eun Wha Choi",
+    "Heung-Myong Woo"
+   ],
+   "journal": "Animals",
+   "url": "https://doi.org/10.3390/ani0004764927",
+   "date": "2026-12-29",
+   "first_seen": "2026-12-30",
+   "score": 3.0,
+   "matched": [
+    "disease"
    ],
    "abstract_zh": ""
   },
@@ -27213,24 +27287,6 @@
    "abstract_zh": ""
   },
   {
-   "doi": "10.3390/ani0004765029",
-   "title": "Decoding Hatchery Success: An Explainable Artificial Intelligence Approach to Hatchery Performance and Chick Quality",
-   "abstract": "Hatchability and chick quality are central to the economic sustainability of commercial hatcheries, yet the relative importance of the factors associated with them is difficult to quantify in multivariable production systems. This retrospective study predicted the 18th-day non-viable egg rate, quality chick rate, and cull chick rate (all expressed as percentages of set eggs) from parent flock age, egg storage duration, and preincubation heating period using production records (2023–2025) of a commercial hatchery comprising 694 incubation batches (72.6 million set eggs) from 14 Ross 308 breeder farms. Regression models were developed with MATLAB and interpreted with Shapley Additive Explanations (SHAP). Exponential Gaussian process regression had the lowest cross-validated error; averaged over 50 random 85/15 splits, its R2 was 0.76 for the 18th-day non-viable egg rate, 0.80 for the quality chick rate, and 0.33 for the cull chick rate, similar to quadratic regression and a generalized additive model, whereas linear and flock-age-only models reached about 0.58 for the first two outcomes. Accuracy was lower for unseen farms and for the cull chick rate. Parent flock age was the most influential predictor in all three models, accounting for about 86% (18th-day non-viable eggs), 55% (cull chicks), and 87% (quality chicks) of the total mean absolute SHAP value, with a clearly non-linear association in which outcomes deteriorated mainly after about 55 weeks; storage duration and preincubation heating contributed little within the observed ranges. Explainable machine learning can thus identify the most influential predictors within the evaluated production conditions and may support flock-age-specific decision-making in the investigated commercial hatchery.",
-   "authors": [
-    "Enver Çavuşoğlu",
-    "Şeyma Atıcı",
-    "Burak Kar",
-    "Enes Yiğit"
-   ],
-   "journal": "Animals",
-   "url": "https://doi.org/10.3390/ani0004765029",
-   "date": "2026-12-23",
-   "first_seen": "2026-12-24",
-   "score": 0.0,
-   "matched": [],
-   "abstract_zh": ""
-  },
-  {
    "doi": "10.3390/ani0004775908",
    "title": "Source–Sink Population Dynamics of Varroa destructor in Managed Honey Bee Colonies: Evidence from a Multi-Year Longitudinal Field Study (2022–2026)",
    "abstract": "Within uniformly managed honey bee (Apis mellifera L.) apiaries, a small minority of colonies consistently exhibits extreme Varroa destructor loads—“punte” in Italian beekeeping practice. We tested whether these colonies function as transient epidemiological sinks within a source–sink metapopulation driven primarily by phoretic drift and occasional robbing. Mean daily natural mite fall (NMF) was monitored across three biennial spring campaigns (2022, n = 18; 2024, n = 21; 2026, n = 21; N = 60 colony-years) in a stationary apiary in Southern Italy and validated in 2026 against adult-bee alcohol washing (n = 21). Inequality was quantified via Gini coefficients and Lorenz curves, putative sinks were identified via Tukey’s interquartile range (IQR) upper fence, and spatio-temporal shifts were evaluated using non-parametric tests. NMF distributions showed log-normal scaling and pronounced Gini inequality (0.542–0.847); 4.8–14.3% of colonies exceeded the IQR fence, concentrating 27.7–88.5% of total apiary mite fall. Background mite pressure rose significantly in 2026 (p = 0.0005), alongside steep intra-campaign escalation (p ≤ 0.0002 in 2022 and 2026). Crucially, sink identity turned over completely across campaigns, with near-zero rank persistence between consecutive cycles (Spearman ρ = −0.102 and −0.034). Although 2026 NMF correlated strongly with alcohol-wash infestation (r = 0.7575, p &lt; 0.0001), each method flagged a distinct extreme outlier. Persistent mite inequality in managed apiaries is governed by transient source–sink redistribution rather than fixed spatial or genetic determinism, underscoring the necessity of whole-yard surveillance over 10% sub-sampling to intercept collector sinks before colony collapse triggers secondary spillover.",
@@ -27253,6 +27309,24 @@
    "abstract_zh": ""
   },
   {
+   "doi": "10.3390/ani0004765029",
+   "title": "Decoding Hatchery Success: An Explainable Artificial Intelligence Approach to Hatchery Performance and Chick Quality",
+   "abstract": "Hatchability and chick quality are central to the economic sustainability of commercial hatcheries, yet the relative importance of the factors associated with them is difficult to quantify in multivariable production systems. This retrospective study predicted the 18th-day non-viable egg rate, quality chick rate, and cull chick rate (all expressed as percentages of set eggs) from parent flock age, egg storage duration, and preincubation heating period using production records (2023–2025) of a commercial hatchery comprising 694 incubation batches (72.6 million set eggs) from 14 Ross 308 breeder farms. Regression models were developed with MATLAB and interpreted with Shapley Additive Explanations (SHAP). Exponential Gaussian process regression had the lowest cross-validated error; averaged over 50 random 85/15 splits, its R2 was 0.76 for the 18th-day non-viable egg rate, 0.80 for the quality chick rate, and 0.33 for the cull chick rate, similar to quadratic regression and a generalized additive model, whereas linear and flock-age-only models reached about 0.58 for the first two outcomes. Accuracy was lower for unseen farms and for the cull chick rate. Parent flock age was the most influential predictor in all three models, accounting for about 86% (18th-day non-viable eggs), 55% (cull chicks), and 87% (quality chicks) of the total mean absolute SHAP value, with a clearly non-linear association in which outcomes deteriorated mainly after about 55 weeks; storage duration and preincubation heating contributed little within the observed ranges. Explainable machine learning can thus identify the most influential predictors within the evaluated production conditions and may support flock-age-specific decision-making in the investigated commercial hatchery.",
+   "authors": [
+    "Enver Çavuşoğlu",
+    "Şeyma Atıcı",
+    "Burak Kar",
+    "Enes Yiğit"
+   ],
+   "journal": "Animals",
+   "url": "https://doi.org/10.3390/ani0004765029",
+   "date": "2026-12-23",
+   "first_seen": "2026-12-24",
+   "score": 0.0,
+   "matched": [],
+   "abstract_zh": ""
+  },
+  {
    "doi": "10.3390/ani0004747146",
    "title": "A Comparative Analysis of Exercise Performance in Horses with and Without Pathological Heart Murmurs",
    "abstract": "The clinical significance of pathological heart murmurs in actively working horses without owner-reported performance limitations remains incompletely understood. This observational comparative study evaluated whether these horses exhibited alterations in their responses to exercise using parameters readily accessible in equine clinical practice. Twenty-three horses with pathological heart murmurs (PHMs) and 26 control horses (CTLs) underwent a standardised field exercise test (SET) comprising incremental gait stages followed by 10 min of recovery. Assessments included heart rate (HR), blood lactate, rectal temperature, packed cell volume, total protein, venous blood gas and electrolyte variables, and stride characteristics. Linear mixed-effects models evaluated group, stage and interaction effects, with additional adjustment for age, breed and sporting discipline. No significant group effects or group-by-stage interactions were detected for HR or blood lactate before or after adjustment. Adjusted between-group differences (CTL—PHM) were 4.2 bpm (95% CI: −5.00 to 13.40) for HR and 0.18 mmol/L (95% CI: −0.83 to 1.19) for lactate. HR recovery did not differ significantly between groups. Initial differences in stride frequency and elevation were attenuated and were no longer statistically significant after adjustment. Resting diastolic blood pressure and overall total protein concentrations were lower in PHM horses. In actively working horses without owner-reported performance limitations, no differences in HR or blood lactate responses were detected between PHM and CTL horses under the conditions of the SET. Further studies are needed to determine whether these findings extend to more demanding exercise and competitive performance.",
@@ -27262,32 +27336,6 @@
    ],
    "journal": "Animals",
    "url": "https://doi.org/10.3390/ani0004747146",
-   "date": "2026-12-24",
-   "first_seen": "2026-12-25",
-   "score": 0.0,
-   "matched": [],
-   "abstract_zh": ""
-  },
-  {
-   "doi": "10.3390/ani0004737638",
-   "title": "PandaTrack: A Computer Vision-Based Quantitative Spatial Behavioral Monitoring System for Captive Giant Pandas",
-   "abstract": "Computer vision technology has become an important approach to animal conservation and monitoring. However, existing computer vision-based monitoring methods for captive animals still have limitations in detection performance, long-term application, and result visualization. Moreover, most of these methods focus primarily on individual identification and behavior detection, with insufficient in-depth analysis and utilization of the data obtained after detection. To address these issues, we developed PandaTrack, a low-cost, artificial intelligence-based animal behavior monitoring system for captive giant pandas. The system integrates an improved YOLOv8n object detection model, movement trajectory extraction, grid-based spatial mapping, Getis–Ord Gi* hotspot and coldspot analysis, result visualization, and database storage. The results showed that the improved YOLOv8n model achieved a precision of 96.05% in giant panda object detection. This primarily reflects the performance of the object detection model and provides reliable detection capability for subsequent trajectory extraction and spatial behavior analysis. Beyond model detection performance, system-based analyses also revealed consistent functional-area utilization patterns across different exhibition halls, as well as differences in spatial utilization among individual pandas. The PandaTrack system provides empirical evidence for assessing spatial utilization patterns in captive giant pandas and offers a new approach to their research and management.",
-   "authors": [
-    "Kejun Wu",
-    "Jia Heng Li",
-    "Xueyang Fan",
-    "Xingyong Zhu",
-    "Kuixing Yang",
-    "Hao Zhang",
-    "Qinya Gao",
-    "Zihan Yin",
-    "Xinxin Fu",
-    "Peng Ren",
-    "Mingxi Li",
-    "Ye Wang"
-   ],
-   "journal": "Animals",
-   "url": "https://doi.org/10.3390/ani0004737638",
    "date": "2026-12-24",
    "first_seen": "2026-12-25",
    "score": 0.0,
@@ -27329,6 +27377,32 @@
    ],
    "journal": "Animals",
    "url": "https://doi.org/10.3390/ani0004745623",
+   "date": "2026-12-24",
+   "first_seen": "2026-12-25",
+   "score": 0.0,
+   "matched": [],
+   "abstract_zh": ""
+  },
+  {
+   "doi": "10.3390/ani0004737638",
+   "title": "PandaTrack: A Computer Vision-Based Quantitative Spatial Behavioral Monitoring System for Captive Giant Pandas",
+   "abstract": "Computer vision technology has become an important approach to animal conservation and monitoring. However, existing computer vision-based monitoring methods for captive animals still have limitations in detection performance, long-term application, and result visualization. Moreover, most of these methods focus primarily on individual identification and behavior detection, with insufficient in-depth analysis and utilization of the data obtained after detection. To address these issues, we developed PandaTrack, a low-cost, artificial intelligence-based animal behavior monitoring system for captive giant pandas. The system integrates an improved YOLOv8n object detection model, movement trajectory extraction, grid-based spatial mapping, Getis–Ord Gi* hotspot and coldspot analysis, result visualization, and database storage. The results showed that the improved YOLOv8n model achieved a precision of 96.05% in giant panda object detection. This primarily reflects the performance of the object detection model and provides reliable detection capability for subsequent trajectory extraction and spatial behavior analysis. Beyond model detection performance, system-based analyses also revealed consistent functional-area utilization patterns across different exhibition halls, as well as differences in spatial utilization among individual pandas. The PandaTrack system provides empirical evidence for assessing spatial utilization patterns in captive giant pandas and offers a new approach to their research and management.",
+   "authors": [
+    "Kejun Wu",
+    "Jia Heng Li",
+    "Xueyang Fan",
+    "Xingyong Zhu",
+    "Kuixing Yang",
+    "Hao Zhang",
+    "Qinya Gao",
+    "Zihan Yin",
+    "Xinxin Fu",
+    "Peng Ren",
+    "Mingxi Li",
+    "Ye Wang"
+   ],
+   "journal": "Animals",
+   "url": "https://doi.org/10.3390/ani0004737638",
    "date": "2026-12-24",
    "first_seen": "2026-12-25",
    "score": 0.0,
@@ -27383,21 +27457,6 @@
    "abstract_zh": ""
   },
   {
-   "doi": "10.3390/ani0004727965",
-   "title": "Selection of Welfare Indicators from Tamandua tetradactyla Under Human Care: Developing a Protocol Through Gap Analysis and Species-Specific Studies",
-   "abstract": "Welfare assessment of wild mammals continues to present a challenge, primarily due to the absence of species-specific protocols. This review analysed the stages involved in the development of a welfare protocol, considering particularly an ex-situ research program that benefited from a concerted, multi-institutional and multidisciplinary response to the threat of local extinction of wild Tamandua tetradactyla in Córdoba (Argentina). A gap analysis was firstly conducted to assess the welfare management of zoo-housed individuals supporting local education, conservation and research challenges. Secondly, in light of the paucity of available information, a range of research initiatives were undertaken, mostly through individual 24-h video analyses. Data were published (2013–2025) and a review was performed to select potential welfare indicators. These indicators were arranged according to the Welfare Quality® framework. Twenty-one indicators were identified, demonstrating methodological validity, reliability, and biological responsiveness. Several confounding biological factors were internally and externally identified. Considering the diversity of housing conditions, management practices, cultural contexts, and environmental conditions for these animals under human care, this initial analysis may facilitate the next step towards validating welfare indicators and developing a new validated protocol: feasibility testing across institutions to establish decision thresholds for poor and good welfare.",
-   "authors": [
-    "Juan M. Busso"
-   ],
-   "journal": "Animals",
-   "url": "https://doi.org/10.3390/ani0004727965",
-   "date": "2026-12-24",
-   "first_seen": "2026-12-25",
-   "score": 0.0,
-   "matched": [],
-   "abstract_zh": ""
-  },
-  {
    "doi": "10.3390/ani0004656232",
    "title": "Temporospatial and Kinetic Gait Adaptations During an Incremental Treadmill Exercise Test in Working and Sporting Dogs",
    "abstract": "Incremental treadmill exercise allows assessment of gait adaptations under standardized workloads. This retrospective study characterized temporospatial and kinetic responses during a four-stage incremental treadmill protocol in eleven dogs and assessed measurement repeatability. Pressure-sensitive treadmill analysis began at 5.4 km/h and 0% inclination, followed by 7% inclination at the same velocity and subsequent velocity increases to 7.1 and 8.9 km/h at 7% inclination. Three valid recordings per dog and stage were analyzed. Repeatability was assessed using coefficients of variation and intraclass correlation coefficients (ICCs, and stage and limb-region effects using generalized estimating equations. All variables had ICC values ≥ 0.75 except the symmetry index (0.737). The transition from S1 to S2, involving increased inclination at constant velocity, was associated with limited changes in stride length, cadence, and peak vertical force, whereas vertical impulse decreased (p &lt; 0.05). Subsequent stages characterized by higher velocities were associated with increased stride length and cadence, reaching 130.24 cm and 232.35 steps/min, respectively, while stance and double stance decreased. Forelimb peak vertical force increased from 228.57 to 328.60 N across the protocol. Vertical impulse decreased in both limb regions during later stages, and hind reach was lower at the final stage than at the first stage (all p &lt; 0.001). Distinct gait responses were observed across successive stages of the incremental treadmill protocol, providing a biomechanical characterization of gait adaptations under progressively increasing exercise demands.",
@@ -27410,6 +27469,21 @@
    ],
    "journal": "Animals",
    "url": "https://doi.org/10.3390/ani0004656232",
+   "date": "2026-12-24",
+   "first_seen": "2026-12-25",
+   "score": 0.0,
+   "matched": [],
+   "abstract_zh": ""
+  },
+  {
+   "doi": "10.3390/ani0004727965",
+   "title": "Selection of Welfare Indicators from Tamandua tetradactyla Under Human Care: Developing a Protocol Through Gap Analysis and Species-Specific Studies",
+   "abstract": "Welfare assessment of wild mammals continues to present a challenge, primarily due to the absence of species-specific protocols. This review analysed the stages involved in the development of a welfare protocol, considering particularly an ex-situ research program that benefited from a concerted, multi-institutional and multidisciplinary response to the threat of local extinction of wild Tamandua tetradactyla in Córdoba (Argentina). A gap analysis was firstly conducted to assess the welfare management of zoo-housed individuals supporting local education, conservation and research challenges. Secondly, in light of the paucity of available information, a range of research initiatives were undertaken, mostly through individual 24-h video analyses. Data were published (2013–2025) and a review was performed to select potential welfare indicators. These indicators were arranged according to the Welfare Quality® framework. Twenty-one indicators were identified, demonstrating methodological validity, reliability, and biological responsiveness. Several confounding biological factors were internally and externally identified. Considering the diversity of housing conditions, management practices, cultural contexts, and environmental conditions for these animals under human care, this initial analysis may facilitate the next step towards validating welfare indicators and developing a new validated protocol: feasibility testing across institutions to establish decision thresholds for poor and good welfare.",
+   "authors": [
+    "Juan M. Busso"
+   ],
+   "journal": "Animals",
+   "url": "https://doi.org/10.3390/ani0004727965",
    "date": "2026-12-24",
    "first_seen": "2026-12-25",
    "score": 0.0,
@@ -27486,27 +27560,6 @@
    "abstract_zh": ""
   },
   {
-   "doi": "10.3390/ani0004730431",
-   "title": "Dietary Milk Thistle (Silybum marianum) Seed Powder Alleviates Aflatoxin B1-Induced Impairment of Muscle Histology and Lipid Composition in Hybrid Grouper (Epinephelus fuscoguttatus ♀ × Epinephelus lanceolatus ♂)",
-   "abstract": "A 56-day feeding trial was conducted to test whether seed powder of milk thistle (Silybum marianum, SP) can offset the deterioration of muscle quality that aflatoxin B1 (AFB1) provokes in hybrid grouper (Epinephelus fuscoguttatus ♀ × Epinephelus lanceolatus ♂). Juveniles (14.18 ± 0.03 g; 30 fish per tank, in triplicate) were fed a basal diet (C), the same diet with 1% milk thistle seed powder (SP), with 1500 μg/kg AFB1 (AF), or with both (SP-AF). Crude lipid was lowest under AFB1, and SP-AF was intermediate, differing from neither C nor AF (p &gt; 0.05). Saturated fatty acids were least abundant in SP-AF, monounsaturated fatty acids peaked in AF, and the n-3 highly unsaturated fatty acid fraction (EPA + DHA) was lowest under AF and restored to the control level in SP-AF (p &lt; 0.05). Asp, Ser, Ala, Glu, His and Thr were most abundant in SP-AF, whereas Ile and Val were highest in C (p &lt; 0.05). AFB1 widened the intermyofibrillar spaces; these gaps narrowed once SP was supplied. At the mRNA level, SP-AF animals expressed more myog, gpx and cat than the AF group (p &lt; 0.05). Metabolomic profiling indicated that the cysteine and methionine pathway and folate biosynthesis were the routes most closely associated with the protective effect of SP, with purine metabolism rebalanced in parallel. Dietary 1% milk thistle seed powder therefore attenuates the AFB1-induced loss of muscle lipid and n-3 HUFA, although at this inclusion level it lowers fillet springiness and chewiness.",
-   "authors": [
-    "Hao Liu",
-    "Zihao Chen",
-    "Wenshan Cai",
-    "Luxi He",
-    "Hengyang Song",
-    "Guoyong Huang",
-    "Xiaohui Dong"
-   ],
-   "journal": "Animals",
-   "url": "https://doi.org/10.3390/ani0004730431",
-   "date": "2026-12-25",
-   "first_seen": "2026-12-26",
-   "score": 0.0,
-   "matched": [],
-   "abstract_zh": ""
-  },
-  {
    "doi": "10.3390/ani0004745563",
    "title": "Limb Salvage Using Negative Pressure Wound Therapy and Fish Skin Grafts in a Cat with Severe Bilateral Forelimb Trauma Complicated by Myiasis: A Case Report",
    "abstract": "A 2-year-old spayed British Shorthair cat was presented with bilateral forelimb soft tissue injuries of unknown origin, complicated by extensive myiasis, tissue loss and necrosis, a sternal fracture and metacarpal fractures. Staged wound management was initiated using negative pressure wound therapy (NPWT). Conventional NPWT was applied to one limb and NPWT with instillation and dwell time (NPWTi-d) with treatment subsequently switched according to wound-bed appearance. After twelve days, granulation tissue had developed on both forelimbs, permitting application of fish skin grafts to address the extensive tissue defects. NPWT was continued for three additional days to support graft adherence, followed by conventional bandaging with superabsorbent dressings. Additional interventions were required to manage complications because of digital necrosis and hypergranulation. Bandaging was discontinued after 12 weeks on the right and 19 weeks on the left forelimb. At the one-year follow-up, both forelimbs had been saved, with no substantial limitations in daily activities. Both limbs received both NPWT modalities; their individual effects cannot be compared in this case. Overall, the outcome was achieved through a multimodal treatment approach combining NPWT, NPWTi-d, surgical debridement, and fish skin grafting. This approach may represent a feasible limb-sparing treatment strategy.",
@@ -27543,6 +27596,27 @@
    ],
    "journal": "Animals",
    "url": "https://doi.org/10.3390/ani0004737773",
+   "date": "2026-12-25",
+   "first_seen": "2026-12-26",
+   "score": 0.0,
+   "matched": [],
+   "abstract_zh": ""
+  },
+  {
+   "doi": "10.3390/ani0004730431",
+   "title": "Dietary Milk Thistle (Silybum marianum) Seed Powder Alleviates Aflatoxin B1-Induced Impairment of Muscle Histology and Lipid Composition in Hybrid Grouper (Epinephelus fuscoguttatus ♀ × Epinephelus lanceolatus ♂)",
+   "abstract": "A 56-day feeding trial was conducted to test whether seed powder of milk thistle (Silybum marianum, SP) can offset the deterioration of muscle quality that aflatoxin B1 (AFB1) provokes in hybrid grouper (Epinephelus fuscoguttatus ♀ × Epinephelus lanceolatus ♂). Juveniles (14.18 ± 0.03 g; 30 fish per tank, in triplicate) were fed a basal diet (C), the same diet with 1% milk thistle seed powder (SP), with 1500 μg/kg AFB1 (AF), or with both (SP-AF). Crude lipid was lowest under AFB1, and SP-AF was intermediate, differing from neither C nor AF (p &gt; 0.05). Saturated fatty acids were least abundant in SP-AF, monounsaturated fatty acids peaked in AF, and the n-3 highly unsaturated fatty acid fraction (EPA + DHA) was lowest under AF and restored to the control level in SP-AF (p &lt; 0.05). Asp, Ser, Ala, Glu, His and Thr were most abundant in SP-AF, whereas Ile and Val were highest in C (p &lt; 0.05). AFB1 widened the intermyofibrillar spaces; these gaps narrowed once SP was supplied. At the mRNA level, SP-AF animals expressed more myog, gpx and cat than the AF group (p &lt; 0.05). Metabolomic profiling indicated that the cysteine and methionine pathway and folate biosynthesis were the routes most closely associated with the protective effect of SP, with purine metabolism rebalanced in parallel. Dietary 1% milk thistle seed powder therefore attenuates the AFB1-induced loss of muscle lipid and n-3 HUFA, although at this inclusion level it lowers fillet springiness and chewiness.",
+   "authors": [
+    "Hao Liu",
+    "Zihao Chen",
+    "Wenshan Cai",
+    "Luxi He",
+    "Hengyang Song",
+    "Guoyong Huang",
+    "Xiaohui Dong"
+   ],
+   "journal": "Animals",
+   "url": "https://doi.org/10.3390/ani0004730431",
    "date": "2026-12-25",
    "first_seen": "2026-12-26",
    "score": 0.0,
@@ -27593,6 +27667,54 @@
    "url": "https://doi.org/10.3390/ani0004761441",
    "date": "2026-12-25",
    "first_seen": "2026-12-26",
+   "score": 0.0,
+   "matched": [],
+   "abstract_zh": ""
+  },
+  {
+   "doi": "10.3390/ani0004768544",
+   "title": "Acute Cold Exposure Alters Physiological Responses, Cellular Redox Status, Iron Profiles, and Lipid Peroxidation in Butterfly Lizards (Leiolepis belliana)",
+   "abstract": "Physiological responses of butterfly lizards (Leiolepis belliana) were examined alongside biochemical responses in their blood cells during stepwise cooling from 25 °C to 13 °C. Physiological parameters were measured using a repeated-measures design in five male lizards, while in vitro studies used technical replicates from a single blood sample pooled from ten male lizards. Pairwise comparisons were adjusted using the Tukey–Kramer method. Both body temperature and respiratory frequency declined (both p &lt; 0.0001), whereas the highest pulse rate occurred at 15 °C (overall p &lt; 0.0001). No significant variation occurred in blood oxygen saturation (p = 0.1518). Cellular metabolic activity varied significantly across temperature levels (p = 0.0032), with higher activity at 13 °C than at 25 °C (p = 0.0016). Nitric oxide levels were lower at 23–13 °C than at 25 °C (p = 0.0002–0.0010). Hydrogen peroxide levels varied among temperatures (p = 0.0178), as did catalase and glutathione peroxidase activities, ferrous and ferric iron levels, and vitamin E levels (all p &lt; 0.0001). Total antioxidant capacity (p = 0.1706) and reduced glutathione levels (p = 0.1325) did not differ significantly. Malondialdehyde levels were higher at 23, 17, 15, and 13 °C than at 25 °C (p = 0.0355, 0.0047, 0.0047, and 0.0024, respectively). These findings demonstrate distinct physiological responses to acute cooling and biochemical alterations in pooled blood cells under in vitro conditions but do not establish systemic oxidative stress in living butterfly lizards. Future studies should use independent blood samples from individual animals.",
+   "authors": [
+    "Rattanatrai Chaiyasing",
+    "Pawarat Chancharoen",
+    "Komsan Keawseejan",
+    "Thanakorn Intarak",
+    "Phalita Vardhanavasin",
+    "Worapol Aengwanich"
+   ],
+   "journal": "Animals",
+   "url": "https://doi.org/10.3390/ani0004768544",
+   "date": "2026-12-29",
+   "first_seen": "2026-12-30",
+   "score": 0.0,
+   "matched": [],
+   "abstract_zh": ""
+  },
+  {
+   "doi": "10.3390/ani0004748551",
+   "title": "Oral and Nasal Bacterial and Fungal DNA Profiles in Free-Ranging Polar Bears",
+   "abstract": "We analyzed bacterial and fungal DNA from oral and nasal swabs from 15 free-ranging polar bears (Ursus maritimus) inhabiting offshore, natural onshore, or settlement-associated environments using 16S rRNA gene and ITS2 amplicon sequencing. The oral bacterial core comprised ten genera, including Moraxella, Bergeyella, Ursidibacter, and Streptococcus, while the nasal one comprised Moraxella and Bergeyella. Nine of the ten oral and both nasal bacterial core genera met the core member criterion at every sampling location. Bacterial composition differed between the two mucosae in all 15 bears (paired PERMANOVA, partial R2 = 0.698, q = 0.00018). In contrast, among the nine bears with paired fungal DNA profiles, we found no consistent anatomical difference (partial R2 = 0.113, q = 0.406) despite high within-animal dissimilarity (mean Bray–Curtis = 0.798). Fungal cores comprised Cladosporium in the mouth and Cladosporium, Vishniacozyma, and Penicillium in the nose. Comparisons among locations revealed differences in oral bacteria only between the two Novaya Zemlya groups (q = 0.024), whereas oral fungal DNA composition differed in all three pairwise comparisons (q = 0.0079 for each). Overall, the two mucosae harbored a consistent bacterial core across locations. Fungal DNA was more strongly associated with sampling location than with mucosal site.",
+   "authors": [
+    "Tatiana A. Kuznetsova",
+    "Maksim V. Vecherskii",
+    "David R. Khayrullin",
+    "Stepan A. Chaporov",
+    "Svetlana M. Artemyeva",
+    "Evgeny A. Ivanov",
+    "Ivan A. Mizin",
+    "Ilya N. Mordvintsev",
+    "Nikita G. Platonov",
+    "Sergey V. Naidenko",
+    "Artem I. Isachenko",
+    "Renata E. Lazareva",
+    "Ksenia M. Shestakova",
+    "Viatcheslav V. Rozhnov"
+   ],
+   "journal": "Animals",
+   "url": "https://doi.org/10.3390/ani0004748551",
+   "date": "2026-12-29",
+   "first_seen": "2026-12-30",
    "score": 0.0,
    "matched": [],
    "abstract_zh": ""
