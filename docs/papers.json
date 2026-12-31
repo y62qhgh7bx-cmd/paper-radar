@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-30T04:03:37+00:00",
+ "updated": "2026-12-31T03:52:44+00:00",
  "papers": [
   {
    "doi": "10.1186/s12711-026-01108-y",
@@ -1413,6 +1413,34 @@
     "egg quality"
    ],
    "abstract_zh": "產蛋雞的精準礦物質營養對生產效能至關重要，然而，當結合維生素D代謝物時，以有機礦物質來源取代無機礦物質來源的有效性仍存在不確定性。本研究旨在評估不同比例的鋅、錳和銅（無機與有機），在有或無添加 Active D-Conc®（一種以活性代謝物為基礎、提供膽鈣化醇和骨化三醇的添加劑）的情況下，對生產性能、骨骼品質和雞蛋品質的影響。在為期 112 天的實驗期間，960 隻海蘭 W-36 (Hy-Line W-36) 產蛋雞接受 4 × 2 因子設計處理，測試四種礦物質來源比例和兩種添加劑添加水準。礦物質來源與 Active D-Conc® 之間的交互作用影響了產蛋總重、飼料轉換率和破裂蛋。在含有 100% 無機礦物質來源的飼料中補充 Active D-Conc®，可增加產蛋總重 (13.6%) 和骨強度 (16.2%)，同時降低每單位產蛋重的飼料轉換率 (13.3%)。在含有 100% 有機礦物質來源的飼料中，與未補充的對照組相比，添加 Active D-Conc® 可增加產蛋總重 (4.5%)、骨重 (7.6%)、骨強度 (16.4%) 和西多指數 (Seedor index, 3.2%)，同時降低每單位產蛋重的飼料轉換率 (3.2%) 和破裂蛋 (35.7%)。此外，補充 Active D-Conc® 增加了骨灰分 (5.2%)、骨礦物質密度 (2.7%)、蛋白高度 (3.3%) 和哈氏單位 (Haugh unit, 1.5%)，但降低了產蛋率。整體而言，在含有 100% 無機 (6.3%)、50% 無機 + 50% 有機 (6.1%) 以及 100% 有機 (3.2%) 礦物質來源的飼料中，添加 Active D-Conc® 皆使西多指數增加。結論指出，礦物質來源與 Active D-Conc® 補充劑的效果取決於所評估的特定參數以及日糧因子之間的交互作用。因此，礦物質來源比例與添加劑的添加應根據目標產蛋性能、雞蛋品質和骨骼品質的反應來進行考量。"
+  },
+  {
+   "doi": "10.3390/ani0004746443",
+   "title": "Effects of Four Monochromatic LEDs and a White LED Light on Growth Performance, Carcass Traits, and Intestinal Morphology in Male Slow-Growing Yellow-Feathered Broilers",
+   "abstract": "Light color is an essential environmental factor in poultry production, but its effects on slow-growing broilers over a full rearing cycle remain unclear. This study surveyed the effects of five LED light colors spectra on growth performance, carcass traits, intestinal health, and the insulin-like growth factor 1 (IGF-1) axis in male yellow-feathered broilers. A total of 1920 one-day-old male yellow-feathered broilers were randomly assigned to five treatments: yellow light (YL), green light (GL), red light (RL), blue light (BL), and white light (WL), with six replicates of 64 birds. The birds were reared under 24 h continuous illumination at 30 lx for 61 d. Compared with YL and RL, BL lowered the overall (1–61 d) feed conversion ratio (p &lt; 0.05), but it did not differ significantly from GL or WL. Final body weight, carcass traits, and organ indices were not affected (p &gt; 0.05). BL had the greatest duodenal villus height, a greater jejunal villus height than YL and RL (p &lt; 0.05), and lower duodenal LITAF mRNA expression than GL and RL (p &lt; 0.05). Serum endotoxin was lower in BL, RL, and WL than in YL and GL (p &lt; 0.05), whereas tight junction gene expression was unaffected. These findings demonstrate that monochromatic blue light improved finisher-phase growth and overall feed efficiency, accompanied by improved villus morphology in part of the small intestine and lower duodenal expression of LITAF, a transcriptional regulator of TNF-α, whereas tight junction gene expression was unaffected.",
+   "authors": [
+    "Hongbin Li",
+    "Shengchun Feng",
+    "Yunzhi Peng",
+    "Songbo Wang",
+    "Hong Liu",
+    "Zixiao Deng",
+    "Gengqiang Li",
+    "Huize Tan"
+   ],
+   "journal": "Animals",
+   "url": "https://doi.org/10.3390/ani0004746443",
+   "date": "2026-12-30",
+   "first_seen": "2026-12-31",
+   "score": 25.0,
+   "matched": [
+    "broiler",
+    "feed efficiency",
+    "feed conversion ratio",
+    "carcass",
+    "poultry"
+   ],
+   "abstract_zh": ""
   },
   {
    "doi": "10.3390/poultry5050070",
@@ -4369,6 +4397,58 @@
    "abstract_zh": ""
   },
   {
+   "doi": "10.3390/ani0004755086",
+   "title": "Different Sources of Bacillus subtilis Differentially Modulate Growth Performance, Immune and Antioxidant Status, and Cecal Microbiota in Yellow-Feathered Broilers",
+   "abstract": "With the global restriction of in-feed antibiotic growth promoters, Bacillus subtilis probiotics have been increasingly used in poultry production, but their efficacy can vary among commercial products because of differences in strain characteristics, viable spore dosage, formulation and carrier composition. Head-to-head comparative data for commercial Bacillus subtilis products in Chinese yellow-feathered broilers remain limited. This study evaluated four commercial Bacillus subtilis products under a commercial-relevant viable-dose-standardized regime, focusing on growth performance, serum immune and stress-related indices, antioxidant capacity and cecal microbiota. In a 70-day trial, 180 day-old female yellow-feathered broilers were randomly assigned by cage to a basal diet alone or with Aixikang Bacillus subtilis (AXK), Calsporin® Bacillus subtilis C-3102 (KSB), Clostat® Bacillus subtilis PB6 (KLS), or a Chr. Hansen Bacillus subtilis product (CHR) (six cages of six broilers per diet). Supplemented diets targeted 2.0 × 109 colony-forming units/kg feed based on manufacturer-declared viable counts. Grower-phase average daily gain was higher in AXK and KSB than in KLS (36.41, 36.53, and 32.64 g/broiler/day, respectively). None of the supplemented groups differed detectably from controls in grower-phase gain. Whole-trial gain and feed conversion ratio did not differ detectably among diets. At day 70, all supplemented groups had lower serum pro-inflammatory cytokine and malondialdehyde concentrations and higher interleukin-10 concentrations and antioxidant enzyme activities than controls. CHR had the highest interleukin-10 and lowest malondialdehyde concentrations. Cecal Shannon diversity was higher in KSB than in CHR. Diet accounted for 16.2% of Bray-Curtis variation, with unequal within-diet dispersion. AXK versus KSB was the only pairwise PERMANOVA contrast that passed correction, and within-diet dispersion was higher in KSB. CHR had higher relative abundances of Proteobacteria, Pseudomonadaceae, and Nocardiaceae than controls. No taxon–host association passed correction after accounting for diet. In summary, despite identical labelled spore dosages, commercial Bacillus subtilis products do not produce equivalent biological effects. Serum immune-antioxidant biomarkers are more suitable for distinguishing product differences than growth performance, yet the practical production benefits brought about by these biomarker alterations remain to be verified.",
+   "authors": [
+    "Renzhao Fan",
+    "Pingdong Lin",
+    "Kangle Li",
+    "Shuangbo Huang",
+    "Xinzhu Chen"
+   ],
+   "journal": "Animals",
+   "url": "https://doi.org/10.3390/ani0004755086",
+   "date": "2026-12-30",
+   "first_seen": "2026-12-31",
+   "score": 16.0,
+   "matched": [
+    "broiler",
+    "feed conversion ratio",
+    "poultry"
+   ],
+   "abstract_zh": ""
+  },
+  {
+   "doi": "10.3390/ani0004772739",
+   "title": "Effects of Diacylglycerol Esterified with Lauric and Butyric Acids on Growth Performance, Meat Quality and Intestinal Health of Broilers",
+   "abstract": "This study evaluated the in vitro digestion characteristics of diacylglycerol esterified with lauric and butyric acids (DG) and its effects on growth performance, carcass characteristics, meat quality, and intestinal health in broilers. A total of 400 one-day-old male Arbor Acres broilers were assigned to five dietary treatments (eight replicate pens of 10 birds) for 42 d: a basal diet (CON), a basal diet supplemented with 200 mg/kg zinc bacitracin or 400, 800, or 1200 mg/kg DG. Free fatty acids accounted for 7.11% and 95.59% of the detected lipid peak area after simulated gastric and intestinal digestion, respectively. Compared with CON, DG800 increased average daily gain during both phases, final body weight, and apparent total tract digestibility of dry matter and apparent nitrogen retention. DG800 reduced breast muscle cooking loss and increased the contents of palmitic acid, oleic acid and total monounsaturated fatty acids. Abdominal fat index increased linearly with DG level. DG800 increased jejunal villus height and villus height-to-crypt depth ratio, upregulated tight junction-related genes, and downregulated inflammation-related genes. DG supplementation had limited effects on gut microbiota composition. Overall, 800 mg/kg DG improved growth performance, carcass weight, meat quality, and intestinal health in broilers under the present conditions.",
+   "authors": [
+    "Peng Wang",
+    "Mengqi Li",
+    "Yange Kong",
+    "Huanhuan Cao",
+    "Ying Zhong",
+    "Xiaotong Yan",
+    "Xiaotong Ding",
+    "Liping Gan",
+    "Hanzhen Qiao",
+    "Tengpeng Liu",
+    "Jinrong Wang"
+   ],
+   "journal": "Animals",
+   "url": "https://doi.org/10.3390/ani0004772739",
+   "date": "2026-12-30",
+   "first_seen": "2026-12-31",
+   "score": 16.0,
+   "matched": [
+    "broiler",
+    "meat quality",
+    "carcass"
+   ],
+   "abstract_zh": ""
+  },
+  {
    "doi": "10.1080/00071668.2026.2699735",
    "title": "Effect of tannic acid and chitosan supplementation on growth performance, antioxidant status, immune function, and caecal microbial diversity of Pekin duck aged 0 to 21 days",
    "abstract": "1. Tannic acid (TA) and chitosan (CH) are natural compounds with antioxidant, antimicrobial and immunomodulatory bioactivities. This study evaluated the effects of dietary TA, CH and their combination on White Pekin ducks aged 0 to 21 d.2. A total of 336 one-day-old Pekin ducks were randomly assigned to one of four dietary treatments with six replicate cages per treatment and 14 birds per cage. The treatments included a basal diet (CON), CON +0.2% TA, CON +0.2% CH and CON +0.2% TA + 0.2% CH. The trial lasted 21 d.3. Dietary supplementation with 0.2% TA alone increased average daily gain (p < 0.05), while 0.2% CH decreased thymus weight and thymus index (p < 0.05). Both TA and CH alone improved serum antioxidant status and immunoglobulin levels, but their combination did not give any synergistic effects.4. All supplemented diets modified caecal microbial community structure, which significantly reduced the relative abundance of Proteobacteria at the phylum level and Desulphovibrio at the genus level (p < 0.05).5. In conclusion, 0.2% TA alone improved growth performance, while 0.2% CH alone enhanced antioxidant and immune function in 0–21 d Pekin ducks. The combination of TA and CH showed no synergistic benefits. Both compounds beneficially modulated caecal microbiota by inhibiting potentially harmful taxa. These results indicated that single supplementation of TA or CH is more suitable for Pekin duck production.",
@@ -5499,6 +5579,31 @@
    "matched": [
     "breeding",
     "semen"
+   ],
+   "abstract_zh": ""
+  },
+  {
+   "doi": "10.3390/ani0004728532",
+   "title": "Mucispirillum sp. As a Candidate Indicator for Caecal Predicted Butyrate-Related Functions and Pathogen Antagonism in Free-Range Chickens",
+   "abstract": "Members of the genus Mucispirillum are spiral-shaped, anaerobic bacteria residing in the intestinal mucus layer of several vertebrate species, including chickens. Although its ecological role remains partially understood, recent evidence links Mucispirillum sp. to intestinal barrier maintenance, mucosal immune modulation, and cross-feeding interactions with butyrate-producing bacteria. In this study, a total of 18 chickens reared under a free-range management system were euthanized at two time points: 9 birds at 28 days of age, before outdoor access (I = Indoor) and 9 birds at 56 days of age, prior to slaughter (O = Outdoor). Caecal contents were collected for microbiota analyses. Mucispirillum sp. was not detected in the I group and was captured exclusively in the caecum of all free-range chickens with a mean proportion &gt; 1% (p = 0.00613 for the I vs.O comparison, with Bonferroni correction). The occurrence of Mucispirillum sp. coincided with an enrichment of predicted KEGG microbial functions related to butyrate production in the O group. Our findings suggest an association between outdoor access in poultry production and differences in gut microbial communities, suggesting Mucispirillum sp. as a potential microbial marker of gut health in free-range broilers.",
+   "authors": [
+    "Lorena Coretti",
+    "Marzia Sapio",
+    "Ludovico Dipineto",
+    "Antonino Pace",
+    "Antonio Santaniello",
+    "Alessandro Fioretti",
+    "Luca Borrelli"
+   ],
+   "journal": "Animals",
+   "url": "https://doi.org/10.3390/ani0004728532",
+   "date": "2026-12-30",
+   "first_seen": "2026-12-31",
+   "score": 14.0,
+   "matched": [
+    "chicken",
+    "broiler",
+    "poultry"
    ],
    "abstract_zh": ""
   },
@@ -8583,6 +8688,30 @@
    "abstract_zh": ""
   },
   {
+   "doi": "10.3390/ani0004782171",
+   "title": "Genome-Wide Association Analysis of Four Semen Traits in a Multibreed Cohort from a Commercial Boar Stud in Guangxi, China",
+   "abstract": "Associations between single nucleotide polymorphisms (SNPs) and boar semen traits can help explain individual differences in semen output and quality. We analyzed 4465 collection records from 177 boars at a commercial stud in Guangxi, China. Mixed models were used to estimate repeatability for ejaculate volume, sperm concentration, total motility, and abnormality rate and to test their associations with 45,684 autosomal SNPs. Repeatability was highest for total motility (0.628) and lowest for sperm concentration (0.347). No SNP met the genome-wide significance threshold. The strongest signal was for total motility at CNC10171067 (p = 6.66 × 10−6, Benjamini–Hochberg-adjusted p = 0.152). In the additive model, the estimated effects per A allele were −6.47 percentage points for motility and +4.27 percentage points for abnormality rate. The A allele at CNCB10003432 showed a similar pattern and was also associated with lower sperm concentration. The estimated effect of the G allele at CNC10111612 on ejaculate volume was positive in all four purebred groups. Keratin filament enrichment for motility and protease inhibitor enrichment for abnormality rate each depended on a single gene cluster. These preliminary findings highlight candidate loci for independent evaluation of semen quality and ejaculate volume across breeds.",
+   "authors": [
+    "Hui Zhang",
+    "Ruifeng Zhang",
+    "Chong Zhang",
+    "Xian Tong",
+    "Youen Xiao",
+    "Jinglei Si",
+    "Xiaohong Liu",
+    "Peiqing Cong"
+   ],
+   "journal": "Animals",
+   "url": "https://doi.org/10.3390/ani0004782171",
+   "date": "2026-12-30",
+   "first_seen": "2026-12-31",
+   "score": 10.0,
+   "matched": [
+    "semen"
+   ],
+   "abstract_zh": ""
+  },
+  {
    "doi": "10.1186/s40104-026-01503-x",
    "title": "Chestnut–quebracho tannins shape the fecal metabolome of weaned pigs through microbiota-dependent urolithin production",
    "abstract": "Background Chestnut and quebracho tannins may support gut health in weaned piglets, but their efficacy likely depends on farm environment and microbial capacity to convert tannins into bioactive metabolites. This study evaluated the effects of a blend of chestnut-derived hydrolysable tannins and quebracho-derived condensed tannins on growth performance, diarrhea occurrence, gut metagenome, and fecal metabolome in piglets reared under two commercial farm conditions. A total of 160 weaned piglets (initial body weight 6.53 ± 0.13 kg) were assigned to a 2 × 2 factorial design comprising 2 weaning units (W1 and W2) and 2 dietary treatments (control diet or control diet + 2 g/kg tannin blend; 40 piglets per treatment × farm). The trial lasted 76 d, with weighings at T0 (entry into weaning, median 28 d), T1 (d 35), T2 (d 49), and T3 (d 76). Fecal scores and samples were collected at T1, T2, and T3 for shotgun metagenomics (155 samples per time point) and untargeted metabolomics, and targeted urolithin quantification was performed in tannin-treated piglets at T1 and T2. Results Tannin supplementation did not affect overall growth performance throughout the weaning phase, but reduced diarrhea occurrence at T2 in W2 ( P = 0.032). Species-level beta diversity was consistently affected by treatment across time points ( R 2 = 0.01–0.03; P &lt; 0.01), whereas alpha diversity was mainly farm-driven during the early post-weaning phase. Linear discriminant analysis effect size identified farm-dependent taxonomic markers, including Escherichia coli in control pigs from W1 at T1 and Megasphaera elsdenii , Faecalibacterium prausnitzii , and Lactobacillus amylovorus in tannin-treated pigs at later time points. Untargeted metabolomics revealed treatment-related fecal signatures, with isourolithin A and urolithin B among the most discriminant metabolites in treated pigs, especially in W2. Targeted analysis identified 3 urolithin metabotypes (metabotype B in 50.0% of samples), with higher isourolithin A, urolithin B, and urolithin A in W2 than W1 at T2 ( P &lt; 0.01). Network integration identified candidate cooperative microbial consortia associated with urolithin production, including Ellagibacter isourolithinifaciens ; these co-abundance associations are correlative and remain to be functionally validated. Conclusions Overall, chestnut–quebracho tannins were associated with a farm-dependent reduction in post-weaning diarrhea and modulated the gut ecosystem through microbiota-dependent polyphenol metabolism.",
@@ -9207,6 +9336,63 @@
    "matched": [
     "feed conversion ratio",
     "amino acid"
+   ],
+   "abstract_zh": ""
+  },
+  {
+   "doi": "10.3390/ani0004778605",
+   "title": "Exploring Genetic Variants and Candidate Genes Associated with Growth Traits in Dumeng Sheep Using Multi-Model Genome-Wide Association Analysis",
+   "abstract": "Growth traits are economically important in sheep production, yet their genetic basis in Dumeng sheep remains poorly understood. This study aimed to explore genetic variants and candidate genes associated with growth traits. Using whole-genome resequencing data from 300 Dumeng sheep, three genome-wide association study (GWAS) approaches (GCTA, GEMMA, and FarmCPU) were applied to five traits: body weight (BW), body length (BL), chest circumference (CC), chest width (CW), and cannon bone circumference (CBC). Functional annotation, candidate gene screening, and haplotype analysis were subsequently performed. A total of 218 single-nucleotide polymorphisms (SNPs) were detected, of which 129 were consistently detected across all three approaches, with 53, 25, 12, 34, and 5 SNPs associated with the respective traits. Nine potential candidate genes were screened: LTBP2, GAS7, CFDP1, KAT6B, RORB, OLFM1, SMARCAD1, PIRT, and SPOCK1. Sixteen haplotype blocks were identified, with five haplotype combinations exhibiting relatively high phenotypic values. Kompetitive allele-specific PCR genotyping and subsequent association analysis of six candidate SNPs in an independent population of 297 Dumeng sheep showed that some loci remained significantly associated with their corresponding growth traits. The screening conducted in this study yielded nine candidate genes potentially associated with growth traits in Dumeng sheep. These findings provide a basis for further investigation of the genetic basis of growth traits and functional validation of the candidate genes, as well as for evaluating the potential utility of the genetic markers in marker-assisted selection in Dumeng sheep.",
+   "authors": [
+    "Chunyan Zhang",
+    "Dongyue Wang",
+    "Xinle Wang",
+    "Youjun Rong",
+    "Lifei Zhang",
+    "Mingzhu Zhang",
+    "Yunpeng Qi",
+    "Yunxia Hu",
+    "Nan Su",
+    "Shaopeng Zhang",
+    "Yanjun Zhang",
+    "Ruijun Wang"
+   ],
+   "journal": "Animals",
+   "url": "https://doi.org/10.3390/ani0004778605",
+   "date": "2026-12-30",
+   "first_seen": "2026-12-31",
+   "score": 9.0,
+   "matched": [
+    "sheep",
+    "gwas"
+   ],
+   "abstract_zh": ""
+  },
+  {
+   "doi": "10.3390/ani0004764367",
+   "title": "Effects of Dietary Protein Levels on Growth Performance, Blood Biochemistry, Ruminal Fermentation and Rumen Microorganisms of Belgian Blue × Simmental Crossbred Calves",
+   "abstract": "Dietary protein is critical for ruminant development, yet the appropriate crude protein (CP) concentration for Belgian Blue × Simmental crossbred calves remains to be determined. This trial evaluated three dietary CP levels: low-protein (LP, 14.00%), moderate-protein (MP, 15.50%), and high-protein (HP, 17.00%). Twenty-four male calves at 6 months of age (initial BW: 173.79 ± 0.74 kg) were randomly allocated to three treatments (n = 8 per group) and fed for 74 d (14 d adaptation followed by a 60-d measurement period), with each calf housed individually as one experimental unit. Growth performance was monitored during the 60-d period; serum and ruminal fermentation indices were determined on days 30 and 60, and ruminal microbiota on day 60. Compared with the LP diet, the HP diet resulted in higher final body weight, average daily gain, and body oblique length and a lower feed conversion ratio (p &lt; 0.05), whereas the MP diet showed intermediate values without significant differences from either LP or HP. Serum urea and glucose showed diet × time interactions: LP had higher glucose during days 0–30, whereas LP had higher urea during days 31–60 than MP and HP. Diet main effects were observed for AST, LDL-C, and SOD (p &lt; 0.05). For ruminal fermentation, diet × time interactions were observed for NH3-N, isovaleric acid, and the acetate:propionate ratio (p &lt; 0.05); diet main effects were observed for acetic acid, propionic acid, butyric acid, and total VFA, with higher values in MP and HP than in LP (p &lt; 0.05). Ruminal bacterial α-diversity was not affected by dietary CP level (p &gt; 0.05). At the phylum level, Bacteroidota was lower in MP than in LP and HP, and Spirochaetota increased progressively from LP to HP (p &lt; 0.05); at the genus level, Prevotella and Xylanibacter were higher in MP and HP than in LP, whereas Bacteroides was highest in LP (p &lt; 0.05). In conclusion, within this experimental range, HP was associated with greater growth performance and feed efficiency, while MP was associated with altered ruminal fermentation and microbial composition; these findings may be relevant for tailoring dietary CP supply to the growth and metabolic needs of crossbred calves.",
+   "authors": [
+    "Shanshan Ju",
+    "Jing Tian",
+    "Lixiang Liu",
+    "Di Wu",
+    "Zhimin Gao",
+    "Xusheng Hao",
+    "Xiaolong Wu",
+    "Yingqian Wang",
+    "Liang Guan",
+    "Rugang Tian",
+    "Feng Gao"
+   ],
+   "journal": "Animals",
+   "url": "https://doi.org/10.3390/ani0004764367",
+   "date": "2026-12-30",
+   "first_seen": "2026-12-31",
+   "score": 9.0,
+   "matched": [
+    "feed efficiency",
+    "feed conversion ratio"
    ],
    "abstract_zh": ""
   },
@@ -10498,6 +10684,28 @@
    "abstract_zh": ""
   },
   {
+   "doi": "10.3390/ani0004202486",
+   "title": "Culling Dynamics and Risk Factors in Peri-Urban and Rural Dairy Herds of Kabul, Afghanistan: A Retrospective Study of Causes, Seasonality, and Management Implications",
+   "abstract": "This retrospective study examined culling causes and risk factors in dairy cows from 51 smallholder farms (≈32 peri-urban in eastern Kabul districts; ≈19 rural/village-based in western Kabul) in Kabul Province, Afghanistan (2020–2025; n = 800 culled cows). Infertility (15.8%) and senescence/old age (15.3%) were the predominant causes of removal, followed by voluntary sales (11.6%), suspected abomasal ulcers (9.0%), mastitis (8.6%), and suspected theileriosis (5.1%). Multivariable Cox proportional hazards regression identified higher milk yield (HR = 1.45, 95% CI 1.22–1.72, p &lt; 0.001), larger herd size (HR = 1.32, 95% CI 1.10–1.58, p = 0.002), parity ≥ 3, Holstein-like breed, and western rural location as significant predictors of increased culling hazard. Culling exhibited marked seasonality, peaking in summer (37.0%), coinciding with heat stress, reduced feed quality, and heightened tick-borne disease transmission. Compared with Estonian registry benchmarks (&gt;140,000 cows), Kabul herds showed elevated reproductive and economic/management-related culling but markedly lower lameness/hoof disorders, underscoring the influence of limited veterinary infrastructure, preventive care access, and economic pressures in resource-constrained smallholder systems. Patterns align with those reported from South Africa (infertility 30–38%), Saudi Arabia (seasonal theileriosis spikes 5.1–25.3%), and Uruguay (reproductive/udder disorders &gt; 60%), yet are intensified locally by infrastructural deficits, recurrent droughts, and traditional husbandry practices. The findings highlight the multifactorial drivers of culling in Afghanistan’s peri-urban and rural dairy sector and emphasize the need for integrated interventions: enhanced reproductive monitoring, mastitis prevention, tick/vector control, nutritional optimization during transition periods, and strengthened veterinary extension services. Empowering farmer education, data-driven decision support, and women’s participation in small-scale dairy operations offers pathways to reduce involuntary culling, extend cow longevity, improve productivity, and promote sustainable livelihoods in post-conflict settings.",
+   "authors": [
+    "Shahpoor Rahmati",
+    "Ehsanallah Afshari Safavi",
+    "Gholamreza Mohammadi"
+   ],
+   "journal": "Animals",
+   "url": "https://doi.org/10.3390/ani0004202486",
+   "date": "2026-12-30",
+   "first_seen": "2026-12-31",
+   "score": 8.0,
+   "matched": [
+    "fertility",
+    "nutrition",
+    "disease",
+    "heat stress"
+   ],
+   "abstract_zh": ""
+  },
+  {
    "doi": "10.1080/00071668.2026.2721464",
    "title": "In silico evaluation of selected plant-based compounds as potent dual target inhibitors against highly pathogenic avian influenza H5N1 virus",
    "abstract": "1. Influenza viruses remain a serious global health issue due to their high morbidity and mortality rates. Among them, avian influenza H5N1 virus is highly pathogenic, causing up to 100% mortality in poultry. As the avian influenza H5N1 virus continues to mutate across different regions, understanding multiple viral proteins, particularly the mutated haemagglutinin (HA) and neuraminidase (NA), is crucial for effective control.2. In this study, dual-target inhibitors capable of neutralising both HA and NA were developed, and a comprehensive in silico analysis was performed on different variants collected over the past decade. Structural modelling revealed conserved domains in NA (A0A1I9QM14, China) and HA (A0A0A0V4U2, Bali), which were selected for ligand docking.3. Twenty active compounds, traditionally used as natural feed additives in broiler chicken diets, were screened using protein-ligand docking, ADME profiling, and molecular dynamics (MD) simulations. Quercetin and luteolin emerged as promising dual-target inhibitors, showing high binding affinity, drug-likeness, and favourable toxicity profiles. The binding free energy (ΔG = −8 ± 0.2 kcal/mol) from docking studies confirmed their inhibitory potential against avian influenza H5N1 virus HA and NA.4. The results demonstrated that virtual screening of natural compounds can effectively identify those effective against influenza virus surface proteins. This integrative computational-experimental strategy supported the development of novel plant-derived antiviral agents with potential applications for disease control.",
@@ -11299,6 +11507,29 @@
    "matched": [
     "feed conversion ratio",
     "fcr"
+   ],
+   "abstract_zh": ""
+  },
+  {
+   "doi": "10.3390/ani0004724938",
+   "title": "Effects of Hermetia Illucens Larval Fat and Different Dietary Fat Sources on the Gastrointestinal Microecosystem of Broilers",
+   "abstract": "A total of 500 one-day-old chicks were allocated to five dietary treatments (10 replicate pens of 10 birds each), to investigate the effects of Hermetia illucens (black soldier fly larval; BSFL) fat, soybean oil, rapeseed oil, pig lard, and beef tallow on gastrointestinal tract (GIT) pH, short-chain fatty acid profiles, bacterial enzyme activity, and microbiota composition. Dietary fat source did not affect (p &gt; 0.05) digesta pH in the crop, gizzard, or jejunum, although cecal pH showed a tendency among treatments (p = 0.063). Dietary fat sources differentially affected SCFA profiles across GIT segments, with the BSFL fat increasing (p &lt; 0.05) butyric acid concentrations in the crop and gizzard and modulating the proportions of acetic, propionic, and butyric acids. Compared with beef tallow, the BSFL fat reduced (p &lt; 0.05) the activity of α-glucosidase, β-glucosidase, and β-galactosidase in the crop, while decreasing cecal β-galactosidase activity but increasing β-glucuronidase activity. Differences in microbial composition were also observed, including changes in Ruminococcus torques group, Faecalibacterium, Pediococcus, Kurthia, and Oscillospiraceae. The BSFL fat was further associated with enrichment of selected bacterial groups, including Lactobacillus and Holdemania in the ceca. The effects of BSFL fat on GIT biochemical and microbial characteristics varied among GIT compartments and measured endpoints. The selected responses were similar to those observed with soybean or rapeseed oil, whereas the other responses were distinct. These findings demonstrate that the effects of dietary fat sources on the broiler GIT microecosystem are compartment and outcome dependent.",
+   "authors": [
+    "Muhammad Rumman Aslam",
+    "Bartosz Kierończyk",
+    "Piotr Szymkowiak",
+    "Liliana Ciesielska",
+    "Mateusz Rawski",
+    "Damian Józefiak"
+   ],
+   "journal": "Animals",
+   "url": "https://doi.org/10.3390/ani0004724938",
+   "date": "2026-12-30",
+   "first_seen": "2026-12-31",
+   "score": 7.0,
+   "matched": [
+    "broiler",
+    "pig"
    ],
    "abstract_zh": ""
   },
@@ -12674,6 +12905,37 @@
    "matched": [
     "meat quality",
     "carcass"
+   ],
+   "abstract_zh": ""
+  },
+  {
+   "doi": "10.3390/ani0004708234",
+   "title": "miR-15b-5p Peaks at Puberty and Reduces Viable Leydig Cell Number in Primary Cultured Leydig Cells from Hu Sheep",
+   "abstract": "MicroRNAs regulate testicular development and steroidogenesis, but hormone data from miRNA-manipulation experiments are confounded when the miRNA also affects cell viability. Total testosterone output depends on both viable cell number and per-cell steroidogenic capacity, yet these two factors are rarely disentangled. We performed small-RNA sequencing on Hu sheep testes at birth (P0), sexual maturity (P180), and body maturity (P360), and identified 469, 54, and 389 differentially expressed miRNAs in the three pairwise comparisons. miR-15b-5p, which peaked at P180, was selected for characterization. Integrating single-cell transcriptomic data, we found that its predicted targets displayed a stage-specific expression pattern: fetal-associated targets (e.g., SLC2A3) were enriched in fetal Leydig cells (FLCs), whereas pro-survival regulators (e.g., MCL1) remained expressed in mature Leydig cells (ALCs). In primary Leydig cells isolated from P180, miR-15b-5p overexpression reduced viable cell number and total testosterone output, while inhibition elevated both. Overexpression was accompanied by BCL2 downregulation and BAX upregulation, consistent with the single-cell prediction. After normalization to viable-cell counts, testosterone production no longer differed significantly between the mimic and negative-control groups, suggesting that the drop in total testosterone was associated with the reduced number of viable cells. Because these measurements were made in bulk culture, a difference in steroidogenic capacity at the single-cell level cannot be excluded. These results identify miR-15b-5p as a candidate factor associated with Leydig cell maturation and viability, and show that its predicted targets shift from fetal-associated programs to mature pro-survival regulators. More importantly, this study demonstrates that hormone measurements in miRNA functional assays should be normalized against viable-cell counts when viability is perturbed. Direct target validation remains to be performed to establish causality.",
+   "authors": [
+    "Jie Su",
+    "Nan Jiang",
+    "Feifei Zhao",
+    "Chuanqiang Zhang",
+    "Taodi Liu",
+    "Yan Zhang",
+    "Zheng Yang",
+    "Hailong Zhao",
+    "Batu Baiyin",
+    "Zhiyong Qian",
+    "Yuting Guo",
+    "Yuan Ma",
+    "Guifang Cao",
+    "Caiyun Wang"
+   ],
+   "journal": "Animals",
+   "url": "https://doi.org/10.3390/ani0004708234",
+   "date": "2026-12-30",
+   "first_seen": "2026-12-31",
+   "score": 6.0,
+   "matched": [
+    "sheep",
+    "microrna"
    ],
    "abstract_zh": ""
   },
@@ -15720,6 +15982,27 @@
    "abstract_zh": ""
   },
   {
+   "doi": "10.3390/ani0004739653",
+   "title": "Luteinized Ovarian Cysts in Dromedary Camels: Ultrasonographic, Histological and Biochemical Characterization, and Associated Economic Costs",
+   "abstract": "Luteinized ovarian cysts are clinically recognized in dromedary camels, yet their structural, biochemical and endocrine characteristics and their reproductive and economic implications remain insufficiently defined. Of 130 female dromedary camels examined at slaughter, 77 were studied (44 with luteinized ovarian cysts and 33 controls) using transrectal ultrasonography, histopathology, serum and ovarian-fluid biochemical analyses, progesterone assays, and reproductive and economic assessment. Luteinized cysts exhibited thick echogenic walls; luteinization was confirmed histologically in all 20 examined cysts, and the cyst walls contained numerous blood vessels, with mild oviductal and uterine alterations. Progesterone was approximately 20-fold higher in luteinized cyst fluid than in normal follicular fluid (22.20 ± 4.21 vs. 1.10 ± 0.36 ng/mL; p &lt; 0.001), whereas serum progesterone showed no detectable elevation (p = 0.188). Cyst fluid had lower total protein and higher chloride concentrations than follicular fluid (p &lt; 0.001), while serum biochemistry differed only in calcium and iron (both lower). Cyst-affected females, which by presentation had a history of repeated breeding attempts (3.09 vs. 1.52), had 45.2% higher reproductive management costs per animal, driven mainly by variable costs (+56.2%) associated with repeated breeding. Luteinized ovarian cysts therefore represent a locally steroidogenic phenotype that is not reflected in circulating progesterone; transrectal ultrasonography showed complete agreement with histology in the examined cysts, and their presence was associated with higher reproductive management costs.",
+   "authors": [
+    "Mohamed M. M. El-Sokary",
+    "Hind Rashid",
+    "Sultan Alalwi",
+    "Seham F. Shehata",
+    "Wadima AlKetbi"
+   ],
+   "journal": "Animals",
+   "url": "https://doi.org/10.3390/ani0004739653",
+   "date": "2026-12-30",
+   "first_seen": "2026-12-31",
+   "score": 4.0,
+   "matched": [
+    "breeding"
+   ],
+   "abstract_zh": ""
+  },
+  {
    "doi": "10.1002/age.70217",
    "title": "Breed Composition and Heterozygosity in Brangus and Braford Composite Cattle Breeds",
    "abstract": "Composite cattle breeds are developed to combine favorable traits from parental populations and to exploit heterosis across diverse production environments. However, their genomic structure becomes progressively more complex across generations, and it remains unclear to what extent patterns of local ancestry and heterozygosity are conserved across breeds. The objective of this study was to characterize genomic breed composition in Argentine Brangus and Braford at both global and local levels, and to identify shared genomic segments with extreme values of indicine ancestry and heterozygosity. A total of 783 animals from six breeds were analyzed using SNP data. Global ancestry proportions were estimated using STRUCTURE, whereas local ancestry was inferred through haplotype phasing (Shapeit5) and local ancestry inference using LOTER. Deviations between observed and expected breed composition and heterozygosity were evaluated at the SNP level using chi‐square tests with multiple testing correction. Shared genomic segments were defined as contiguous genomic intervals composed of SNPs showing significant deviations in both breeds. Brangus and Braford showed lower indicine proportions than the expected 37.5%, with reductions of 1.2% and 7.1%, respectively. Local ancestry analysis revealed heterogeneous genomic patterns, with shared segments enriched for indicine ancestry on chromosomes 3, 6, 20, and 28. In contrast, segments with reduced indicine ancestry were more broadly distributed. No SNP exceeded the expected heterozygosity; however, multiple regions showed significant reductions, particularly on chromosome 18. These results demonstrate that Brangus and Braford exhibit complex and heterogeneous genomic architectures, with shared genomic regions showing extreme patterns of ancestry and heterozygosity.",
@@ -16928,6 +17211,27 @@
    "abstract_zh": ""
   },
   {
+   "doi": "10.3390/ani0004593414",
+   "title": "Management Practices and Experiences of Stockpeople at Danish Farms Working with Minimally Confined Lactating Sows",
+   "abstract": "European pig production is expected to shift towards housing systems where sows are kept loose during lactation, requiring a different skill set of stockpeople. The current multi-method qualitative case study aimed to identify and observe pig husbandry practices implemented by stockpeople working in existing minimal confinement lactation herds in Denmark. Seventeen interviews were conducted from a purposive sample of eight case study herds encompassing 30% of the Danish sow herd produced with minimal confinement lactation housing. Thematic analysis identified six themes and seventeen subthemes, capturing the variety of practices and experiences of stockpeople transitioning to working with loose lactating sows. The first three themes, ‘Sow husbandry practices’, ‘Piglet husbandry practices’, and ‘Management of the environment for pigs’, comprised widely accepted practices within the pig industry, whereas the themes of ‘Human–animal relationship’, ‘Stockperson competence’, and ‘The transition to working with loose lactating sows’ identified additional conditions that enable stockpeople to work successfully with sows without permanent confinement during their lactation period. Insight into the experiences of stockpeople learning to work with loose lactating sows contributes to the limited knowledge of the practicalities of the management of these systems, with the information gained intended to support future stockpeople in their workplace transition.",
+   "authors": [
+    "Ashley Jane Norval",
+    "Perry den Brok",
+    "Vivi Aarestrup Moustsen",
+    "Trine Lund Pedersen",
+    "Renate Wesselink"
+   ],
+   "journal": "Animals",
+   "url": "https://doi.org/10.3390/ani0004593414",
+   "date": "2026-12-24",
+   "first_seen": "2026-12-25",
+   "score": 3.0,
+   "matched": [
+    "pig"
+   ],
+   "abstract_zh": ""
+  },
+  {
    "doi": "10.3390/ani0004755010",
    "title": "Intestinal Microbiota and Metabolic Signatures Associated with Egg Production in Aged Hens",
    "abstract": "Gut microbial and metabolic features accompanying divergent egg production in aged hens remain poorly defined. This exploratory study aimed to characterize intestinal microbial and metabolic signatures associated with contrasting egg production in 80-week-old White Leghorn hens. Five high-egg-production (HEP) and five low-egg-production (LEP) 80-week-old hens from one flock were compared using serum measurements, intestinal 16S rRNA gene sequencing, and untargeted metabolomics; histological observations were obtained from two hens per group. HEP hens had higher estradiol and luteinizing hormone concentrations after correction for multiple serum comparisons, less extensive hepatic lipid staining, and lower intestinal alpha diversity. Ligilactobacillus had greater observed relative abundance in HEP hens, although genus-level comparisons did not survive false-discovery-rate correction. Of 660 features meeting nominal metabolomic screening criteria, 162 also met q &lt; 0.05. Choline-related signals were higher in HEP hens. Across ten matched hens, Ligilactobacillus correlated positively with 1-oleoyl-sn-glycero-3-phosphocholine (ρ = 0.782, q = 0.0498) and negatively with 13-hydroperoxyoctadecadienoic acid (13-HPODE; ρ = −0.794, q = 0.0484). Enterococcus_E correlated positively with 13-HPODE (ρ = 0.891, q = 0.0449). These exploratory associations identify candidates for independent validation; phenotype selection and pooled correlations preclude causal interpretation.",
@@ -16953,27 +17257,6 @@
    "score": 3.0,
    "matched": [
     "omics"
-   ],
-   "abstract_zh": ""
-  },
-  {
-   "doi": "10.3390/ani0004593414",
-   "title": "Management Practices and Experiences of Stockpeople at Danish Farms Working with Minimally Confined Lactating Sows",
-   "abstract": "European pig production is expected to shift towards housing systems where sows are kept loose during lactation, requiring a different skill set of stockpeople. The current multi-method qualitative case study aimed to identify and observe pig husbandry practices implemented by stockpeople working in existing minimal confinement lactation herds in Denmark. Seventeen interviews were conducted from a purposive sample of eight case study herds encompassing 30% of the Danish sow herd produced with minimal confinement lactation housing. Thematic analysis identified six themes and seventeen subthemes, capturing the variety of practices and experiences of stockpeople transitioning to working with loose lactating sows. The first three themes, ‘Sow husbandry practices’, ‘Piglet husbandry practices’, and ‘Management of the environment for pigs’, comprised widely accepted practices within the pig industry, whereas the themes of ‘Human–animal relationship’, ‘Stockperson competence’, and ‘The transition to working with loose lactating sows’ identified additional conditions that enable stockpeople to work successfully with sows without permanent confinement during their lactation period. Insight into the experiences of stockpeople learning to work with loose lactating sows contributes to the limited knowledge of the practicalities of the management of these systems, with the information gained intended to support future stockpeople in their workplace transition.",
-   "authors": [
-    "Ashley Jane Norval",
-    "Perry den Brok",
-    "Vivi Aarestrup Moustsen",
-    "Trine Lund Pedersen",
-    "Renate Wesselink"
-   ],
-   "journal": "Animals",
-   "url": "https://doi.org/10.3390/ani0004593414",
-   "date": "2026-12-24",
-   "first_seen": "2026-12-25",
-   "score": 3.0,
-   "matched": [
-    "pig"
    ],
    "abstract_zh": ""
   },
@@ -18750,6 +19033,31 @@
    "score": 2.0,
    "matched": [
     "breeding"
+   ],
+   "abstract_zh": ""
+  },
+  {
+   "doi": "10.3390/ani0004788429",
+   "title": "A Directional Edge Search and Adaptive Selection Method Guided by Low-Frequency-Biased Context for Reliable Underwater Fish Detection",
+   "abstract": "Underwater fish detection is important for automated monitoring and intelligent management in precision aquaculture, but its reliability is often affected by partial occlusion, blur, target–background similarity, and complex background interference. To address these challenges, this study proposes a Directional Edge Search and Adaptive Selection method guided by Low-Frequency-Biased Context. The method follows a candidate generation and contextual verification strategy. Multi-directional edge search first generates candidate responses to local variations along different orientations without assuming that all searched responses correspond to valid fish structures. In parallel, a low-frequency-biased context branch captures broader regional information and coarse spatial cues related to potential target regions. The resulting contextual representation is then used to evaluate the reliability of the directional candidates through context-conditioned edge selection, which adaptively regulates their contributions according to the surrounding contextual organization. The selected directional responses are subsequently combined with the contextual representation through bounded residual injection, while adaptive complementary fusion further balances the processed representation with the original high-resolution feature. The proposed method was evaluated on the Japanese rice fish dataset and the Fish4Knowledge dataset using six You Only Look Once (YOLO) architectures: YOLOv8n, YOLOv10n, YOLOv11n, YOLOv12n, YOLOv13n, and YOLO26n. Consistent performance improvements were obtained across all six architectures on both datasets, demonstrating the effectiveness of the proposed strategy under different YOLO architectures and underwater environments. Taking YOLO26n as a representative example, the proposed method improved mean Average Precision (mAP), measured as mAP@0.5 and mAP@0.5:0.95, by 5.71 and 3.97 percentage points (pp) on the Japanese rice fish dataset, and by 1.77 and 2.83 pp on the Fish4Knowledge dataset, respectively. Precision and Recall were also improved by 5.97 and 4.24 pp on the Japanese rice fish dataset and by 3.22 and 2.67 pp on the Fish4Knowledge dataset. Multiple random seed experiments further confirmed the consistency of these improvements. These results demonstrate the effectiveness of the proposed method for reliable underwater fish detection and support its potential for intelligent visual monitoring in precision aquaculture.",
+   "authors": [
+    "Yuting Wang",
+    "Haonan Tang",
+    "Xiaojun Zhang",
+    "Qieqi Qian",
+    "Yuya Sun",
+    "Zijun Yang",
+    "Zhen Li",
+    "Yuliang Gao",
+    "Lifeng Zhang"
+   ],
+   "journal": "Animals",
+   "url": "https://doi.org/10.3390/ani0004788429",
+   "date": "2026-12-30",
+   "first_seen": "2026-12-31",
+   "score": 2.0,
+   "matched": [
+    "automated monitoring"
    ],
    "abstract_zh": ""
   },
@@ -20568,30 +20876,6 @@
    "abstract_zh": ""
   },
   {
-   "doi": "10.3390/ani0004764592",
-   "title": "Effects of Soybean Isoflavones on Early Ovarian Development in Juvenile Kelp Grouper (Epinephelus moara)",
-   "abstract": "To investigate the effects of soybean isoflavones on early ovarian development in juvenile kelp grouper (Epinephelus moara) and the underlying molecular mechanisms, three groups of fish were fed basal diets supplemented with 0, 50, and 500 mg/kg soybean isoflavones for three months. No significant differences in body weight or body length were observed among the groups (p &gt; 0.05). Histological analysis revealed that the mean PGO diameter in the 500 mg/kg group was 36.50 ± 3.20 µm (n = 30 fish per group; p &lt; 0.05 vs. ISC), indicating enhanced early ovarian development. Whole-ovary 17β-estradiol (E2) content also increased in a dose-dependent manner. Transcriptome analysis identified thousands of differentially expressed genes enriched in PI3K-Akt signaling, Ca2+ signaling, and oocyte meiotic/cell-cycle regulation; notably, camk2a was upregulated, and calm1a, wee2, and fbxo43 also responded to treatment. In conclusion, dietary supplementation with 500 mg/kg soybean isoflavones promotes early ovarian development in juveniles; the accompanying expression changes in Ca2+/calmodulin–CaMKII pathway genes and cell-cycle-related genes are correlational, and the underlying mechanism remains a hypothesis to be tested. These findings provide a theoretical basis for understanding early oogenesis in juvenile kelp grouper.",
-   "authors": [
-    "Qi Luo",
-    "Yingyi Guan",
-    "Yaorong Wang",
-    "Siyi Liu",
-    "Lei Zheng",
-    "Leyun Zheng",
-    "Yong Zhang",
-    "Danqi Lu"
-   ],
-   "journal": "Animals",
-   "url": "https://doi.org/10.3390/ani0004764592",
-   "date": "2026-12-24",
-   "first_seen": "2026-12-25",
-   "score": 1.0,
-   "matched": [
-    "oocyte"
-   ],
-   "abstract_zh": ""
-  },
-  {
    "doi": "10.3390/ani0004726995",
    "title": "Milk Yield and Composition in Lactating Holstein Cows Following Succinic Acid Supplementation",
    "abstract": "Succinic acid is converted to propionate in the rumen, but its effects on milk production in dairy cows have not been examined in vivo. This study examined milk yield, milk composition, and blood biochemical parameters following dietary succinic acid supplementation in lactating Holstein cows and explored its predicted molecular targets using network analysis. Ninety cows were allocated to a control group or a group receiving succinic acid at a rate of 50 g/cow/day for 21 days (n = 45 per group). As each group comprised a single pen, feeding trial data were analyzed descriptively. On day 21, mean milk yield was numerically higher in the succinic acid-supplemented group than in the control group (33.7 vs. 32.5 kg/cow/day). The supplemented group also showed numerically higher crude protein percentage, protein and lactose yields, somatic cell score, and milk urea nitrogen, but lower fat, lactose, and total solids percentages; energy-corrected milk; and fat yield. Most blood biochemical parameters showed relatively small numerical differences between groups, with blood urea nitrogen being slightly higher in the supplemented group. In an exploratory network analysis of 108 predicted bovine targets, 2-oxoglutarate-dependent dioxygenase activity was the most significantly enriched term, although these predictions could not be linked to the observed responses. Further studies are needed to confirm these findings and clarify the underlying mechanisms.",
@@ -20619,6 +20903,30 @@
    "abstract_zh": ""
   },
   {
+   "doi": "10.3390/ani0004764592",
+   "title": "Effects of Soybean Isoflavones on Early Ovarian Development in Juvenile Kelp Grouper (Epinephelus moara)",
+   "abstract": "To investigate the effects of soybean isoflavones on early ovarian development in juvenile kelp grouper (Epinephelus moara) and the underlying molecular mechanisms, three groups of fish were fed basal diets supplemented with 0, 50, and 500 mg/kg soybean isoflavones for three months. No significant differences in body weight or body length were observed among the groups (p &gt; 0.05). Histological analysis revealed that the mean PGO diameter in the 500 mg/kg group was 36.50 ± 3.20 µm (n = 30 fish per group; p &lt; 0.05 vs. ISC), indicating enhanced early ovarian development. Whole-ovary 17β-estradiol (E2) content also increased in a dose-dependent manner. Transcriptome analysis identified thousands of differentially expressed genes enriched in PI3K-Akt signaling, Ca2+ signaling, and oocyte meiotic/cell-cycle regulation; notably, camk2a was upregulated, and calm1a, wee2, and fbxo43 also responded to treatment. In conclusion, dietary supplementation with 500 mg/kg soybean isoflavones promotes early ovarian development in juveniles; the accompanying expression changes in Ca2+/calmodulin–CaMKII pathway genes and cell-cycle-related genes are correlational, and the underlying mechanism remains a hypothesis to be tested. These findings provide a theoretical basis for understanding early oogenesis in juvenile kelp grouper.",
+   "authors": [
+    "Qi Luo",
+    "Yingyi Guan",
+    "Yaorong Wang",
+    "Siyi Liu",
+    "Lei Zheng",
+    "Leyun Zheng",
+    "Yong Zhang",
+    "Danqi Lu"
+   ],
+   "journal": "Animals",
+   "url": "https://doi.org/10.3390/ani0004764592",
+   "date": "2026-12-24",
+   "first_seen": "2026-12-25",
+   "score": 1.0,
+   "matched": [
+    "oocyte"
+   ],
+   "abstract_zh": ""
+  },
+  {
    "doi": "10.3390/ani0004761719",
    "title": "N-Acetylcysteine Mitigates Lipopolysaccharide-Induced Liver Injury and Modulates Ferroptosis-Related Markers in Piglets",
    "abstract": "Background: The role of ferroptosis in lipopolysaccharide (LPS)-induced liver injury in piglets remains unclear. N-acetylcysteine (NAC) can alleviate ferroptosis to mitigate multiple diseases. However, it is still unknown whether NAC can reduce LPS-induced liver injury in piglets by regulating ferroptosis. Methods: The LPS time-course experiment included 42 piglets (28 ± 3 d, 7.1 ± 0.9 kg), which were injected with saline or LPS, and samples were collected at different time points post-challenge. The NAC intervention experiment used 32 piglets (28 ± 3 d, 7.6 ± 1.1 kg) fed either a basal diet or a basal diet supplemented with 0.05% NAC for 25 days. After that, piglets within each dietary group were challenged with LPS or saline. Results: Hepatic Fe2+ and MDA concentrations were significantly increased at 4 h after LPS challenge. The mRNA expression of genes involved in ferroptosis signaling pathways was significantly altered at different time points, and the protein abundances of key pathway mediators (SLC7A11, GPX4, IREB2, and HSPB1) were significantly decreased at multiple time points, confirming that LPS challenge alters hepatic ferroptosis-related markers. Furthermore, dietary NAC supplementation ameliorates these changes. Specifically, NAC alleviated LPS-induced elevations in hepatic Fe2+ and MDA concentrations. It also attenuated the decreased protein abundance of the core ferroptosis regulator GPX4. Meanwhile, NAC supplementation ameliorated LPS-induced hepatic structural damage and reduced the mRNA expression of pro-inflammatory cytokines in the liver. Conclusions: Changes in ferroptosis-related markers are closely associated with LPS-induced liver injury in piglets, and pre-supplementation with NAC can modulate these alterations to alleviate LPS-induced liver injury.",
@@ -20638,6 +20946,93 @@
    "score": 1.0,
    "matched": [
     "disease"
+   ],
+   "abstract_zh": ""
+  },
+  {
+   "doi": "10.3390/ani0004713370",
+   "title": "Subcostal View as a Novel Complementary Echocardiographic Projection for the Assessment of Patent Ductus Arteriosus in Dogs",
+   "abstract": "Patent ductus arteriosus (PDA) is one of the most common congenital heart diseases in dogs, and accurate echocardiographic evaluation of ductal dimensions is essential for appropriate planning of minimally invasive closure. This retrospective observational study aimed to describe a novel subcostal view (SUBV) for transthoracic echocardiographic assessment of the minimal ductal diameter (MDD) and ampulla diameter (AD) and to compare its measurements with those obtained from the right parasternal short-axis view (RPSAV) and left cranial short-axis view (LCSAV). Fifty-three dogs with isolated left-to-right shunting PDA were included. The SUBV was obtained by tilting the transducer toward the left hemithorax from a standard subcostal long-axis aortic view. Agreement between projections was evaluated using Bland–Altman analysis, and intraobserver and interobserver measurement variability were assessed using coefficients of variation. For MDD, agreement with the SUBV was closer for the LCSAV (bias −0.026 mm; 95% LoA−0.748 to 0.695 mm) than for the RPSAV (bias 0.215 mm; 95% LoA −0.926 to 1.356 mm). The SUBV demonstrated low intraobserver variability (3.6% for MDD and 4.2% for AD) and interobserver variability (4.1% for MDD and 4.5% for AD). These findings suggest that the SUBV represents a feasible complementary projection for the echocardiographic assessment of PDA dimensions, providing measurements with low observer-related variability and closer agreement with the LCSAV for MDD. Direct comparisons with reference imaging modalities are required to establish its measurement accuracy.",
+   "authors": [
+    "Marta Croce",
+    "Oriol Domenech",
+    "Tommaso Vezzosi",
+    "Valentina Patata",
+    "Martina Bini",
+    "Federica Marchesotti"
+   ],
+   "journal": "Animals",
+   "url": "https://doi.org/10.3390/ani0004713370",
+   "date": "2026-12-30",
+   "first_seen": "2026-12-31",
+   "score": 1.0,
+   "matched": [
+    "disease"
+   ],
+   "abstract_zh": ""
+  },
+  {
+   "doi": "10.3390/ani0004777061",
+   "title": "Morphological and Immunohistochemical Description of Diffuse Seminoma (Seminoma diffusum) in the European Hedgehog (Erinaceus europaeus)",
+   "abstract": "Published reports of spontaneous neoplasms in European hedgehogs (Erinaceus europaeus) are limited. The incidence of neoplastic diseases in animals has been increasing, potentially due to improved diagnostic awareness and environmental factors, including pollution. Neoplasms in wildlife are of particular scientific interest, as their documentation contributes to a better understanding of tumour biology in wild species. This case report describes a testicular tumour in an approximately 6-year-old European hedgehog (Erinaceus europaeus). Histopathological examination identified a diffuse seminoma. In addition to routine hematoxylin and eosin staining, immunohistochemical analysis was performed using antibodies against vimentin (VIM), cytokeratin (CK), β-catenin (β-CAT), inhibin-α (INH α), aromatase (AROM), CD117, and Ki-67. The neoplastic cells showed variable positivity for β-CAT and AROM, and negative results for VIM, CK, INH α and CD117. A moderate proliferation index was detected using Ki-67. The observed immunohistochemical profile is generally consistent with findings reported in testicular tumours of other animal species. This case provides additional morphological and immunohistochemical data on seminoma in European hedgehogs. Such reports are valuable for expanding the limited knowledge of spontaneous neoplasms in wildlife and may facilitate future comparative studies and more precise characterisation of tumours in this species.",
+   "authors": [
+    "Rafał Ciaputa",
+    "Valeria Grieco",
+    "Kacper Żebrowski",
+    "Izabela Janus-Ziółkowska",
+    "Aleksandra Piotrowska",
+    "Małgorzata Kandefer",
+    "Marcin Nowak",
+    "Stanisław Dzimira"
+   ],
+   "journal": "Animals",
+   "url": "https://doi.org/10.3390/ani0004777061",
+   "date": "2026-12-30",
+   "first_seen": "2026-12-31",
+   "score": 1.0,
+   "matched": [
+    "disease"
+   ],
+   "abstract_zh": ""
+  },
+  {
+   "doi": "10.3390/ani0004764100",
+   "title": "When to Intervene? Using Piglet Vitality to Inform Appropriate Manual Obstetrical Intervention in the Sow",
+   "abstract": "Manual obstetrical intervention is a practice used to manage dystocia in farrowing sows. Although the manual removal of piglets from the reproductive tract can minimise the risk of asphyxiation, the process risks sow welfare and subsequent reproductive success. The present study aimed to utilise piglet vitality to assess appropriate manual intervention protocols as a first step towards developing robust intervention guidelines that account for both piglet and sow requirements at parturition. Data were collected from 50 randomly selected Large White X Landrace sows and their 565 piglets at farrowing. There was no association (p = 0.136) between the inter-piglet interval (IPI; time between birth of one piglet and the next) groupings (Group 1; &lt;30 min, Group 2; 30–45 min, Group 3; 45–60 min or Group 4; &gt;60 min) and piglet vitality score (VS; VS0–VS3). There was no association in piglet VS (p = 0.932) between IPI groupings and quartile groupings. Piglets born 2 h or more from farrowing onset (time from the birth of first piglet) had a higher (p &lt; 0.001) chance of being a VS0 or VS1. There was an association between piglet VS and piglet birth order, with piglets born seventh or later in a litter being more likely to be VS0 or VS1 compared to piglets born sixth or below in birth order (p &lt; 0.001). Based on these findings, the present study proposes one part of the first preliminary scientifically informed guide for the management of farrowing sows within the intensive pig production industry.",
+   "authors": [
+    "Alexandra Walls",
+    "Evelyn Hall",
+    "Sabrina Lomax",
+    "Roslyn Bathgate"
+   ],
+   "journal": "Animals",
+   "url": "https://doi.org/10.3390/ani0004764100",
+   "date": "2026-12-30",
+   "first_seen": "2026-12-31",
+   "score": 1.0,
+   "matched": [
+    "pig"
+   ],
+   "abstract_zh": ""
+  },
+  {
+   "doi": "10.3390/ani0004696402",
+   "title": "Triacetin Selectively Increases Acetate and Butyrate in the Colon of Overweight Dogs Ex Vivo",
+   "abstract": "Obesity is common in companion dogs, creating interest in nutritional strategies that modulate the gut microbiome and its health-related microbial metabolites, such as short-chain fatty acids (SCFAs). This study investigated the upper gastrointestinal digestion of triacetin (TA) and its effects on colonic microbial activity in overweight dogs. TA, at a dose equivalent to 150 mg/day, was subjected to a canine-adapted upper gastrointestinal simulation, followed by ex vivo colonic fermentation using the validated ex vivo SIFR® technology platform with fecal microbiota from eight overweight, medium-sized dogs. Effects on SCFA production, microbial taxonomic composition and the broader metabolite profile were assessed. Approximately 89% of acetate moieties in TA were estimated to reach the colon in esterified form. There, TA significantly increased acetate, butyrate and total SCFA levels. Acetate increased relatively consistently across dogs, whereas the butyrate response varied considerably between individuals and was accompanied by mild, dog-dependent changes in butyrate-associated taxa. In contrast, propionate, gas production, broader microbial taxonomic composition and metabolite profiles were minimally affected. Overall, TA selectively enhanced colonic SCFA availability across diverse canine microbiota without major changes to microbial community structure or metabolic output. These findings provide a basis for further evaluation of TA and its potential physiological effects in overweight dogs.",
+   "authors": [
+    "Emma De Beul",
+    "Jonas Poppe",
+    "Aurélien Baudot",
+    "Lam Dai Vu",
+    "Pieter Van den Abbeele"
+   ],
+   "journal": "Animals",
+   "url": "https://doi.org/10.3390/ani0004696402",
+   "date": "2026-12-30",
+   "first_seen": "2026-12-31",
+   "score": 1.0,
+   "matched": [
+    "nutrition"
    ],
    "abstract_zh": ""
   },
@@ -27343,6 +27738,26 @@
    "abstract_zh": ""
   },
   {
+   "doi": "10.3390/ani0004745623",
+   "title": "Eco-Curator: Reproducible Curation of Citizen-Science Bird Images and Its Effect on What a Fine-Grained Classifier Learns",
+   "abstract": "Citizen-science image collections contain duplicates, blurry photographs and photographs where the bird is absent or tiny. We examine how curating them changes what a fine-grained classifier learns. Eco-Curator, a reproducible pipeline, crops the bird with YOLOv8, filters by the bird’s sharpness and exposure, removes near-duplicates and documents every rejection. On 13,353 photographs of 19 bird species endemic to Colombia, it accepted 80.3%. Computed on the whole crop instead, the brightness filter responded to the background and disproportionately rejected photographs of understory species. Three architectures were trained under five conditions that separate cropping from filtering, with a random control. Accuracy on curated test images was 98.0–99.2%, and no macro-F1 difference (at most 1.9 points) survived correction for multiple comparisons. What the model uses did change: with the bird hidden, models trained on full photographs still identified the species in 37–45% of cases (majority-class baseline: 12.0%), compared with 18–26% for models trained on crops, even when evaluated with the same view. In an eight-species test on photographs from another platform (iNaturalist), this reliance on the background persisted (58% versus 28%), and macro-F1 did not reveal it. Accuracy alone does not indicate whether a model recognizes the bird or its surroundings.",
+   "authors": [
+    "Oscar Augusto Diaz Triana",
+    "Fernando Gutierrez Portela",
+    "Nelly Clavijo Bustos",
+    "Carlos Andres Diaz Santacruz",
+    "Carlos Giovanny Hidalgo Suarez",
+    "Carlos M. Paredes"
+   ],
+   "journal": "Animals",
+   "url": "https://doi.org/10.3390/ani0004745623",
+   "date": "2026-12-24",
+   "first_seen": "2026-12-25",
+   "score": 0.0,
+   "matched": [],
+   "abstract_zh": ""
+  },
+  {
    "doi": "10.3390/ani0004704033",
    "title": "Recurrent Episodes of Presumed Anaphylaxis-Associated Hemoperitoneum in a Dog: A Case Report",
    "abstract": "A 10-month-old intact female crossbreed dog presented with acute lethargy, weakness, and hypotension following possible contact with a honeycomb and honey bees. Abdominal ultrasonography showed peritoneal effusion and gallbladder wall edema. Grossly bloody, non-clotting fluid and comparative peritoneal-fluid and peripheral packed cell volume (PCV) findings were suggestive of hemoperitoneum. Initial PCV was within the reference interval; plasma protein was decreased and alanine aminotransferase (ALT) activity markedly increased. Coagulation times and fibrinogen were within reference intervals during the first episode. The dog improved after adrenaline administration and supportive care, with resolution of peritoneal effusion and improvement in gallbladder wall thickening. Two additional episodes with similar clinical, ultrasonographic, and laboratory findings occurred—at approximately 6 months and 12 months after the first episode—each following access to areas containing honeycombs or bees, and each resolving with adrenaline and supportive care. No sting or envenomation was confirmed during any episode. No further episodes were reported by the owner during more than 12 months of follow-up.",
@@ -27357,26 +27772,6 @@
    ],
    "journal": "Animals",
    "url": "https://doi.org/10.3390/ani0004704033",
-   "date": "2026-12-24",
-   "first_seen": "2026-12-25",
-   "score": 0.0,
-   "matched": [],
-   "abstract_zh": ""
-  },
-  {
-   "doi": "10.3390/ani0004745623",
-   "title": "Eco-Curator: Reproducible Curation of Citizen-Science Bird Images and Its Effect on What a Fine-Grained Classifier Learns",
-   "abstract": "Citizen-science image collections contain duplicates, blurry photographs and photographs where the bird is absent or tiny. We examine how curating them changes what a fine-grained classifier learns. Eco-Curator, a reproducible pipeline, crops the bird with YOLOv8, filters by the bird’s sharpness and exposure, removes near-duplicates and documents every rejection. On 13,353 photographs of 19 bird species endemic to Colombia, it accepted 80.3%. Computed on the whole crop instead, the brightness filter responded to the background and disproportionately rejected photographs of understory species. Three architectures were trained under five conditions that separate cropping from filtering, with a random control. Accuracy on curated test images was 98.0–99.2%, and no macro-F1 difference (at most 1.9 points) survived correction for multiple comparisons. What the model uses did change: with the bird hidden, models trained on full photographs still identified the species in 37–45% of cases (majority-class baseline: 12.0%), compared with 18–26% for models trained on crops, even when evaluated with the same view. In an eight-species test on photographs from another platform (iNaturalist), this reliance on the background persisted (58% versus 28%), and macro-F1 did not reveal it. Accuracy alone does not indicate whether a model recognizes the bird or its surroundings.",
-   "authors": [
-    "Oscar Augusto Diaz Triana",
-    "Fernando Gutierrez Portela",
-    "Nelly Clavijo Bustos",
-    "Carlos Andres Diaz Santacruz",
-    "Carlos Giovanny Hidalgo Suarez",
-    "Carlos M. Paredes"
-   ],
-   "journal": "Animals",
-   "url": "https://doi.org/10.3390/ani0004745623",
    "date": "2026-12-24",
    "first_seen": "2026-12-25",
    "score": 0.0,
@@ -27560,16 +27955,20 @@
    "abstract_zh": ""
   },
   {
-   "doi": "10.3390/ani0004745563",
-   "title": "Limb Salvage Using Negative Pressure Wound Therapy and Fish Skin Grafts in a Cat with Severe Bilateral Forelimb Trauma Complicated by Myiasis: A Case Report",
-   "abstract": "A 2-year-old spayed British Shorthair cat was presented with bilateral forelimb soft tissue injuries of unknown origin, complicated by extensive myiasis, tissue loss and necrosis, a sternal fracture and metacarpal fractures. Staged wound management was initiated using negative pressure wound therapy (NPWT). Conventional NPWT was applied to one limb and NPWT with instillation and dwell time (NPWTi-d) with treatment subsequently switched according to wound-bed appearance. After twelve days, granulation tissue had developed on both forelimbs, permitting application of fish skin grafts to address the extensive tissue defects. NPWT was continued for three additional days to support graft adherence, followed by conventional bandaging with superabsorbent dressings. Additional interventions were required to manage complications because of digital necrosis and hypergranulation. Bandaging was discontinued after 12 weeks on the right and 19 weeks on the left forelimb. At the one-year follow-up, both forelimbs had been saved, with no substantial limitations in daily activities. Both limbs received both NPWT modalities; their individual effects cannot be compared in this case. Overall, the outcome was achieved through a multimodal treatment approach combining NPWT, NPWTi-d, surgical debridement, and fish skin grafting. This approach may represent a feasible limb-sparing treatment strategy.",
+   "doi": "10.3390/ani0004730431",
+   "title": "Dietary Milk Thistle (Silybum marianum) Seed Powder Alleviates Aflatoxin B1-Induced Impairment of Muscle Histology and Lipid Composition in Hybrid Grouper (Epinephelus fuscoguttatus ♀ × Epinephelus lanceolatus ♂)",
+   "abstract": "A 56-day feeding trial was conducted to test whether seed powder of milk thistle (Silybum marianum, SP) can offset the deterioration of muscle quality that aflatoxin B1 (AFB1) provokes in hybrid grouper (Epinephelus fuscoguttatus ♀ × Epinephelus lanceolatus ♂). Juveniles (14.18 ± 0.03 g; 30 fish per tank, in triplicate) were fed a basal diet (C), the same diet with 1% milk thistle seed powder (SP), with 1500 μg/kg AFB1 (AF), or with both (SP-AF). Crude lipid was lowest under AFB1, and SP-AF was intermediate, differing from neither C nor AF (p &gt; 0.05). Saturated fatty acids were least abundant in SP-AF, monounsaturated fatty acids peaked in AF, and the n-3 highly unsaturated fatty acid fraction (EPA + DHA) was lowest under AF and restored to the control level in SP-AF (p &lt; 0.05). Asp, Ser, Ala, Glu, His and Thr were most abundant in SP-AF, whereas Ile and Val were highest in C (p &lt; 0.05). AFB1 widened the intermyofibrillar spaces; these gaps narrowed once SP was supplied. At the mRNA level, SP-AF animals expressed more myog, gpx and cat than the AF group (p &lt; 0.05). Metabolomic profiling indicated that the cysteine and methionine pathway and folate biosynthesis were the routes most closely associated with the protective effect of SP, with purine metabolism rebalanced in parallel. Dietary 1% milk thistle seed powder therefore attenuates the AFB1-induced loss of muscle lipid and n-3 HUFA, although at this inclusion level it lowers fillet springiness and chewiness.",
    "authors": [
-    "Laura von Lehmden",
-    "Henning Christian Schenk",
-    "Julia Knebel"
+    "Hao Liu",
+    "Zihao Chen",
+    "Wenshan Cai",
+    "Luxi He",
+    "Hengyang Song",
+    "Guoyong Huang",
+    "Xiaohui Dong"
    ],
    "journal": "Animals",
-   "url": "https://doi.org/10.3390/ani0004745563",
+   "url": "https://doi.org/10.3390/ani0004730431",
    "date": "2026-12-25",
    "first_seen": "2026-12-26",
    "score": 0.0,
@@ -27603,20 +28002,16 @@
    "abstract_zh": ""
   },
   {
-   "doi": "10.3390/ani0004730431",
-   "title": "Dietary Milk Thistle (Silybum marianum) Seed Powder Alleviates Aflatoxin B1-Induced Impairment of Muscle Histology and Lipid Composition in Hybrid Grouper (Epinephelus fuscoguttatus ♀ × Epinephelus lanceolatus ♂)",
-   "abstract": "A 56-day feeding trial was conducted to test whether seed powder of milk thistle (Silybum marianum, SP) can offset the deterioration of muscle quality that aflatoxin B1 (AFB1) provokes in hybrid grouper (Epinephelus fuscoguttatus ♀ × Epinephelus lanceolatus ♂). Juveniles (14.18 ± 0.03 g; 30 fish per tank, in triplicate) were fed a basal diet (C), the same diet with 1% milk thistle seed powder (SP), with 1500 μg/kg AFB1 (AF), or with both (SP-AF). Crude lipid was lowest under AFB1, and SP-AF was intermediate, differing from neither C nor AF (p &gt; 0.05). Saturated fatty acids were least abundant in SP-AF, monounsaturated fatty acids peaked in AF, and the n-3 highly unsaturated fatty acid fraction (EPA + DHA) was lowest under AF and restored to the control level in SP-AF (p &lt; 0.05). Asp, Ser, Ala, Glu, His and Thr were most abundant in SP-AF, whereas Ile and Val were highest in C (p &lt; 0.05). AFB1 widened the intermyofibrillar spaces; these gaps narrowed once SP was supplied. At the mRNA level, SP-AF animals expressed more myog, gpx and cat than the AF group (p &lt; 0.05). Metabolomic profiling indicated that the cysteine and methionine pathway and folate biosynthesis were the routes most closely associated with the protective effect of SP, with purine metabolism rebalanced in parallel. Dietary 1% milk thistle seed powder therefore attenuates the AFB1-induced loss of muscle lipid and n-3 HUFA, although at this inclusion level it lowers fillet springiness and chewiness.",
+   "doi": "10.3390/ani0004745563",
+   "title": "Limb Salvage Using Negative Pressure Wound Therapy and Fish Skin Grafts in a Cat with Severe Bilateral Forelimb Trauma Complicated by Myiasis: A Case Report",
+   "abstract": "A 2-year-old spayed British Shorthair cat was presented with bilateral forelimb soft tissue injuries of unknown origin, complicated by extensive myiasis, tissue loss and necrosis, a sternal fracture and metacarpal fractures. Staged wound management was initiated using negative pressure wound therapy (NPWT). Conventional NPWT was applied to one limb and NPWT with instillation and dwell time (NPWTi-d) with treatment subsequently switched according to wound-bed appearance. After twelve days, granulation tissue had developed on both forelimbs, permitting application of fish skin grafts to address the extensive tissue defects. NPWT was continued for three additional days to support graft adherence, followed by conventional bandaging with superabsorbent dressings. Additional interventions were required to manage complications because of digital necrosis and hypergranulation. Bandaging was discontinued after 12 weeks on the right and 19 weeks on the left forelimb. At the one-year follow-up, both forelimbs had been saved, with no substantial limitations in daily activities. Both limbs received both NPWT modalities; their individual effects cannot be compared in this case. Overall, the outcome was achieved through a multimodal treatment approach combining NPWT, NPWTi-d, surgical debridement, and fish skin grafting. This approach may represent a feasible limb-sparing treatment strategy.",
    "authors": [
-    "Hao Liu",
-    "Zihao Chen",
-    "Wenshan Cai",
-    "Luxi He",
-    "Hengyang Song",
-    "Guoyong Huang",
-    "Xiaohui Dong"
+    "Laura von Lehmden",
+    "Henning Christian Schenk",
+    "Julia Knebel"
    ],
    "journal": "Animals",
-   "url": "https://doi.org/10.3390/ani0004730431",
+   "url": "https://doi.org/10.3390/ani0004745563",
    "date": "2026-12-25",
    "first_seen": "2026-12-26",
    "score": 0.0,
@@ -27715,6 +28110,114 @@
    "url": "https://doi.org/10.3390/ani0004748551",
    "date": "2026-12-29",
    "first_seen": "2026-12-30",
+   "score": 0.0,
+   "matched": [],
+   "abstract_zh": ""
+  },
+  {
+   "doi": "10.3390/ani0004777734",
+   "title": "Facial, Behavioral and Thermographic Indicators Associated with Udder Health in Dairy Cows Milked in a Rotary Parlor: A Pilot Study",
+   "abstract": "Facial expression, behavioral responses, and surface temperature are increasingly investigated as non-invasive indicators of udder health in dairy cows. This pilot study evaluated their association with udder health status in 49 dairy cows. Cows were classified as having unhealthy udders based on intramammary infection and/or somatic cell counts above 200,000 cells/mL and/or differential somatic cell counts above 65%. Facial scores and behaviors were assessed at milking cluster attachment and three minutes later. Thermographic images of the hindquarters were collected before milking. Healthy cows showed numerically higher facial scores, which, however, should not be interpreted as indicating greater discomfort in this group. Among individual facial action units, udder health status was associated with sclera visibility, whereas eyebrow position varied with sampling time. Cows with unhealthy udders spent more time standing with their heads lowered than healthy cows at both observation times (Holm-adjusted p = 0.012 and p = 0.008, respectively). Weight shifting frequency decreased over time, with no differences between health status groups. No significant differences were detected in thermographic measurements. These preliminary findings provide a basis for further research on facial and behavioral indicators in relation to udder health status.",
+   "authors": [
+    "Chiara Zangoli",
+    "Valeria Bocchi",
+    "Martina Felici",
+    "Gabriele Giannotta",
+    "Leonardo Nanni Costa",
+    "Barbara Padalino",
+    "Sara Pegolo",
+    "Martina Zappaterra"
+   ],
+   "journal": "Animals",
+   "url": "https://doi.org/10.3390/ani0004777734",
+   "date": "2026-12-30",
+   "first_seen": "2026-12-31",
+   "score": 0.0,
+   "matched": [],
+   "abstract_zh": ""
+  },
+  {
+   "doi": "10.3390/ani0004750605",
+   "title": "Dietary Lipid Excess and Fishmeal Replacement by Soybean Meal Modulate Hepatic Lipid Accumulation and Intestinal Inflammation in Grass Carp (Ctenopharyngodon idella)",
+   "abstract": "Hepato-intestinal disorders in fish are poorly understood. Hepatic lipid metabolism and intestinal inflammation were assessed in grass carp (Ctenopharyngodon idella) in two 8-week trials. Experiment 1 tested a lipid gradient (5% Control, 7% and 9% high-fat [HF]). Experiment 2 replaced fishmeal with soybean meal (SBM; Control, 50SBM, 100SBM, 100HF). 9%HF reduced protein efficiency ratio (PER) and protein retention (PR) without lowering weight gain relative to the Control and induced hepatopancreatic lipid accumulation, upregulating acc and pparγ, downregulating hsl. HF altered intestinal wall thickness, and 9%HF dilated blood vessels in the midgut and hindgut. Relative to the Control, foregut fxr transcript decreased, tnf-α increased in all three intestinal segments of 9%HF, and hindgut grp78 increased, while hindgut atf-6 and il-8 exceeded 7%HF (p &lt; 0.05). 100SBM impaired growth and increased hepatic lipid droplet area, suppressing atgl rather than lipogenic genes. Relative to the Control, foregut tnf-α was higher in 100HF, whereas midgut il-6 transcript was higher in 100SBM; hindgut il-15 was higher in 100HF than in 100SBM (p &lt; 0.05). Despite unchanged midgut fxr, midgut cyp8b1 decreased (p &lt; 0.05) without endoplasmic reticulum stress (ERS)-related gene upregulation. Overall, excessive lipid and high SBM inclusion impaired hepatopancreatic and intestinal health.",
+   "authors": [
+    "Mengmeng Ji",
+    "Binbin Wang",
+    "Guangjun Wang",
+    "Wangbao Gong",
+    "Hongyan Li",
+    "Yun Xia",
+    "Kai Zhang",
+    "Zhifei Li",
+    "Wenping Xie",
+    "Quanfa Zhong",
+    "Ronghua Lu",
+    "Jingxing Tian"
+   ],
+   "journal": "Animals",
+   "url": "https://doi.org/10.3390/ani0004750605",
+   "date": "2026-12-30",
+   "first_seen": "2026-12-31",
+   "score": 0.0,
+   "matched": [],
+   "abstract_zh": ""
+  },
+  {
+   "doi": "10.3390/ani0004737646",
+   "title": "Long Non-Coding RNA LOC109197777 Is Associated with Resistance to Streptococcus agalactiae in Nile Tilapia (Oreochromis niloticus)",
+   "abstract": "Non-specific cytotoxic cells (NCCs) are critical first-line defenses against bacterial pathogens in teleosts, yet the molecular mechanisms governing their activity remain poorly understood. This study characterized LOC109197777, an lncRNA from Nile tilapia (Oreochromis niloticus), as a molecule associated with antibacterial responses to Streptococcus agalactiae. Using the tilapia head kidney-derived THK-03 cell line, in which NCC identity was not specifically validated, we performed gain- and loss-of-function experiments. Overexpression of LOC109197777 increased the expression of NCC-associated receptors CD209E and NCCRP-1 and decreased perforin-1, granzyme B, TNF-α and IFN-γ transcripts, while knockdown produced the opposite pattern and reduced LDH release from CIK target cells. In vivo, intraperitoneal delivery of LOC109197777 improved survival and reduced bacterial burdens in the head kidney and spleen after S. agalactiae challenge. These findings provide preliminary evidence that LOC109197777 is associated with NCC-related antibacterial responses in tilapia head kidney cells.",
+   "authors": [
+    "Yu Huang",
+    "Weixin Li",
+    "Jiarui Liu",
+    "Yongxiong Huang",
+    "Yishan Lu",
+    "Bei Wang",
+    "Jia Cai",
+    "Jichang Jian"
+   ],
+   "journal": "Animals",
+   "url": "https://doi.org/10.3390/ani0004737646",
+   "date": "2026-12-30",
+   "first_seen": "2026-12-31",
+   "score": 0.0,
+   "matched": [],
+   "abstract_zh": ""
+  },
+  {
+   "doi": "10.3390/ani0004729519",
+   "title": "Pseudopregnancy in Dromedary Camels: A Narrative Review of Clinical Features, Diagnosis, Inflammation, and Treatment",
+   "abstract": "Pseudopregnancy is an increasingly recognized cause of reproductive failure in dromedary camels, in which females show prolonged pregnancy-like behavior without an embryo or fetus. This narrative review integrates the four primary studies available to date, all from a single research group, together with relevant camelid and comparative literature, to clarify clinical presentation, diagnosis, inflammatory responses, treatment, and possible mechanisms. Pseudopregnancy was reported in 2.07% of farm-examined females and 17.68% of infertile camels. Two clinical-hormonal forms were proposed after pregnancy was excluded: typical (progesterone ≥ 1 ng/mL; 27.6%), often with cervical stenosis, pyometra, or persistent luteal structures, and atypical (&lt;1 ng/mL; 72.4%), often with luteinized follicles, endometritis, or inactive ovaries; in the atypical form the behavior may be indistinguishable from other causes of non-receptivity. Pseudopregnant camels showed leukocytosis, neutrophilia, and eosinophilia but lower haptoglobin and serum amyloid A than pregnant camels, with haptoglobin discriminating best between the two states in a single internally validated study; the apparent 100% sensitivity and specificity are likely to be optimistic. IL-1β and TNF-α were raised mainly with suspected pyometra. From this evidence we propose a stepwise diagnostic framework and a hypothesis-generating model in which ovarian, cervical, uterine, and inflammatory changes may interact, with testable hypotheses. Hormonal protocols combined with uterine therapy produced conception rates of 41.7–71.4%, without significant differences among protocols in non-randomized, unblinded groups. Most findings come from a single research group, are cross-sectional, and lack independent validation; research priorities are outlined.",
+   "authors": [
+    "Ahmed Ali",
+    "Derar R. Derar"
+   ],
+   "journal": "Animals",
+   "url": "https://doi.org/10.3390/ani0004729519",
+   "date": "2026-12-30",
+   "first_seen": "2026-12-31",
+   "score": 0.0,
+   "matched": [],
+   "abstract_zh": ""
+  },
+  {
+   "doi": "10.3390/poultry0004714291",
+   "title": "Genomic Differentiation Supports the Association of the NDP p.M1T Variant with Wing-Bar Phenotypes in Pigeon Populations",
+   "abstract": "Wing-bar pattern in Columba livia is a classical single-locus trait controlled by the checker locus (C), which produces four phenotypes of decreasing melanism; the NDP (norrin cystine knot growth factor) start-codon variant p.M1T has been implicated in the barless phenotype, but only within the classical allele series. Here we confirmed the NDP signal in an independent panel and characterised NDP variation in Hongka, a Chinese meat breed. We analysed whole-genome data from 10 Hongka and 10 Silver King pigeons (~10-fold coverage) with 22 barred and 8 barless pigeons from public data, comparing four populations using windowed FST, per-site FST (pFST), Tajima’s D and XP-EHH, and Sanger-genotyped two NDP missense variants. Hongka and Silver King were undifferentiated (windowed FST &lt; 0.35). Comparisons involving barless identified one strongly differentiated region on chromosome 1 (windowed FST = 0.8, −log10(pFST) &gt; 10) containing NDP, EFHC2 (EF-hand domain containing 2) and FUNDC1 (FUN14 domain containing 1); p.M1T was fixed in all eight barless pigeons and absent from the other three populations. Hongka pigeons are unbarred yet carry the reference allele at p.M1T, while p.L52M varies among breeds rather than with wing pattern. Hongka also carries the SOX10 (SRY-box transcription factor 10) recessive-red deletion, so the same visible phenotype can arise from different genetic causes.",
+   "authors": [
+    "Yuanyuan Wang",
+    "Ran Zhang",
+    "Nannan Mao",
+    "Rongyan Zhou",
+    "Zhenhong Zhang",
+    "Sumin Zang",
+    "Hui Xie",
+    "Guoqian Liu"
+   ],
+   "journal": "Poultry",
+   "url": "https://doi.org/10.3390/poultry0004714291",
+   "date": "2026-12-30",
+   "first_seen": "2026-12-31",
    "score": 0.0,
    "matched": [],
    "abstract_zh": ""
